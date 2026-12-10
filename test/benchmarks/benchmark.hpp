@@ -156,7 +156,9 @@ namespace kyosu::bench
       }
       catch (std::exception const& e)
       {
-        std::fprintf(stderr, "benchmark report failed: %s\n", e.what());
+        std::fputs("benchmark report failed: ", stderr);
+        std::fputs(e.what(), stderr);
+        std::fputs("\n", stderr);
       }
       catch (...)
       {
