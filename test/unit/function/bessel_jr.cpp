@@ -17,8 +17,6 @@ TTS_CASE_TPL("Check kyosu::bessel_jr over real positive order", kyosu::scalar_re
     auto constexpr N = 11;
     using a_t = std::array<T, 16>;
     using aN_t = std::array<a_t, N>;
-    auto const& re = kyosu::bessel_re<T>;
-    auto const& im = kyosu::bessel_im<T>;
     aN_t reresN16;
     aN_t imresN16;
     //res are taken from octave 9.2.0 besselj outputs
@@ -172,7 +170,7 @@ TTS_CASE_TPL("Check kyosu::bessel_jr over real positive order", kyosu::scalar_re
     std::array<c_t, 5> js;
     for (int j = 0; j <= 15; ++j)
     {
-      auto c = kyosu::complex(re[j], im[j]);
+      auto c = kyosu::bessel_point<T>(j);
       auto jv = kyosu::bessel_j(v0 + N - 1, c, std::span(js));
       TTS_RELATIVE_EQUAL(jv, kyosu::bessel_j(v0 + (N - 1), c), tts::prec<T>());
       auto fac = kyosu::sqrt(eve::pio_2(eve::as(kyosu::real(c))) * kyosu::rec(c));
@@ -195,8 +193,6 @@ TTS_CASE_TPL("Check kyosu::bessel_jr over real negative order", kyosu::scalar_re
   auto constexpr N = 11;
   using a_t = std::array<T, 16>;
   using aN_t = std::array<a_t, N>;
-  auto const& re = kyosu::bessel_re<T>;
-  auto const& im = kyosu::bessel_im<T>;
   aN_t reresN16;
   aN_t imresN16;
   //res are taken from octave 9.2.0 besselj outputs
@@ -350,7 +346,7 @@ TTS_CASE_TPL("Check kyosu::bessel_jr over real negative order", kyosu::scalar_re
   std::array<c_t, 5> js;
   for (int j = 0; j <= 15; ++j)
   {
-    auto c = kyosu::complex(re[j], im[j]);
+    auto c = kyosu::bessel_point<T>(j);
     auto jv = kyosu::bessel_j(v0 - (N - 1), c, std::span(js));
     TTS_RELATIVE_EQUAL(jv, kyosu::bessel_j(v0 - (N - 1), c), tts::prec<T>());
     auto fac = kyosu::sqrt(eve::pio_2(eve::as(kyosu::real(c))) * kyosu::rec(c));

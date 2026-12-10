@@ -7,9 +7,11 @@
 //======================================================================================================================
 #pragma once
 #include <array>
+#include <kyosu/kyosu.hpp>
 
 /*
-  Real and imaginary parts of the sixteen points at which the Bessel tests compare kyosu to octave 9.2.0.
+  Sixteen points at which the Bessel tests compare kyosu to octave 9.2.0, by their real and imaginary
+  parts, and as complex numbers.
 */
 namespace kyosu
 {
@@ -26,4 +28,9 @@ namespace kyosu
     4.0000000000000000e+00,  -3.0000000000000000e+00, 2.0000000000000000e+00,  -1.0000000000000000e+00,
     -0.0000000000000000e+00, 1.0000000000000000e+00,  -2.0000000000000000e+00, 3.0000000000000000e+00,
     -4.0000000000000000e+00, 5.0000000000000000e+00,  -6.0000000000000000e+00, 7.0000000000000000e+00};
+
+  template<typename T> auto bessel_point(int j)
+  {
+    return complex(bessel_re<T>[j], bessel_im<T>[j]);
+  }
 }

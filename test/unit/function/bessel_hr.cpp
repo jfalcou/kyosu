@@ -17,8 +17,6 @@ TTS_CASE_TPL("Check kyosu::bessel_hr over real positive order first kind", kyosu
     auto constexpr N = 11;
     using a_t = std::array<T, 16>;
     using aN_t = std::array<a_t, N>;
-    auto const& re = kyosu::bessel_re<T>;
-    auto const& im = kyosu::bessel_im<T>;
     aN_t reresN16;
     aN_t imresN16;
     //res are taken from octave 9.2.0 besselh outputs
@@ -172,7 +170,7 @@ TTS_CASE_TPL("Check kyosu::bessel_hr over real positive order first kind", kyosu
     std::array<c_t, 5> hs;
     for (int j = 0; j <= 15; ++j)
     {
-      auto c = kyosu::complex(re[j], im[j]);
+      auto c = kyosu::bessel_point<T>(j);
       auto hv = kyosu::bessel_h(v0 + N - 1, c, std::span(hs));
       TTS_RELATIVE_EQUAL(hv, kyosu::bessel_h(v0 + (N - 1), c), tts::prec<T>());
       auto fac = kyosu::sqrt(eve::pio_2(eve::as(kyosu::real(c))) * kyosu::rec(c));
@@ -195,8 +193,6 @@ TTS_CASE_TPL("Check kyosu::bessel_hr over real positive order second kind", kyos
   auto constexpr N = 11;
   using a_t = std::array<T, 16>;
   using aN_t = std::array<a_t, N>;
-  auto const& re = kyosu::bessel_re<T>;
-  auto const& im = kyosu::bessel_im<T>;
   aN_t reresN16;
   aN_t imresN16;
   //res are taken from octave 9.2.0 besselh outputs
@@ -351,7 +347,7 @@ TTS_CASE_TPL("Check kyosu::bessel_hr over real positive order second kind", kyos
   std::array<c_t, 5> hs;
   for (int j = 0; j <= 15; ++j)
   {
-    auto c = kyosu::complex(re[j], im[j]);
+    auto c = kyosu::bessel_point<T>(j);
     auto hv = kyosu::bessel_h[kind_2](v0 + N - 1, c, std::span(hs));
     TTS_RELATIVE_EQUAL(hv, kyosu::bessel_h[kind_2](v0 + (N - 1), c), tts::prec<T>());
     auto fac = kyosu::sqrt(eve::pio_2(eve::as(kyosu::real(c))) * kyosu::rec(c));
