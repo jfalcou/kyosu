@@ -9,6 +9,7 @@
 
 #include <algorithm>
 #include <complex>
+#include <cstdio>
 #include <iostream>
 #include <fstream>
 #include <random>
@@ -147,7 +148,23 @@ namespace kyosu::bench
       configure_bench();
     }
 
-    ~benchmark() { report(); }
+    ~benchmark()
+    {
+      try
+      {
+        report();
+      }
+      catch (std::exception const& e)
+      {
+        std::fputs("benchmark report failed: ", stderr);
+        std::fputs(e.what(), stderr);
+        std::fputs("\n", stderr);
+      }
+      catch (...)
+      {
+        std::fputs("benchmark report failed\n", stderr);
+      }
+    }
 
     benchmark& reset()
     {

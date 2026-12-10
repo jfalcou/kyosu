@@ -13,8 +13,9 @@ int main()
 
   std::array<double, 3> v{1., 0., 0.};
 
-  for (double t = 0.; t <= 1.0001; t += 0.25)
+  for (int step = 0; step <= 4; ++step)
   {
+    double t = 0.25 * step;
     auto rv = kyosu::rotate_vec(kyosu::slerp(q0, q1, t), std::span(v));
     std::cout << "t = " << t << "  ->  (" << rv[0] << ", " << rv[1] << ", " << rv[2] << ")\n";
   }

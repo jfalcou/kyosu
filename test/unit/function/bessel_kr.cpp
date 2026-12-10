@@ -7,6 +7,7 @@
 //======================================================================================================================
 #include <kyosu/kyosu.hpp>
 #include <test.hpp>
+#include "bessel_points.hpp"
 
 TTS_CASE_TPL("Check kyosu::bessel_kr over real positive order", kyosu::scalar_real_types)
 <typename T>(tts::type<T>)
@@ -16,14 +17,6 @@ TTS_CASE_TPL("Check kyosu::bessel_kr over real positive order", kyosu::scalar_re
     auto constexpr N = 11;
     using a_t = std::array<T, 16>;
     using aN_t = std::array<a_t, N>;
-    a_t re{-5.2999999999999998e+00, -4.5999999999999996e+00, -3.8999999999999999e+00, -3.2000000000000002e+00,
-           -2.5000000000000000e+00, -1.7999999999999998e+00, -1.1000000000000005e+00, -4.0000000000000036e-01,
-           2.9999999999999982e-01,  1.0000000000000000e+00,  1.7000000000000002e+00,  2.3999999999999995e+00,
-           3.0999999999999988e+00,  3.7999999999999998e+00,  4.4999999999999991e+00,  5.2000000000000002e+00};
-    a_t im{8.0000000000000000e+00,  -7.0000000000000000e+00, 6.0000000000000000e+00,  -5.0000000000000000e+00,
-           4.0000000000000000e+00,  -3.0000000000000000e+00, 2.0000000000000000e+00,  -1.0000000000000000e+00,
-           -0.0000000000000000e+00, 1.0000000000000000e+00,  -2.0000000000000000e+00, 3.0000000000000000e+00,
-           -4.0000000000000000e+00, 5.0000000000000000e+00,  -6.0000000000000000e+00, 7.0000000000000000e+00};
     aN_t reresN16;
     aN_t imresN16;
     //res are taken from octave 9.2.0 besselk outputs
@@ -177,7 +170,7 @@ TTS_CASE_TPL("Check kyosu::bessel_kr over real positive order", kyosu::scalar_re
     std::array<c_t, 5> ks;
     for (int j = 0; j <= 15; ++j)
     {
-      auto c = kyosu::complex(re[j], im[j]);
+      auto c = kyosu::bessel_point<T>(j);
       auto iv = kyosu::bessel_k(v0 + (N - 1), c, std::span(ks));
       TTS_RELATIVE_EQUAL(iv, kyosu::bessel_k(v0 + (N - 1), c), tts::prec<T>());
       auto fac = kyosu::sqrt(eve::pio_2(eve::as(kyosu::real(c))) * kyosu::rec(c));
