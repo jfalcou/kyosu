@@ -29,8 +29,8 @@ namespace kyosu
     -0.0000000000000000e+00, 1.0000000000000000e+00,  -2.0000000000000000e+00, 3.0000000000000000e+00,
     -4.0000000000000000e+00, 5.0000000000000000e+00,  -6.0000000000000000e+00, 7.0000000000000000e+00};
 
-  template<typename T> auto bessel_point(int j)
+  template<typename T> auto bessel_point(int n)
   {
-    return complex(bessel_re<T>[j], bessel_im<T>[j]);
+    return complex(bessel_re<T>[n], bessel_im<T>[n]);
   }
 }
