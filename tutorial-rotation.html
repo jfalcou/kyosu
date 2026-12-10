@@ -333,8 +333,9 @@ Interpolation</h1>
 <div class="line"> </div>
 <div class="line">  std::array&lt;double, 3&gt; v{1., 0., 0.};</div>
 <div class="line"> </div>
-<div class="line">  <span class="keywordflow">for</span> (<span class="keywordtype">double</span> t = 0.; t &lt;= 1.0001; t += 0.25)</div>
+<div class="line">  <span class="keywordflow">for</span> (<span class="keywordtype">int</span> step = 0; step &lt;= 4; ++step)</div>
 <div class="line">  {</div>
+<div class="line">    <span class="keywordtype">double</span> t = 0.25 * step;</div>
 <div class="line">    <span class="keyword">auto</span> rv = <a class="code hl_variable" href="group__rotate__vec.html#gafc749b146c3a5d756fc81c80e9b77d74">kyosu::rotate_vec</a>(<a class="code hl_variable" href="group__slerp.html#ga1bc2cb0004a3b7a58fd9514247031b7f">kyosu::slerp</a>(q0, q1, t), std::span(v));</div>
 <div class="line">    std::cout &lt;&lt; <span class="stringliteral">&quot;t = &quot;</span> &lt;&lt; t &lt;&lt; <span class="stringliteral">&quot;  -&gt;  (&quot;</span> &lt;&lt; rv[0] &lt;&lt; <span class="stringliteral">&quot;, &quot;</span> &lt;&lt; rv[1] &lt;&lt; <span class="stringliteral">&quot;, &quot;</span> &lt;&lt; rv[2] &lt;&lt; <span class="stringliteral">&quot;)\n&quot;</span>;</div>
 <div class="line">  }</div>
