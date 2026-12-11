@@ -47,20 +47,18 @@ namespace kyosu
     /// Construct a Cayley-Dickson instance from a sequences of real values
     template<std::convertible_to<Type> T0, std::convertible_to<Type>... Ts>
     requires((1 + sizeof...(Ts)) <= static_dimension)
-    constexpr cayley_dickson(T0 v0, Ts... vs) noexcept
-      : contents(kumi::cat(kumi::tuple{static_cast<Type>(v0), static_cast<Type>(vs)...},
-                           kumi::fill<(N - 1 - sizeof...(Ts))>(Type{0})))
+    constexpr cayley_dickson(T0 v0, Ts... vs) noexcept : contents{static_cast<Type>(v0), static_cast<Type>(vs)...}
     {
     }
 
     /// Construct a Cayley-Dickson instance from a properly sized product_type
-    constexpr cayley_dickson(eve::sized_product_type<N> auto const& vs) : contents{vs} {}
+    constexpr cayley_dickson(eve::sized_product_type<N> auto const& vs) : contents(kumi::to_array(vs)) {}
 
     /// Constructs a Cayley-Dickson instance by aggregating two Cayley-Dickson of smaller dimension
     template<unsigned int M>
     requires(M > 1 && M == N / 2)
     constexpr cayley_dickson(cayley_dickson<Type, M> const& a, cayley_dickson<Type, M> const& b) noexcept
-      : contents(kumi::cat(a.contents, b.contents))
+      : contents(kumi::to_array(kumi::cat(a.contents, b.contents)))
     {
     }
 
@@ -69,7 +67,7 @@ namespace kyosu
     requires(M > 1 && M == N / 2)
     constexpr cayley_dickson(cayley_dickson<Type, M> const& a) noexcept
     requires(N > 1)
-      : contents(kumi::cat(a.contents, kumi::fill<M>(Type{0})))
+      : contents(kumi::to_array(kumi::cat(a.contents, kumi::fill<M>(Type{0}))))
     {
     }
 
