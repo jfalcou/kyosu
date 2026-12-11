@@ -52,7 +52,7 @@ namespace kyosu
     }
 
     /// Construct a Cayley-Dickson instance from a properly sized product_type
-    constexpr cayley_dickson(eve::sized_product_type<N> auto const& vs) : contents(kumi::to_array(vs)) {}
+    explicit constexpr cayley_dickson(eve::sized_product_type<N> auto const& vs) : contents(kumi::to_array(vs)) {}
 
     /// Constructs a Cayley-Dickson instance by aggregating two Cayley-Dickson of smaller dimension
     template<unsigned int M>
