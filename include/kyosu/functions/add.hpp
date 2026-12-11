@@ -100,7 +100,7 @@ namespace kyosu::_
     using r_t = as_cayley_dickson_t<T0, Ts...>;
     if constexpr (concepts::real<r_t>) return eve::add[o](t0, ts...);
     else if constexpr (sizeof...(Ts) == 0) return t0;
-    else return kumi::map(eve::add[o], r_t(t0), r_t(ts)...);
+    else return r_t(kumi::map(eve::add[o], r_t(t0), r_t(ts)...));
   }
 
   template<eve::conditional_expr C, eve::callable_options O, typename T0, typename... Ts>
