@@ -1,7 +1,7 @@
 {
-    "branch_covered": 2031,
+    "branch_covered": 2033,
     "branch_percent": 63.7,
-    "branch_total": 3189,
+    "branch_total": 3190,
     "files": [
         {
             "branch_covered": 2,
@@ -1612,9 +1612,9 @@
             "line_total": 6
         },
         {
-            "branch_covered": 109,
-            "branch_percent": 95.6,
-            "branch_total": 114,
+            "branch_covered": 111,
+            "branch_percent": 96.5,
+            "branch_total": 115,
             "filename": "include/kyosu/functions/if_else.hpp",
             "function_covered": 632,
             "function_percent": 86.8,
@@ -2948,12 +2948,12 @@
             "branch_percent": null,
             "branch_total": 0,
             "filename": "include/kyosu/types/cayley_dickson.hpp",
-            "function_covered": 236,
+            "function_covered": 240,
             "function_percent": 100.0,
-            "function_total": 236,
-            "line_covered": 27,
+            "function_total": 240,
+            "line_covered": 25,
             "line_percent": 100.0,
-            "line_total": 27
+            "line_total": 25
         },
         {
             "branch_covered": 2,
@@ -3028,12 +3028,12 @@
             "line_total": 4
         }
     ],
-    "function_covered": 25573,
+    "function_covered": 25577,
     "function_percent": 98.1,
-    "function_total": 26064,
+    "function_total": 26068,
     "gcovr/summary_format_version": "0.6",
-    "line_covered": 4821,
+    "line_covered": 4819,
     "line_percent": 94.6,
-    "line_total": 5098,
+    "line_total": 5096,
     "root": "../../.."
 }
