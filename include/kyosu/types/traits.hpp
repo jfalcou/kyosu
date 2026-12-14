@@ -43,7 +43,7 @@ namespace kyosu::_
 
   // Convert a Base type to a potential wide if any appear in T...
   template<typename Base, typename... T>
-  using widen = std::conditional_t<std::max({eve::width_v<T>...}) != 1ULL,
+  using widen = std::conditional_t<(eve::simd_value<T> || ...),
                                    eve::as_wide_t<Base, std::max({eve::width_v<T>...})>,
                                    eve::element_type_t<Base>>;
 }
@@ -124,7 +124,7 @@ namespace kyosu
   {
     static constexpr auto card = eve::width_v<T>;
     using cd_t = cayley_dickson<eve::as_floating_point_t<eve::underlying_type_t<T>>, Dim>;
-    using type = std::conditional_t<card != 1ULL, eve::wide<cd_t, card>, cd_t>;
+    using type = std::conditional_t<eve::simd_value<T>, eve::wide<cd_t, card>, cd_t>;
   };
 
   template<typename... Ts> struct as_cayley_dickson_n<1, Ts...>
