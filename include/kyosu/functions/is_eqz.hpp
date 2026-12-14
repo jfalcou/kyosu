@@ -23,8 +23,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup is_eqz kyosu::is_eqz
-  //! @ingroup agnostic
+  //! @defgroup kyosu_is_eqz kyosu::is_eqz
+  //! @ingroup kyosu_agnostic
   //! @brief test the parameter for equality to zero.
   //! @{
   //!   @var is_eqz

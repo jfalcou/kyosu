@@ -36,8 +36,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup agd kyosu::agd
-  //! @ingroup agnostic
+  //! @defgroup kyosu_agd kyosu::agd
+  //! @ingroup kyosu_agnostic
   //! @brief Computes the principal branch inverse gudermanian of the argument.
   //! @{
   //!   @var agd

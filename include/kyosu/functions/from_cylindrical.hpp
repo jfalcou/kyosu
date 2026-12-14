@@ -28,8 +28,8 @@ namespace kyosu
   };
 
   //================================================================================================
-  //! @defgroup from_cylindrical kyosu::from_cylindrical
-  //! @ingroup quaternion
+  //! @defgroup kyosu_from_cylindrical kyosu::from_cylindrical
+  //! @ingroup kyosu_quaternion
   //! @brief Callable object computing a quaternion from its cylindrical representation.
   //! @{
   //! @var from_cylindrical

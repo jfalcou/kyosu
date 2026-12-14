@@ -23,8 +23,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup sech kyosu::sech
-  //! @ingroup agnostic
+  //! @defgroup kyosu_sech kyosu::sech
+  //! @ingroup kyosu_agnostic
   //! @brief Computes the hyperbolic secant of the argument.
   //! @{
   //!   @var sech

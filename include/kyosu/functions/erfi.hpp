@@ -26,8 +26,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup erfi kyosu::erfi
-  //! @ingroup agnostic
+  //! @defgroup kyosu_erfi kyosu::erfi
+  //! @ingroup kyosu_agnostic
   //! @brief Callable object computing The imaginary error function \f$ \displaystyle \mathrm{erfi}(z) = -i\mathrm{erf}(iz)\f$
   //! @{
   //!   @var erfi

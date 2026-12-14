@@ -24,8 +24,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup cosh kyosu::cosh
-  //! @ingroup agnostic
+  //! @defgroup kyosu_cosh kyosu::cosh
+  //! @ingroup kyosu_agnostic
   //! @brief Computes the hyperbolic cosine of the argument.
   //! @{
   //!   @var cosh

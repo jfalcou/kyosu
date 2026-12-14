@@ -41,8 +41,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup average kyosu::average
-  //! @ingroup agnostic
+  //! @defgroup kyosu_average kyosu::average
+  //! @ingroup kyosu_agnostic
   //! @brief Computes the average of the parameters.
   //! @{
   //!   @var average

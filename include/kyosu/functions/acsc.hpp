@@ -34,8 +34,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup acsc kyosu::acsc
-  //! @ingroup agnostic
+  //! @defgroup kyosu_acsc kyosu::acsc
+  //! @ingroup kyosu_agnostic
   //! @brief Computes the arccosecant of the argument.
   //! @{
   //!   @var acsc

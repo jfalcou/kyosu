@@ -24,8 +24,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup lerp kyosu::lerp
-  //! @ingroup agnostic
+  //! @defgroup kyosu_lerp kyosu::lerp
+  //! @ingroup kyosu_agnostic
   //! @brief Computes the  linear interpolation.
   //! @{
   //!   @var lerp

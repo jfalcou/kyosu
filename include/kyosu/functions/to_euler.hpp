@@ -125,8 +125,8 @@ namespace kyosu
   };
 
   //================================================================================================
-  //! @defgroup to_euler kyosu::to_euler
-  //! @ingroup quaternion
+  //! @defgroup kyosu_to_euler kyosu::to_euler
+  //! @ingroup kyosu_quaternion
   //! @brief Callable object computing euler angles  from a quaternion.
   //! @{
   //! @var to_euler

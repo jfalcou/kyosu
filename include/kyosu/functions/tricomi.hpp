@@ -34,8 +34,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup tricomi kyosu::tricomi
-  //! @ingroup agnostic
+  //! @defgroup kyosu_tricomi kyosu::tricomi
+  //! @ingroup kyosu_agnostic
   //! @brief Computes the tricomi function \f$U\f$ also called confluent hypergeometric
   //!        function of the second kind
   //! @{

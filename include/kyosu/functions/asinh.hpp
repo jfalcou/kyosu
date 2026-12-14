@@ -25,8 +25,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup asinh kyosu::asinh
-  //! @ingroup agnostic
+  //! @defgroup kyosu_asinh kyosu::asinh
+  //! @ingroup kyosu_agnostic
   //! @brief Computes the inverse hyperbolic sine of the argument.
   //! @{
   //!   @var asinh

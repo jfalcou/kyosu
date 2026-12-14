@@ -51,8 +51,8 @@ namespace kyosu
   };
 
   //================================================================================================
-  //! @defgroup legendre kyosu::legendre
-  //! @ingroup agnostic
+  //! @defgroup kyosu_legendre kyosu::legendre
+  //! @ingroup kyosu_agnostic
   //! @brief Computes the value of the Legendre and associated
   //!        Legendre functions of order `n` ( and `m`) at `x`:
   //! @{

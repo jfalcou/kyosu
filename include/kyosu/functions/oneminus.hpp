@@ -24,8 +24,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup oneminus kyosu::oneminus
-  //! @ingroup agnostic
+  //! @defgroup kyosu_oneminus kyosu::oneminus
+  //! @ingroup kyosu_agnostic
   //! @brief Computes the value one minus the argument.
   //! @{
   //!   @var oneminus

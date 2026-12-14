@@ -42,8 +42,8 @@ namespace kyosu
   };
 
   //================================================================================================
-  //! @defgroup rotate_vec kyosu::rotate_vec
-  //! @ingroup quaternion
+  //! @defgroup kyosu_rotate_vec kyosu::rotate_vec
+  //! @ingroup kyosu_quaternion
   //! @brief Callable object rotating an \f$\mathbb{R}^3\f$ vector using a quaternion.
   //! @{
   //! @var rotate_vec

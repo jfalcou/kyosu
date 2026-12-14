@@ -28,8 +28,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup reldist kyosu::reldist
-  //! @ingroup agnostic
+  //! @defgroup kyosu_reldist kyosu::reldist
+  //! @ingroup kyosu_agnostic
   //! @brief Computes the relative distance between the two parameters.
   //! @{
   //!   @var reldist

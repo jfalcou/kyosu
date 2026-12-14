@@ -36,8 +36,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup log_gamma kyosu::log_gamma
-  //! @ingroup agnostic
+  //! @defgroup kyosu_log_gamma kyosu::log_gamma
+  //! @ingroup kyosu_agnostic
   //! @brief Computes \f$\log(\Gamma(z))\f$.
   //! @{
   //!   @var log_gamma

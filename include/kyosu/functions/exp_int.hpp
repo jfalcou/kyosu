@@ -38,8 +38,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup exp_int kyosu::exp_int
-  //! @ingroup agnostic
+  //! @defgroup kyosu_exp_int kyosu::exp_int
+  //! @ingroup kyosu_agnostic
   //! @brief `elementwise_callable` object computing the exponential integral
   //!        \f$ \mathbf{E}_n(x) = \displaystyle \int_1^\infty \frac{e^{-xt}}{t^n}\;\mbox{d}t\f$.
   //! @{

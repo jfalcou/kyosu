@@ -23,8 +23,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup is_not_infinite kyosu::is_not_infinite
-  //! @ingroup agnostic
+  //! @defgroup kyosu_is_not_infinite kyosu::is_not_infinite
+  //! @ingroup kyosu_agnostic
   //! @brief test if the parameter is not infinite.
   //! @{
   //!   @var is_not_infinite

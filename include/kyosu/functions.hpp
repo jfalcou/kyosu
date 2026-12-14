@@ -18,19 +18,19 @@
 //======================================================================================================================
 
 //======================================================================================================================
-//! @defgroup agnostic Algebra-agnostic functions
+//! @defgroup kyosu_agnostic Algebra-agnostic functions
 //! @ingroup kyosu_functions
 //! @brief Functions defined over every Cayley-Dickson type, whatever its dimension.
 //======================================================================================================================
 
 //======================================================================================================================
-//! @defgroup complex Complex-specific functions
+//! @defgroup kyosu_complex Complex-specific functions
 //! @ingroup kyosu_functions
 //! @brief Functions that only make sense on the two-dimensional algebra.
 //======================================================================================================================
 
 //======================================================================================================================
-//! @defgroup quaternion Quaternion-specific functions
+//! @defgroup kyosu_quaternion Quaternion-specific functions
 //! @ingroup kyosu_functions
 //! @brief Rotations and the parametrizations a quaternion is built from or read back into.
 //======================================================================================================================

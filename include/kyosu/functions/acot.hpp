@@ -35,8 +35,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup acot kyosu::acot
-  //! @ingroup agnostic
+  //! @defgroup kyosu_acot kyosu::acot
+  //! @ingroup kyosu_agnostic
   //! @brief Computes the arc cotangent of the argument.
   //! @{
   //!   @var acot
@@ -75,7 +75,7 @@ namespace kyosu
   //!      of the arc cotangent of the input as the arc tangent of the inverse of the input.
   //!    - For other general cayley_dickson input, returns \f$I_z \mathrm{acoth}(z I_z)\f$ where \f$I_z =
   //!      \frac{\underline{z}}{|\underline{z}|}\f$ and
-  //!      \f$\underline{z}\f$ is the [pure](@ref pure)  part of \f$z\f$.
+  //!      \f$\underline{z}\f$ is the [pure](@ref kyosu_pure)  part of \f$z\f$.
   //!    - The radpi option provides a result in \f$\pi\f$ multiples.
   //!    - For two parameters returns the kth branch of `acot`. If k is not a flint it is truncated before use.
   //!

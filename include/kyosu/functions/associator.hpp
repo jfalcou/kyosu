@@ -27,8 +27,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup associator kyosu::associator
-  //! @ingroup agnostic
+  //! @defgroup kyosu_associator kyosu::associator
+  //! @ingroup kyosu_agnostic
   //! @brief Computes the associator of the three parameters.
   //! @{
   //!   @var associator

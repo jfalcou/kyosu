@@ -34,8 +34,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup atan kyosu::atan
-  //! @ingroup agnostic
+  //! @defgroup kyosu_atan kyosu::atan
+  //! @ingroup kyosu_agnostic
   //! @brief Computes the arctangent of the argument.
   //! @{
   //!   @var atan

@@ -41,8 +41,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kolmmean kyosu::kolmmean
-  //! @ingroup agnostic
+  //! @defgroup kyosu_kolmmean kyosu::kolmmean
+  //! @ingroup kyosu_agnostic
   //! @brief Callable object computing the 'Kolmogorov-Nagumo-de Finetti' mean of the inputs:
   //!        \f$ \mathbf{g}(\mathbf{average}\mathbf{f}(x_s)) \f$.
   //! @{

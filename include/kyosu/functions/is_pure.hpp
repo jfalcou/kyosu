@@ -23,8 +23,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup is_pure kyosu::is_pure
-  //! @ingroup agnostic
+  //! @defgroup kyosu_is_pure kyosu::is_pure
+  //! @ingroup kyosu_agnostic
   //! @brief test if the parameter is pure.
   //! @{
   //!   @var is_pure

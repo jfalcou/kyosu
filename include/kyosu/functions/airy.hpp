@@ -26,7 +26,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @addtogroup functions
+  //! @addtogroup kyosu_functions
   //! @{
   //!   @var airy
   //!   @brief Computes simultaneously the airy functions \f$ Ai \f$ and \f$ Bi \f$

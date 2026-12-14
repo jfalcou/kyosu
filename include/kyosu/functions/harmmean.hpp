@@ -41,8 +41,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup harmmean kyosu::harmmean
-  //! @ingroup agnostic
+  //! @defgroup kyosu_harmmean kyosu::harmmean
+  //! @ingroup kyosu_agnostic
   //! @brief Computes the harmonic mean of the parameters.
   //! @{
   //!   @var harmmean

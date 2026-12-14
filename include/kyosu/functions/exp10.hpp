@@ -25,8 +25,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup exp10 kyosu::exp10
-  //! @ingroup agnostic
+  //! @defgroup kyosu_exp10 kyosu::exp10
+  //! @ingroup kyosu_agnostic
   //! @brief Computes the base 10 exponential of the argument.
   //! @{
   //!   @var exp10

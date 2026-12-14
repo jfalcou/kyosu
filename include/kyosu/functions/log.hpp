@@ -34,8 +34,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup log kyosu::log
-  //! @ingroup agnostic
+  //! @defgroup kyosu_log kyosu::log
+  //! @ingroup kyosu_agnostic
   //! @brief Computes the principal value of the  natural logarithm of the argument.
   //! @{
   //!   @var log

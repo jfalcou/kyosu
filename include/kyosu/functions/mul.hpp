@@ -40,8 +40,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup mul kyosu::mul
-  //! @ingroup agnostic
+  //! @defgroup kyosu_mul kyosu::mul
+  //! @ingroup kyosu_agnostic
   //! @brief `tuple_callable` computing the product of its arguments.
   //! @{
   //!   @var mul

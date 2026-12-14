@@ -33,8 +33,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup acsch kyosu::acsch
-  //! @ingroup agnostic
+  //! @defgroup kyosu_acsch kyosu::acsch
+  //! @ingroup kyosu_agnostic
   //! @brief Computes the inverse hyperbolic cosecant of the argument.
   //! @{
   //!   @var acsch

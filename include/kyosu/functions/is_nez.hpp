@@ -22,8 +22,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup is_nez kyosu::is_nez
-  //! @ingroup agnostic
+  //! @defgroup kyosu_is_nez kyosu::is_nez
+  //! @ingroup kyosu_agnostic
   //! @brief test the parameter for non-equality to zero.
   //! @{
   //!   @var is_nez

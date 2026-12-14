@@ -24,8 +24,8 @@ namespace kyosu
     KYOSU_CALLABLE_OBJECT(lambda_t, lambda_);
   };
   //======================================================================================================================
-  //! @defgroup lambda kyosu::lambda
-  //! @ingroup agnostic
+  //! @defgroup kyosu_lambda kyosu::lambda
+  //! @ingroup kyosu_agnostic
   //! @brief Callable object computing The Dirichlet \f$ \displaystyle \lambda(z) = \sum_0^\infty \frac{1}{(2n+1)^z}\f$
   //! @{
   //!   @var lambda

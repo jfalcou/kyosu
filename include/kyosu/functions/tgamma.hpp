@@ -30,8 +30,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup tgamma kyosu::tgamma
-  //! @ingroup agnostic
+  //! @defgroup kyosu_tgamma kyosu::tgamma
+  //! @ingroup kyosu_agnostic
   //! @brief Computes \f$\Gamma(z)\f$ the gamma function.
   //! @{
   //!   @var tgamma

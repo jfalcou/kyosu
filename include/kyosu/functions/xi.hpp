@@ -28,8 +28,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup xi kyosu::xi
-  //! @ingroup agnostic
+  //! @defgroup kyosu_xi kyosu::xi
+  //! @ingroup kyosu_agnostic
   //! @brief Computes the Riemann \f$ \displaystyle\xi(z) = \frac{1}{2}z(z-1)\pi^{-\frac{z}{2}}\Gamma(\frac{z}{2})\zeta(z)\f$.
   //!        function or the Landau  version  \f$ \displaystyle\Xi(z) = \xi(\frac{1}{2} + i z)\f$.
   //! @{

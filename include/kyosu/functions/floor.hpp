@@ -21,8 +21,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup floor kyosu::floor
-  //! @ingroup agnostic
+  //! @defgroup kyosu_floor kyosu::floor
+  //! @ingroup kyosu_agnostic
   //! @brief Computes the floor value.
   //! @{
   //!   @var floor

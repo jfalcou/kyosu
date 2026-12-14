@@ -53,8 +53,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup dot kyosu::dot
-  //! @ingroup agnostic
+  //! @defgroup kyosu_dot kyosu::dot
+  //! @ingroup kyosu_agnostic
   //! @brief object computing the elementwise  dot product
   //!        of the vector of the first half parameters by thevector of the last half.
   //! @{

@@ -32,8 +32,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup acoth kyosu::acoth
-  //! @ingroup agnostic
+  //! @defgroup kyosu_acoth kyosu::acoth
+  //! @ingroup kyosu_agnostic
   //! @brief Computes the inverse  hyperbolic cotangent of the argument.
   //! @{
   //!   @var acoth

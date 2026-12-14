@@ -22,8 +22,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup conj kyosu::conj
-  //! @ingroup agnostic
+  //! @defgroup kyosu_conj kyosu::conj
+  //! @ingroup kyosu_agnostic
   //! @brief Computes the conjugate value.
   //! @{
   //!   @var conj

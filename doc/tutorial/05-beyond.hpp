@@ -27,7 +27,7 @@
 //!
 //! @godbolt{doc/tut_beyond_higher.cpp}
 //!
-//! The @ref agnostic "algebra-agnostic functions" apply in every dimension, `kyosu::exp` among
+//! The @ref kyosu_agnostic "algebra-agnostic functions" apply in every dimension, `kyosu::exp` among
 //! them.
 //!
 //! # Associativity

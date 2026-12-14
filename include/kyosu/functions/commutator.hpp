@@ -24,8 +24,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup commutator kyosu::commutator
-  //! @ingroup agnostic
+  //! @defgroup kyosu_commutator kyosu::commutator
+  //! @ingroup kyosu_agnostic
   //! @brief Computes the commutator of the two parameters.
   //! @{
   //!   @var commutator

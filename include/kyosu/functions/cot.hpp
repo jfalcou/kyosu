@@ -24,8 +24,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup cot kyosu::cot
-  //! @ingroup agnostic
+  //! @defgroup kyosu_cot kyosu::cot
+  //! @ingroup kyosu_agnostic
   //! @brief Computes the cotangent of the argument.
   //! @{
   //!   @var cot

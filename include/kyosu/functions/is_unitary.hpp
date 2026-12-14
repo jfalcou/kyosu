@@ -24,8 +24,8 @@ namespace kyosu
 
   //!   {
   //======================================================================================================================
-  //! @defgroup is_unitary kyosu::is_unitary
-  //! @ingroup agnostic
+  //! @defgroup kyosu_is_unitary kyosu::is_unitary
+  //! @ingroup kyosu_agnostic
   //! @brief test if the parameter is unitary (absolute value one).
   //! @{
   //!   @var is_unitary

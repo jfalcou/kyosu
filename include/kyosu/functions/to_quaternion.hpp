@@ -38,8 +38,8 @@ namespace kyosu
   };
 
   //====================================================================================================================
-  //! @defgroup to_quaternion kyosu::to_quaternion
-  //! @ingroup agnostic
+  //! @defgroup kyosu_to_quaternion kyosu::to_quaternion
+  //! @ingroup kyosu_agnostic
   //! @brief Constructs a kyosu::quaternion_t instance
   //! @{
   //====================================================================================================================

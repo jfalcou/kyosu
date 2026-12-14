@@ -23,8 +23,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup radinpi kyosu::radinpi
-  //! @ingroup agnostic
+  //! @defgroup kyosu_radinpi kyosu::radinpi
+  //! @ingroup kyosu_agnostic
   //! @brief Computes the parameter divided by \f$\pi\f$.
   //! @{
   //!   @var radinpi

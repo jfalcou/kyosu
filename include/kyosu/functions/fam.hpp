@@ -26,8 +26,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup fam kyosu::fam
-  //! @ingroup agnostic
+  //! @defgroup kyosu_fam kyosu::fam
+  //! @ingroup kyosu_agnostic
   //! @brief Computes fused add multiply.
   //! @{
   //!   @var fam

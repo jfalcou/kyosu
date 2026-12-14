@@ -24,8 +24,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup gd kyosu::gd
-  //! @ingroup agnostic
+  //! @defgroup kyosu_gd kyosu::gd
+  //! @ingroup kyosu_agnostic
   //! @brief Computes the gudermanian of the argument.
   //! @{
   //!   @var gd

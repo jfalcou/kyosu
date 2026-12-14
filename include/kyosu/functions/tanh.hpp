@@ -21,8 +21,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup tanh kyosu::tanh
-  //! @ingroup agnostic
+  //! @defgroup kyosu_tanh kyosu::tanh
+  //! @ingroup kyosu_agnostic
   //! @brief Computes the hyperbolic tangent of the argument.
   //! @{
   //!   @var tanh

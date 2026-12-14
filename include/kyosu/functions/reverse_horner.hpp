@@ -36,8 +36,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup reverse_horner kyosu::reverse_horner
-  //! @ingroup agnostic
+  //! @defgroup kyosu_reverse_horner kyosu::reverse_horner
+  //! @ingroup kyosu_agnostic
   //! @brief Implement the reverse_horner scheme to evaluate polynomials
   //! @{
   //!   @var reverse_horner

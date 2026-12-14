@@ -50,8 +50,8 @@ namespace kyosu
   };
 
   //================================================================================================
-  //! @defgroup to_spherical kyosu::to_spherical
-  //! @ingroup quaternion
+  //! @defgroup kyosu_to_spherical kyosu::to_spherical
+  //! @ingroup kyosu_quaternion
   //! @brief Callable object computing the spherical coordinates from a quaternion.
   //! @{
   //! @var to_spherical

@@ -28,8 +28,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kummer kyosu::kummer
-  //! @ingroup agnostic
+  //! @defgroup kyosu_kummer kyosu::kummer
+  //! @ingroup kyosu_agnostic
   //! @brief Computes the Kummer function (confluent hypergeometric function of the first kind) \f$M\f$ (which is
   //!        an other name for the hypergeometric function \f${}_1F_1\f$) and it regularized version \f$\mathbf{M}\f$.
   //! @{

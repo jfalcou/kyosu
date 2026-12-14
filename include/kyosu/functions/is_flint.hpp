@@ -24,8 +24,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup is_flint kyosu::is_flint
-  //! @ingroup agnostic
+  //! @defgroup kyosu_is_flint kyosu::is_flint
+  //! @ingroup kyosu_agnostic
   //! @brief test the parameter is a flint.
   //! @{
   //!   @var is_flint

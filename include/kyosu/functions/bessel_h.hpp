@@ -39,7 +39,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @addtogroup functions
+  //! @addtogroup kyosu_functions
   //! @{
   //!   @var  bessel_h
   //!   @brief Computes the spherical or cylindrical Hankel functions,

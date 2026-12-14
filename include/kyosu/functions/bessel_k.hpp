@@ -38,7 +38,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @addtogroup functions
+  //! @addtogroup kyosu_functions
   //! @{
   //!   @var  bessel_k
   //!   @brief Computes the spherical or cylindrical modified Bessel functions of the second kind,

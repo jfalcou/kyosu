@@ -28,8 +28,8 @@ namespace kyosu
   };
 
   //================================================================================================
-  //! @defgroup rot_angle kyosu::rot_angle
-  //! @ingroup quaternion
+  //! @defgroup kyosu_rot_angle kyosu::rot_angle
+  //! @ingroup kyosu_quaternion
   //! @brief Callable object computing the normalized angle of rotation defined by a quaternion.
   //! @{
   //! @var rot_angle

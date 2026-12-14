@@ -34,8 +34,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup atanh kyosu::atanh
-  //! @ingroup agnostic
+  //! @defgroup kyosu_atanh kyosu::atanh
+  //! @ingroup kyosu_agnostic
   //! @brief Computes the inverse hyperbolic tangent of the argument.
   //! @{
   //!   @var atanh

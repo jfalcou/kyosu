@@ -41,8 +41,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup sub kyosu::sub
-  //! @ingroup agnostic
+  //! @defgroup kyosu_sub kyosu::sub
+  //! @ingroup kyosu_agnostic
   //! @brief `tuple_callable` computing the difference of its first argument with the sum of the others.
   //! @{
   //!   @var sub

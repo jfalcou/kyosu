@@ -35,8 +35,8 @@ namespace kyosu
   };
 
   //================================================================================================
-  //! @defgroup from_angle_axis kyosu::from_angle_axis
-  //! @ingroup agnostic
+  //! @defgroup kyosu_from_angle_axis kyosu::from_angle_axis
+  //! @ingroup kyosu_agnostic
   //! @brief Callable object computing an an unitary quaternion from an angle value
   //!        and a 3 dimensional axis vector
   //! @{

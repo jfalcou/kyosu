@@ -33,8 +33,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup log1p kyosu::log1p
-  //! @ingroup agnostic
+  //! @defgroup kyosu_log1p kyosu::log1p
+  //! @ingroup kyosu_agnostic
   //! @brief Computes the natural logarithm of the argument plus 1.
   //! @{
   //!   @var log1p

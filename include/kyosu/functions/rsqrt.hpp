@@ -34,8 +34,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup rsqrt kyosu::rsqrt
-  //! @ingroup agnostic
+  //! @defgroup kyosu_rsqrt kyosu::rsqrt
+  //! @ingroup kyosu_agnostic
   //! @brief Computes a inverse square root value.
   //! @{
   //!   @var rsqrt

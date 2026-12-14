@@ -31,8 +31,8 @@ namespace kyosu
   };
 
   //====================================================================================================================
-  //! @defgroup to_complex kyosu::to_complex
-  //! @ingroup agnostic
+  //! @defgroup kyosu_to_complex kyosu::to_complex
+  //! @ingroup kyosu_agnostic
   //! @brief Constructs a kyosu::complex_t instance
   //! @{
   //!   @var complex

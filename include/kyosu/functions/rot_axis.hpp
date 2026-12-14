@@ -31,8 +31,8 @@ namespace kyosu
   };
 
   //================================================================================================
-  //! @defgroup rot_axis kyosu::rot_axis
-  //! @ingroup quaternion
+  //! @defgroup kyosu_rot_axis kyosu::rot_axis
+  //! @ingroup kyosu_quaternion
   //! @brief Callable object computing the normalized axis of rotation defined by a quaternion.
   //! @{
   //! @var rot_axis

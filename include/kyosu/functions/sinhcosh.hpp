@@ -23,8 +23,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup sinhcosh kyosu::sinhcosh
-  //! @ingroup agnostic
+  //! @defgroup kyosu_sinhcosh kyosu::sinhcosh
+  //! @ingroup kyosu_agnostic
   //! @brief Computes simultaneously  the hyperbolic sine and cosine of the argument.
   //! @{
   //!   @var sinhcosh
@@ -50,7 +50,7 @@ namespace kyosu
   //!
   //!   **Return value**
   //!
-  //!     Returns simultaneously  the hyperbolic [sine](@ref sinh) and [cosine](@ref cosh) of the argument.
+  //!     Returns simultaneously  the hyperbolic [sine](@ref kyosu_sinh) and [cosine](@ref kyosu_cosh) of the argument.
   //!
   //!  @groupheader{Example}
   //!

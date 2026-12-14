@@ -23,8 +23,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup arg kyosu::arg
-  //! @ingroup agnostic
+  //! @defgroup kyosu_arg kyosu::arg
+  //! @ingroup kyosu_agnostic
   //! @brief argument.
   //! @{
   //!   @var arg

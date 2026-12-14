@@ -48,8 +48,8 @@ namespace kyosu
   };
 
   //================================================================================================
-  //! @defgroup to_semipolar kyosu::to_semipolar
-  //! @ingroup quaternion
+  //! @defgroup kyosu_to_semipolar kyosu::to_semipolar
+  //! @ingroup kyosu_quaternion
   //! @brief Callable object computing the semipolar coordinates from a quaternion.
   //! @{
   //! @var to_semipolar

@@ -22,8 +22,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup sinhc kyosu::sinhc
-  //! @ingroup agnostic
+  //! @defgroup kyosu_sinhc kyosu::sinhc
+  //! @ingroup kyosu_agnostic
   //! @brief Computes the hyperbolic sine cardinal of the argument.
   //! @{
   //!   @var sinhc

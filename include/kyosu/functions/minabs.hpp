@@ -35,8 +35,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup minabs kyosu::minabs
-  //! @ingroup agnostic
+  //! @defgroup kyosu_minabs kyosu::minabs
+  //! @ingroup kyosu_agnostic
   //! @brief Callable object computing the minabs operation.
   //! @{
   //!   @var minabs

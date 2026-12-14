@@ -35,8 +35,8 @@ namespace kyosu
   };
 
   //================================================================================================
-  //! @defgroup ellint_rg kyosu::ellint_rg
-  //! @ingroup agnostic
+  //! @defgroup kyosu_ellint_rg kyosu::ellint_rg
+  //! @ingroup kyosu_agnostic
   //! @brief Computes the Carlson's elliptic integral
   //!        \f$ \mathbf{R}_\mathbf{G}(x, y) = \frac1{4\pi} \int_{0}^{2\pi}\int_{0}^{\pi}
   //!        \scriptstyle\sqrt{x\sin^2\theta\cos^2\phi

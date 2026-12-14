@@ -26,8 +26,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup rec kyosu::rec
-  //! @ingroup agnostic
+  //! @defgroup kyosu_rec kyosu::rec
+  //! @ingroup kyosu_agnostic
   //! @brief Computes the inverse of the argument.
   //! @{
   //!   @var rec

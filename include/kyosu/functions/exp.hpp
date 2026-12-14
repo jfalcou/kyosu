@@ -27,8 +27,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup exp kyosu::exp
-  //! @ingroup agnostic
+  //! @defgroup kyosu_exp kyosu::exp
+  //! @ingroup kyosu_agnostic
   //! @brief Computes the exponential of the argument.
   //! @{
   //!   @var exp

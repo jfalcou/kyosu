@@ -25,8 +25,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup tgamma_inv kyosu::tgamma_inv
-  //! @ingroup agnostic
+  //! @defgroup kyosu_tgamma_inv kyosu::tgamma_inv
+  //! @ingroup kyosu_agnostic
   //! @brief Computes \f$\frac1{\Gamma(z)}\f$.
   //! @{
   //!   @var tgamma_inv

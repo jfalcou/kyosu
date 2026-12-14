@@ -31,8 +31,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup jacobi_elliptic kyosu::jacobi_elliptic
-  //! @ingroup agnostic
+  //! @defgroup kyosu_jacobi_elliptic kyosu::jacobi_elliptic
+  //! @ingroup kyosu_agnostic
   //! @brief Computes Jacobi's Amplitude function.
   //! @{
   //!   @var  jacobi_elliptic

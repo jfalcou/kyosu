@@ -25,8 +25,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup sinh kyosu::sinh
-  //! @ingroup agnostic
+  //! @defgroup kyosu_sinh kyosu::sinh
+  //! @ingroup kyosu_agnostic
   //! @brief Computes the hyperbolic sine of the argument.
   //! @{
   //!   @var sinh

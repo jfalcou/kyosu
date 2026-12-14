@@ -27,8 +27,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup is_not_equal kyosu::is_not_equal
-  //! @ingroup agnostic
+  //! @defgroup kyosu_is_not_equal kyosu::is_not_equal
+  //! @ingroup kyosu_agnostic
   //! @brief return true if and only if the two parameters are not equal.
   //! @{
   //!   @var is_not_equal

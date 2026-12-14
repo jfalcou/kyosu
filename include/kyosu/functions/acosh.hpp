@@ -36,8 +36,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup acosh kyosu::acosh
-  //! @ingroup agnostic
+  //! @defgroup kyosu_acosh kyosu::acosh
+  //! @ingroup kyosu_agnostic
   //! @brief Computes the inverse hyperbolic cosine of the argument.
   //! @{
   //!   @var acosh

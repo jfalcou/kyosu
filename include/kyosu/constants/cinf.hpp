@@ -31,8 +31,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup cinf kyosu::cinf
-  //! @ingroup constants
+  //! @defgroup kyosu_cinf kyosu::cinf
+  //! @ingroup kyosu_constants
   //! @brief Computes the complex-infinite defined as \f$\textrm{NaN} + i\, \textrm{inf}\f$ in the chosen type.
   //! @{
   //!   @var cinf

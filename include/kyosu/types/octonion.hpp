@@ -12,7 +12,7 @@
 namespace kyosu
 {
   //====================================================================================================================
-  //! @addtogroup types
+  //! @addtogroup kyosu_types
   //! @{
   //! @typedef octonion_t
   //! @brief Type alias for octonion numbers

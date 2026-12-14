@@ -23,8 +23,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup is_not_fnan kyosu::is_not_fnan
-  //! @ingroup agnostic
+  //! @defgroup kyosu_is_not_fnan kyosu::is_not_fnan
+  //! @ingroup kyosu_agnostic
   //! @brief test the parameter for not_fnan
   //! @{
   //!   @var is_not_fnan

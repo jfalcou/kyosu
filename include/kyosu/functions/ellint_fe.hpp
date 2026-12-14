@@ -37,8 +37,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup ellint_fe kyosu::ellint_fe
-  //! @ingroup agnostic
+  //! @defgroup kyosu_ellint_fe kyosu::ellint_fe
+  //! @ingroup kyosu_agnostic
   //! @brief Computes Jacobi's Amplitude function.
   //! @{
   //!   @var  ellint_fe

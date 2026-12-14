@@ -27,8 +27,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup sincos kyosu::sincos
-  //! @ingroup agnostic
+  //! @defgroup kyosu_sincos kyosu::sincos
+  //! @ingroup kyosu_agnostic
   //! @brief Computes simultaneously the sine and cosine of the argument.
   //! @{
   //!   @var sincos
@@ -58,7 +58,7 @@ namespace kyosu
   //!
   //!   **Return value**
   //!
-  //!     Returns simultaneously  the zipped pair of the [sine](@ref sin) and [cosine](@ref cos) of the argument.
+  //!     Returns simultaneously  the zipped pair of the [sine](@ref kyosu_sin) and [cosine](@ref kyosu_cos) of the argument.
   //!
   //!  @groupheader{Example}
   //!  @godbolt{doc/sincos.cpp}

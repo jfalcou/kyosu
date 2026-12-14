@@ -35,8 +35,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup horner kyosu::horner
-  //! @ingroup agnostic
+  //! @defgroup kyosu_horner kyosu::horner
+  //! @ingroup kyosu_agnostic
   //! @brief Implement the horner scheme to evaluate polynomials
   //! @{
   //!   @var horner

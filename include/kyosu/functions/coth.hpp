@@ -22,8 +22,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup coth kyosu::coth
-  //! @ingroup agnostic
+  //! @defgroup kyosu_coth kyosu::coth
+  //! @ingroup kyosu_agnostic
   //! @brief Computes the hyperbolic cotangent of the argument.
   //! @{
   //!   @var coth

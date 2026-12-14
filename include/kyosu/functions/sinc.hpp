@@ -22,8 +22,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup sinc kyosu::sinc
-  //! @ingroup agnostic
+  //! @defgroup kyosu_sinc kyosu::sinc
+  //! @ingroup kyosu_agnostic
   //! @brief Computes the sine cardinal of the argument.
   //! @{
   //!   @var sinc

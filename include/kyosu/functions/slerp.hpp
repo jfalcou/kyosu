@@ -32,8 +32,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup slerp kyosu::slerp
-  //! @ingroup agnostic
+  //! @defgroup kyosu_slerp kyosu::slerp
+  //! @ingroup kyosu_agnostic
   //! @brief Computes the  spherical interpolation between unitary quaternions.
   //! @{
   //!   @var slerp

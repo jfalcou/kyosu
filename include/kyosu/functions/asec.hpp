@@ -35,8 +35,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup asec kyosu::asec
-  //! @ingroup agnostic
+  //! @defgroup kyosu_asec kyosu::asec
+  //! @ingroup kyosu_agnostic
   //! @brief Computes the arcsecant of the argument.
   //! @{
   //!   @var asec

@@ -32,8 +32,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup asin kyosu::asin
-  //! @ingroup agnostic
+  //! @defgroup kyosu_asin kyosu::asin
+  //! @ingroup kyosu_agnostic
   //! @brief Computes the arcsine of the argument.
   //! @{
   //!   @var asin

@@ -26,8 +26,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup fma kyosu::fma
-  //! @ingroup agnostic
+  //! @defgroup kyosu_fma kyosu::fma
+  //! @ingroup kyosu_agnostic
   //! @brief Computes fused multiply add.
   //! @{
   //!   @var fma

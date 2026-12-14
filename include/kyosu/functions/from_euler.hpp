@@ -55,8 +55,8 @@ namespace kyosu
   };
 
   //================================================================================================
-  //! @defgroup from_euler kyosu::from_euler
-  //! @ingroup quaternion
+  //! @defgroup kyosu_from_euler kyosu::from_euler
+  //! @ingroup kyosu_quaternion
   //! @brief Callable object computing a quaternion from its euler representation.
   //! @{
   //! @var from_euler

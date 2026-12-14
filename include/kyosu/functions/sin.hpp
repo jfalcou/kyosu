@@ -26,8 +26,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup sin kyosu::sin
-  //! @ingroup agnostic
+  //! @defgroup kyosu_sin kyosu::sin
+  //! @ingroup kyosu_agnostic
   //! @brief Computes the sine of the argument.
   //! @{
   //!   @var sin

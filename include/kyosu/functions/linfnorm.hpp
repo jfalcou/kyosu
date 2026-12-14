@@ -29,8 +29,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup linfnorm kyosu::linfnorm
-  //! @ingroup agnostic
+  //! @defgroup kyosu_linfnorm kyosu::linfnorm
+  //! @ingroup kyosu_agnostic
   //! @brief Callable object computing the linfnorm operation \f$ \max_{i = 0}^n |x_i| \f$.
   //! @{
   //!   @var linfnorm
@@ -60,7 +60,7 @@ namespace kyosu
   //!
   //!   **Return value**
   //!
-  //!     1. Returns \f$ \max_{i = 0}^n |x_i| \f$. This is equivalent to a call to [lpnorm](@ref lpnorm) with `p` being `inf`
+  //!     1. Returns \f$ \max_{i = 0}^n |x_i| \f$. This is equivalent to a call to [lpnorm](@ref kyosu_lpnorm) with `p` being `inf`
   //!     2. the `flat` option computes the infinite norm of the tuple of real and other parts of the inputs. For instance for
   //!        complex entries:  \f$ \max_{i = 0}^n \max(|real(x_i)|, |ipart(x_i)|)\f$.
   //!

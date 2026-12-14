@@ -31,8 +31,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup cbrt kyosu::cbrt
-  //! @ingroup agnostic
+  //! @defgroup kyosu_cbrt kyosu::cbrt
+  //! @ingroup kyosu_agnostic
   //! @brief Computes the the kth cubic  root  of the argument.
   //! @{
   //!   @var cbrt

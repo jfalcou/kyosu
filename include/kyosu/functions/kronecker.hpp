@@ -40,8 +40,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kronecker kyosu::kronecker
-  //! @ingroup agnostic
+  //! @defgroup kyosu_kronecker kyosu::kronecker
+  //! @ingroup kyosu_agnostic
   //! @brief `tuple_callable` computing the \f$\delta\f$ (Kronecker symbol) of its arguments.
   //! @{
   //!   @var kronecker

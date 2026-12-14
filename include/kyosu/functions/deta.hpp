@@ -30,8 +30,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup deta kyosu::deta
-  //! @ingroup agnostic
+  //! @defgroup kyosu_deta kyosu::deta
+  //! @ingroup kyosu_agnostic
   //! @brief Computes the Dirichlet sums \f$ \displaystyle \sum_{n = 0}^\infty \frac{(-1)^n}{(kn+1)^z}\f$.
   //! @{
   //!   @var deta

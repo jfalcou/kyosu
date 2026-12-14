@@ -37,8 +37,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup nthroot kyosu::nthroot
-  //! @ingroup agnostic
+  //! @defgroup kyosu_nthroot kyosu::nthroot
+  //! @ingroup kyosu_agnostic
   //! @brief Computes the the kth nth root  of the argument.
   //! @{
   //!   @var nthroot
