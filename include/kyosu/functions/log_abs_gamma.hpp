@@ -26,8 +26,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup log_abs_gamma kyosu::log_abs_gamma
-  //! @ingroup agnostic
+  //! @defgroup kyosu_log_abs_gamma kyosu::log_abs_gamma
+  //! @ingroup kyosu_agnostic
   //! @brief Computes the log of the modulus of the \f$\Gamma\f$ function of the parameter.
   //! @{
   //!   @var log_abs_gamma

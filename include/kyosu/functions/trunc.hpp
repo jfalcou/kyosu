@@ -21,8 +21,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup trunc kyosu::trunc
-  //! @ingroup agnostic
+  //! @defgroup kyosu_trunc kyosu::trunc
+  //! @ingroup kyosu_agnostic
   //! @brief Computes the trunc value.
   //! @{
   //!   @var trunc

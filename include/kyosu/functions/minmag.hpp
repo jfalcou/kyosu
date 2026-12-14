@@ -36,8 +36,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup minmag kyosu::minmag
-  //! @ingroup agnostic
+  //! @defgroup kyosu_minmag kyosu::minmag
+  //! @ingroup kyosu_agnostic
   //! @brief Callable object computing the minmag operation.
   //! @{
   //!   @var minmag

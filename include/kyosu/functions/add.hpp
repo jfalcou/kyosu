@@ -40,8 +40,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup add kyosu::add
-  //! @ingroup agnostic
+  //! @defgroup kyosu_add kyosu::add
+  //! @ingroup kyosu_agnostic
   //! @brief `tuple_callable` computing the sum of its arguments.
   //! @{
   //!   @var add

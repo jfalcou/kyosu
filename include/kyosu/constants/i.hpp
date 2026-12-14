@@ -31,8 +31,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup i kyosu::i
-  //! @ingroup constants
+  //! @defgroup kyosu_i kyosu::i
+  //! @ingroup kyosu_constants
   //! @brief Computes the complex number \f$i\f$ in the chosen type.
   //! @{
   //!   @var i

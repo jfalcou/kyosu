@@ -25,8 +25,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup expmx2 kyosu::expmx2
-  //! @ingroup agnostic
+  //! @defgroup kyosu_expmx2 kyosu::expmx2
+  //! @ingroup kyosu_agnostic
   //! @brief Computes the exponential of the opposite of the squared argument.
   //! @{
   //!   @var expmx2

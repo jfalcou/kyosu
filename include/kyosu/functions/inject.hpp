@@ -21,8 +21,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup inject kyosu::inject
-  //! @ingroup agnostic
+  //! @defgroup kyosu_inject kyosu::inject
+  //! @ingroup kyosu_agnostic
   //! @brief inject a real in the complex plane a nan producing a fnan.
   //! @{
   //!   @var inject

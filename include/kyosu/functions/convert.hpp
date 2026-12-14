@@ -36,8 +36,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup convert kyosu::convert
-  //! @ingroup agnostic
+  //! @defgroup kyosu_convert kyosu::convert
+  //! @ingroup kyosu_agnostic
   //! @brief convert to a target type
   //! @{
   //!   @var convert

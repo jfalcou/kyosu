@@ -23,8 +23,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup sign kyosu::sign
-  //! @ingroup agnostic
+  //! @defgroup kyosu_sign kyosu::sign
+  //! @ingroup kyosu_agnostic
   //! @brief Computes tne normalized value z/abs(z) if z is not zero else 0.
   //! @{
   //!   @var sign

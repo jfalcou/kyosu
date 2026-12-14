@@ -26,8 +26,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup fnms kyosu::fnms
-  //! @ingroup agnostic
+  //! @defgroup kyosu_fnms kyosu::fnms
+  //! @ingroup kyosu_agnostic
   //! @brief Computes fused negate multiply sub.
   //! @{
   //!   @var fnms

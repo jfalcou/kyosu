@@ -24,8 +24,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup faddeeva kyosu::faddeeva
-  //! @ingroup agnostic
+  //! @defgroup kyosu_faddeeva kyosu::faddeeva
+  //! @ingroup kyosu_agnostic
   //! @brief Callable object computing \f$e^{-z^2}\mathrm{erfc}(-iz)\f$ the scaled complex
   //!        complementary  error function.
   //! @{

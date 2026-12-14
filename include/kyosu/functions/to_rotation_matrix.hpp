@@ -75,8 +75,8 @@ namespace kyosu
   };
 
   //================================================================================================
-  //! @defgroup to_rotation_matrix kyosu::to_rotation_matrix
-  //! @ingroup quaternion
+  //! @defgroup kyosu_to_rotation_matrix kyosu::to_rotation_matrix
+  //! @ingroup kyosu_quaternion
   //! @brief Callable object computing a quaternion from its to_rotation_matrix representation.
   //! @{
   //! @var to_rotation_matrix

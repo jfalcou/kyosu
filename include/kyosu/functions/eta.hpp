@@ -23,8 +23,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup eta kyosu::eta
-  //! @ingroup agnostic
+  //! @defgroup kyosu_eta kyosu::eta
+  //! @ingroup kyosu_agnostic
   //! @brief Computes the Dirichlet sum \f$ \displaystyle \sum_0^\infty \frac{(-1)^n}{(n+1)^z}\f$.
   //!        Sometimes this function is for obvious reasons called the alternative \f$\zeta\f$ function .
   //! @{

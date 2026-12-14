@@ -35,8 +35,8 @@ namespace kyosu
   };
 
   //================================================================================================
-  //! @defgroup to_angle_axis kyosu::to_angle_axis
-  //! @ingroup quaternion
+  //! @defgroup kyosu_to_angle_axis kyosu::to_angle_axis
+  //! @ingroup kyosu_quaternion
   //! @brief Callable object computing the angle and axis coordinates from a quaternion.
   //! @{
   //! @var to_angle_axis

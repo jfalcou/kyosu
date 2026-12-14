@@ -34,8 +34,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup if_else kyosu::if_else
-  //! @ingroup agnostic
+  //! @defgroup kyosu_if_else kyosu::if_else
+  //! @ingroup kyosu_agnostic
   //! @brief Select a value between two arguments based on a logical mask
   //! @{
   //!   @var if_else

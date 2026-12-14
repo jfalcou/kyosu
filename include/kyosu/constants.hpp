@@ -8,8 +8,8 @@
 #pragma once
 
 //======================================================================================================================
-//! @defgroup constants Cayley-Dickson constants
-//!  @addtogroup constants
+//! @defgroup kyosu_constants Cayley-Dickson constants
+//!  @addtogroup kyosu_constants
 //! @{
 //! @brief
 //! We only describe here the proper cayley-dickson constants,

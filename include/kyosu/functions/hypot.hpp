@@ -24,8 +24,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup hypot kyosu::hypot
-  //! @ingroup agnostic
+  //! @defgroup kyosu_hypot kyosu::hypot
+  //! @ingroup kyosu_agnostic
   //! @brief Callable object computing the hypot operation.
   //! @{
   //!   @var hypot

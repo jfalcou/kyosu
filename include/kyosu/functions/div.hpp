@@ -41,8 +41,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup div kyosu::div
-  //! @ingroup agnostic
+  //! @defgroup kyosu_div kyosu::div
+  //! @ingroup kyosu_agnostic
   //! @brief `tuple_callable` computing the division of its first argument with the product of the others.
   //! @{
   //!   @var div

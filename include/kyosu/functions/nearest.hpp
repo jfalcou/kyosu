@@ -22,8 +22,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup nearest kyosu::nearest
-  //! @ingroup agnostic
+  //! @defgroup kyosu_nearest kyosu::nearest
+  //! @ingroup kyosu_agnostic
   //! @brief Computes the nearest value.
   //! @{
   //!   @var nearest

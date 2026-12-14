@@ -28,8 +28,8 @@ namespace kyosu
     KYOSU_CALLABLE_OBJECT(from_multipolar_t, from_multipolar_);
   };
   //================================================================================================
-  //! @defgroup from_multipolar kyosu::from_multipolar
-  //! @ingroup quaternion
+  //! @defgroup kyosu_from_multipolar kyosu::from_multipolar
+  //! @ingroup kyosu_quaternion
   //! @brief Callable object computing a quaternion from its multipolar representation.
   //! @{
   //! @var from_multipolar

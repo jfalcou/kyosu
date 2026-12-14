@@ -24,8 +24,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup exp_i kyosu::exp_i
-  //! @ingroup agnostic
+  //! @defgroup kyosu_exp_i kyosu::exp_i
+  //! @ingroup kyosu_agnostic
   //! @brief Computes the exponential of i times the argument
   //! @{
   //!   @var exp_i

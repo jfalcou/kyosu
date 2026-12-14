@@ -48,8 +48,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup to_polar kyosu::to_polar
-  //! @ingroup agnostic
+  //! @defgroup kyosu_to_polar kyosu::to_polar
+  //! @ingroup kyosu_agnostic
   //! @brief returns modulus and argument of the input.
   //! @{
   //!   @var to_polar

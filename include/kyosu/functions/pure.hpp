@@ -21,8 +21,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup pure kyosu::pure
-  //! @ingroup agnostic
+  //! @defgroup kyosu_pure kyosu::pure
+  //! @ingroup kyosu_agnostic
   //! @brief Extracts the imaginary part of a value.
   //! @{
   //!   @var pure

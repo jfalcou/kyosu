@@ -25,8 +25,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup dist kyosu::dist
-  //! @ingroup agnostic
+  //! @defgroup kyosu_dist kyosu::dist
+  //! @ingroup kyosu_agnostic
   //! @brief Computes the distance between the two parameters.
   //! @{
   //!   @var dist

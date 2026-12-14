@@ -25,8 +25,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup tan kyosu::tan
-  //! @ingroup agnostic
+  //! @defgroup kyosu_tan kyosu::tan
+  //! @ingroup kyosu_agnostic
   //! @brief Computes the tangent of the argument.
   //! @{
   //!   @var tan

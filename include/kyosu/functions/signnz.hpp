@@ -28,8 +28,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup signnz kyosu::signnz
-  //! @ingroup agnostic
+  //! @defgroup kyosu_signnz kyosu::signnz
+  //! @ingroup kyosu_agnostic
   //! @brief Computes tne normalized value z/abs(z) if z is not zero else the sign of the real part
   //!        as a cayley_dickson.
   //! @{

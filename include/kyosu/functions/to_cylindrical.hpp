@@ -43,8 +43,8 @@ namespace kyosu
   };
 
   //================================================================================================
-  //! @defgroup to_cylindrical kyosu::to_cylindrical
-  //! @ingroup quaternion
+  //! @defgroup kyosu_to_cylindrical kyosu::to_cylindrical
+  //! @ingroup kyosu_quaternion
   //! @brief Callable object computing the cylindrical coordinates to a quaternion.
   //! @{
   //! @var to_cylindrical

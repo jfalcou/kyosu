@@ -37,8 +37,8 @@ namespace kyosu
     KYOSU_CALLABLE_OBJECT(align_t, align_);
   };
   //================================================================================================
-  //! @defgroup align kyosu::align
-  //! @ingroup quaternion
+  //! @defgroup kyosu_align kyosu::align
+  //! @ingroup kyosu_quaternion
   //! @brief Callable object computing an unitary quaternion value representing a rotation that align v0 to v1.
   //! @{
   //! @var align

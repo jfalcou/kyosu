@@ -37,8 +37,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup maxmag kyosu::maxmag
-  //! @ingroup agnostic
+  //! @defgroup kyosu_maxmag kyosu::maxmag
+  //! @ingroup kyosu_agnostic
   //! @brief Callable object computing the maxmag operation.
   //! @{
   //!   @var maxmag

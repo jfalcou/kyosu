@@ -21,8 +21,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup dec kyosu::dec
-  //! @ingroup agnostic
+  //! @defgroup kyosu_dec kyosu::dec
+  //! @ingroup kyosu_agnostic
   //! @brief decrements the argument by 1.
   //! @{
   //!   @var dec

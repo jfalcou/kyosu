@@ -31,8 +31,8 @@ namespace kyosu
   };
 
   //================================================================================================
-  //! @defgroup gegenbauer kyosu::gegenbauer
-  //! @ingroup agnostic
+  //! @defgroup kyosu_gegenbauer kyosu::gegenbauer
+  //! @ingroup kyosu_agnostic
   //! @brief Computes the value of the Gegenbauer function of order \f$n\f$
   //! @{
   //!   @var gegenbauer

@@ -25,8 +25,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup cos kyosu::cos
-  //! @ingroup agnostic
+  //! @defgroup kyosu_cos kyosu::cos
+  //! @ingroup kyosu_agnostic
   //! @brief Computes the cosine of the argument.
   //! @{
   //!   @var cos

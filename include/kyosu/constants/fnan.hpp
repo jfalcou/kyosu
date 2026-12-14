@@ -36,8 +36,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup fnan kyosu::fnan
-  //! @ingroup constants
+  //! @defgroup kyosu_fnan kyosu::fnan
+  //! @ingroup kyosu_constants
   //! @brief Computes the full nan constant such that all components of the chosen type are NaN.
   //! @{
   //!   @var fnan

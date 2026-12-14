@@ -26,8 +26,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup negmaxabs kyosu::negmaxabs
-  //! @ingroup agnostic
+  //! @defgroup kyosu_negmaxabs kyosu::negmaxabs
+  //! @ingroup kyosu_agnostic
   //! @brief Callable object computing the negmaxabs operation.
   //! @{
   //!   @var negmaxabs

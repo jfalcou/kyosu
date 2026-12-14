@@ -21,8 +21,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup ceil kyosu::ceil
-  //! @ingroup agnostic
+  //! @defgroup kyosu_ceil kyosu::ceil
+  //! @ingroup kyosu_agnostic
   //! @brief Computes the ceil value.
   //! @{
   //!   @var ceil

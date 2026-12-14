@@ -22,8 +22,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup is_real kyosu::is_real
-  //! @ingroup agnostic
+  //! @defgroup kyosu_is_real kyosu::is_real
+  //! @ingroup kyosu_agnostic
   //! @brief test if the parameter is real.
   //! @{
   //!   @var is_real

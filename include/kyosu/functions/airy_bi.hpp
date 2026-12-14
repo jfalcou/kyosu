@@ -22,7 +22,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @addtogroup functions
+  //! @addtogroup kyosu_functions
   //! @{
   //!   @var airy_bi
   //!   @brief Computes the airy function \f$Bi\f$

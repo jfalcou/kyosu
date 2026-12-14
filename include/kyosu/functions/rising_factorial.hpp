@@ -38,8 +38,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup rising_factorial kyosu::rising_factorial
-  //! @ingroup agnostic
+  //! @defgroup kyosu_rising_factorial kyosu::rising_factorial
+  //! @ingroup kyosu_agnostic
   //! @brief Computes the rising_factorial function: \f$\displaystyle \frac{\Gamma(a+x)}{\Gamma(a)}\f$
   //! @{
   //!   @var rising_factorial

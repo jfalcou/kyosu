@@ -34,8 +34,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup asech kyosu::asech
-  //! @ingroup agnostic
+  //! @defgroup kyosu_asech kyosu::asech
+  //! @ingroup kyosu_agnostic
   //! @brief Computes the inverse  hyperbolic secant of the argument.
   //! @{
   //!   @var asech

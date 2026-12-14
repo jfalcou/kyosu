@@ -27,8 +27,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup erf kyosu::erf
-  //! @ingroup agnostic
+  //! @defgroup kyosu_erf kyosu::erf
+  //! @ingroup kyosu_agnostic
   //! @brief Computes the error function: \f$ \displaystyle
   //!        \mbox{erf}(x)=\frac{2}{\sqrt\pi}\int_0^{x} e^{-t^2}\mbox{d}t\f$ or
   //!        its extension to complex and general cayley-dickson values

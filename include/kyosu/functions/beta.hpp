@@ -36,8 +36,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup beta kyosu::beta
-  //! @ingroup agnostic
+  //! @defgroup kyosu_beta kyosu::beta
+  //! @ingroup kyosu_agnostic
   //! @brief Computes the beta function: \f$\displaystyle \mathbf{B}(x, y) = \frac{\Gamma(x)\Gamma(y)}{\Gamma(x+y)}\f$
   //!        for real, complex or general Cayley_dickson entries.
   //! @{

@@ -38,8 +38,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup sqrt kyosu::sqrt
-  //! @ingroup agnostic
+  //! @defgroup kyosu_sqrt kyosu::sqrt
+  //! @ingroup kyosu_agnostic
   //! @brief Computes a square root value.
   //! @{
   //!   @var sqrt

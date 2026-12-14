@@ -25,8 +25,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup negminabs kyosu::negminabs
-  //! @ingroup agnostic
+  //! @defgroup kyosu_negminabs kyosu::negminabs
+  //! @ingroup kyosu_agnostic
   //! @brief Callable object computing the negminabs operation.
   //! @{
   //!   @var negminabs

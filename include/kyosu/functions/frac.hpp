@@ -21,8 +21,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup frac kyosu::frac
-  //! @ingroup agnostic
+  //! @defgroup kyosu_frac kyosu::frac
+  //! @ingroup kyosu_agnostic
   //! @brief Computes the frac value.
   //! @{
   //!   @var frac

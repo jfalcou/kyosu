@@ -58,8 +58,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup pow_abs kyosu::pow_abs
-  //! @ingroup agnostic
+  //! @defgroup kyosu_pow_abs kyosu::pow_abs
+  //! @ingroup kyosu_agnostic
   //! @brief Computes the pow_abs operation \f$|x|^y\f$.
   //! @{
   //!   @var pow_abs

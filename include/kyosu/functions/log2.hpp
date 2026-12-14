@@ -32,8 +32,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup log2 kyosu::log2
-  //! @ingroup agnostic
+  //! @defgroup kyosu_log2 kyosu::log2
+  //! @ingroup kyosu_agnostic
   //! @brief Computes the principal branch of the base 2 logarithm of the argument.
   //! @{
   //!   @var log2

@@ -31,8 +31,8 @@ namespace kyosu
   };
 
   //================================================================================================
-  //! @defgroup from_semipolar kyosu::from_semipolar
-  //! @ingroup quaternion
+  //! @defgroup kyosu_from_semipolar kyosu::from_semipolar
+  //! @ingroup kyosu_quaternion
   //! @brief Callable object computing a quaternion from its semipolar representation.
   //! @{
   //! @var from_semipolar

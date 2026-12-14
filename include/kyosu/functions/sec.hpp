@@ -24,8 +24,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup sec kyosu::sec
-  //! @ingroup agnostic
+  //! @defgroup kyosu_sec kyosu::sec
+  //! @ingroup kyosu_agnostic
   //! @brief Computes the secant of the argument.
   //! @{
   //!   @var sec

@@ -21,8 +21,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup proj kyosu::proj
-  //! @ingroup agnostic
+  //! @defgroup kyosu_proj kyosu::proj
+  //! @ingroup kyosu_agnostic
   //! @brief Callable object computing proj(x), the projection of the cayley_dickson number
   //!        z onto the (hyper) Riemann sphere
   //! @{

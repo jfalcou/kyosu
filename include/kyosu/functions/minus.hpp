@@ -21,8 +21,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup minus kyosu::minus
-  //! @ingroup agnostic
+  //! @defgroup kyosu_minus kyosu::minus
+  //! @ingroup kyosu_agnostic
   //! @brief Computes the opposite value.
   //! @{
   //!   @var minus

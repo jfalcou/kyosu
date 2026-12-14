@@ -35,8 +35,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup am kyosu::am
-  //! @ingroup agnostic
+  //! @defgroup kyosu_am kyosu::am
+  //! @ingroup kyosu_agnostic
   //! @brief Computes Jacobi's Amplitude function.
   //! @{
   //!   @var  am

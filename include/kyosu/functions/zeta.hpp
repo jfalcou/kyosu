@@ -26,8 +26,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup zeta kyosu::zeta
-  //! @ingroup agnostic
+  //! @defgroup kyosu_zeta kyosu::zeta
+  //! @ingroup kyosu_agnostic
   //! @brief Computes the Riemann \f$ \displaystyle\zeta(z)=\sum_0^\infty \frac{1}{(n+1)^z}\f$.
   //! @{
   //!   @var zeta

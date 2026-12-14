@@ -36,8 +36,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup lrising_factorial kyosu::lrising_factorial
-  //! @ingroup agnostic
+  //! @defgroup kyosu_lrising_factorial kyosu::lrising_factorial
+  //! @ingroup kyosu_agnostic
   //! @brief Computes the natural logarithm of the rising_factorial function
   //! @{
   //!   @var lrising_factorial

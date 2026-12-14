@@ -31,8 +31,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup manhattan kyosu::manhattan
-  //! @ingroup agnostic
+  //! @defgroup kyosu_manhattan kyosu::manhattan
+  //! @ingroup kyosu_agnostic
   //! @brief Computes the sum of the absolute values of all terms of all the parameters.
   //! @{
   //!   @var manhattan

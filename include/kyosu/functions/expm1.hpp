@@ -23,8 +23,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup expm1 kyosu::expm1
-  //! @ingroup agnostic
+  //! @defgroup kyosu_expm1 kyosu::expm1
+  //! @ingroup kyosu_agnostic
   //! @brief Computes the exponential of the argument minus 1.
   //! @{
   //!   @var expm1

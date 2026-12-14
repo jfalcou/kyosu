@@ -42,8 +42,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup ldiv kyosu::ldiv
-  //! @ingroup agnostic
+  //! @defgroup kyosu_ldiv kyosu::ldiv
+  //! @ingroup kyosu_agnostic
   //! @brief Computes the left division of the product of the arguments but the first
   //! @{
   //!   @var ldiv

@@ -13,7 +13,7 @@
 namespace kyosu
 {
   //====================================================================================================================
-  //! @addtogroup types
+  //! @addtogroup kyosu_types
   //! @{
   //! @typedef quaternion_t
   //! @brief Type alias for quaternion numbers

@@ -37,8 +37,8 @@ namespace kyosu
   };
 
   //================================================================================================
-  //! @defgroup ellint_rd kyosu::ellint_rd
-  //! @ingroup agnostic
+  //! @defgroup kyosu_ellint_rd kyosu::ellint_rd
+  //! @ingroup kyosu_agnostic
   //! @brief Computes the Carlson's elliptic integral
   //!        \f$ \mathbf{R}_\mathbf{D}(x, y) = \frac32 \int_{0}^{\infty}
   //!        \scriptstyle[(t+x)(t+y)]^{-1/2}(t+z)^{-3/2}\;\mathrm{d}t\f$.

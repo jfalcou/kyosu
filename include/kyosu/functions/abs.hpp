@@ -24,8 +24,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup abs kyosu::abs
-  //! @ingroup agnostic
+  //! @defgroup kyosu_abs kyosu::abs
+  //! @ingroup kyosu_agnostic
   //! @brief Computes the absolute value of the parameter.
   //! @{
   //!   @var abs

@@ -51,8 +51,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup pow kyosu::pow
-  //! @ingroup agnostic
+  //! @defgroup kyosu_pow kyosu::pow
+  //! @ingroup kyosu_agnostic
   //! @brief Computes the pow operation \f$x^y\f$.
   //! @{
   //!   @var pow

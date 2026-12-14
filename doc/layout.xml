@@ -17,13 +17,13 @@
       </tab>
     </tab>
 
-    <tab type="usergroup" visible="yes" title="Reference Documentation" url="@ref types">
-      <tab type="user" url="@ref types" title="Types"/>
-      <tab type="user" url="@ref constants" title="Constants"/>
+    <tab type="usergroup" visible="yes" title="Reference Documentation" url="@ref kyosu_types">
+      <tab type="user" url="@ref kyosu_types" title="Types"/>
+      <tab type="user" url="@ref kyosu_constants" title="Constants"/>
       <tab type="usergroup" url="@ref kyosu_functions" visible="yes" title="Functions">
-        <tab type="user" url="@ref agnostic"   title="Algebra-agnostic"/>
-        <tab type="user" url="@ref complex"    title="Complex-specific"/>
-        <tab type="user" url="@ref quaternion" title="Quaternion-specific"/>
+        <tab type="user" url="@ref kyosu_agnostic"   title="Algebra-agnostic"/>
+        <tab type="user" url="@ref kyosu_complex"    title="Complex-specific"/>
+        <tab type="user" url="@ref kyosu_quaternion" title="Quaternion-specific"/>
       </tab>
       <tab type="user" url="@ref kyosu_traits" title="Traits"/>
       <tab type="concepts" visible="yes" title=""/>

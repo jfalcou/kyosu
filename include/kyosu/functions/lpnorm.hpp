@@ -40,8 +40,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup lpnorm kyosu::lpnorm
-  //! @ingroup agnostic
+  //! @defgroup kyosu_lpnorm kyosu::lpnorm
+  //! @ingroup kyosu_agnostic
   //! @brief Callable object computing the lpnorm operation \f$ \left(\sum_{i = 0}^n |x_i|^p\right)^{\frac1p} \f$.
   //! @{
   //!   @var lpnorm

@@ -25,8 +25,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup digamma kyosu::digamma
-  //! @ingroup agnostic
+  //! @defgroup kyosu_digamma kyosu::digamma
+  //! @ingroup kyosu_agnostic
   //! @brief Computes the Digamma function i.e. the logarithmic derivative of the \f$\Gamma\f$ function
   //! @{
   //!   @var digamma

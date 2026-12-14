@@ -30,8 +30,8 @@ namespace kyosu
   };
 
   //================================================================================================
-  //! @defgroup from_polar kyosu::from_polar
-  //! @ingroup complex
+  //! @defgroup kyosu_from_polar kyosu::from_polar
+  //! @ingroup kyosu_complex
   //! @brief Callable object computing a complex or a general Cayley-Dickson from a polar representation.
   //! @{
   //! @var from_polar

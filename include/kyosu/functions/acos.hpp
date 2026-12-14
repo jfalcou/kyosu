@@ -39,8 +39,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup acos kyosu::acos
-  //! @ingroup agnostic
+  //! @defgroup kyosu_acos kyosu::acos
+  //! @ingroup kyosu_agnostic
   //! @brief Computes the arc cosine of the argument.
   //! @{
   //!   @var acos

@@ -24,8 +24,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup chi kyosu::chi
-  //! @ingroup agnostic
+  //! @defgroup kyosu_chi kyosu::chi
+  //! @ingroup kyosu_agnostic
   //! @brief Computes the value of the indicatrix of a set defined by a predicate at the argument.
   //! @{
   //!   @var chi

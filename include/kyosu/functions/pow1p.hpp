@@ -42,8 +42,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup pow1p kyosu::pow1p
-  //! @ingroup agnostic
+  //! @defgroup kyosu_pow1p kyosu::pow1p
+  //! @ingroup kyosu_agnostic
   //! @brief Computes the pow1p operation \f$(x+1)^y\f$.
   //! @{
   //!   @var pow1p

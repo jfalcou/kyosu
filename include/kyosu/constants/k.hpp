@@ -34,8 +34,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup k kyosu::k
-  //! @ingroup constants
+  //! @defgroup kyosu_k kyosu::k
+  //! @ingroup kyosu_constants
   //! @brief Computes the complex number k i.e. quaternion(0, 0, 0, 1) in the chosen type.
   //! @{
   //!   @var k

@@ -24,8 +24,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup csc kyosu::csc
-  //! @ingroup agnostic
+  //! @defgroup kyosu_csc kyosu::csc
+  //! @ingroup kyosu_agnostic
   //! @brief Computes the cosecant of the argument.
   //! @{
   //!   @var csc

@@ -27,8 +27,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup is_not_cinf kyosu::is_not_cinf
-  //! @ingroup agnostic
+  //! @defgroup kyosu_is_not_cinf kyosu::is_not_cinf
+  //! @ingroup kyosu_agnostic
   //! @brief test if the parameter is a not `cinf`.
   //! @{
   //!   @var is_not_cinf

@@ -38,7 +38,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @addtogroup functions
+  //! @addtogroup kyosu_functions
   //! @{
   //!   @var  bessel_j
   //!   @brief Computes the spherical or cylindrical Bessel functions of the first kind,

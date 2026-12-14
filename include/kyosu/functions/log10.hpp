@@ -32,8 +32,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup log10 kyosu::log10
-  //! @ingroup agnostic
+  //! @defgroup kyosu_log10 kyosu::log10
+  //! @ingroup kyosu_agnostic
   //! @brief Computes the base 10 logarithm of the argument.
   //! @{
   //!   @var log10

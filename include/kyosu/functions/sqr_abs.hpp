@@ -23,8 +23,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup sqr_abs kyosu::sqr_abs
-  //! @ingroup agnostic
+  //! @defgroup kyosu_sqr_abs kyosu::sqr_abs
+  //! @ingroup kyosu_agnostic
   //! @brief Computes the squared sqr_absolute value of the parameter.
   //! @{
   //!   @var sqr_abs

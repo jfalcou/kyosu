@@ -23,8 +23,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup is_imag kyosu::is_imag
-  //! @ingroup agnostic
+  //! @defgroup kyosu_is_imag kyosu::is_imag
+  //! @ingroup kyosu_agnostic
   //! @brief test if the parameter real part is zero.
   //! @{
   //!   @var is_imag

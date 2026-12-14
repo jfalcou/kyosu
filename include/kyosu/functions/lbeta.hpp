@@ -36,8 +36,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup lbeta kyosu::lbeta
-  //! @ingroup agnostic
+  //! @defgroup kyosu_lbeta kyosu::lbeta
+  //! @ingroup kyosu_agnostic
   //! @brief Computes the principal branch of the natural logarithm of the `beta` function.
   //! @{
   //!   @var lbeta

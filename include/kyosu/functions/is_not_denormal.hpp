@@ -23,8 +23,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup is_not_denormal kyosu::is_not_denormal
-  //! @ingroup agnostic
+  //! @defgroup kyosu_is_not_denormal kyosu::is_not_denormal
+  //! @ingroup kyosu_agnostic
   //! @brief test if the parameter is not denormal.
   //! @{
   //!   @var is_not_denormal

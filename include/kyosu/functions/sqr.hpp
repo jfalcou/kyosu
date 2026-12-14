@@ -21,8 +21,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup sqr kyosu::sqr
-  //! @ingroup agnostic
+  //! @defgroup kyosu_sqr kyosu::sqr
+  //! @ingroup kyosu_agnostic
   //! @brief Computes the square value.
   //! @{
   //!   @var sqr

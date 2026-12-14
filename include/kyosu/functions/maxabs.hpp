@@ -35,8 +35,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup maxabs kyosu::maxabs
-  //! @ingroup agnostic
+  //! @defgroup kyosu_maxabs kyosu::maxabs
+  //! @ingroup kyosu_agnostic
   //! @brief Callable object computing the maxabs operation.
   //! @{
   //!   @var maxabs

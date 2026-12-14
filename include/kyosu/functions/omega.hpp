@@ -25,8 +25,8 @@ namespace kyosu
     KYOSU_CALLABLE_OBJECT(omega_t, omega_);
   };
   //======================================================================================================================
-  //! @defgroup omega kyosu::omega
-  //! @ingroup agnostic
+  //! @defgroup kyosu_omega kyosu::omega
+  //! @ingroup kyosu_agnostic
   //! @brief Computes the Wright \f$\omega\f$ the inverse function of \f$ x \rightarrow \log  x+x\f$
   //! @{
   //!   @var omega

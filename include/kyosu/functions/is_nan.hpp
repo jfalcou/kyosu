@@ -22,8 +22,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup is_nan kyosu::is_nan
-  //! @ingroup agnostic
+  //! @defgroup kyosu_is_nan kyosu::is_nan
+  //! @ingroup kyosu_agnostic
   //! @brief test the parameter for nan
   //! @{
   //!   @var is_nan

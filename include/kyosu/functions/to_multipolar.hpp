@@ -44,8 +44,8 @@ namespace kyosu
   };
 
   //================================================================================================
-  //! @defgroup to_multipolar kyosu::to_multipolar
-  //! @ingroup quaternion
+  //! @defgroup kyosu_to_multipolar kyosu::to_multipolar
+  //! @ingroup kyosu_quaternion
   //! @brief Callable object computing the multipolar coordinates to a quaternion.
   //! @{
   //! @var to_multipolar

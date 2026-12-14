@@ -32,8 +32,8 @@ namespace kyosu
   };
 
   //====================================================================================================================
-  //! @defgroup real kyosu::real
-  //! @ingroup agnostic
+  //! @defgroup kyosu_real kyosu::real
+  //! @ingroup kyosu_agnostic
   //! @brief Extracts the real part of a value.
   //! @{
   //====================================================================================================================
@@ -73,8 +73,8 @@ namespace kyosu
   //! @}
 
   //====================================================================================================================
-  //! @defgroup ipart kyosu::ipart
-  //! @ingroup agnostic
+  //! @defgroup kyosu_ipart kyosu::ipart
+  //! @ingroup kyosu_agnostic
   //! @brief Extracts the imaginary part of a value.
   //! @{
   //====================================================================================================================
@@ -112,8 +112,8 @@ namespace kyosu
   inline constexpr auto ipart = extractor<1>{};
 
   //====================================================================================================================
-  //! @defgroup imag kyosu::imag
-  //! @ingroup agnostic
+  //! @defgroup kyosu_imag kyosu::imag
+  //! @ingroup kyosu_agnostic
   //! @brief Alias of kyosu::ipart, the imaginary part of a value.
   //! @{
   //====================================================================================================================
@@ -133,8 +133,8 @@ namespace kyosu
   //! @}
 
   //====================================================================================================================
-  //! @defgroup jpart kyosu::jpart
-  //! @ingroup agnostic
+  //! @defgroup kyosu_jpart kyosu::jpart
+  //! @ingroup kyosu_agnostic
   //! @brief Extracts the \f$j\f$ part of a value.
   //! @{
   //====================================================================================================================
@@ -175,8 +175,8 @@ namespace kyosu
   //! @}
 
   //====================================================================================================================
-  //! @defgroup kpart kyosu::kpart
-  //! @ingroup agnostic
+  //! @defgroup kyosu_kpart kyosu::kpart
+  //! @ingroup kyosu_agnostic
   //! @brief Extracts the \f$k\f$  part of a value.
   //! @{
   //====================================================================================================================
@@ -217,8 +217,8 @@ namespace kyosu
   //! @}
 
   //====================================================================================================================
-  //! @defgroup lpart kyosu::lpart
-  //! @ingroup agnostic
+  //! @defgroup kyosu_lpart kyosu::lpart
+  //! @ingroup kyosu_agnostic
   //! @brief Extracts the \f$l\f$  part of a value.
   //! @{
   //====================================================================================================================
@@ -260,8 +260,8 @@ namespace kyosu
   //! @}
 
   //====================================================================================================================
-  //! @defgroup ilpart kyosu::ilpart
-  //! @ingroup agnostic
+  //! @defgroup kyosu_ilpart kyosu::ilpart
+  //! @ingroup kyosu_agnostic
   //! @brief Extracts the \f$il\f$ part of a value.
   //! @{
   //====================================================================================================================
@@ -308,8 +308,8 @@ namespace kyosu
   //! @}
 
   //====================================================================================================================
-  //! @defgroup jlpart kyosu::jlpart
-  //! @ingroup agnostic
+  //! @defgroup kyosu_jlpart kyosu::jlpart
+  //! @ingroup kyosu_agnostic
   //! @brief Extracts the \f$jl\f$ part of a value.
   //! @{
   //====================================================================================================================
@@ -356,8 +356,8 @@ namespace kyosu
   //! @}
 
   //====================================================================================================================
-  //! @defgroup klpart kyosu::klpart
-  //! @ingroup agnostic
+  //! @defgroup kyosu_klpart kyosu::klpart
+  //! @ingroup kyosu_agnostic
   //! @brief Extracts the \f$kl\f$ part of a value.
   //! @{
   //====================================================================================================================

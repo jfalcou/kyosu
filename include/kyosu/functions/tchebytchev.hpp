@@ -64,8 +64,8 @@ namespace kyosu
   };
 
   //================================================================================================
-  //! @defgroup tchebytchev kyosu::tchebytchev
-  //! @ingroup agnostic
+  //! @defgroup kyosu_tchebytchev kyosu::tchebytchev
+  //! @ingroup kyosu_agnostic
   //! @brief Computes the value of the Tchebytchev polynomial of order `n` at `x`:
   //! @{
   //!   @var tchebytchev

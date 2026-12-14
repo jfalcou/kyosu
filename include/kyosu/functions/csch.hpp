@@ -23,8 +23,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup csch kyosu::csch
-  //! @ingroup agnostic
+  //! @defgroup kyosu_csch kyosu::csch
+  //! @ingroup kyosu_agnostic
   //! @brief Computes the hyperbolic cosecant of the argument.
   //! @{
   //!   @var csch

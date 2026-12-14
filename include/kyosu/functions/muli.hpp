@@ -28,8 +28,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup muli kyosu::muli
-  //! @ingroup agnostic
+  //! @defgroup kyosu_muli kyosu::muli
+  //! @ingroup kyosu_agnostic
   //! @brief Computes the value of the parameter multiplied by i on the left or right side.
   //!        For real, complex and quaternion the computation is an optimization over the call to * operator.
   //! @{

@@ -26,8 +26,8 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup log_abs kyosu::log_abs
-  //! @ingroup agnostic
+  //! @defgroup kyosu_log_abs kyosu::log_abs
+  //! @ingroup kyosu_agnostic
   //! @brief Computes the natural logarithm of the absolute value of the argument.
   //! @{
   //!   @var log_abs
