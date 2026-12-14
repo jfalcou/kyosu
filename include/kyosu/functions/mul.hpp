@@ -49,7 +49,7 @@ namespace kyosu
   //!   @groupheader{Header file}
   //!
   //!   @code
-  //!   #include <eve/module/core.hpp>
+  //!   #include <kyosu/functions.hpp>
   //!   @endcode
   //!
   //!   @groupheader{Callable Signatures}
@@ -69,7 +69,7 @@ namespace kyosu
   //!   }
   //!   @endcode
   //!
-  //!!   **Parameters**
+  //!   **Parameters**
   //!
   //!     * `xs` :  real or cayley-dickson arguments.
   //!     * `tup` : kumi tuple of arguments.
@@ -81,7 +81,11 @@ namespace kyosu
   //!    3. kahan algorithm is used to enhance accuracy.
   //!    4. [The operation is performed conditionnaly](@ref conditional)
   //!
-  //! @note If all elements are real typed the result will be real typed, using a call to `eve::mul`
+  //! @note
+  //!   * If all elements are real typed the result will be real typed, using a call to `eve::mul`
+  //!   * The product of two complex numbers is the formula \f$(a + ib)(c + id) = (ac - bd) + i(ad + bc)\f$ for every
+  //!     value, without the special case that Annex G of the C standard adds for infinite operands. Both parts of the
+  //!     result can be NaN where Annex G gives an infinite result.
   //!
   //!  @groupheader{Example}
   //!  @godbolt{doc/mul.cpp}
