@@ -45,7 +45,7 @@ Six options steer what gets declared, and the presets set them for you:
 
 | Option | Default | Effect |
 | ------ | ------- | ------ |
-| `KYOSU_BUILD_TEST` | `ON` | declare the test targets |
+| `KYOSU_BUILD_TEST` | `ON`, and `OFF` in a project that includes **KYOSU** | declare the test targets |
 | `KYOSU_USE_PCH` | `ON` | build the tests against a precompiled header |
 | `KYOSU_BUILD_DOCUMENTATION` | `OFF` | declare the `kyosu-doxygen` target |
 | `KYOSU_ENABLE_SANITIZERS` | `OFF` | AddressSanitizer and UndefinedBehaviorSanitizer |

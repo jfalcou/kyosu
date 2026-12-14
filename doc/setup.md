@@ -29,7 +29,6 @@ The target to link is `kyosu::kyosu`, with `eve::eve` beside it.
 CPMAddPackage ( NAME kyosu
                 GIT_REPOSITORY "https://github.com/jfalcou/kyosu.git"
                 GIT_TAG main
-                OPTIONS "KYOSU_BUILD_TEST OFF"
               )
 
 target_link_libraries(my_app PUBLIC kyosu::kyosu eve::eve)
@@ -43,7 +42,6 @@ include(FetchContent)
 FetchContent_Declare(kyosu GIT_REPOSITORY "https://github.com/jfalcou/kyosu.git" GIT_TAG main)
 FetchContent_Declare(eve   GIT_REPOSITORY "https://github.com/jfalcou/eve.git"   GIT_TAG main)
 
-set(KYOSU_BUILD_TEST        OFF CACHE BOOL "" FORCE)
 set(EVE_BUILD_TEST          OFF CACHE BOOL "" FORCE)
 set(EVE_BUILD_BENCHMARKS    OFF CACHE BOOL "" FORCE)
 set(EVE_BUILD_DOCUMENTATION OFF CACHE BOOL "" FORCE)

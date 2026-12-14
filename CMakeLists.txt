@@ -16,7 +16,7 @@ set(CMAKE_MODULE_PATH ${CMAKE_MODULE_PATH} ${PROJECT_SOURCE_DIR}/cmake ${COPACAB
 include(${COPACABANA_SOURCE_DIR}/copacabana/cmake/copacabana.cmake)
 
 copa_add_option(KYOSU_USE_PCH "Build tests with precompiled headers" ON LABEL "Use PCH")
-copa_add_option(KYOSU_BUILD_TEST "Build tests for KYOSU" ON LABEL "Unit tests")
+copa_add_option(KYOSU_BUILD_TEST "Build tests for KYOSU" ${PROJECT_IS_TOP_LEVEL} LABEL "Unit tests")
 copa_add_option(KYOSU_BUILD_DOCUMENTATION "Build Doxygen for KYOSU" OFF LABEL "Doxygen")
 copa_add_option(KYOSU_ENABLE_SANITIZERS "Build tests with AddressSanitizer + UndefinedBehaviorSanitizer" OFF
                 LABEL "Sanitizers")
