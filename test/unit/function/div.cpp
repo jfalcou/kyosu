@@ -17,6 +17,8 @@ TTS_CASE_WITH(
   TTS_RELATIVE_EQUAL(kyosu::div(r0, r1), eve::div(r0, r1), tts::prec<T>(1.0e-5, 1.0e-8));
   TTS_RELATIVE_EQUAL(kyosu::div(r0, r1, r2), eve::div(r0, r1, r2), tts::prec<T>(1.0e-5, 1.0e-8));
   TTS_RELATIVE_EQUAL(kyosu::div(kumi::tuple{r0, r1, r2}), eve::div(r0, r1, r2), tts::prec<T>(1.0e-5, 1.0e-8));
+  TTS_RELATIVE_EQUAL(kyosu::div[r0 > 0](r0, r1), eve::if_else(r0 > 0, eve::div(r0, r1), r0),
+                     tts::prec<T>(1.0e-5, 1.0e-8));
 };
 
 TTS_CASE_WITH("Check kyosu::div over complex",
