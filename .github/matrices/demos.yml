@@ -1,0 +1,15 @@
+##======================================================================================================================
+##  Kyosu - Complex Without Complexes
+##  Copyright : KYOSU Project Contributors
+##  SPDX-License-Identifier: BSL-1.0
+##======================================================================================================================
+## Read by copacabana's matrix.yml: the demos, built and never run, since each opens a window.
+runs-on: ubuntu-latest
+image: v11
+container-options: -u root
+configs: [Release]
+timeout: 30
+build-targets: kyosu-demos
+rows:
+  - { name: "gcc"  , preset: "gcc-demos"  , setup: "./.github/scripts/raylib-dependencies.sh", test: false }
+  - { name: "clang", preset: "clang-demos", setup: "./.github/scripts/raylib-dependencies.sh", test: false }
