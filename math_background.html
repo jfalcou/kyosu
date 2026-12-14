@@ -150,7 +150,7 @@ Construction</h1>
 <li>one function computes the product in every dimension,</li>
 <li>one scheme extends a real analytic function to every algebra of the sequence.</li>
 </ul>
-<p><a class="el" href="group__sqrt.html#ga2281638c0373dd457ae6394e159a0010">kyosu::sqrt</a> is therefore one function, whether its argument is a <span class="tt">double</span>, a complex number, a quaternion, or an element of dimension 32.</p>
+<p><a class="el" href="group__kyosu__sqrt.html#ga2281638c0373dd457ae6394e159a0010">kyosu::sqrt</a> is therefore one function, whether its argument is a <span class="tt">double</span>, a complex number, a quaternion, or an element of dimension 32.</p>
 <h1 class="doxsection"><a class="anchor" id="autotoc_md62"></a>
 Notation</h1>
 <h2 class="doxsection"><a class="anchor" id="autotoc_md63"></a>
@@ -182,26 +182,26 @@ Quantities</h2>
 <tr class="markdownTableHead">
 <th class="markdownTableHeadNone">Quantity  </th><th class="markdownTableHeadNone">Definition  </th><th class="markdownTableHeadNone">Function  </th></tr>
 <tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">real part  </td><td class="markdownTableBodyNone">\(z_0\)  </td><td class="markdownTableBodyNone"><a class="el" href="group__real.html#ga4121e4e64916c81e31b622b9b45c93fb">kyosu::real</a>  </td></tr>
+<td class="markdownTableBodyNone">real part  </td><td class="markdownTableBodyNone">\(z_0\)  </td><td class="markdownTableBodyNone"><a class="el" href="group__kyosu__real.html#ga4121e4e64916c81e31b622b9b45c93fb">kyosu::real</a>  </td></tr>
 <tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">pure part  </td><td class="markdownTableBodyNone">\(\underline{z} = \sum_{i=1}^{N-1} z_i\,e_i\)  </td><td class="markdownTableBodyNone"><a class="el" href="group__pure.html#gab1c81e9ddeb944ba56779a613452909b">kyosu::pure</a>  </td></tr>
+<td class="markdownTableBodyNone">pure part  </td><td class="markdownTableBodyNone">\(\underline{z} = \sum_{i=1}^{N-1} z_i\,e_i\)  </td><td class="markdownTableBodyNone"><a class="el" href="group__kyosu__pure.html#gab1c81e9ddeb944ba56779a613452909b">kyosu::pure</a>  </td></tr>
 <tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">modulus, or norm  </td><td class="markdownTableBodyNone">\(\vert z\vert = \sqrt{\sum_{i=0}^{N-1} z_i^2}\)  </td><td class="markdownTableBodyNone"><a class="el" href="group__abs.html#gac70344c81b5cf55a5257cf54c6e6cb18">kyosu::abs</a>  </td></tr>
+<td class="markdownTableBodyNone">modulus, or norm  </td><td class="markdownTableBodyNone">\(\vert z\vert = \sqrt{\sum_{i=0}^{N-1} z_i^2}\)  </td><td class="markdownTableBodyNone"><a class="el" href="group__kyosu__abs.html#gac70344c81b5cf55a5257cf54c6e6cb18">kyosu::abs</a>  </td></tr>
 <tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">conjugate  </td><td class="markdownTableBodyNone">\(\overline{z} = z_0 - \underline{z}\)  </td><td class="markdownTableBodyNone"><a class="el" href="group__conj.html#ga7e324b44c677cab7cf646a1cb87e9405">kyosu::conj</a>  </td></tr>
+<td class="markdownTableBodyNone">conjugate  </td><td class="markdownTableBodyNone">\(\overline{z} = z_0 - \underline{z}\)  </td><td class="markdownTableBodyNone"><a class="el" href="group__kyosu__conj.html#ga7e324b44c677cab7cf646a1cb87e9405">kyosu::conj</a>  </td></tr>
 <tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">inverse  </td><td class="markdownTableBodyNone">\(z^{-1} = \overline{z}/\vert z\vert^2\), for \(z \neq 0\)  </td><td class="markdownTableBodyNone"><a class="el" href="group__rec.html#ga8eac9efc63807af3af63afdc1df00785">kyosu::rec</a>  </td></tr>
+<td class="markdownTableBodyNone">inverse  </td><td class="markdownTableBodyNone">\(z^{-1} = \overline{z}/\vert z\vert^2\), for \(z \neq 0\)  </td><td class="markdownTableBodyNone"><a class="el" href="group__kyosu__rec.html#ga8eac9efc63807af3af63afdc1df00785">kyosu::rec</a>  </td></tr>
 <tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">direction  </td><td class="markdownTableBodyNone">\(I_z = \mathrm{sign}(z_1)\,\underline{z}/\vert\underline{z}\vert\)  </td><td class="markdownTableBodyNone">third element of <a class="el" href="group__to__polar.html#ga142fe18a19d74983fd0b09aeeb18ed8b">kyosu::to_polar</a>  </td></tr>
+<td class="markdownTableBodyNone">direction  </td><td class="markdownTableBodyNone">\(I_z = \mathrm{sign}(z_1)\,\underline{z}/\vert\underline{z}\vert\)  </td><td class="markdownTableBodyNone">third element of <a class="el" href="group__kyosu__to__polar.html#ga142fe18a19d74983fd0b09aeeb18ed8b">kyosu::to_polar</a>  </td></tr>
 <tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">argument  </td><td class="markdownTableBodyNone">\(\theta = \mathrm{sign}(z_1)\arccos(z_0/\vert z\vert)\), in \([-\pi, \pi]\)  </td><td class="markdownTableBodyNone"><a class="el" href="group__arg.html#gae6b016425d0a624d4391512f4afb64fc">kyosu::arg</a>  </td></tr>
+<td class="markdownTableBodyNone">argument  </td><td class="markdownTableBodyNone">\(\theta = \mathrm{sign}(z_1)\arccos(z_0/\vert z\vert)\), in \([-\pi, \pi]\)  </td><td class="markdownTableBodyNone"><a class="el" href="group__kyosu__arg.html#gae6b016425d0a624d4391512f4afb64fc">kyosu::arg</a>  </td></tr>
 </table>
-<p>The direction and the argument are defined here for \(z_1 \neq 0\). For a real \(z\), <a class="el" href="group__arg.html#gae6b016425d0a624d4391512f4afb64fc">kyosu::arg</a> returns \(0\) or \(\pi\), and <a class="el" href="group__to__polar.html#ga142fe18a19d74983fd0b09aeeb18ed8b">kyosu::to_polar</a> returns \(0\) as the direction.</p>
+<p>The direction and the argument are defined here for \(z_1 \neq 0\). For a real \(z\), <a class="el" href="group__kyosu__arg.html#gae6b016425d0a624d4391512f4afb64fc">kyosu::arg</a> returns \(0\) or \(\pi\), and <a class="el" href="group__kyosu__to__polar.html#ga142fe18a19d74983fd0b09aeeb18ed8b">kyosu::to_polar</a> returns \(0\) as the direction.</p>
 <p>With \(e^{\theta I_z}\) defined as \(\cos\theta + I_z\sin\theta\), an element with \(z_1 \neq 0\) has the polar form</p>
 <p class="formulaDsp">
 \[ z = |z|\,e^{\theta I_z} = |z|\,(\cos\theta + I_z\sin\theta), \]
 </p>
-<p>since \(I_z^2 = -1\). <a class="el" href="group__to__polar.html#ga142fe18a19d74983fd0b09aeeb18ed8b">kyosu::to_polar</a> returns \(|z|\), \(\theta\), and \(I_z\) as a <span class="tt">kumi::tuple</span>, and <a class="el" href="group__from__polar.html#gaf64b08ee90565c95c04b029767cba95e">kyosu::from_polar</a> builds \(z\) back from them.</p>
+<p>since \(I_z^2 = -1\). <a class="el" href="group__kyosu__to__polar.html#ga142fe18a19d74983fd0b09aeeb18ed8b">kyosu::to_polar</a> returns \(|z|\), \(\theta\), and \(I_z\) as a <span class="tt">kumi::tuple</span>, and <a class="el" href="group__kyosu__from__polar.html#gaf64b08ee90565c95c04b029767cba95e">kyosu::from_polar</a> builds \(z\) back from them.</p>
 <h1 class="doxsection"><a class="anchor" id="autotoc_md66"></a>
 Properties lost by the doubling</h1>
 <p>A division algebra is an algebra where \(xb = a\) and \(bx = a\) have exactly one solution for every \(a\) and every nonzero \(b\). The doublings up to dimension 16 lose structural properties in a fixed order. By <a class="el" href="biblio.html" title="Bibliography">Frobenius (1878)</a>, the only finite-dimensional associative division algebras over \(\mathbb{R}\) are \(\mathbb{R}\), \(\mathbb{C}\), and \(\mathbb{H}\), up to isomorphism. By <a class="el" href="biblio.html" title="Bibliography">Hurwitz (1898)</a>, the only normed division algebras with a unit over \(\mathbb{R}\) are these three and \(\mathbb{O}\), up to isomorphism, a normed algebra having a positive definite quadratic form \(N\) with \(N(xy) = N(x)N(y)\). By <a class="el" href="biblio.html" title="Bibliography">Bott and Milnor (1958)</a> and <a class="el" href="biblio.html" title="Bibliography">Kervaire (1958)</a>, a finite-dimensional division algebra over \(\mathbb{R}\), associative or not, has dimension 1, 2, 4, or 8.</p>
@@ -234,7 +234,7 @@ Dimension 8: associativity</h2>
 <p class="formulaDsp">
 \[ (e_1e_2)e_4 = e_7, \qquad e_1(e_2e_4) = -e_7. \]
 </p>
-<p>The associator \([a,b,c] = (ab)c - a(bc)\), computed by <a class="el" href="group__associator.html#gac1477076e48284b3ea6b0304e24188c1">kyosu::associator</a>, measures the difference. It is \(2e_7\) on the triple above, and zero on any three quaternions.</p>
+<p>The associator \([a,b,c] = (ab)c - a(bc)\), computed by <a class="el" href="group__kyosu__associator.html#gac1477076e48284b3ea6b0304e24188c1">kyosu::associator</a>, measures the difference. It is \(2e_7\) on the triple above, and zero on any three quaternions.</p>
 <p>The octonions are <em>alternative</em>: the associator is an alternating function of its three arguments. By Artin's theorem, the subalgebra generated by any two elements is then associative.</p>
 <h2 class="doxsection"><a class="anchor" id="autotoc_md70"></a>
 Dimension 16: alternativity, division, and the norm</h2>
@@ -254,20 +254,20 @@ Expression in the API</h1>
 <tr class="markdownTableHead">
 <th class="markdownTableHeadNone">Mathematical fact  </th><th class="markdownTableHeadNone">API  </th></tr>
 <tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">No order compatible with the operations beyond \(\mathbb{R}\)  </td><td class="markdownTableBodyNone">No relational operator. <a class="el" href="group__is__equal.html#ga2d35f43723bf977e2924344dfe248938">kyosu::is_equal</a> and the componentwise predicates.  </td></tr>
+<td class="markdownTableBodyNone">No order compatible with the operations beyond \(\mathbb{R}\)  </td><td class="markdownTableBodyNone">No relational operator. <a class="el" href="group__kyosu__is__equal.html#ga2d35f43723bf977e2924344dfe248938">kyosu::is_equal</a> and the componentwise predicates.  </td></tr>
 <tr class="markdownTableRowEven">
 <td class="markdownTableBodyNone">Real domains not preserved  </td><td class="markdownTableBodyNone">A complex result by default. <span class="tt">f[kyosu::real_only]</span> calls the EVE function, which returns NaN.  </td></tr>
 <tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">Two divisions  </td><td class="markdownTableBodyNone"><span class="tt">a / b</span> is \(ab^{-1}\) and <span class="tt"><a class="el" href="group__ldiv.html#ga4842daf39053c0a08fa68cd1850558e1">kyosu::ldiv(b, a)</a></span> is \(b^{-1}a\). Up to the octonions, they solve \(xb = a\) and \(bx = a\).  </td></tr>
+<td class="markdownTableBodyNone">Two divisions  </td><td class="markdownTableBodyNone"><span class="tt">a / b</span> is \(ab^{-1}\) and <span class="tt"><a class="el" href="group__kyosu__ldiv.html#ga4842daf39053c0a08fa68cd1850558e1">kyosu::ldiv(b, a)</a></span> is \(b^{-1}a\). Up to the octonions, they solve \(xb = a\) and \(bx = a\).  </td></tr>
 <tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">Nonzero associator  </td><td class="markdownTableBodyNone">An expression is evaluated with its parentheses as written. <a class="el" href="group__associator.html#gac1477076e48284b3ea6b0304e24188c1">kyosu::associator</a> returns \([a,b,c]\).  </td></tr>
+<td class="markdownTableBodyNone">Nonzero associator  </td><td class="markdownTableBodyNone">An expression is evaluated with its parentheses as written. <a class="el" href="group__kyosu__associator.html#gac1477076e48284b3ea6b0304e24188c1">kyosu::associator</a> returns \([a,b,c]\).  </td></tr>
 <tr class="markdownTableRowOdd">
 <td class="markdownTableBodyNone">Each algebra embedded in the next  </td><td class="markdownTableBodyNone">An operation on mixed dimensions returns the larger one, the missing components being zero.  </td></tr>
 </table>
 <p>The sum of a complex number and a quaternion, for instance, is a quaternion, and no conversion appears in the source.</p>
 <h1 class="doxsection"><a class="anchor" id="autotoc_md72"></a>
 Extension of real analytic functions</h1>
-<p>A real analytic function is a function from an open subset of \(\mathbb{R}\) to \(\mathbb{R}\) that is the sum of a convergent power series in a neighborhood of each point. It extends to a holomorphic function \(f\) on a neighborhood of its domain in \(\mathbb{C}\), symmetric about the real axis, with \(f(\overline{w}) = \overline{f(w)}\). A function with a branch cut, such as <a class="el" href="group__log.html#gabc0fe7e42be704597604cc8dec55f4ae">kyosu::log</a> or <a class="el" href="group__sqrt.html#ga2281638c0373dd457ae6394e159a0010">kyosu::sqrt</a>, takes the principal branch, holomorphic on \(\mathbb{C} \setminus (-\infty, 0]\).</p>
+<p>A real analytic function is a function from an open subset of \(\mathbb{R}\) to \(\mathbb{R}\) that is the sum of a convergent power series in a neighborhood of each point. It extends to a holomorphic function \(f\) on a neighborhood of its domain in \(\mathbb{C}\), symmetric about the real axis, with \(f(\overline{w}) = \overline{f(w)}\). A function with a branch cut, such as <a class="el" href="group__kyosu__log.html#gabc0fe7e42be704597604cc8dec55f4ae">kyosu::log</a> or <a class="el" href="group__kyosu__sqrt.html#ga2281638c0373dd457ae6394e159a0010">kyosu::sqrt</a>, takes the principal branch, holomorphic on \(\mathbb{C} \setminus (-\infty, 0]\).</p>
 <p>Every element \(c \in \mathbb{K}\) satisfies</p>
 <p class="formulaDsp">
 \[ c^2 - 2c_0\,c + |c|^2 = 0, \]
@@ -277,8 +277,8 @@ Extension of real analytic functions</h1>
 <li>evaluate \(v = f\!\left(c_0 + i\,|\underline{c}|\right)\) in \(\mathbb{C}\),</li>
 <li>return \(\Re(v) + u_c\,\Im(v)\).</li>
 </ol>
-<p>The direction \(-u_c\) sends \(c_0 - i|\underline{c}|\) to \(c\), and since \(f(\overline{w}) = \overline{f(w)}\), it gives the same result. For <a class="el" href="group__log.html#gabc0fe7e42be704597604cc8dec55f4ae">kyosu::log</a>, the scheme gives \(\log c = \ln|c| + u_c\arccos(c_0/|c|)\), an angle in \([0, \pi]\) along \(u_c\), where <a class="el" href="group__arg.html#gae6b016425d0a624d4391512f4afb64fc">kyosu::arg</a> carries the sign of \(c_1\). When \(\underline{c} = 0\), \(c\) is real, and the scheme applies where \(f(c_0)\) is real.</p>
-<p>The functions that are not real analytic, such as <a class="el" href="group__abs.html#gac70344c81b5cf55a5257cf54c6e6cb18">kyosu::abs</a>, <a class="el" href="group__arg.html#gae6b016425d0a624d4391512f4afb64fc">kyosu::arg</a>, and <a class="el" href="group__conj.html#ga7e324b44c677cab7cf646a1cb87e9405">kyosu::conj</a>, are outside this scheme and have a definition of their own. </p>
+<p>The direction \(-u_c\) sends \(c_0 - i|\underline{c}|\) to \(c\), and since \(f(\overline{w}) = \overline{f(w)}\), it gives the same result. For <a class="el" href="group__kyosu__log.html#gabc0fe7e42be704597604cc8dec55f4ae">kyosu::log</a>, the scheme gives \(\log c = \ln|c| + u_c\arccos(c_0/|c|)\), an angle in \([0, \pi]\) along \(u_c\), where <a class="el" href="group__kyosu__arg.html#gae6b016425d0a624d4391512f4afb64fc">kyosu::arg</a> carries the sign of \(c_1\). When \(\underline{c} = 0\), \(c\) is real, and the scheme applies where \(f(c_0)\) is real.</p>
+<p>The functions that are not real analytic, such as <a class="el" href="group__kyosu__abs.html#gac70344c81b5cf55a5257cf54c6e6cb18">kyosu::abs</a>, <a class="el" href="group__kyosu__arg.html#gae6b016425d0a624d4391512f4afb64fc">kyosu::arg</a>, and <a class="el" href="group__kyosu__conj.html#ga7e324b44c677cab7cf646a1cb87e9405">kyosu::conj</a>, are outside this scheme and have a definition of their own. </p>
 </div></div><!-- contents -->
 </div><!-- PageDoc -->
 </div><!-- doc-content -->

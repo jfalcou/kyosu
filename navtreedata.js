@@ -39,13 +39,13 @@ var NAVTREE =
         [ "Options", "tutorial-options.html", null ]
       ] ]
     ] ],
-    [ "Reference Documentation", "group__types.html", [
-      [ "Types", "group__types.html", null ],
-      [ "Constants", "group__constants.html", null ],
+    [ "Reference Documentation", "group__kyosu__types.html", [
+      [ "Types", "group__kyosu__types.html", null ],
+      [ "Constants", "group__kyosu__constants.html", null ],
       [ "Functions", "group__kyosu__functions.html", [
-        [ "Algebra-agnostic", "group__agnostic.html", null ],
-        [ "Complex-specific", "group__complex.html", null ],
-        [ "Quaternion-specific", "group__quaternion.html", null ]
+        [ "Algebra-agnostic", "group__kyosu__agnostic.html", null ],
+        [ "Complex-specific", "group__kyosu__complex.html", null ],
+        [ "Quaternion-specific", "group__kyosu__quaternion.html", null ]
       ] ],
       [ "Traits", "group__kyosu__traits.html", null ],
       [ "Concept List", "concepts.html", "concepts" ]

@@ -34,13 +34,13 @@ var menudata={children:[
 {text:"General topics",url:"tutorial-rotation.html",children:[
 {text:"Rotations",url:"tutorial-rotation.html"},
 {text:"Options",url:"tutorial-options.html"}]}]},
-{text:"Reference Documentation",url:"group__types.html",children:[
-{text:"Types",url:"group__types.html"},
-{text:"Constants",url:"group__constants.html"},
+{text:"Reference Documentation",url:"group__kyosu__types.html",children:[
+{text:"Types",url:"group__kyosu__types.html"},
+{text:"Constants",url:"group__kyosu__constants.html"},
 {text:"Functions",url:"group__kyosu__functions.html",children:[
-{text:"Algebra-agnostic",url:"group__agnostic.html"},
-{text:"Complex-specific",url:"group__complex.html"},
-{text:"Quaternion-specific",url:"group__quaternion.html"}]},
+{text:"Algebra-agnostic",url:"group__kyosu__agnostic.html"},
+{text:"Complex-specific",url:"group__kyosu__complex.html"},
+{text:"Quaternion-specific",url:"group__kyosu__quaternion.html"}]},
 {text:"Traits",url:"group__kyosu__traits.html"},
 {text:"Concept List",url:"concepts.html"}]},
 {text:"Informations",url:"math_background.html",children:[

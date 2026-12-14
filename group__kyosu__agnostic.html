@@ -1,0 +1,528 @@
+<!-- HTML header for doxygen 1.16.1-->
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en-US">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.16.1"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="description" content="SIMD-aware complex numbers, quaternions and octonions over the Cayley-Dickson algebras" />
+<link rel="canonical" href="https://jfalcou.github.io/kyosu/" />
+<link rel="icon" type="image/svg+xml" href="/logo.svg" />
+<meta property="og:title" content="KYOSU - Complex Without Complexes" />
+<meta property="og:description" content="Kyosu gives complex numbers, quaternions and octonions one unified treatment of the Cayley-Dickson algebras over the reals, where a real is a float, a double, or a SIMD register." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://jfalcou.github.io/kyosu/" />
+<meta property="og:image" content="https://jfalcou.github.io/kyosu/card.png" />
+<meta property="og:site_name" content="KYOSU Documentation" />
+<meta property="og:locale" content="en_US" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="KYOSU - Complex Without Complexes" />
+<meta name="twitter:description" content="Kyosu gives complex numbers, quaternions and octonions one unified treatment of the Cayley-Dickson algebras over the reals, where a real is a float, a double, or a SIMD register." />
+<meta name="twitter:image" content="https://jfalcou.github.io/kyosu/card.png" />
+<title>kyosu: Algebra-agnostic functions</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="godbolt-config.js"></script>
+<script type="text/javascript" src="godbolt.js"></script>
+<script type="text/javascript" src="doxygen-awesome-fragment-copy-button.js"></script>
+<script type="text/javascript" src="doxygen-awesome-paragraph-link.js"></script>
+<script type="text/javascript" src="doxygen-awesome-tabs.js"></script>
+<script type="text/javascript" src="copacabana.js"></script>
+<script type="text/javascript">
+  DoxygenAwesomeParagraphLink.init()
+  DoxygenAwesomeTabs.init()
+  DoxygenAwesomeFragmentCopyButton.init()
+  SendToGodbolt.init(GODBOLT_LIBRARIES, GODBOLT_COMPILER, GODBOLT_OPTIONS)
+  Copacabana.hideImplementationDefined()
+</script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+  extensions: ["tex2jax.js"],
+  jax: ["input/TeX","output/HTML-CSS"],
+});
+</script>
+<script type="text/javascript" async="async" src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.1/MathJax.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+<link href="doxygen-awesome.css" rel="stylesheet" type="text/css"/>
+<link href="doxygen-awesome-sidebar-only.css" rel="stylesheet" type="text/css"/>
+<link href="custom.css" rel="stylesheet" type="text/css"/>
+<link href="color.css" rel="stylesheet" type="text/css"/>
+</head>
+<body>
+<a href="https://github.com/jfalcou/kyosu" class="github-corner" title="View source on GitHub" target="_blank">
+    <svg viewBox="0 0 250 250" width="40" height="40" style="position: absolute; top: 0; border: 0; right: 0; z-index: 99;" aria-hidden="true">
+    <path d="M0,0 L115,115 L130,115 L142,142 L250,250 L250,0 Z"></path><path d="M128.3,109.0 C113.8,99.7 119.0,89.6 119.0,89.6 C122.0,82.7 120.5,78.6 120.5,78.6 C119.2,72.0 123.4,76.3 123.4,76.3 C127.3,80.9 125.5,87.3 125.5,87.3 C122.9,97.6 130.6,101.9 134.4,103.2" fill="currentColor" style="transform-origin: 130px 106px;" class="octo-arm"></path><path d="M115.0,115.0 C114.9,115.1 118.7,116.5 119.8,115.4 L133.7,101.6 C136.9,99.2 139.9,98.4 142.2,98.6 C133.8,88.0 127.5,74.4 143.8,58.0 C148.5,53.4 154.0,51.2 159.7,51.0 C160.3,49.4 163.2,43.6 171.4,40.1 C171.4,40.1 176.1,42.5 178.8,56.2 C183.1,58.6 187.2,61.8 190.9,65.4 C194.5,69.0 197.7,73.2 200.1,77.6 C213.8,80.2 216.3,84.9 216.3,84.9 C212.7,93.1 206.9,96.0 205.4,96.6 C205.1,102.4 203.0,107.8 198.3,112.5 C181.9,128.9 168.3,122.5 157.7,114.1 C157.9,116.9 156.7,120.9 152.7,124.9 L141.0,136.5 C139.8,137.7 141.6,141.9 141.8,141.8 Z" fill="currentColor" class="octo-body"></path></svg></a>
+<style>.github-corner:hover .octo-arm{animation:octocat-wave 560ms ease-in-out}@keyframes octocat-wave{0%,100%{transform:rotate(0)}20%,60%{transform:rotate(-25deg)}40%,80%{transform:rotate(10deg)}}@media (max-width:500px){.github-corner:hover .octo-arm{animation:none}.github-corner .octo-arm{animation:octocat-wave 560ms ease-in-out}}</style>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectlogo"><img alt="Logo" src="logo.svg"/></td>
+  <td id="projectalign">
+   <div id="projectname">kyosu<span id="projectnumber">&#160;v0.1.0</span>
+   </div>
+   <div id="projectbrief">Complex Without Complexes</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Generated by Doxygen 1.16.1 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Search',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('group__kyosu__agnostic.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Loading...</div>
+<div class="SRStatus" id="Searching">Searching...</div>
+<div class="SRStatus" id="NoMatches">No Matches</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="summary">
+<a href="#groups">Topics</a>  </div>
+  <div class="headertitle"><div class="title">Algebra-agnostic functions <div class="ingroups"><a class="el" href="group__kyosu__functions.html">Cayley-Dickson Functions</a></div></div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Functions defined over every Cayley-Dickson type, whatever its dimension.  
+<a href="#details">More...</a></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-groups" class="groupheader"><a id="groups" name="groups"></a>
+Topics</h2></td></tr>
+<tr class="memitem:kyosu_5Fabs" id="r_kyosu_5Fabs"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__abs.html">kyosu::abs</a></td></tr>
+<tr class="memdesc:group__kyosu__abs"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the absolute value of the parameter. <br /></td></tr>
+<tr class="memitem:kyosu_5Facos" id="r_kyosu_5Facos"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__acos.html">kyosu::acos</a></td></tr>
+<tr class="memdesc:group__kyosu__acos"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the arc cosine of the argument. <br /></td></tr>
+<tr class="memitem:kyosu_5Facosh" id="r_kyosu_5Facosh"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__acosh.html">kyosu::acosh</a></td></tr>
+<tr class="memdesc:group__kyosu__acosh"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the inverse hyperbolic cosine of the argument. <br /></td></tr>
+<tr class="memitem:kyosu_5Facot" id="r_kyosu_5Facot"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__acot.html">kyosu::acot</a></td></tr>
+<tr class="memdesc:group__kyosu__acot"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the arc cotangent of the argument. <br /></td></tr>
+<tr class="memitem:kyosu_5Facoth" id="r_kyosu_5Facoth"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__acoth.html">kyosu::acoth</a></td></tr>
+<tr class="memdesc:group__kyosu__acoth"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the inverse hyperbolic cotangent of the argument. <br /></td></tr>
+<tr class="memitem:kyosu_5Facsc" id="r_kyosu_5Facsc"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__acsc.html">kyosu::acsc</a></td></tr>
+<tr class="memdesc:group__kyosu__acsc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the arccosecant of the argument. <br /></td></tr>
+<tr class="memitem:kyosu_5Facsch" id="r_kyosu_5Facsch"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__acsch.html">kyosu::acsch</a></td></tr>
+<tr class="memdesc:group__kyosu__acsch"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the inverse hyperbolic cosecant of the argument. <br /></td></tr>
+<tr class="memitem:kyosu_5Fadd" id="r_kyosu_5Fadd"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__add.html">kyosu::add</a></td></tr>
+<tr class="memdesc:group__kyosu__add"><td class="mdescLeft">&#160;</td><td class="mdescRight"><span class="tt">tuple_callable</span> computing the sum of its arguments. <br /></td></tr>
+<tr class="memitem:kyosu_5Fagd" id="r_kyosu_5Fagd"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__agd.html">kyosu::agd</a></td></tr>
+<tr class="memdesc:group__kyosu__agd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the principal branch inverse gudermanian of the argument. <br /></td></tr>
+<tr class="memitem:kyosu_5Fam" id="r_kyosu_5Fam"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__am.html">kyosu::am</a></td></tr>
+<tr class="memdesc:group__kyosu__am"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes Jacobi's Amplitude function. <br /></td></tr>
+<tr class="memitem:kyosu_5Farg" id="r_kyosu_5Farg"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__arg.html">kyosu::arg</a></td></tr>
+<tr class="memdesc:group__kyosu__arg"><td class="mdescLeft">&#160;</td><td class="mdescRight">argument. <br /></td></tr>
+<tr class="memitem:kyosu_5Fasec" id="r_kyosu_5Fasec"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__asec.html">kyosu::asec</a></td></tr>
+<tr class="memdesc:group__kyosu__asec"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the arcsecant of the argument. <br /></td></tr>
+<tr class="memitem:kyosu_5Fasech" id="r_kyosu_5Fasech"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__asech.html">kyosu::asech</a></td></tr>
+<tr class="memdesc:group__kyosu__asech"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the inverse hyperbolic secant of the argument. <br /></td></tr>
+<tr class="memitem:kyosu_5Fasin" id="r_kyosu_5Fasin"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__asin.html">kyosu::asin</a></td></tr>
+<tr class="memdesc:group__kyosu__asin"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the arcsine of the argument. <br /></td></tr>
+<tr class="memitem:kyosu_5Fasinh" id="r_kyosu_5Fasinh"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__asinh.html">kyosu::asinh</a></td></tr>
+<tr class="memdesc:group__kyosu__asinh"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the inverse hyperbolic sine of the argument. <br /></td></tr>
+<tr class="memitem:kyosu_5Fassociator" id="r_kyosu_5Fassociator"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__associator.html">kyosu::associator</a></td></tr>
+<tr class="memdesc:group__kyosu__associator"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the associator of the three parameters. <br /></td></tr>
+<tr class="memitem:kyosu_5Fatan" id="r_kyosu_5Fatan"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__atan.html">kyosu::atan</a></td></tr>
+<tr class="memdesc:group__kyosu__atan"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the arctangent of the argument. <br /></td></tr>
+<tr class="memitem:kyosu_5Fatanh" id="r_kyosu_5Fatanh"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__atanh.html">kyosu::atanh</a></td></tr>
+<tr class="memdesc:group__kyosu__atanh"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the inverse hyperbolic tangent of the argument. <br /></td></tr>
+<tr class="memitem:kyosu_5Faverage" id="r_kyosu_5Faverage"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__average.html">kyosu::average</a></td></tr>
+<tr class="memdesc:group__kyosu__average"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the average of the parameters. <br /></td></tr>
+<tr class="memitem:kyosu_5Fbeta" id="r_kyosu_5Fbeta"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__beta.html">kyosu::beta</a></td></tr>
+<tr class="memdesc:group__kyosu__beta"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the beta function: \(\displaystyle \mathbf{B}(x, y) = \frac{\Gamma(x)\Gamma(y)}{\Gamma(x+y)}\) for real, complex or general Cayley_dickson entries. <br /></td></tr>
+<tr class="memitem:kyosu_5Fcbrt" id="r_kyosu_5Fcbrt"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__cbrt.html">kyosu::cbrt</a></td></tr>
+<tr class="memdesc:group__kyosu__cbrt"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the the kth cubic root of the argument. <br /></td></tr>
+<tr class="memitem:kyosu_5Fceil" id="r_kyosu_5Fceil"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__ceil.html">kyosu::ceil</a></td></tr>
+<tr class="memdesc:group__kyosu__ceil"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the ceil value. <br /></td></tr>
+<tr class="memitem:kyosu_5Fchi" id="r_kyosu_5Fchi"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__chi.html">kyosu::chi</a></td></tr>
+<tr class="memdesc:group__kyosu__chi"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the value of the indicatrix of a set defined by a predicate at the argument. <br /></td></tr>
+<tr class="memitem:kyosu_5Fcommutator" id="r_kyosu_5Fcommutator"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__commutator.html">kyosu::commutator</a></td></tr>
+<tr class="memdesc:group__kyosu__commutator"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the commutator of the two parameters. <br /></td></tr>
+<tr class="memitem:kyosu_5Fconj" id="r_kyosu_5Fconj"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__conj.html">kyosu::conj</a></td></tr>
+<tr class="memdesc:group__kyosu__conj"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the conjugate value. <br /></td></tr>
+<tr class="memitem:kyosu_5Fconvert" id="r_kyosu_5Fconvert"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__convert.html">kyosu::convert</a></td></tr>
+<tr class="memdesc:group__kyosu__convert"><td class="mdescLeft">&#160;</td><td class="mdescRight">convert to a target type <br /></td></tr>
+<tr class="memitem:kyosu_5Fcos" id="r_kyosu_5Fcos"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__cos.html">kyosu::cos</a></td></tr>
+<tr class="memdesc:group__kyosu__cos"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the cosine of the argument. <br /></td></tr>
+<tr class="memitem:kyosu_5Fcosh" id="r_kyosu_5Fcosh"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__cosh.html">kyosu::cosh</a></td></tr>
+<tr class="memdesc:group__kyosu__cosh"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the hyperbolic cosine of the argument. <br /></td></tr>
+<tr class="memitem:kyosu_5Fcot" id="r_kyosu_5Fcot"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__cot.html">kyosu::cot</a></td></tr>
+<tr class="memdesc:group__kyosu__cot"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the cotangent of the argument. <br /></td></tr>
+<tr class="memitem:kyosu_5Fcoth" id="r_kyosu_5Fcoth"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__coth.html">kyosu::coth</a></td></tr>
+<tr class="memdesc:group__kyosu__coth"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the hyperbolic cotangent of the argument. <br /></td></tr>
+<tr class="memitem:kyosu_5Fcsc" id="r_kyosu_5Fcsc"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__csc.html">kyosu::csc</a></td></tr>
+<tr class="memdesc:group__kyosu__csc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the cosecant of the argument. <br /></td></tr>
+<tr class="memitem:kyosu_5Fcsch" id="r_kyosu_5Fcsch"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__csch.html">kyosu::csch</a></td></tr>
+<tr class="memdesc:group__kyosu__csch"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the hyperbolic cosecant of the argument. <br /></td></tr>
+<tr class="memitem:kyosu_5Fdec" id="r_kyosu_5Fdec"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__dec.html">kyosu::dec</a></td></tr>
+<tr class="memdesc:group__kyosu__dec"><td class="mdescLeft">&#160;</td><td class="mdescRight">decrements the argument by 1. <br /></td></tr>
+<tr class="memitem:kyosu_5Fdeta" id="r_kyosu_5Fdeta"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__deta.html">kyosu::deta</a></td></tr>
+<tr class="memdesc:group__kyosu__deta"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the Dirichlet sums \( \displaystyle \sum_{n = 0}^\infty \frac{(-1)^n}{(kn+1)^z}\). <br /></td></tr>
+<tr class="memitem:kyosu_5Fdigamma" id="r_kyosu_5Fdigamma"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__digamma.html">kyosu::digamma</a></td></tr>
+<tr class="memdesc:group__kyosu__digamma"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the Digamma function i.e. the logarithmic derivative of the \(\Gamma\) function. <br /></td></tr>
+<tr class="memitem:kyosu_5Fdist" id="r_kyosu_5Fdist"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__dist.html">kyosu::dist</a></td></tr>
+<tr class="memdesc:group__kyosu__dist"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the distance between the two parameters. <br /></td></tr>
+<tr class="memitem:kyosu_5Fdiv" id="r_kyosu_5Fdiv"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__div.html">kyosu::div</a></td></tr>
+<tr class="memdesc:group__kyosu__div"><td class="mdescLeft">&#160;</td><td class="mdescRight"><span class="tt">tuple_callable</span> computing the division of its first argument with the product of the others. <br /></td></tr>
+<tr class="memitem:kyosu_5Fdot" id="r_kyosu_5Fdot"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__dot.html">kyosu::dot</a></td></tr>
+<tr class="memdesc:group__kyosu__dot"><td class="mdescLeft">&#160;</td><td class="mdescRight">object computing the elementwise dot product of the vector of the first half parameters by thevector of the last half. <br /></td></tr>
+<tr class="memitem:kyosu_5Fellint_5Ffe" id="r_kyosu_5Fellint_5Ffe"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__ellint__fe.html">kyosu::ellint_fe</a></td></tr>
+<tr class="memdesc:group__kyosu__ellint__fe"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes Jacobi's Amplitude function. <br /></td></tr>
+<tr class="memitem:kyosu_5Fellint_5Frc" id="r_kyosu_5Fellint_5Frc"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__ellint__rc.html">kyosu::ellint_rc</a></td></tr>
+<tr class="memdesc:group__kyosu__ellint__rc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the Carlson's elliptic integral  \(  \mathbf{R}_\mathbf{C}(x, y) =
+       \frac12 \int_{0}^{\infty} \scriptstyle(t+x)^{-1/2}(t+y)]^{-1}\;\mathrm{d}t\). <br /></td></tr>
+<tr class="memitem:kyosu_5Fellint_5Frd" id="r_kyosu_5Fellint_5Frd"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__ellint__rd.html">kyosu::ellint_rd</a></td></tr>
+<tr class="memdesc:group__kyosu__ellint__rd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the Carlson's elliptic integral  \( \mathbf{R}_\mathbf{D}(x, y) = \frac32 \int_{0}^{\infty}
+       \scriptstyle[(t+x)(t+y)]^{-1/2}(t+z)^{-3/2}\;\mathrm{d}t\). <br /></td></tr>
+<tr class="memitem:kyosu_5Fellint_5Frf" id="r_kyosu_5Fellint_5Frf"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__ellint__rf.html">kyosu::ellint_rf</a></td></tr>
+<tr class="memdesc:group__kyosu__ellint__rf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the Carlson's elliptic integral  \(  \mathbf{R}_\mathbf{F}(x, y) =
+       \frac32 \int_{0}^{\infty} \scriptstyle[(t+x)(t+y)(t+z)]^{-1/2}\scriptstyle\;\mathrm{d}t\). <br /></td></tr>
+<tr class="memitem:kyosu_5Fellint_5Frg" id="r_kyosu_5Fellint_5Frg"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__ellint__rg.html">kyosu::ellint_rg</a></td></tr>
+<tr class="memdesc:group__kyosu__ellint__rg"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the Carlson's elliptic integral    \( \mathbf{R}_\mathbf{G}(x, y) = \frac1{4\pi} \int_{0}^{2\pi}\int_{0}^{\pi}
+       \scriptstyle\sqrt{x\sin^2\theta\cos^2\phi
+       +y\sin^2\theta\sin^2\phi
+       +z\cos^2\theta} \scriptstyle\;\mathrm{d}\theta\;\mathrm{d}\phi\). <br /></td></tr>
+<tr class="memitem:kyosu_5Fellint_5Frj" id="r_kyosu_5Fellint_5Frj"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__ellint__rj.html">kyosu::ellint_rj</a></td></tr>
+<tr class="memdesc:group__kyosu__ellint__rj"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the Carlson's elliptic integral  \( \mathbf{R}_\mathbf{J}(x, y) = \frac32 \int_{0}^{\infty}
+       \scriptstyle(t+p)^{-1}[(t+x)(t+y)(t+z)]^{-1/2}\scriptstyle\;\mathrm{d}t\). <br /></td></tr>
+<tr class="memitem:kyosu_5Ferf" id="r_kyosu_5Ferf"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__erf.html">kyosu::erf</a></td></tr>
+<tr class="memdesc:group__kyosu__erf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the error function:  \( \displaystyle
+       \mbox{erf}(x)=\frac{2}{\sqrt\pi}\int_0^{x} e^{-t^2}\mbox{d}t\) or its extension to complex and general cayley-dickson values. <br /></td></tr>
+<tr class="memitem:kyosu_5Ferfcx" id="r_kyosu_5Ferfcx"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__erfcx.html">kyosu::erfcx</a></td></tr>
+<tr class="memdesc:group__kyosu__erfcx"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the normalized complementary error function \( \displaystyle \mbox{erfcx}(x) = e^{x^2} \mbox{erfc}(x)\). <br /></td></tr>
+<tr class="memitem:kyosu_5Ferfi" id="r_kyosu_5Ferfi"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__erfi.html">kyosu::erfi</a></td></tr>
+<tr class="memdesc:group__kyosu__erfi"><td class="mdescLeft">&#160;</td><td class="mdescRight">Callable object computing The imaginary error function \( \displaystyle \mathrm{erfi}(z) = -i\mathrm{erf}(iz)\). <br /></td></tr>
+<tr class="memitem:kyosu_5Feta" id="r_kyosu_5Feta"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__eta.html">kyosu::eta</a></td></tr>
+<tr class="memdesc:group__kyosu__eta"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the Dirichlet sum \( \displaystyle \sum_0^\infty \frac{(-1)^n}{(n+1)^z}\). Sometimes this function is for obvious reasons called the alternative \(\zeta\) function . <br /></td></tr>
+<tr class="memitem:kyosu_5Fexp" id="r_kyosu_5Fexp"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__exp.html">kyosu::exp</a></td></tr>
+<tr class="memdesc:group__kyosu__exp"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the exponential of the argument. <br /></td></tr>
+<tr class="memitem:kyosu_5Fexp10" id="r_kyosu_5Fexp10"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__exp10.html">kyosu::exp10</a></td></tr>
+<tr class="memdesc:group__kyosu__exp10"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the base 10 exponential of the argument. <br /></td></tr>
+<tr class="memitem:kyosu_5Fexp2" id="r_kyosu_5Fexp2"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__exp2.html">kyosu::exp2</a></td></tr>
+<tr class="memdesc:group__kyosu__exp2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the base 2 exponential of the argument. <br /></td></tr>
+<tr class="memitem:kyosu_5Fexp_5Fi" id="r_kyosu_5Fexp_5Fi"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__exp__i.html">kyosu::exp_i</a></td></tr>
+<tr class="memdesc:group__kyosu__exp__i"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the exponential of i times the argument. <br /></td></tr>
+<tr class="memitem:kyosu_5Fexp_5Fint" id="r_kyosu_5Fexp_5Fint"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__exp__int.html">kyosu::exp_int</a></td></tr>
+<tr class="memdesc:group__kyosu__exp__int"><td class="mdescLeft">&#160;</td><td class="mdescRight"><span class="tt">elementwise_callable</span> object computing the exponential integral \( \mathbf{E}_n(x) = \displaystyle \int_1^\infty \frac{e^{-xt}}{t^n}\;\mbox{d}t\). <br /></td></tr>
+<tr class="memitem:kyosu_5Fexpm1" id="r_kyosu_5Fexpm1"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__expm1.html">kyosu::expm1</a></td></tr>
+<tr class="memdesc:group__kyosu__expm1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the exponential of the argument minus 1. <br /></td></tr>
+<tr class="memitem:kyosu_5Fexpmx2" id="r_kyosu_5Fexpmx2"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__expmx2.html">kyosu::expmx2</a></td></tr>
+<tr class="memdesc:group__kyosu__expmx2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the exponential of the opposite of the squared argument. <br /></td></tr>
+<tr class="memitem:kyosu_5Fexpx2" id="r_kyosu_5Fexpx2"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__expx2.html">kyosu::expx2</a></td></tr>
+<tr class="memdesc:group__kyosu__expx2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the exponential of the squared argument. <br /></td></tr>
+<tr class="memitem:kyosu_5Ffaddeeva" id="r_kyosu_5Ffaddeeva"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__faddeeva.html">kyosu::faddeeva</a></td></tr>
+<tr class="memdesc:group__kyosu__faddeeva"><td class="mdescLeft">&#160;</td><td class="mdescRight">Callable object computing \(e^{-z^2}\mathrm{erfc}(-iz)\) the scaled complex complementary error function. <br /></td></tr>
+<tr class="memitem:kyosu_5Ffam" id="r_kyosu_5Ffam"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__fam.html">kyosu::fam</a></td></tr>
+<tr class="memdesc:group__kyosu__fam"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes fused add multiply. <br /></td></tr>
+<tr class="memitem:kyosu_5Ffloor" id="r_kyosu_5Ffloor"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__floor.html">kyosu::floor</a></td></tr>
+<tr class="memdesc:group__kyosu__floor"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the floor value. <br /></td></tr>
+<tr class="memitem:kyosu_5Ffma" id="r_kyosu_5Ffma"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__fma.html">kyosu::fma</a></td></tr>
+<tr class="memdesc:group__kyosu__fma"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes fused multiply add. <br /></td></tr>
+<tr class="memitem:kyosu_5Ffms" id="r_kyosu_5Ffms"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__fms.html">kyosu::fms</a></td></tr>
+<tr class="memdesc:group__kyosu__fms"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes fused multiply add. <br /></td></tr>
+<tr class="memitem:kyosu_5Ffnma" id="r_kyosu_5Ffnma"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__fnma.html">kyosu::fnma</a></td></tr>
+<tr class="memdesc:group__kyosu__fnma"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes fused negate multiply add. <br /></td></tr>
+<tr class="memitem:kyosu_5Ffnms" id="r_kyosu_5Ffnms"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__fnms.html">kyosu::fnms</a></td></tr>
+<tr class="memdesc:group__kyosu__fnms"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes fused negate multiply sub. <br /></td></tr>
+<tr class="memitem:kyosu_5Ffrac" id="r_kyosu_5Ffrac"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__frac.html">kyosu::frac</a></td></tr>
+<tr class="memdesc:group__kyosu__frac"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the frac value. <br /></td></tr>
+<tr class="memitem:kyosu_5Ffrom_5Fangle_5Faxis" id="r_kyosu_5Ffrom_5Fangle_5Faxis"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__from__angle__axis.html">kyosu::from_angle_axis</a></td></tr>
+<tr class="memdesc:group__kyosu__from__angle__axis"><td class="mdescLeft">&#160;</td><td class="mdescRight">Callable object computing an an unitary quaternion from an angle value and a 3 dimensional axis vector. <br /></td></tr>
+<tr class="memitem:kyosu_5Ffsm" id="r_kyosu_5Ffsm"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__fsm.html">kyosu::fsm</a></td></tr>
+<tr class="memdesc:group__kyosu__fsm"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes fused sub multiply. <br /></td></tr>
+<tr class="memitem:kyosu_5Fgd" id="r_kyosu_5Fgd"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__gd.html">kyosu::gd</a></td></tr>
+<tr class="memdesc:group__kyosu__gd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the gudermanian of the argument. <br /></td></tr>
+<tr class="memitem:kyosu_5Fgegenbauer" id="r_kyosu_5Fgegenbauer"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__gegenbauer.html">kyosu::gegenbauer</a></td></tr>
+<tr class="memdesc:group__kyosu__gegenbauer"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the value of the Gegenbauer function of order \(n\). <br /></td></tr>
+<tr class="memitem:kyosu_5Fharmmean" id="r_kyosu_5Fharmmean"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__harmmean.html">kyosu::harmmean</a></td></tr>
+<tr class="memdesc:group__kyosu__harmmean"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the harmonic mean of the parameters. <br /></td></tr>
+<tr class="memitem:kyosu_5Fhorner" id="r_kyosu_5Fhorner"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__horner.html">kyosu::horner</a></td></tr>
+<tr class="memdesc:group__kyosu__horner"><td class="mdescLeft">&#160;</td><td class="mdescRight">Implement the horner scheme to evaluate polynomials. <br /></td></tr>
+<tr class="memitem:kyosu_5Fhypergeometric" id="r_kyosu_5Fhypergeometric"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__hypergeometric.html">kyosu::hypergeometric</a></td></tr>
+<tr class="memdesc:group__kyosu__hypergeometric"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the hypergeometric function \({}_pF_q(a_1, \dots, a_p; b_1,\dots, b_p; z)\) for \( 0 \le p,  q \le 2\). <br /></td></tr>
+<tr class="memitem:kyosu_5Fhypot" id="r_kyosu_5Fhypot"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__hypot.html">kyosu::hypot</a></td></tr>
+<tr class="memdesc:group__kyosu__hypot"><td class="mdescLeft">&#160;</td><td class="mdescRight">Callable object computing the hypot operation. <br /></td></tr>
+<tr class="memitem:kyosu_5Fif_5Felse" id="r_kyosu_5Fif_5Felse"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__if__else.html">kyosu::if_else</a></td></tr>
+<tr class="memdesc:group__kyosu__if__else"><td class="mdescLeft">&#160;</td><td class="mdescRight">Select a value between two arguments based on a logical mask. <br /></td></tr>
+<tr class="memitem:kyosu_5Filpart" id="r_kyosu_5Filpart"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__ilpart.html">kyosu::ilpart</a></td></tr>
+<tr class="memdesc:group__kyosu__ilpart"><td class="mdescLeft">&#160;</td><td class="mdescRight">Extracts the \(il\) part of a value. <br /></td></tr>
+<tr class="memitem:kyosu_5Finc" id="r_kyosu_5Finc"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__inc.html">kyosu::inc</a></td></tr>
+<tr class="memdesc:group__kyosu__inc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Increments the argument. <br /></td></tr>
+<tr class="memitem:kyosu_5Finject" id="r_kyosu_5Finject"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__inject.html">kyosu::inject</a></td></tr>
+<tr class="memdesc:group__kyosu__inject"><td class="mdescLeft">&#160;</td><td class="mdescRight">inject a real in the complex plane a nan producing a fnan. <br /></td></tr>
+<tr class="memitem:kyosu_5Fipart" id="r_kyosu_5Fipart"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__ipart.html">kyosu::ipart</a></td></tr>
+<tr class="memdesc:group__kyosu__ipart"><td class="mdescLeft">&#160;</td><td class="mdescRight">Extracts the imaginary part of a value. <br /></td></tr>
+<tr class="memitem:kyosu_5Fis_5Fcinf" id="r_kyosu_5Fis_5Fcinf"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__is__cinf.html">kyosu::is_cinf</a></td></tr>
+<tr class="memdesc:group__kyosu__is__cinf"><td class="mdescLeft">&#160;</td><td class="mdescRight">test if the parameter is a <span class="tt"><a class="el" href="group__kyosu__cinf.html#ga0c9ef916832ff4cbfbf575bc77f4fb4f">cinf</a></span>. <br /></td></tr>
+<tr class="memitem:kyosu_5Fis_5Fdenormal" id="r_kyosu_5Fis_5Fdenormal"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__is__denormal.html">kyosu::is_denormal</a></td></tr>
+<tr class="memdesc:group__kyosu__is__denormal"><td class="mdescLeft">&#160;</td><td class="mdescRight">test the parameter for denormality. <br /></td></tr>
+<tr class="memitem:kyosu_5Fis_5Fequal" id="r_kyosu_5Fis_5Fequal"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__is__equal.html">kyosu::is_equal</a></td></tr>
+<tr class="memdesc:group__kyosu__is__equal"><td class="mdescLeft">&#160;</td><td class="mdescRight">retuen true if and only if the two parameters are equal. <br /></td></tr>
+<tr class="memitem:kyosu_5Fis_5Feqz" id="r_kyosu_5Fis_5Feqz"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__is__eqz.html">kyosu::is_eqz</a></td></tr>
+<tr class="memdesc:group__kyosu__is__eqz"><td class="mdescLeft">&#160;</td><td class="mdescRight">test the parameter for equality to zero. <br /></td></tr>
+<tr class="memitem:kyosu_5Fis_5Ffinite" id="r_kyosu_5Fis_5Ffinite"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__is__finite.html">kyosu::is_finite</a></td></tr>
+<tr class="memdesc:group__kyosu__is__finite"><td class="mdescLeft">&#160;</td><td class="mdescRight">test the parameter is finite. <br /></td></tr>
+<tr class="memitem:kyosu_5Fis_5Fflint" id="r_kyosu_5Fis_5Fflint"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__is__flint.html">kyosu::is_flint</a></td></tr>
+<tr class="memdesc:group__kyosu__is__flint"><td class="mdescLeft">&#160;</td><td class="mdescRight">test the parameter is a flint. <br /></td></tr>
+<tr class="memitem:kyosu_5Fis_5Ffnan" id="r_kyosu_5Fis_5Ffnan"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__is__fnan.html">kyosu::is_fnan</a></td></tr>
+<tr class="memdesc:group__kyosu__is__fnan"><td class="mdescLeft">&#160;</td><td class="mdescRight">test the parameter for fnan <br /></td></tr>
+<tr class="memitem:kyosu_5Fis_5Fimag" id="r_kyosu_5Fis_5Fimag"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__is__imag.html">kyosu::is_imag</a></td></tr>
+<tr class="memdesc:group__kyosu__is__imag"><td class="mdescLeft">&#160;</td><td class="mdescRight">test if the parameter real part is zero. <br /></td></tr>
+<tr class="memitem:kyosu_5Fis_5Finfinite" id="r_kyosu_5Fis_5Finfinite"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__is__infinite.html">kyosu::is_infinite</a></td></tr>
+<tr class="memdesc:group__kyosu__is__infinite"><td class="mdescLeft">&#160;</td><td class="mdescRight">test if the parameter is infinite. <br /></td></tr>
+<tr class="memitem:kyosu_5Fis_5Fnan" id="r_kyosu_5Fis_5Fnan"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__is__nan.html">kyosu::is_nan</a></td></tr>
+<tr class="memdesc:group__kyosu__is__nan"><td class="mdescLeft">&#160;</td><td class="mdescRight">test the parameter for nan <br /></td></tr>
+<tr class="memitem:kyosu_5Fis_5Fnez" id="r_kyosu_5Fis_5Fnez"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__is__nez.html">kyosu::is_nez</a></td></tr>
+<tr class="memdesc:group__kyosu__is__nez"><td class="mdescLeft">&#160;</td><td class="mdescRight">test the parameter for non-equality to zero. <br /></td></tr>
+<tr class="memitem:kyosu_5Fis_5Fnot_5Fcinf" id="r_kyosu_5Fis_5Fnot_5Fcinf"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__is__not__cinf.html">kyosu::is_not_cinf</a></td></tr>
+<tr class="memdesc:group__kyosu__is__not__cinf"><td class="mdescLeft">&#160;</td><td class="mdescRight">test if the parameter is a not <span class="tt"><a class="el" href="group__kyosu__cinf.html#ga0c9ef916832ff4cbfbf575bc77f4fb4f">cinf</a></span>. <br /></td></tr>
+<tr class="memitem:kyosu_5Fis_5Fnot_5Fdenormal" id="r_kyosu_5Fis_5Fnot_5Fdenormal"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__is__not__denormal.html">kyosu::is_not_denormal</a></td></tr>
+<tr class="memdesc:group__kyosu__is__not__denormal"><td class="mdescLeft">&#160;</td><td class="mdescRight">test if the parameter is not denormal. <br /></td></tr>
+<tr class="memitem:kyosu_5Fis_5Fnot_5Fequal" id="r_kyosu_5Fis_5Fnot_5Fequal"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__is__not__equal.html">kyosu::is_not_equal</a></td></tr>
+<tr class="memdesc:group__kyosu__is__not__equal"><td class="mdescLeft">&#160;</td><td class="mdescRight">return true if and only if the two parameters are not equal. <br /></td></tr>
+<tr class="memitem:kyosu_5Fis_5Fnot_5Ffinite" id="r_kyosu_5Fis_5Fnot_5Ffinite"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__is__not__finite.html">kyosu::is_not_finite</a></td></tr>
+<tr class="memdesc:group__kyosu__is__not__finite"><td class="mdescLeft">&#160;</td><td class="mdescRight">test if the parameter is not finite. <br /></td></tr>
+<tr class="memitem:kyosu_5Fis_5Fnot_5Fflint" id="r_kyosu_5Fis_5Fnot_5Fflint"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__is__not__flint.html">kyosu::is_not_flint</a></td></tr>
+<tr class="memdesc:group__kyosu__is__not__flint"><td class="mdescLeft">&#160;</td><td class="mdescRight">test the parameter is not a flint. <br /></td></tr>
+<tr class="memitem:kyosu_5Fis_5Fnot_5Ffnan" id="r_kyosu_5Fis_5Fnot_5Ffnan"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__is__not__fnan.html">kyosu::is_not_fnan</a></td></tr>
+<tr class="memdesc:group__kyosu__is__not__fnan"><td class="mdescLeft">&#160;</td><td class="mdescRight">test the parameter for not_fnan <br /></td></tr>
+<tr class="memitem:kyosu_5Fis_5Fnot_5Finfinite" id="r_kyosu_5Fis_5Fnot_5Finfinite"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__is__not__infinite.html">kyosu::is_not_infinite</a></td></tr>
+<tr class="memdesc:group__kyosu__is__not__infinite"><td class="mdescLeft">&#160;</td><td class="mdescRight">test if the parameter is not infinite. <br /></td></tr>
+<tr class="memitem:kyosu_5Fis_5Fnot_5Fnan" id="r_kyosu_5Fis_5Fnot_5Fnan"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__is__not__nan.html">kyosu::is_not_nan</a></td></tr>
+<tr class="memdesc:group__kyosu__is__not__nan"><td class="mdescLeft">&#160;</td><td class="mdescRight">test if the parameter is not a Nan. <br /></td></tr>
+<tr class="memitem:kyosu_5Fis_5Fnot_5Freal" id="r_kyosu_5Fis_5Fnot_5Freal"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__is__not__real.html">kyosu::is_not_real</a></td></tr>
+<tr class="memdesc:group__kyosu__is__not__real"><td class="mdescLeft">&#160;</td><td class="mdescRight">test if the parameter is not_real. <br /></td></tr>
+<tr class="memitem:kyosu_5Fis_5Fpure" id="r_kyosu_5Fis_5Fpure"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__is__pure.html">kyosu::is_pure</a></td></tr>
+<tr class="memdesc:group__kyosu__is__pure"><td class="mdescLeft">&#160;</td><td class="mdescRight">test if the parameter is pure. <br /></td></tr>
+<tr class="memitem:kyosu_5Fis_5Freal" id="r_kyosu_5Fis_5Freal"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__is__real.html">kyosu::is_real</a></td></tr>
+<tr class="memdesc:group__kyosu__is__real"><td class="mdescLeft">&#160;</td><td class="mdescRight">test if the parameter is real. <br /></td></tr>
+<tr class="memitem:kyosu_5Fis_5Funitary" id="r_kyosu_5Fis_5Funitary"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__is__unitary.html">kyosu::is_unitary</a></td></tr>
+<tr class="memdesc:group__kyosu__is__unitary"><td class="mdescLeft">&#160;</td><td class="mdescRight">{ <br /></td></tr>
+<tr class="memitem:kyosu_5Fjacobi_5Felliptic" id="r_kyosu_5Fjacobi_5Felliptic"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__jacobi__elliptic.html">kyosu::jacobi_elliptic</a></td></tr>
+<tr class="memdesc:group__kyosu__jacobi__elliptic"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes Jacobi's Amplitude function. <br /></td></tr>
+<tr class="memitem:kyosu_5Fjlpart" id="r_kyosu_5Fjlpart"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__jlpart.html">kyosu::jlpart</a></td></tr>
+<tr class="memdesc:group__kyosu__jlpart"><td class="mdescLeft">&#160;</td><td class="mdescRight">Extracts the \(jl\) part of a value. <br /></td></tr>
+<tr class="memitem:kyosu_5Fjpart" id="r_kyosu_5Fjpart"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__jpart.html">kyosu::jpart</a></td></tr>
+<tr class="memdesc:group__kyosu__jpart"><td class="mdescLeft">&#160;</td><td class="mdescRight">Extracts the \(j\) part of a value. <br /></td></tr>
+<tr class="memitem:kyosu_5Fklpart" id="r_kyosu_5Fklpart"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__klpart.html">kyosu::klpart</a></td></tr>
+<tr class="memdesc:group__kyosu__klpart"><td class="mdescLeft">&#160;</td><td class="mdescRight">Extracts the \(kl\) part of a value. <br /></td></tr>
+<tr class="memitem:kyosu_5Fkolmmean" id="r_kyosu_5Fkolmmean"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__kolmmean.html">kyosu::kolmmean</a></td></tr>
+<tr class="memdesc:group__kyosu__kolmmean"><td class="mdescLeft">&#160;</td><td class="mdescRight">Callable object computing the 'Kolmogorov-Nagumo-de Finetti' mean of the inputs: \( \mathbf{g}(\mathbf{average}\mathbf{f}(x_s)) \). <br /></td></tr>
+<tr class="memitem:kyosu_5Fkpart" id="r_kyosu_5Fkpart"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__kpart.html">kyosu::kpart</a></td></tr>
+<tr class="memdesc:group__kyosu__kpart"><td class="mdescLeft">&#160;</td><td class="mdescRight">Extracts the \(k\) part of a value. <br /></td></tr>
+<tr class="memitem:kyosu_5Fkronecker" id="r_kyosu_5Fkronecker"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__kronecker.html">kyosu::kronecker</a></td></tr>
+<tr class="memdesc:group__kyosu__kronecker"><td class="mdescLeft">&#160;</td><td class="mdescRight"><span class="tt">tuple_callable</span> computing the \(\delta\) (Kronecker symbol) of its arguments. <br /></td></tr>
+<tr class="memitem:kyosu_5Fkummer" id="r_kyosu_5Fkummer"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__kummer.html">kyosu::kummer</a></td></tr>
+<tr class="memdesc:group__kyosu__kummer"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the Kummer function (confluent hypergeometric function of the first kind) \(M\) (which is an other name for the hypergeometric function \({}_1F_1\)) and it regularized version \(\mathbf{M}\). <br /></td></tr>
+<tr class="memitem:kyosu_5Flambda" id="r_kyosu_5Flambda"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__lambda.html">kyosu::lambda</a></td></tr>
+<tr class="memdesc:group__kyosu__lambda"><td class="mdescLeft">&#160;</td><td class="mdescRight">Callable object computing The Dirichlet \( \displaystyle \lambda(z) = \sum_0^\infty \frac{1}{(2n+1)^z}\). <br /></td></tr>
+<tr class="memitem:kyosu_5Flbeta" id="r_kyosu_5Flbeta"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__lbeta.html">kyosu::lbeta</a></td></tr>
+<tr class="memdesc:group__kyosu__lbeta"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the principal branch of the natural logarithm of the <span class="tt"><a class="el" href="group__kyosu__beta.html#gace5ed207bcf440be909fff9d63c23409">beta</a></span> function. <br /></td></tr>
+<tr class="memitem:kyosu_5Fldiv" id="r_kyosu_5Fldiv"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__ldiv.html">kyosu::ldiv</a></td></tr>
+<tr class="memdesc:group__kyosu__ldiv"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the left division of the product of the arguments but the first. <br /></td></tr>
+<tr class="memitem:kyosu_5Flegendre" id="r_kyosu_5Flegendre"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__legendre.html">kyosu::legendre</a></td></tr>
+<tr class="memdesc:group__kyosu__legendre"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the value of the Legendre and associated Legendre functions of order <span class="tt">n</span> ( and <span class="tt">m</span>) at <span class="tt">x</span>: <br /></td></tr>
+<tr class="memitem:kyosu_5Flerp" id="r_kyosu_5Flerp"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__lerp.html">kyosu::lerp</a></td></tr>
+<tr class="memdesc:group__kyosu__lerp"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the linear interpolation. <br /></td></tr>
+<tr class="memitem:kyosu_5Flinfnorm" id="r_kyosu_5Flinfnorm"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__linfnorm.html">kyosu::linfnorm</a></td></tr>
+<tr class="memdesc:group__kyosu__linfnorm"><td class="mdescLeft">&#160;</td><td class="mdescRight">Callable object computing the linfnorm operation \( \max_{i = 0}^n |x_i| \). <br /></td></tr>
+<tr class="memitem:kyosu_5Flog" id="r_kyosu_5Flog"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__log.html">kyosu::log</a></td></tr>
+<tr class="memdesc:group__kyosu__log"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the principal value of the natural logarithm of the argument. <br /></td></tr>
+<tr class="memitem:kyosu_5Flog10" id="r_kyosu_5Flog10"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__log10.html">kyosu::log10</a></td></tr>
+<tr class="memdesc:group__kyosu__log10"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the base 10 logarithm of the argument. <br /></td></tr>
+<tr class="memitem:kyosu_5Flog1p" id="r_kyosu_5Flog1p"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__log1p.html">kyosu::log1p</a></td></tr>
+<tr class="memdesc:group__kyosu__log1p"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the natural logarithm of the argument plus 1. <br /></td></tr>
+<tr class="memitem:kyosu_5Flog2" id="r_kyosu_5Flog2"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__log2.html">kyosu::log2</a></td></tr>
+<tr class="memdesc:group__kyosu__log2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the principal branch of the base 2 logarithm of the argument. <br /></td></tr>
+<tr class="memitem:kyosu_5Flog_5Fabs" id="r_kyosu_5Flog_5Fabs"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__log__abs.html">kyosu::log_abs</a></td></tr>
+<tr class="memdesc:group__kyosu__log__abs"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the natural logarithm of the absolute value of the argument. <br /></td></tr>
+<tr class="memitem:kyosu_5Flog_5Fabs_5Fgamma" id="r_kyosu_5Flog_5Fabs_5Fgamma"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__log__abs__gamma.html">kyosu::log_abs_gamma</a></td></tr>
+<tr class="memdesc:group__kyosu__log__abs__gamma"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the log of the modulus of the \(\Gamma\) function of the parameter. <br /></td></tr>
+<tr class="memitem:kyosu_5Flog_5Fgamma" id="r_kyosu_5Flog_5Fgamma"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__log__gamma.html">kyosu::log_gamma</a></td></tr>
+<tr class="memdesc:group__kyosu__log__gamma"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes \(\log(\Gamma(z))\). <br /></td></tr>
+<tr class="memitem:kyosu_5Flpart" id="r_kyosu_5Flpart"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__lpart.html">kyosu::lpart</a></td></tr>
+<tr class="memdesc:group__kyosu__lpart"><td class="mdescLeft">&#160;</td><td class="mdescRight">Extracts the \(l\) part of a value. <br /></td></tr>
+<tr class="memitem:kyosu_5Flpnorm" id="r_kyosu_5Flpnorm"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__lpnorm.html">kyosu::lpnorm</a></td></tr>
+<tr class="memdesc:group__kyosu__lpnorm"><td class="mdescLeft">&#160;</td><td class="mdescRight">Callable object computing the lpnorm operation \( \left(\sum_{i = 0}^n |x_i|^p\right)^{\frac1p} \). <br /></td></tr>
+<tr class="memitem:kyosu_5Flrising_5Ffactorial" id="r_kyosu_5Flrising_5Ffactorial"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__lrising__factorial.html">kyosu::lrising_factorial</a></td></tr>
+<tr class="memdesc:group__kyosu__lrising__factorial"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the natural logarithm of the rising_factorial function. <br /></td></tr>
+<tr class="memitem:kyosu_5Fmanhattan" id="r_kyosu_5Fmanhattan"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__manhattan.html">kyosu::manhattan</a></td></tr>
+<tr class="memdesc:group__kyosu__manhattan"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the sum of the absolute values of all terms of all the parameters. <br /></td></tr>
+<tr class="memitem:kyosu_5Fmaxabs" id="r_kyosu_5Fmaxabs"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__maxabs.html">kyosu::maxabs</a></td></tr>
+<tr class="memdesc:group__kyosu__maxabs"><td class="mdescLeft">&#160;</td><td class="mdescRight">Callable object computing the maxabs operation. <br /></td></tr>
+<tr class="memitem:kyosu_5Fmaxmag" id="r_kyosu_5Fmaxmag"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__maxmag.html">kyosu::maxmag</a></td></tr>
+<tr class="memdesc:group__kyosu__maxmag"><td class="mdescLeft">&#160;</td><td class="mdescRight">Callable object computing the maxmag operation. <br /></td></tr>
+<tr class="memitem:kyosu_5Fminabs" id="r_kyosu_5Fminabs"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__minabs.html">kyosu::minabs</a></td></tr>
+<tr class="memdesc:group__kyosu__minabs"><td class="mdescLeft">&#160;</td><td class="mdescRight">Callable object computing the minabs operation. <br /></td></tr>
+<tr class="memitem:kyosu_5Fminmag" id="r_kyosu_5Fminmag"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__minmag.html">kyosu::minmag</a></td></tr>
+<tr class="memdesc:group__kyosu__minmag"><td class="mdescLeft">&#160;</td><td class="mdescRight">Callable object computing the minmag operation. <br /></td></tr>
+<tr class="memitem:kyosu_5Fminus" id="r_kyosu_5Fminus"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__minus.html">kyosu::minus</a></td></tr>
+<tr class="memdesc:group__kyosu__minus"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the opposite value. <br /></td></tr>
+<tr class="memitem:kyosu_5Fmul" id="r_kyosu_5Fmul"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__mul.html">kyosu::mul</a></td></tr>
+<tr class="memdesc:group__kyosu__mul"><td class="mdescLeft">&#160;</td><td class="mdescRight"><span class="tt">tuple_callable</span> computing the product of its arguments. <br /></td></tr>
+<tr class="memitem:kyosu_5Fmuli" id="r_kyosu_5Fmuli"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__muli.html">kyosu::muli</a></td></tr>
+<tr class="memdesc:group__kyosu__muli"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the value of the parameter multiplied by i on the left or right side. For real, complex and quaternion the computation is an optimization over the call to * operator. <br /></td></tr>
+<tr class="memitem:kyosu_5Fmulmi" id="r_kyosu_5Fmulmi"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__mulmi.html">kyosu::mulmi</a></td></tr>
+<tr class="memdesc:group__kyosu__mulmi"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the value of the parameter multiplied by -i on the left or right side. For real, complex and quaternion the computation is an optimization over the call to * operator. <br /></td></tr>
+<tr class="memitem:kyosu_5Fnearest" id="r_kyosu_5Fnearest"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__nearest.html">kyosu::nearest</a></td></tr>
+<tr class="memdesc:group__kyosu__nearest"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the nearest value. <br /></td></tr>
+<tr class="memitem:kyosu_5Fnegmaxabs" id="r_kyosu_5Fnegmaxabs"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__negmaxabs.html">kyosu::negmaxabs</a></td></tr>
+<tr class="memdesc:group__kyosu__negmaxabs"><td class="mdescLeft">&#160;</td><td class="mdescRight">Callable object computing the negmaxabs operation. <br /></td></tr>
+<tr class="memitem:kyosu_5Fnegminabs" id="r_kyosu_5Fnegminabs"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__negminabs.html">kyosu::negminabs</a></td></tr>
+<tr class="memdesc:group__kyosu__negminabs"><td class="mdescLeft">&#160;</td><td class="mdescRight">Callable object computing the negminabs operation. <br /></td></tr>
+<tr class="memitem:kyosu_5Fnthroot" id="r_kyosu_5Fnthroot"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__nthroot.html">kyosu::nthroot</a></td></tr>
+<tr class="memdesc:group__kyosu__nthroot"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the the kth nth root of the argument. <br /></td></tr>
+<tr class="memitem:kyosu_5Fomega" id="r_kyosu_5Fomega"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__omega.html">kyosu::omega</a></td></tr>
+<tr class="memdesc:group__kyosu__omega"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the Wright \(\omega\) the inverse function of \( x \rightarrow \log  x+x\). <br /></td></tr>
+<tr class="memitem:kyosu_5Foneminus" id="r_kyosu_5Foneminus"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__oneminus.html">kyosu::oneminus</a></td></tr>
+<tr class="memdesc:group__kyosu__oneminus"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the value one minus the argument. <br /></td></tr>
+<tr class="memitem:kyosu_5Fpow" id="r_kyosu_5Fpow"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__pow.html">kyosu::pow</a></td></tr>
+<tr class="memdesc:group__kyosu__pow"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the pow operation \(x^y\). <br /></td></tr>
+<tr class="memitem:kyosu_5Fpow1p" id="r_kyosu_5Fpow1p"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__pow1p.html">kyosu::pow1p</a></td></tr>
+<tr class="memdesc:group__kyosu__pow1p"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the pow1p operation \((x+1)^y\). <br /></td></tr>
+<tr class="memitem:kyosu_5Fpow_5Fabs" id="r_kyosu_5Fpow_5Fabs"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__pow__abs.html">kyosu::pow_abs</a></td></tr>
+<tr class="memdesc:group__kyosu__pow__abs"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the pow_abs operation \(|x|^y\). <br /></td></tr>
+<tr class="memitem:kyosu_5Fpowm1" id="r_kyosu_5Fpowm1"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__powm1.html">kyosu::powm1</a></td></tr>
+<tr class="memdesc:group__kyosu__powm1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the powm1 operation \(x^y-1\). <br /></td></tr>
+<tr class="memitem:kyosu_5Fproj" id="r_kyosu_5Fproj"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__proj.html">kyosu::proj</a></td></tr>
+<tr class="memdesc:group__kyosu__proj"><td class="mdescLeft">&#160;</td><td class="mdescRight">Callable object computing <a class="el" href="group__kyosu__proj.html#gada630e85053aac1a1b0b53e89e5369f2">proj(x)</a>, the projection of the <a class="el" href="structkyosu_1_1cayley__dickson.html" title="Cayley-Dickson algebra main abstraction It is built so that all operation over C, Q and other such al...">cayley_dickson</a> number z onto the (hyper) Riemann sphere. <br /></td></tr>
+<tr class="memitem:kyosu_5Fpure" id="r_kyosu_5Fpure"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__pure.html">kyosu::pure</a></td></tr>
+<tr class="memdesc:group__kyosu__pure"><td class="mdescLeft">&#160;</td><td class="mdescRight">Extracts the imaginary part of a value. <br /></td></tr>
+<tr class="memitem:kyosu_5Fradinpi" id="r_kyosu_5Fradinpi"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__radinpi.html">kyosu::radinpi</a></td></tr>
+<tr class="memdesc:group__kyosu__radinpi"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the parameter divided by \(\pi\). <br /></td></tr>
+<tr class="memitem:kyosu_5Freal" id="r_kyosu_5Freal"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__real.html">kyosu::real</a></td></tr>
+<tr class="memdesc:group__kyosu__real"><td class="mdescLeft">&#160;</td><td class="mdescRight">Extracts the real part of a value. <br /></td></tr>
+<tr class="memitem:kyosu_5Frec" id="r_kyosu_5Frec"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__rec.html">kyosu::rec</a></td></tr>
+<tr class="memdesc:group__kyosu__rec"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the inverse of the argument. <br /></td></tr>
+<tr class="memitem:kyosu_5Freldist" id="r_kyosu_5Freldist"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__reldist.html">kyosu::reldist</a></td></tr>
+<tr class="memdesc:group__kyosu__reldist"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the relative distance between the two parameters. <br /></td></tr>
+<tr class="memitem:kyosu_5Freverse_5Fhorner" id="r_kyosu_5Freverse_5Fhorner"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__reverse__horner.html">kyosu::reverse_horner</a></td></tr>
+<tr class="memdesc:group__kyosu__reverse__horner"><td class="mdescLeft">&#160;</td><td class="mdescRight">Implement the reverse_horner scheme to evaluate polynomials. <br /></td></tr>
+<tr class="memitem:kyosu_5Frising_5Ffactorial" id="r_kyosu_5Frising_5Ffactorial"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__rising__factorial.html">kyosu::rising_factorial</a></td></tr>
+<tr class="memdesc:group__kyosu__rising__factorial"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the rising_factorial function: \(\displaystyle \frac{\Gamma(a+x)}{\Gamma(a)}\). <br /></td></tr>
+<tr class="memitem:kyosu_5Frsqrt" id="r_kyosu_5Frsqrt"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__rsqrt.html">kyosu::rsqrt</a></td></tr>
+<tr class="memdesc:group__kyosu__rsqrt"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes a inverse square root value. <br /></td></tr>
+<tr class="memitem:kyosu_5Fsec" id="r_kyosu_5Fsec"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__sec.html">kyosu::sec</a></td></tr>
+<tr class="memdesc:group__kyosu__sec"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the secant of the argument. <br /></td></tr>
+<tr class="memitem:kyosu_5Fsech" id="r_kyosu_5Fsech"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__sech.html">kyosu::sech</a></td></tr>
+<tr class="memdesc:group__kyosu__sech"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the hyperbolic secant of the argument. <br /></td></tr>
+<tr class="memitem:kyosu_5Fsign" id="r_kyosu_5Fsign"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__sign.html">kyosu::sign</a></td></tr>
+<tr class="memdesc:group__kyosu__sign"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes tne normalized value z/abs(z) if z is not zero else 0. <br /></td></tr>
+<tr class="memitem:kyosu_5Fsignnz" id="r_kyosu_5Fsignnz"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__signnz.html">kyosu::signnz</a></td></tr>
+<tr class="memdesc:group__kyosu__signnz"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes tne normalized value z/abs(z) if z is not zero else the sign of the real part as a <a class="el" href="structkyosu_1_1cayley__dickson.html" title="Cayley-Dickson algebra main abstraction It is built so that all operation over C, Q and other such al...">cayley_dickson</a>. <br /></td></tr>
+<tr class="memitem:kyosu_5Fsin" id="r_kyosu_5Fsin"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__sin.html">kyosu::sin</a></td></tr>
+<tr class="memdesc:group__kyosu__sin"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the sine of the argument. <br /></td></tr>
+<tr class="memitem:kyosu_5Fsinc" id="r_kyosu_5Fsinc"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__sinc.html">kyosu::sinc</a></td></tr>
+<tr class="memdesc:group__kyosu__sinc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the sine cardinal of the argument. <br /></td></tr>
+<tr class="memitem:kyosu_5Fsincos" id="r_kyosu_5Fsincos"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__sincos.html">kyosu::sincos</a></td></tr>
+<tr class="memdesc:group__kyosu__sincos"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes simultaneously the sine and cosine of the argument. <br /></td></tr>
+<tr class="memitem:kyosu_5Fsinh" id="r_kyosu_5Fsinh"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__sinh.html">kyosu::sinh</a></td></tr>
+<tr class="memdesc:group__kyosu__sinh"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the hyperbolic sine of the argument. <br /></td></tr>
+<tr class="memitem:kyosu_5Fsinhc" id="r_kyosu_5Fsinhc"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__sinhc.html">kyosu::sinhc</a></td></tr>
+<tr class="memdesc:group__kyosu__sinhc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the hyperbolic sine cardinal of the argument. <br /></td></tr>
+<tr class="memitem:kyosu_5Fsinhcosh" id="r_kyosu_5Fsinhcosh"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__sinhcosh.html">kyosu::sinhcosh</a></td></tr>
+<tr class="memdesc:group__kyosu__sinhcosh"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes simultaneously the hyperbolic sine and cosine of the argument. <br /></td></tr>
+<tr class="memitem:kyosu_5Fslerp" id="r_kyosu_5Fslerp"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__slerp.html">kyosu::slerp</a></td></tr>
+<tr class="memdesc:group__kyosu__slerp"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the spherical interpolation between unitary quaternions. <br /></td></tr>
+<tr class="memitem:kyosu_5Fsqr" id="r_kyosu_5Fsqr"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__sqr.html">kyosu::sqr</a></td></tr>
+<tr class="memdesc:group__kyosu__sqr"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the square value. <br /></td></tr>
+<tr class="memitem:kyosu_5Fsqr_5Fabs" id="r_kyosu_5Fsqr_5Fabs"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__sqr__abs.html">kyosu::sqr_abs</a></td></tr>
+<tr class="memdesc:group__kyosu__sqr__abs"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the squared sqr_absolute value of the parameter. <br /></td></tr>
+<tr class="memitem:kyosu_5Fsqrt" id="r_kyosu_5Fsqrt"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__sqrt.html">kyosu::sqrt</a></td></tr>
+<tr class="memdesc:group__kyosu__sqrt"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes a square root value. <br /></td></tr>
+<tr class="memitem:kyosu_5Fsub" id="r_kyosu_5Fsub"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__sub.html">kyosu::sub</a></td></tr>
+<tr class="memdesc:group__kyosu__sub"><td class="mdescLeft">&#160;</td><td class="mdescRight"><span class="tt">tuple_callable</span> computing the difference of its first argument with the sum of the others. <br /></td></tr>
+<tr class="memitem:kyosu_5Ftan" id="r_kyosu_5Ftan"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__tan.html">kyosu::tan</a></td></tr>
+<tr class="memdesc:group__kyosu__tan"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the tangent of the argument. <br /></td></tr>
+<tr class="memitem:kyosu_5Ftanh" id="r_kyosu_5Ftanh"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__tanh.html">kyosu::tanh</a></td></tr>
+<tr class="memdesc:group__kyosu__tanh"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the hyperbolic tangent of the argument. <br /></td></tr>
+<tr class="memitem:kyosu_5Ftchebytchev" id="r_kyosu_5Ftchebytchev"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__tchebytchev.html">kyosu::tchebytchev</a></td></tr>
+<tr class="memdesc:group__kyosu__tchebytchev"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the value of the Tchebytchev polynomial of order <span class="tt">n</span> at <span class="tt">x</span>: <br /></td></tr>
+<tr class="memitem:kyosu_5Ftgamma" id="r_kyosu_5Ftgamma"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__tgamma.html">kyosu::tgamma</a></td></tr>
+<tr class="memdesc:group__kyosu__tgamma"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes \(\Gamma(z)\) the gamma function. <br /></td></tr>
+<tr class="memitem:kyosu_5Ftgamma_5Finv" id="r_kyosu_5Ftgamma_5Finv"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__tgamma__inv.html">kyosu::tgamma_inv</a></td></tr>
+<tr class="memdesc:group__kyosu__tgamma__inv"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes \(\frac1{\Gamma(z)}\). <br /></td></tr>
+<tr class="memitem:kyosu_5Fto_5Fcomplex" id="r_kyosu_5Fto_5Fcomplex"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__to__complex.html">kyosu::to_complex</a></td></tr>
+<tr class="memdesc:group__kyosu__to__complex"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructs a <a class="el" href="group__kyosu__types.html#ga10a5d4f4bdbbbc385c544fb41c7d628e" title="Type alias for complex numbers.">kyosu::complex_t</a> instance. <br /></td></tr>
+<tr class="memitem:kyosu_5Fto_5Fpolar" id="r_kyosu_5Fto_5Fpolar"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__to__polar.html">kyosu::to_polar</a></td></tr>
+<tr class="memdesc:group__kyosu__to__polar"><td class="mdescLeft">&#160;</td><td class="mdescRight">returns modulus and argument of the input. <br /></td></tr>
+<tr class="memitem:kyosu_5Fto_5Fquaternion" id="r_kyosu_5Fto_5Fquaternion"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__to__quaternion.html">kyosu::to_quaternion</a></td></tr>
+<tr class="memdesc:group__kyosu__to__quaternion"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructs a <a class="el" href="group__kyosu__types.html#ga43659263f005aec8e7e223b889004a22" title="Type alias for quaternion numbers.">kyosu::quaternion_t</a> instance. <br /></td></tr>
+<tr class="memitem:kyosu_5Ftricomi" id="r_kyosu_5Ftricomi"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__tricomi.html">kyosu::tricomi</a></td></tr>
+<tr class="memdesc:group__kyosu__tricomi"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the tricomi function \(U\) also called confluent hypergeometric function of the second kind. <br /></td></tr>
+<tr class="memitem:kyosu_5Ftrunc" id="r_kyosu_5Ftrunc"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__trunc.html">kyosu::trunc</a></td></tr>
+<tr class="memdesc:group__kyosu__trunc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the trunc value. <br /></td></tr>
+<tr class="memitem:kyosu_5Fxi" id="r_kyosu_5Fxi"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__xi.html">kyosu::xi</a></td></tr>
+<tr class="memdesc:group__kyosu__xi"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the Riemann \( \displaystyle\xi(z) = \frac{1}{2}z(z-1)\pi^{-\frac{z}{2}}\Gamma(\frac{z}{2})\zeta(z)\). function or the Landau version \( \displaystyle\Xi(z) = \xi(\frac{1}{2} + i z)\). <br /></td></tr>
+<tr class="memitem:kyosu_5Fzeta" id="r_kyosu_5Fzeta"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__zeta.html">kyosu::zeta</a></td></tr>
+<tr class="memdesc:group__kyosu__zeta"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the Riemann \( \displaystyle\zeta(z)=\sum_0^\infty \frac{1}{(n+1)^z}\). <br /></td></tr>
+</table>
+</div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- HTML footer for doxygen 1.8.20-->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+  </ul>
+</div>
+</div> <!-- DOXYSTRAP RELATED -->
+</div> <!-- DOXYSTRAP RELATED -->
+</div> <!-- DOXYSTRAP RELATED -->
+</div> <!-- DOXYSTRAP RELATED -->
+</div> <!-- DOXYSTRAP RELATED -->
+</body>
+</html>
