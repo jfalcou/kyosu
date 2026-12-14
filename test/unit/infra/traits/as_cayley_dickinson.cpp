@@ -161,7 +161,8 @@ TTS_CASE("Check as_cayley_dickson_n<N,Ts...> with mixed SIMD types")
               wide<quaternion_t<double>>);
 };
 
-TTS_CASE_TPL("Check as_cayley_dickson_n<1,Ts...> keeps the width of its arguments", kyosu::real_types)
+TTS_CASE_TPL("Check as_cayley_dickson_n<N,Ts...> keeps the width of its arguments",
+             tts::concatenate<kyosu::real_types, tts::types<eve::wide<float, 1>, eve::wide<double, 1>>>)
 <typename T>(tts::type<T>)
 {
   using e_t = eve::element_type_t<T>;
@@ -173,4 +174,9 @@ TTS_CASE_TPL("Check as_cayley_dickson_n<1,Ts...> keeps the width of its argument
   TTS_TYPE_IS((kyosu::as_cayley_dickson_n_t<1, e_t, T>), T);
   TTS_TYPE_IS((kyosu::as_cayley_dickson_n_t<1, c_t>), T);
   TTS_TYPE_IS((kyosu::as_cayley_dickson_t<T, e_t>), T);
+
+  TTS_TYPE_IS((kyosu::as_cayley_dickson_n_t<2, T>), c_t);
+  TTS_TYPE_IS((kyosu::as_cayley_dickson_n_t<2, T, e_t>), c_t);
+  TTS_TYPE_IS((kyosu::as_cayley_dickson_n_t<2, e_t, T>), c_t);
+  TTS_TYPE_IS((kyosu::as_cayley_dickson_t<c_t, e_t>), c_t);
 };

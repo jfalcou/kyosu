@@ -221,3 +221,18 @@ TTS_CASE_TPL("Check complex::operator/", kyosu::scalar_real_types)
   TTS_RELATIVE_EQUAL((z_v1 / rv), (wc_t{[&](auto i, auto) { return z_v1.get(i) / rv.get(i); }}), 1e-4);
   TTS_RELATIVE_EQUAL((rv / z_v1), (wc_t{[&](auto i, auto) { return rv.get(i) / z_v1.get(i); }}), 1e-4);
 };
+
+TTS_CASE_TPL("Check complex operators on a register of one lane", kyosu::scalar_real_types)
+<typename T>(tts::type<T>)
+{
+  using c_t = kyosu::complex_t<T>;
+  using w_t = eve::wide<c_t, 1>;
+
+  c_t z0(T{1.234}, T{5.678}), z1(T{2.468}, T{1.357});
+  w_t w0(z0), w1(z1);
+
+  TTS_RELATIVE_EQUAL(w0 + w1, w_t(z0 + z1), tts::prec<T>());
+  TTS_RELATIVE_EQUAL(w0 - w1, w_t(z0 - z1), tts::prec<T>());
+  TTS_RELATIVE_EQUAL(w0 * w1, w_t(z0 * z1), tts::prec<T>());
+  TTS_RELATIVE_EQUAL(w0 / w1, w_t(z0 / z1), tts::prec<T>());
+};
