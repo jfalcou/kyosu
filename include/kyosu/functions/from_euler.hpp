@@ -63,7 +63,7 @@ namespace kyosu
   //!
   //!
   //!  This function builds a quaternion from 3 euler angles in radian
-  //!  (or in \f$\pi multiples\f$ if the option `radpi` is used).
+  //!  (or in multiples of \f$\pi\f$ if the option `radpi` is used).
   //!  Template parameters I, J, K of type int
   //!  are used to choose the euler axis order.
   //!
@@ -83,19 +83,22 @@ namespace kyosu
   //!   {
   //!      template < int I, int J, int K > auto from_euler(auto a, auto b, auto c
   //!                                                      , axis<I> a1, axis<J> a2, axis<K> a3
-  //!                                                      ) const noexcept;
-  //!      requires(I != J && J != K)                                                           //1
-  //!
-  //!      template < int I, int J, int K > auto from_euler[extrinsic](auto a, auto b, auto c
-  //!                                                      , axis<I> a1, axis<J> a2, axis<K> a3
-  //!                                                      ) const noexcept;
-  //!      requires(I != J && J != K)                                                           //1
+  //!                                                      ) noexcept
+  //!      requires(I != J && J != K);                                                          //1
   //!
   //!      template < int I, int J, int K > auto from_euler[intrinsic](auto a, auto b, auto c
   //!                                                      , axis<I> a1, axis<J> a2, axis<K> a3
-  //!                                                      ) const noexcept;
-  //!      requires(I != J && J != K)                                                           //2
-  //!   }
+  //!                                                      ) noexcept
+  //!      requires(I != J && J != K);                                                          //1
+  //!
+  //!      template < int I, int J, int K > auto from_euler[extrinsic](auto a, auto b, auto c
+  //!                                                      , axis<I> a1, axis<J> a2, axis<K> a3
+  //!                                                      ) noexcept
+  //!      requires(I != J && J != K);                                                          //2
+  //!
+  //!      template < int I, int J, int K >
+  //!      auto from_euler[radpi][/*all previous options*/](/*all previous overloads*/) noexcept
+  //!      requires(I != J && J != K);                                                          //3
   //!   }
   //!   @endcode
   //!
@@ -110,10 +113,14 @@ namespace kyosu
   //!
   //! **Return value**
   //!
-  //!   1. quaternion representing the rotation.
-  //!      [extrinsic](https://en.wikipedia.org/wiki/Euler_angles) rotation scheme is used
-  //!   2. Same but the [intrinsic](https://en.wikipedia.org/wiki/Euler_angles) way is used
-  //!      to interpret the angles.
+  //!   1. The unit quaternion of three successive rotations, of angles `a`, `b`, and `c` and of axes `a1`, `a2`, and
+  //!      `a3`. Each rotation moves the axes of the next ones, the
+  //!      [intrinsic](https://en.wikipedia.org/wiki/Euler_angles#Definition_by_intrinsic_rotations) convention.
+  //!      The result is the product of the quaternions of the rotations of axes `a1`, `a2`, and `a3`, in this order.
+  //!   2. The same rotations with axes that stay fixed, the
+  //!      [extrinsic](https://en.wikipedia.org/wiki/Euler_angles#Definition_by_extrinsic_rotations) convention.
+  //!      The result is the product of the same quaternions in the reverse order.
+  //!   3. The same with the angles in multiples of \f$\pi\f$.
   //!
   //!  @groupheader{Example}
   //!

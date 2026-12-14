@@ -50,7 +50,7 @@ namespace kyosu
   //!   @groupheader{Header file}
   //!
   //!   @code
-  //!   #include <eve/module/core.hpp>
+  //!   #include <kyosu/functions.hpp>
   //!   @endcode
   //!
   //!   @groupheader{Callable Signatures}
@@ -82,7 +82,13 @@ namespace kyosu
   //!    3. kahan algorithm is used to enhance accuracy.
   //!    4. [The operation is performed conditionnaly](@ref conditional)
   //!
-  //! @note If all elements are real typed the result will be real typed, using a call to `eve::div`
+  //! @note
+  //!   * If all elements are real typed the result will be real typed, using a call to `eve::div`
+  //!   * The first argument is multiplied by the inverse of the divisor, its conjugate divided by its squared modulus,
+  //!     without scaling. If the divisor is infinite or its squared modulus overflows, the result is 0. If the squared
+  //!     modulus underflows, the result loses accuracy, then has infinite or NaN parts. Neither happens if the modulus
+  //!     of the divisor is between `1e-153` and `1e154` in double precision, or between `1e-18` and `1e19` in single
+  //!     precision.
   //!
   //!  @groupheader{Example}
   //!  @godbolt{doc/div.cpp}

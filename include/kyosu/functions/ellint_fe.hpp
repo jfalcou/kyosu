@@ -39,7 +39,7 @@ namespace kyosu
   //======================================================================================================================
   //! @defgroup kyosu_ellint_fe kyosu::ellint_fe
   //! @ingroup kyosu_agnostic
-  //! @brief Computes Jacobi's Amplitude function.
+  //! @brief Computes the incomplete elliptic integrals of the first and of the second kind.
   //! @{
   //!   @var  ellint_fe
   //!
@@ -79,8 +79,8 @@ namespace kyosu
   //!
   //!   **Return value**
   //!
-  //!      1. return the elliptic incomplete functions or first and second kind. Tafe care that the meaning of the second parameters
-  //!         depends on the option used (see note below).
+  //!      1. The tuple of the incomplete elliptic integrals of the first and of the second kind. The meaning of the
+  //!         second parameter depends on the option used (see note below).
   //!
   //! @note
   //!   * \f$\alpha\f$ is named the modular angle given in radian (modular option).
@@ -91,8 +91,8 @@ namespace kyosu
   //!
   //!  @groupheader{External references}
   //!   *  [DLMF: Legendre Integrals](https://dlmf.nist.gov/19.2#ii)
-  //!   *  [Wolfram MathWorld: Jacobi Amplitude](https://functions.wolfram.com/EllipticIntegrals/EllipticF/)
-  //!   *  [Wolfram MathWorld: Jacobi Amplitude](https://functions.wolfram.com/EllipticIntegrals/EllipticE/)
+  //!   *  [Wolfram Functions: EllipticF](https://functions.wolfram.com/EllipticIntegrals/EllipticF/)
+  //!   *  [Wolfram Functions: EllipticE](https://functions.wolfram.com/EllipticIntegrals/EllipticE/)
   //!   *  [Wikipedia: Elliptic integral](https://en.wikipedia.org/wiki/Elliptic_integral)
   //!
   //!  @groupheader{Example}

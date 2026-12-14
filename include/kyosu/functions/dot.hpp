@@ -55,8 +55,7 @@ namespace kyosu
   //======================================================================================================================
   //! @defgroup kyosu_dot kyosu::dot
   //! @ingroup kyosu_agnostic
-  //! @brief object computing the elementwise  dot product
-  //!        of the vector of the first half parameters by thevector of the last half.
+  //! @brief Computes the elementwise dot product of two sequences of arguments, with the second sequence conjugated.
   //! @{
   //!   @var dot
   //!
@@ -72,25 +71,32 @@ namespace kyosu
   //!   namespace kyosu
   //!   {
   //!      // Regular Calls
-  //!      constexpr auto dot(auto value... xs, auto value... ys)        noexcept; // 1
-  //!      constexpr auto dot(kumi::tuple xs, kumi::tuple ys)            noexcept; // 2
-  //!      constexpr auto dot[kahan](/*any of the above overloads*/)     noexcept; // 3
-  //!
+  //!      constexpr auto dot(auto... zs)                                noexcept; // 1
+  //!      constexpr auto dot(eve::non_empty_product_type auto zs)       noexcept; // 2
+  //!      constexpr auto dot(eve::non_empty_product_type auto xs,
+  //!                         eve::non_empty_product_type auto ys)       noexcept; // 3
+  //!      constexpr auto dot[kahan](/*any of the above overloads*/)     noexcept; // 4
   //!   }
   //!   @endcode
   //!
   //!   **Parameters**
   //!
-  //!     * `z0`, `z1`: Values to process.
+  //!     * `zs`: the values `xs`, followed by as many values `ys`.
+  //!     * `xs`, `ys`: tuples of values.
   //!
   //!   **Return value**
   //!
-  //!    1. dot product. \f$\sum_s x_s\bar{y}_s\f$.
-  //!    2. use the content of the tuples
-  //!    3. kahan algorithms are used to improve accuracy.
+  //!    1. The sum \f$\sum_s x_s\bar{y}_s\f$.
+  //!    2. Same as 1. with the elements of a tuple.
+  //!    3. Same as 1. with the elements of two tuples.
+  //!    4. kahan algorithms are used to improve accuracy.
+  //!
+  //! @note `ys` is conjugated, while `cdotc` in BLAS conjugates `xs`. If the values are complex numbers, `dot(ys, xs)`
+  //!       returns the same result as `cdotc`.
   //!
   //!  @groupheader{External references}
-  //!   *  [Wikipedia taxicab norm](https://en.wikipedia.org/wiki/Dot_product)
+  //!   *  [Wikipedia: Dot product](https://en.wikipedia.org/wiki/Dot_product)
+  //!   *  [LAPACK: cdotc](https://www.netlib.org/lapack/explore-html/d1/dcc/group__dot.html)
   //!
   //!  @groupheader{Example}
   //!

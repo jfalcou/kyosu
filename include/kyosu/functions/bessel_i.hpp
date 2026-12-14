@@ -43,7 +43,7 @@ namespace kyosu
   //! @addtogroup kyosu_functions
   //! @{
   //!   @var  bessel_i
-  //!   @brief Computes the spherical or cylindrical modified Bessel functions of the second kind,
+  //!   @brief Computes the spherical or cylindrical modified Bessel functions of the first kind,
   //!   extended to the complex plane and cayley_dickson  algebras.
   //!
   //!   @code

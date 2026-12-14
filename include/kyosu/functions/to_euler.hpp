@@ -150,20 +150,20 @@ namespace kyosu
   //!   namespace kyosu
   //!   {
   //!      template < int I, int J, int K >
-  //!      auto to_euler(auto q, axis<I> const & a1, axis<J> const & a2, axis<K> const & a3) noexcept
-  //!      requires(I != J && J != K)                                                                              //1
+  //!      auto to_euler(auto q, axis<I> a1, axis<J> a2, axis<K> a3) noexcept
+  //!      requires(I != J && J != K);                                                          //1
   //!
   //!      template < int I, int J, int K >
-  //!      auto to_euler[extrinsic](auto q, axis<I> const & a1, axis<J> const & a2, axis<K> const & a3) noexcept   //1
-  //!      requires(I != J && J != K)
+  //!      auto to_euler[intrinsic](auto q, axis<I> a1, axis<J> a2, axis<K> a3) noexcept
+  //!      requires(I != J && J != K);                                                          //1
   //!
   //!      template < int I, int J, int K >
-  //!      auto to_euler[intrinsic](auto q, axis<I> const & a1, axis<J> const & a2, axis<K> const & a3) noexcept   //2
-  //!      requires(I != J && J != K)
+  //!      auto to_euler[extrinsic](auto q, axis<I> a1, axis<J> a2, axis<K> a3) noexcept
+  //!      requires(I != J && J != K);                                                          //2
   //!
   //!      template < int I, int J, int K >
   //!      auto to_euler[radpi][/*all previous options*/](/*all previous overloads*/) noexcept
-  //!      requires(I != J && J != K)
+  //!      requires(I != J && J != K);                                                          //3
   //!   }
   //!   @endcode
   //!
@@ -171,7 +171,6 @@ namespace kyosu
   //!
   //!  * `q` the rotation quaternion (not necesseraly normalized)
   //!  * `a1`, `a2`, `a3`: the axis parameters to be chosen between X_,  Y_, Z_ (two consecutive axes cannot be the same)
-  //!  *                    depending of the euler order
   //!
   //!  **Template parameters**
   //!
@@ -180,10 +179,16 @@ namespace kyosu
   //!
   //! **Return value**
   //!
-  //!  1. kumi tuple of the three euler angles in radian (or in \f$\pi\f$  multiples if the option `radpi` is used).
-  //!     In case of singularity the first angle is 0.
-  //!     [extrinsic](https://en.wikipedia.org/wiki/Euler_angles) rotation order is used
-  //!  2. Same but in the [intrinsic](https://en.wikipedia.org/wiki/Euler_angles) way
+  //!  1. The `kumi::tuple` of the angles, in radian, of three successive rotations of axes `a1`, `a2`, and `a3`. Each
+  //!     rotation moves the axes of the next ones, the
+  //!     [intrinsic](https://en.wikipedia.org/wiki/Euler_angles#Definition_by_intrinsic_rotations) convention.
+  //!  2. The angles of the same rotations with axes that stay fixed, the
+  //!     [extrinsic](https://en.wikipedia.org/wiki/Euler_angles#Definition_by_extrinsic_rotations) convention.
+  //!  3. The same with the angles in multiples of \f$\pi\f$.
+  //!
+  //!  The first and the third angles are between `-pi` and `pi`. The second angle is between 0 and `pi` if `a1` and
+  //!  `a3` are the same axis, and between `-pi/2` and `pi/2` otherwise. If the second angle is at one of its bounds, an
+  //!  infinite number of triples represent the rotation of `q`, and the function returns the one with a third angle of 0.
   //!
   //!  @groupheader{External references}
   //!   *  [HAL: Quaternion to Euler angles conversion](https://amu.hal.science/hal-03848730/document)

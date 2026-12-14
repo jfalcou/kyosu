@@ -33,7 +33,7 @@ namespace kyosu
   //======================================================================================================================
   //! @defgroup kyosu_jacobi_elliptic kyosu::jacobi_elliptic
   //! @ingroup kyosu_agnostic
-  //! @brief Computes Jacobi's Amplitude function.
+  //! @brief Computes the Jacobi elliptic functions sn, cn, and dn.
   //! @{
   //!   @var  jacobi_elliptic
   //!
@@ -71,7 +71,7 @@ namespace kyosu
   //!
   //!   **Return value**
   //!
-  //!      - returns the jacobian amplitude function. Take care that the meaning of the second parameters
+  //!      - Returns the tuple of the Jacobi elliptic functions sn, cn, and dn. The meaning of the second parameter
   //!         depends on the option(s) used (see note below).
   //!      - The threshold option can be used to choose an accuracy tolerance.
   //!
@@ -83,9 +83,8 @@ namespace kyosu
   //!   Thus, they can be used interchangeably up to roundings errors by giving the right option.
   //!
   //!  @groupheader{External references}
-  //!   *  [C++ standard reference: am](https://en.cppreference.com/w/cpp/numeric/special_functions/am)
-  //!   *  [DLMF: Jacobi Amplitude](https://dlmf.nist.gov/22.16)
-  //!   *  [Wolfram MathWorld: Jacobi Amplitude](https://mathworld.wolfram.com/JacobiAmplitude.html)
+  //!   *  [DLMF: Jacobian Elliptic Functions](https://dlmf.nist.gov/22.2)
+  //!   *  [Wolfram MathWorld: Jacobi Elliptic Functions](https://mathworld.wolfram.com/JacobiEllipticFunctions.html)
   //!   *  [Wikipedia: Jacobi elliptic functions](https://en.wikipedia.org/wiki/Jacobi_elliptic_functions)
   //!
   //!  @groupheader{Example}
