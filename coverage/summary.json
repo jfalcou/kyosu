@@ -2816,12 +2816,12 @@
             "branch_percent": 75.0,
             "branch_total": 4,
             "filename": "include/kyosu/functions/to_euler.hpp",
-            "function_covered": 25,
+            "function_covered": 27,
             "function_percent": 100.0,
-            "function_total": 25,
-            "line_covered": 41,
+            "function_total": 27,
+            "line_covered": 47,
             "line_percent": 100.0,
-            "line_total": 41
+            "line_total": 47
         },
         {
             "branch_covered": 0,
@@ -3028,12 +3028,12 @@
             "line_total": 4
         }
     ],
-    "function_covered": 25751,
+    "function_covered": 25753,
     "function_percent": 98.1,
-    "function_total": 26250,
+    "function_total": 26252,
     "gcovr/summary_format_version": "0.6",
-    "line_covered": 4819,
+    "line_covered": 4825,
     "line_percent": 94.6,
-    "line_total": 5096,
+    "line_total": 5102,
     "root": "../../.."
 }

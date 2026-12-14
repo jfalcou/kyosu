@@ -167,7 +167,7 @@ Variables</h2></td></tr>
 </div><div class="memdoc">
 
 <p><code>#include &lt;kyosu/functions/from_euler.hpp&gt;</code></p>
-<p>This function builds a quaternion from 3 euler angles in radian (or in \(\pi multiples\) if the option <span class="tt">radpi</span> is used). Template parameters I, J, K of type int are used to choose the euler axis order.</p>
+<p>This function builds a quaternion from 3 euler angles in radian (or in multiples of \(\pi\) if the option <span class="tt">radpi</span> is used). Template parameters I, J, K of type int are used to choose the euler axis order.</p>
 <p>for instance I = 3, J = 2, K = 3 choose the ZYZ sequence. the values of I, J, and K must be in {1, 2, 3} ans satisfy I != J &amp;&amp; J != K.</p>
 <h2 class="groupheader">Header file </h2>
 <div class="fragment"><div class="line"><span class="preprocessor">#include &lt;kyosu/functions.hpp&gt;</span></div>
@@ -176,21 +176,24 @@ Variables</h2></td></tr>
 <div class="line">{</div>
 <div class="line">   <span class="keyword">template</span> &lt; <span class="keywordtype">int</span> I, <span class="keywordtype">int</span> J, <span class="keywordtype">int</span> K &gt; <span class="keyword">auto</span> <a class="code hl_variable" href="#ga4e7d9b2067dc764269c1539b6e4b9271">from_euler</a>(<span class="keyword">auto</span> a, <span class="keyword">auto</span> b, <span class="keyword">auto</span> c</div>
 <div class="line">                                                   , axis&lt;I&gt; a1, axis&lt;J&gt; a2, axis&lt;K&gt; a3</div>
-<div class="line">                                                   ) <span class="keyword">const</span> <span class="keyword">noexcept</span>;</div>
-<div class="line">   <span class="keyword">requires</span>(I != J &amp;&amp; J != K)                                                           <span class="comment">//1</span></div>
+<div class="line">                                                   ) <span class="keyword">noexcept</span></div>
+<div class="line">   <span class="keyword">requires</span>(I != J &amp;&amp; J != K);                                                          <span class="comment">//1</span></div>
 <div class="line"> </div>
-<div class="line">   template &lt; int I, int J, int K &gt; <span class="keyword">auto</span> <a class="code hl_variable" href="#ga4e7d9b2067dc764269c1539b6e4b9271">from_euler</a>[extrinsic](<span class="keyword">auto</span> a, <span class="keyword">auto</span> b, <span class="keyword">auto</span> c</div>
+<div class="line">   <span class="keyword">template</span> &lt; <span class="keywordtype">int</span> I, <span class="keywordtype">int</span> J, <span class="keywordtype">int</span> K &gt; <span class="keyword">auto</span> <a class="code hl_variable" href="#ga4e7d9b2067dc764269c1539b6e4b9271">from_euler</a>[intrinsic](<span class="keyword">auto</span> a, <span class="keyword">auto</span> b, <span class="keyword">auto</span> c</div>
 <div class="line">                                                   , axis&lt;I&gt; a1, axis&lt;J&gt; a2, axis&lt;K&gt; a3</div>
-<div class="line">                                                   ) <span class="keyword">const</span> <span class="keyword">noexcept</span>;</div>
-<div class="line">   <span class="keyword">requires</span>(I != J &amp;&amp; J != K)                                                           <span class="comment">//1</span></div>
+<div class="line">                                                   ) <span class="keyword">noexcept</span></div>
+<div class="line">   <span class="keyword">requires</span>(I != J &amp;&amp; J != K);                                                          <span class="comment">//1</span></div>
 <div class="line"> </div>
-<div class="line">   template &lt; int I, int J, int K &gt; <span class="keyword">auto</span> <a class="code hl_variable" href="#ga4e7d9b2067dc764269c1539b6e4b9271">from_euler</a>[intrinsic](<span class="keyword">auto</span> a, <span class="keyword">auto</span> b, <span class="keyword">auto</span> c</div>
+<div class="line">   <span class="keyword">template</span> &lt; <span class="keywordtype">int</span> I, <span class="keywordtype">int</span> J, <span class="keywordtype">int</span> K &gt; <span class="keyword">auto</span> <a class="code hl_variable" href="#ga4e7d9b2067dc764269c1539b6e4b9271">from_euler</a>[extrinsic](<span class="keyword">auto</span> a, <span class="keyword">auto</span> b, <span class="keyword">auto</span> c</div>
 <div class="line">                                                   , axis&lt;I&gt; a1, axis&lt;J&gt; a2, axis&lt;K&gt; a3</div>
-<div class="line">                                                   ) <span class="keyword">const</span> <span class="keyword">noexcept</span>;</div>
-<div class="line">   <span class="keyword">requires</span>(I != J &amp;&amp; J != K)                                                           <span class="comment">//2</span></div>
+<div class="line">                                                   ) <span class="keyword">noexcept</span></div>
+<div class="line">   <span class="keyword">requires</span>(I != J &amp;&amp; J != K);                                                          <span class="comment">//2</span></div>
+<div class="line"> </div>
+<div class="line">   <span class="keyword">template</span> &lt; <span class="keywordtype">int</span> I, <span class="keywordtype">int</span> J, <span class="keywordtype">int</span> K &gt;</div>
+<div class="line">   <span class="keyword">auto</span> <a class="code hl_variable" href="#ga4e7d9b2067dc764269c1539b6e4b9271">from_euler</a>[radpi][<span class="comment">/*all previous options*/</span>](<span class="comment">/*all previous overloads*/</span>) <span class="keyword">noexcept</span></div>
+<div class="line">   <span class="keyword">requires</span>(I != J &amp;&amp; J != K);                                                          <span class="comment">//3</span></div>
 <div class="line">}</div>
-<div class="line">}</div>
-<div class="ttc" id="agroup__kyosu__from__euler_html_ga4e7d9b2067dc764269c1539b6e4b9271"><div class="ttname"><a href="#ga4e7d9b2067dc764269c1539b6e4b9271">kyosu::from_euler</a></div><div class="ttdeci">constexpr auto from_euler</div><div class="ttdef"><b>Definition</b> from_euler.hpp:122</div></div>
+<div class="ttc" id="agroup__kyosu__from__euler_html_ga4e7d9b2067dc764269c1539b6e4b9271"><div class="ttname"><a href="#ga4e7d9b2067dc764269c1539b6e4b9271">kyosu::from_euler</a></div><div class="ttdeci">constexpr auto from_euler</div><div class="ttdef"><b>Definition</b> from_euler.hpp:129</div></div>
 <div class="ttc" id="anamespacekyosu_html"><div class="ttname"><a href="namespacekyosu.html">kyosu</a></div><div class="ttdoc">Main KYOSU namespace.</div><div class="ttdef"><b>Definition</b> cinf.hpp:13</div></div>
 </div><!-- fragment --><p><b>Parameters</b></p>
 <ul>
@@ -203,8 +206,9 @@ Variables</h2></td></tr>
 </ul>
 <p><b>Return value</b></p>
 <ol type="1">
-<li>quaternion representing the rotation. <a href="https://en.wikipedia.org/wiki/Euler_angles">extrinsic</a> rotation scheme is used</li>
-<li>Same but the <a href="https://en.wikipedia.org/wiki/Euler_angles">intrinsic</a> way is used to interpret the angles.</li>
+<li>The unit quaternion of three successive rotations, of angles <span class="tt">a</span>, <span class="tt">b</span>, and <span class="tt">c</span> and of axes <span class="tt">a1</span>, <span class="tt">a2</span>, and <span class="tt">a3</span>. Each rotation moves the axes of the next ones, the <a href="https://en.wikipedia.org/wiki/Euler_angles#Definition_by_intrinsic_rotations">intrinsic</a> convention. The result is the product of the quaternions of the rotations of axes <span class="tt">a1</span>, <span class="tt">a2</span>, and <span class="tt">a3</span>, in this order.</li>
+<li>The same rotations with axes that stay fixed, the <a href="https://en.wikipedia.org/wiki/Euler_angles#Definition_by_extrinsic_rotations">extrinsic</a> convention. The result is the product of the same quaternions in the reverse order.</li>
+<li>The same with the angles in multiples of \(\pi\).</li>
 </ol>
 <h2 class="groupheader">Example </h2>
 <div class="fragment"><div class="line"><span class="preprocessor">#include &lt;eve/wide.hpp&gt;</span></div>

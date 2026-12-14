@@ -168,7 +168,7 @@ Variables</h2></td></tr>
 
 <p><code>#include &lt;kyosu/functions/mul.hpp&gt;</code></p>
 <h2 class="groupheader">Header file </h2>
-<div class="fragment"><div class="line"><span class="preprocessor">#include &lt;eve/module/core.hpp&gt;</span></div>
+<div class="fragment"><div class="line"><span class="preprocessor">#include &lt;kyosu/functions.hpp&gt;</span></div>
 </div><!-- fragment --><h2 class="groupheader">Callable Signatures </h2>
 <div class="fragment"><div class="line"><span class="keyword">namespace </span><a class="code hl_namespace" href="namespacekyosu.html">kyosu</a></div>
 <div class="line">{</div>
@@ -182,18 +182,25 @@ Variables</h2></td></tr>
 <div class="line">   <span class="keyword">constexpr</span> <span class="keyword">auto</span> <a class="code hl_variable" href="#gafa0529f93372ed1d6f7288110d2cd663">mul</a>[logical_value <span class="keyword">auto</span> m](<span class="comment">/*any of the above overloads*/</span>)     <span class="keyword">noexcept</span>; <span class="comment">// 4</span></div>
 <div class="line"> </div>
 <div class="line">}</div>
-<div class="ttc" id="agroup__kyosu__mul_html_gafa0529f93372ed1d6f7288110d2cd663"><div class="ttname"><a href="#gafa0529f93372ed1d6f7288110d2cd663">kyosu::mul</a></div><div class="ttdeci">constexpr auto mul</div><div class="ttdef"><b>Definition</b> mul.hpp:89</div></div>
+<div class="ttc" id="agroup__kyosu__mul_html_gafa0529f93372ed1d6f7288110d2cd663"><div class="ttname"><a href="#gafa0529f93372ed1d6f7288110d2cd663">kyosu::mul</a></div><div class="ttdeci">constexpr auto mul</div><div class="ttdef"><b>Definition</b> mul.hpp:93</div></div>
 <div class="ttc" id="anamespacekyosu_html"><div class="ttname"><a href="namespacekyosu.html">kyosu</a></div><div class="ttdoc">Main KYOSU namespace.</div><div class="ttdef"><b>Definition</b> cinf.hpp:13</div></div>
-</div><!-- fragment --><p>! <b>Parameters</b> </p><pre class="fragment"> * `xs` :  real or cayley-dickson arguments.
- * `tup` : kumi tuple of arguments.
-</pre><p><b>Return value</b></p>
+</div><!-- fragment --><p><b>Parameters</b></p>
+<ul>
+<li><span class="tt">xs</span> : real or cayley-dickson arguments.</li>
+<li><span class="tt">tup</span> : kumi tuple of arguments.</li>
+</ul>
+<p><b>Return value</b></p>
 <ol type="1">
 <li>The value of the product of the arguments is returned.</li>
 <li>The value of the product of the tuple elements is returned.</li>
 <li>kahan algorithm is used to enhance accuracy.</li>
 <li><a class="elRef" href="https://jfalcou.github.io/eve/conditional.html" title="Conditional operations">The operation is performed conditionnaly</a></li>
 </ol>
-<dl class="section note"><dt>Note</dt><dd>If all elements are real typed the result will be real typed, using a call to <span class="tt"><a class="elRef" href="https://jfalcou.github.io/eve/group__eve__core__arithmetic.html#ga19c1e5e8e7a04678ee99fdc2bbff0e7b">eve::mul</a></span></dd></dl>
+<dl class="section note"><dt>Note</dt><dd><ul>
+<li>If all elements are real typed the result will be real typed, using a call to <span class="tt"><a class="elRef" href="https://jfalcou.github.io/eve/group__eve__core__arithmetic.html#ga19c1e5e8e7a04678ee99fdc2bbff0e7b">eve::mul</a></span></li>
+<li>The product of two complex numbers is the formula \((a + ib)(c + id) = (ac - bd) + i(ad + bc)\) for every value, without the special case that Annex G of the C standard adds for infinite operands. Both parts of the result can be NaN where Annex G gives an infinite result.</li>
+</ul>
+</dd></dl>
 <h2 class="groupheader">Example </h2>
 <div class="fragment"><div class="line"><span class="preprocessor">#include &lt;eve/wide.hpp&gt;</span></div>
 <div class="line"><span class="preprocessor">#include &lt;iostream&gt;</span></div>

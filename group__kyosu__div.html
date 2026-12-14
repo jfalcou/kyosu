@@ -168,7 +168,7 @@ Variables</h2></td></tr>
 
 <p><code>#include &lt;kyosu/functions/div.hpp&gt;</code></p>
 <h2 class="groupheader">Header file </h2>
-<div class="fragment"><div class="line"><span class="preprocessor">#include &lt;eve/module/core.hpp&gt;</span></div>
+<div class="fragment"><div class="line"><span class="preprocessor">#include &lt;kyosu/functions.hpp&gt;</span></div>
 </div><!-- fragment --><h2 class="groupheader">Callable Signatures </h2>
 <div class="fragment"><div class="line"><span class="keyword">namespace </span><a class="code hl_namespace" href="namespacekyosu.html">kyosu</a></div>
 <div class="line">{</div>
@@ -182,7 +182,7 @@ Variables</h2></td></tr>
 <div class="line">   <span class="keyword">constexpr</span> <span class="keyword">auto</span> <a class="code hl_variable" href="#ga435faee7fb66f5162ffb64397a878db9">div</a>[logical_value <span class="keyword">auto</span> m](<span class="comment">/*any of the above overloads*/</span>)     <span class="keyword">noexcept</span>; <span class="comment">// 4</span></div>
 <div class="line"> </div>
 <div class="line">}</div>
-<div class="ttc" id="agroup__kyosu__div_html_ga435faee7fb66f5162ffb64397a878db9"><div class="ttname"><a href="#ga435faee7fb66f5162ffb64397a878db9">kyosu::div</a></div><div class="ttdeci">constexpr auto div</div><div class="ttdef"><b>Definition</b> div.hpp:90</div></div>
+<div class="ttc" id="agroup__kyosu__div_html_ga435faee7fb66f5162ffb64397a878db9"><div class="ttname"><a href="#ga435faee7fb66f5162ffb64397a878db9">kyosu::div</a></div><div class="ttdeci">constexpr auto div</div><div class="ttdef"><b>Definition</b> div.hpp:96</div></div>
 <div class="ttc" id="anamespacekyosu_html"><div class="ttname"><a href="namespacekyosu.html">kyosu</a></div><div class="ttdoc">Main KYOSU namespace.</div><div class="ttdef"><b>Definition</b> cinf.hpp:13</div></div>
 </div><!-- fragment --><p><b>Parameters</b></p>
 <ul>
@@ -196,7 +196,11 @@ Variables</h2></td></tr>
 <li>kahan algorithm is used to enhance accuracy.</li>
 <li><a class="elRef" href="https://jfalcou.github.io/eve/conditional.html" title="Conditional operations">The operation is performed conditionnaly</a></li>
 </ol>
-<dl class="section note"><dt>Note</dt><dd>If all elements are real typed the result will be real typed, using a call to <span class="tt"><a class="elRef" href="https://jfalcou.github.io/eve/group__eve__core__arithmetic.html#gaf14eacd69db8a64fecf63346475c37fb">eve::div</a></span></dd></dl>
+<dl class="section note"><dt>Note</dt><dd><ul>
+<li>If all elements are real typed the result will be real typed, using a call to <span class="tt"><a class="elRef" href="https://jfalcou.github.io/eve/group__eve__core__arithmetic.html#gaf14eacd69db8a64fecf63346475c37fb">eve::div</a></span></li>
+<li>The first argument is multiplied by the inverse of the divisor, its conjugate divided by its squared modulus, without scaling. If the divisor is infinite or its squared modulus overflows, the result is 0. If the squared modulus underflows, the result loses accuracy, then has infinite or NaN parts. Neither happens if the modulus of the divisor is between <span class="tt">1e-153</span> and <span class="tt">1e154</span> in double precision, or between <span class="tt">1e-18</span> and <span class="tt">1e19</span> in single precision.</li>
+</ul>
+</dd></dl>
 <h2 class="groupheader">Example </h2>
 <div class="fragment"><div class="line"><span class="preprocessor">#include &lt;eve/wide.hpp&gt;</span></div>
 <div class="line"><span class="preprocessor">#include &lt;iostream&gt;</span></div>
