@@ -161,7 +161,6 @@ With CPM</h2>
 <div class="fragment"><div class="line">CPMAddPackage ( NAME kyosu</div>
 <div class="line">                GIT_REPOSITORY &quot;https://github.com/jfalcou/kyosu.git&quot;</div>
 <div class="line">                GIT_TAG main</div>
-<div class="line">                OPTIONS &quot;KYOSU_BUILD_TEST OFF&quot;</div>
 <div class="line">              )</div>
 <div class="line"> </div>
 <div class="line">target_link_libraries(my_app PUBLIC kyosu::kyosu eve::eve)</div>
@@ -172,7 +171,6 @@ With FetchContent</h2>
 <div class="line">FetchContent_Declare(kyosu GIT_REPOSITORY &quot;https://github.com/jfalcou/kyosu.git&quot; GIT_TAG main)</div>
 <div class="line">FetchContent_Declare(eve   GIT_REPOSITORY &quot;https://github.com/jfalcou/eve.git&quot;   GIT_TAG main)</div>
 <div class="line"> </div>
-<div class="line">set(KYOSU_BUILD_TEST        OFF CACHE BOOL &quot;&quot; FORCE)</div>
 <div class="line">set(EVE_BUILD_TEST          OFF CACHE BOOL &quot;&quot; FORCE)</div>
 <div class="line">set(EVE_BUILD_BENCHMARKS    OFF CACHE BOOL &quot;&quot; FORCE)</div>
 <div class="line">set(EVE_BUILD_DOCUMENTATION OFF CACHE BOOL &quot;&quot; FORCE)</div>
