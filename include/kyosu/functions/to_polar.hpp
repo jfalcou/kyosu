@@ -10,7 +10,7 @@
 #include <kyosu/functions/abs.hpp>
 #include <kyosu/functions/parts.hpp>
 #include <kyosu/functions/pure.hpp>
-#include <kyosu/functions/sign.hpp>
+#include <kyosu/functions/signnz.hpp>
 #include <kyosu/functions/arg.hpp>
 
 namespace kyosu
@@ -66,12 +66,12 @@ namespace kyosu
   //!   namespace kyosu
   //!   {
   //!      // Regular Calls
-  //!      template<kyosu::concepts::cayley_dickson T>                             constexpr T to_polar(T z)      noexcept; //1
-  //!      template<eve::floating_ordered_value T>                                 constexpr T to_polar(T z)      noexcept; //2
-  //!      template<eve::floating_ordered_value T, eve::floating_ordered_value U>  constexpr T to_polar(T t, U u) noexcept; //3
+  //!      template<kyosu::concepts::cayley_dickson T>                             constexpr auto to_polar(T z)      noexcept; //1
+  //!      template<kyosu::concepts::real T>                                       constexpr auto to_polar(T z)      noexcept; //2
+  //!      template<kyosu::concepts::real T, kyosu::concepts::real U>              constexpr auto to_polar(T t, U u) noexcept; //3
   //!
   //!      // Semantic Modifier
-  //!      template<typenam T>                        constexpr T to_polar[radpi](/*any previous overload*/)      noexcept; //4
+  //!      template<typename T>                       constexpr auto to_polar[radpi](/*any previous overload*/)      noexcept; //4
   //!   }
   //!   @endcode
   //!
@@ -82,9 +82,12 @@ namespace kyosu
   //!   **Return value**
   //!
   //!     1. Returns  The kumi tuple `{rho, theta}`. for real and complex and `{rho, theta, I}` for other cayley-dickson
-  //!        where \f$\textrm{I}\f$ is pure and \f$\textrm{I}^2 = -1 \f$.
-  //!     2. same as to_polar(complex(z));
-  //!     3. same as to_polar(complex(t, u));
+  //!        where `rho` is the modulus of `z` and `theta` its argument, computed by kyosu::abs and kyosu::arg.
+  //!        `I` is a pure unit, whose square is -1: the unit vector of the pure part of `z`, times the sign of the
+  //!        `ipart` of `z`, its component on `i`. A positive zero counts as 1 and a negative zero as -1. If the pure
+  //!        part of `z` is zero, `I` is `i` times that sign.
+  //!     2. The result of `to_polar(complex(z))`.
+  //!     3. The result of `to_polar(complex(t, u))`.
   //!     4. If the `radpi` option is used the `theta` is given in \f$\pi\f$ multiples (rather than radians).
   //!
   //!  @groupheader{Example}
@@ -104,7 +107,7 @@ namespace kyosu
     template<typename C, eve::callable_options O> constexpr auto to_polar_(KYOSU_DELAY(), O const& o, C c) noexcept
     {
       if constexpr (kyosu::concepts::complex<C>) return kumi::tuple{kyosu::abs(c), kyosu::arg[o](c)};
-      else return kumi::tuple{kyosu::abs(c), kyosu::arg[o](c), sign(ipart(c)) * sign(pure(c))};
+      else return kumi::tuple{kyosu::abs(c), kyosu::arg[o](c), eve::signnz(ipart(c)) * kyosu::signnz(pure(c))};
     }
   }
   inline constexpr auto to_polarpi = to_polar[radpi];

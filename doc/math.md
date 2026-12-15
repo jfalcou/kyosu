@@ -69,14 +69,13 @@ In dimension 8, \f$l = e_4\f$, and each of the last three labels is the product 
 | modulus, or norm | \f$\vert z\vert = \sqrt{\sum_{i=0}^{N-1} z_i^2}\f$ | kyosu::abs |
 | conjugate | \f$\overline{z} = z_0 - \underline{z}\f$ | kyosu::conj |
 | inverse | \f$z^{-1} = \overline{z}/\vert z\vert^2\f$, for \f$z \neq 0\f$ | kyosu::rec |
-| direction | \f$I_z = \mathrm{sign}(z_1)\,\underline{z}/\vert\underline{z}\vert\f$ | third element of kyosu::to_polar |
+| direction | \f$I_z = \mathrm{sign}(z_1)\,\underline{z}/\vert\underline{z}\vert\f$, and \f$\mathrm{sign}(z_1)\,i\f$ for \f$\underline{z} = 0\f$ | third element of kyosu::to_polar, from dimension 4 |
 | argument | \f$\theta = \mathrm{sign}(z_1)\arccos(z_0/\vert z\vert)\f$, in \f$[-\pi, \pi]\f$ | kyosu::arg |
 
-The direction and the argument are defined here for \f$z_1 \neq 0\f$. For a real \f$z\f$,
-kyosu::arg returns \f$0\f$ or \f$\pi\f$, and kyosu::to_polar returns \f$0\f$ as the direction.
+The sign of \f$z_1\f$ is \f$+1\f$ for \f$z_1 = +0\f$ and \f$-1\f$ for \f$z_1 = -0\f$, so the direction
+is defined for every \f$z\f$, and the argument for every \f$z \neq 0\f$. A real \f$z\f$ has the direction \f$i\f$ or \f$-i\f$.
 
-With \f$e^{\theta I_z}\f$ defined as \f$\cos\theta + I_z\sin\theta\f$, an element with
-\f$z_1 \neq 0\f$ has the polar form
+With \f$e^{\theta I_z}\f$ defined as \f$\cos\theta + I_z\sin\theta\f$, every element has the polar form
 
 \f[ z = |z|\,e^{\theta I_z} = |z|\,(\cos\theta + I_z\sin\theta), \f]
 

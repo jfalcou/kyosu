@@ -47,6 +47,24 @@ TTS_CASE_WITH("Check that the radpi option reaches both sides of the trip",
   TTS_RELATIVE_EQUAL(kyosu::from_polar[kyosu::radpi](r, t), c, tts::prec<T>());
 };
 
+TTS_CASE_TPL("Check to_polar on elements whose i part is zero", kyosu::scalar_real_types)
+<typename T>(tts::type<T>)
+{
+  auto check = [](auto z, T theta, auto direction) {
+    auto [r, t, iz] = kyosu::to_polar(z);
+    TTS_RELATIVE_EQUAL(t, theta, tts::prec<T>(1.0e-5, 1.0e-8));
+    TTS_RELATIVE_EQUAL(iz, direction, tts::prec<T>());
+    TTS_RELATIVE_EQUAL(kyosu::from_polar(r, t, iz), z, tts::prec<T>());
+  };
+
+  T const pi = eve::pi(eve::as<T>());
+  auto q = [](double a, double b, double c, double d) { return kyosu::quaternion(T(a), T(b), T(c), T(d)); };
+  check(q(1, 0, 1, 0), pi / 4, q(0, 0, 1, 0));
+  check(q(0, 0, 3, 4), pi / 2, q(0, 0, 0.6, 0.8));
+  check(q(-2, 0, 0, 0), pi, q(0, 1, 0, 0));
+  check(q(-2, -0.0, 0, 0), -pi, q(0, -1, 0, 0));
+};
+
 //======================================================================================================================
 //== These return another type than their argument, so a conditional has nothing to return
 //======================================================================================================================

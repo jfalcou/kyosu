@@ -55,13 +55,13 @@ namespace kyosu
   //!
   //!   **Return value**
   //!
-  //!     - For floating  value input, returns \f$0\f$ or \f$\pi\f$ according to the non negativity of `z` (arg of minus
-  //!       zero is \f$\pi\f$).
+  //!     - For floating  value input, returns \f$0\f$ for \f$+0\f$ and a positive `z`, and \f$\pi\f$ for \f$-0\f$ and
+  //!       a negative `z`.
   //!     - For complex  value input, returns elementwise the argument of the complex number i.e.
   //!      `eve::atan2[pedantic](imag(z),real(z))`.
-  //!     - For general cayley_dickson,  returns \f$\mathrm{atan2}(\mathrm{sign}(z_1)|\underline{z}|, z_0)\f$ where
-  //!       \f$z_0\f$ is the real part of \f$z\f$,
-  //!       \f$z_1\f$ is the `ipart` of \f$z\f$ and \f$\underline{z}\f$ the `pure` part of \f$z\f$.
+  //!     - For general cayley_dickson,  returns \f$\mathrm{atan2}(s|\underline{z}|, z_0)\f$ where
+  //!       \f$z_0\f$ is the real part of \f$z\f$, \f$\underline{z}\f$ the `pure` part of \f$z\f$, and \f$s\f$ the
+  //!       sign of the `ipart` of \f$z\f$, its component on \f$i\f$, \f$+1\f$ for \f$+0\f$ and \f$-1\f$ for \f$-0\f$.
   //!      - The radpi option provides a result in \f$\pi\f$ multiples.
   //!
   //!  @groupheader{External references}
@@ -91,7 +91,7 @@ namespace kyosu
       else
       {
         if constexpr (concepts::complex<Z>) return eve::atan2[o][eve::pedantic](imag(v), real(v));
-        else return eve::atan2[o][eve::pedantic](eve::sign(imag(v)) * abs(pure(v)), real(v));
+        else return eve::atan2[o][eve::pedantic](eve::signnz(imag(v)) * abs(pure(v)), real(v));
       }
     }
   }
