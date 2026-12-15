@@ -10,6 +10,7 @@
 #include <kyosu/functions/muli.hpp>
 #include <kyosu/functions/mulmi.hpp>
 #include <kyosu/functions/tanh.hpp>
+#include <kyosu/functions/sign.hpp>
 
 namespace kyosu
 {

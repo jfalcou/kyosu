@@ -9,6 +9,7 @@
 
 #include <kyosu/functions/to_quaternion.hpp>
 #include <kyosu/details/axis.hpp>
+#include <kyosu/functions/sign.hpp>
 
 namespace kyosu
 {
