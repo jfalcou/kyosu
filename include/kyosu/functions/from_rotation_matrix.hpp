@@ -45,6 +45,11 @@ namespace kyosu
                                        (eve::sqr(r10mr01) + sqr(r20pr02) + eve::sqr(r12pr21)) / (3 - qq3m1))) *
                 h;
 
+      // The diagonal of r gives the magnitudes of the components, and its off-diagonal terms give their products:
+      // r21 - r12 = 4 q0 q1, r02 - r20 = 4 q0 q2, r10 - r01 = 4 q0 q3, r01 + r10 = 4 q1 q2, r20 + r02 = 4 q1 q3,
+      // and r12 + r21 = 4 q2 q3. The largest component, at least 1/2, is taken as positive, and each other component
+      // takes the sign of its product with it, the least sensitive to rounding. Since q and -q are the same rotation,
+      // the result is then the one with a nonnegative real part.
       auto const largest = eve::max(q0, q1, q2, q3);
       auto const one = eve::one(eve::as(q0));
       auto signed_by = [&q0, &q1, &q2, &largest](auto part, auto s0, auto s1, auto s2, auto s3) {
