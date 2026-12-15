@@ -1,7 +1,7 @@
 {
-    "branch_covered": 2033,
-    "branch_percent": 63.7,
-    "branch_total": 3190,
+    "branch_covered": 2037,
+    "branch_percent": 63.8,
+    "branch_total": 3194,
     "files": [
         {
             "branch_covered": 2,
@@ -1460,9 +1460,9 @@
             "branch_percent": null,
             "branch_total": 0,
             "filename": "include/kyosu/functions/from_euler.hpp",
-            "function_covered": 27,
+            "function_covered": 63,
             "function_percent": 100.0,
-            "function_total": 27,
+            "function_total": 63,
             "line_covered": 16,
             "line_percent": 100.0,
             "line_total": 16
@@ -1492,16 +1492,16 @@
             "line_total": 13
         },
         {
-            "branch_covered": 0,
-            "branch_percent": null,
-            "branch_total": 0,
+            "branch_covered": 4,
+            "branch_percent": 100.0,
+            "branch_total": 4,
             "filename": "include/kyosu/functions/from_rotation_matrix.hpp",
-            "function_covered": 2,
+            "function_covered": 8,
             "function_percent": 100.0,
-            "function_total": 2,
-            "line_covered": 23,
+            "function_total": 8,
+            "line_covered": 30,
             "line_percent": 100.0,
-            "line_total": 23
+            "line_total": 30
         },
         {
             "branch_covered": 0,
@@ -2816,12 +2816,12 @@
             "branch_percent": 75.0,
             "branch_total": 4,
             "filename": "include/kyosu/functions/to_euler.hpp",
-            "function_covered": 27,
+            "function_covered": 63,
             "function_percent": 100.0,
-            "function_total": 27,
-            "line_covered": 47,
+            "function_total": 63,
+            "line_covered": 63,
             "line_percent": 100.0,
-            "line_total": 47
+            "line_total": 63
         },
         {
             "branch_covered": 0,
@@ -2960,9 +2960,9 @@
             "branch_percent": 100.0,
             "branch_total": 2,
             "filename": "include/kyosu/types/compounds.hpp",
-            "function_covered": 409,
+            "function_covered": 410,
             "function_percent": 99.3,
-            "function_total": 412,
+            "function_total": 413,
             "line_covered": 39,
             "line_percent": 100.0,
             "line_total": 39
@@ -3028,12 +3028,12 @@
             "line_total": 4
         }
     ],
-    "function_covered": 25753,
+    "function_covered": 25832,
     "function_percent": 98.1,
-    "function_total": 26252,
+    "function_total": 26331,
     "gcovr/summary_format_version": "0.6",
-    "line_covered": 4825,
+    "line_covered": 4848,
     "line_percent": 94.6,
-    "line_total": 5102,
+    "line_total": 5125,
     "root": "../../.."
 }
