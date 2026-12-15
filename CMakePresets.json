@@ -74,6 +74,8 @@
     { "name": "clang-compile-cost", "inherits": "base-build", "configurePreset": "clang-compile-cost" },
     { "name": "gcc-bench"          , "inherits": "base-build", "configurePreset": "gcc-bench"          },
     { "name": "clang-bench"        , "inherits": "base-build", "configurePreset": "clang-bench"        },
+    { "name": "gcc-demos"         , "inherits": "base-build", "configurePreset": "gcc-demos"         , "targets": ["kyosu-demos"] },
+    { "name": "clang-demos"       , "inherits": "base-build", "configurePreset": "clang-demos"       , "targets": ["kyosu-demos"] },
     { "name": "clang-macos"       , "inherits": "base-build", "configurePreset": "clang-macos"        },
     { "name": "clang-macos-libc++", "inherits": "base-build", "configurePreset": "clang-macos-libc++" }
   ],

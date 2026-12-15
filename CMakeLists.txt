@@ -106,7 +106,7 @@ if(KYOSU_BUILD_TEST)
 endif()
 
 ##======================================================================================================================
-## Demos setup - they open a window, so no CI job builds them
+## Demos setup - they open a window, so the CI builds them without running them
 ##======================================================================================================================
 if(KYOSU_BUILD_DEMOS)
   include(${PROJECT_SOURCE_DIR}/demo/demos.cmake)

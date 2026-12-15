@@ -53,6 +53,13 @@ jobs:
     with:
       file: .github/matrices/macos.yml
 
+  demos:
+    name: Demos
+    needs: precommit
+    uses: jfalcou/copacabana/.github/workflows/matrix.yml@e31f959a3c84f5c18c47b7dea3a342a60bb4fa9a
+    with:
+      file: .github/matrices/demos.yml
+
   ##################################################################################################
   ## Sanitizers
   ##################################################################################################
