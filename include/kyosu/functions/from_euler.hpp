@@ -35,20 +35,10 @@ namespace kyosu
       get<0>(qs[1]) = cb;
       get<J>(qs[1]) = sb;
       get<0>(qs[2]) = cc;
-      if constexpr (!Options::contains(extrinsic))
-      {
-        get<K>(qs[0]) = sa;
-        get<I>(qs[2]) = sc;
-        q_t q = qs[2] * qs[1] * qs[0];
-        return q;
-      }
-      else
-      {
-        get<I>(qs[0]) = sa;
-        get<K>(qs[2]) = sc;
-        q_t q = qs[0] * qs[1] * qs[2];
-        return q;
-      }
+      get<K>(qs[0]) = sa;
+      get<I>(qs[2]) = sc;
+      if constexpr (Options::contains(extrinsic)) return qs[0] * qs[1] * qs[2];
+      else return qs[2] * qs[1] * qs[0];
     }
 
     KYOSU_CALLABLE_OBJECT(from_euler_t, from_euler_);

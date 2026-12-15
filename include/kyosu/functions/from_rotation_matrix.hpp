@@ -44,7 +44,24 @@ namespace kyosu
       auto q3 = eve::sqrt(eve::if_else(eve::is_gtz(qq3m1), eve::inc(qq3m1),
                                        (eve::sqr(r10mr01) + sqr(r20pr02) + eve::sqr(r12pr21)) / (3 - qq3m1))) *
                 h;
-      return quaternion(q0, q1, q2, q3);
+
+      // The diagonal of r gives the magnitudes of the components, and its off-diagonal terms give their products:
+      // r21 - r12 = 4 q0 q1, r02 - r20 = 4 q0 q2, r10 - r01 = 4 q0 q3, r01 + r10 = 4 q1 q2, r20 + r02 = 4 q1 q3,
+      // and r12 + r21 = 4 q2 q3. The largest component, at least 1/2, is taken as positive, and each other component
+      // takes the sign of its product with it, the least sensitive to rounding. Since q and -q are the same rotation,
+      // the result is then the one with a nonnegative real part.
+      auto const largest = eve::max(q0, q1, q2, q3);
+      auto const one = eve::one(eve::as(q0));
+      auto signed_by = [&q0, &q1, &q2, &largest](auto part, auto s0, auto s1, auto s2, auto s3) {
+        auto s = eve::if_else(q2 == largest, s2, s3);
+        s = eve::if_else(q1 == largest, s1, s);
+        return eve::copysign(part, eve::if_else(q0 == largest, s0, s));
+      };
+
+      auto const q =
+        quaternion(signed_by(q0, one, r21mr12, r02mr20, r10mr01), signed_by(q1, r21mr12, one, r01pr10, r20pr02),
+                   signed_by(q2, r02mr20, r01pr10, one, r12pr21), signed_by(q3, r10mr01, r20pr02, r12pr21, one));
+      return q * eve::signnz(real(q));
     }
 
     KYOSU_CALLABLE_OBJECT(from_rotation_matrix_t, from_rotation_matrix_);
@@ -91,7 +108,7 @@ namespace kyosu
   //!
   //! **Return value**
   //!
-  //!    an unitary quaternion representing the rotation
+  //!    A unit quaternion representing the rotation, with a nonnegative real part.
   //!
   //!  @groupheader{Example}
   //!

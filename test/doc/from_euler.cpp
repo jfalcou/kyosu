@@ -19,6 +19,8 @@ int main()
   std::cout << " -> from_euler(psi, theta, phi, X_, Z_, Y_) " << kyosu::from_euler(psi, theta, phi, X_, Z_, Y_) << "\n";
   std::cout << " -> from_euler[intrinsic](psi, theta, phi, Y_, Z_, Y_) "
             << kyosu::from_euler[kyosu::intrinsic](psi, theta, phi, Y_, Z_, Y_) << "\n";
+  std::cout << " -> from_euler[extrinsic](psi, theta, phi, X_, Z_, Y_) "
+            << kyosu::from_euler[kyosu::extrinsic](psi, theta, phi, X_, Z_, Y_) << "\n";
 
   return 0;
 }

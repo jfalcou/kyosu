@@ -48,6 +48,40 @@ TTS_CASE_WITH("Check behavior of to_rotation_matrix on wide",
   }
 };
 
+TTS_CASE_WITH("Check that from_rotation_matrix inverts to_rotation_matrix",
+              kyosu::real_types,
+              tts::randoms(0.1, +1.0),
+              tts::randoms(-1.0, +1.0),
+              tts::randoms(-1.0, +1.0),
+              tts::randoms(-1.0, +1.0))
+<typename T>(T const& a0, T const& a1, T const& a2, T const& a3)
+{
+  auto q = kyosu::sign(kyosu::quaternion(a0, a1, a2, a3));
+  auto r = kyosu::from_rotation_matrix(kyosu::to_rotation_matrix(q));
+  TTS_RELATIVE_EQUAL(r, q, tts::prec<T>());
+};
+
+TTS_CASE_TPL("Check from_rotation_matrix on the half turns", kyosu::scalar_real_types)
+<typename T>(tts::type<T>)
+{
+  auto check = [](T x, T y, T z) {
+    auto q = kyosu::sign(kyosu::quaternion(T(0), x, y, z));
+    auto m = kyosu::to_rotation_matrix(q);
+    auto back = kyosu::to_rotation_matrix(kyosu::from_rotation_matrix(m));
+    for (int row = 0; row < 3; ++row)
+      for (int col = 0; col < 3; ++col) TTS_ABSOLUTE_EQUAL(back[row][col], m[row][col], tts::prec<T>(1.0e-5, 1.0e-8));
+  };
+
+  check(1, 0, 0);
+  check(0, 1, 0);
+  check(0, 0, 1);
+  check(1, -1, 0);
+  check(-1, 0, 1);
+  check(0, 1, -1);
+  check(3, -2, 1);
+  check(1, 2, -3);
+};
+
 //======================================================================================================================
 //== These return another type than their argument, so a conditional has nothing to return
 //======================================================================================================================
