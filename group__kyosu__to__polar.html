@@ -173,14 +173,14 @@ Variables</h2></td></tr>
 <div class="fragment"><div class="line"><span class="keyword">namespace </span><a class="code hl_namespace" href="namespacekyosu.html">kyosu</a></div>
 <div class="line">{</div>
 <div class="line">   <span class="comment">// Regular Calls</span></div>
-<div class="line">   <span class="keyword">template</span>&lt;kyosu::concepts::cayley_dickson T&gt;                             <span class="keyword">constexpr</span> T <a class="code hl_variable" href="#ga142fe18a19d74983fd0b09aeeb18ed8b">to_polar</a>(T z)      <span class="keyword">noexcept</span>; <span class="comment">//1</span></div>
-<div class="line">   <span class="keyword">template</span>&lt;eve::<span class="keywordtype">float</span>ing_ordered_value T&gt;                                 <span class="keyword">constexpr</span> T <a class="code hl_variable" href="#ga142fe18a19d74983fd0b09aeeb18ed8b">to_polar</a>(T z)      <span class="keyword">noexcept</span>; <span class="comment">//2</span></div>
-<div class="line">   <span class="keyword">template</span>&lt;eve::<span class="keywordtype">float</span>ing_ordered_value T, eve::<span class="keywordtype">float</span>ing_ordered_value U&gt;  <span class="keyword">constexpr</span> T <a class="code hl_variable" href="#ga142fe18a19d74983fd0b09aeeb18ed8b">to_polar</a>(T t, U u) <span class="keyword">noexcept</span>; <span class="comment">//3</span></div>
+<div class="line">   <span class="keyword">template</span>&lt;kyosu::concepts::cayley_dickson T&gt;                             <span class="keyword">constexpr</span> <span class="keyword">auto</span> <a class="code hl_variable" href="#ga142fe18a19d74983fd0b09aeeb18ed8b">to_polar</a>(T z)      <span class="keyword">noexcept</span>; <span class="comment">//1</span></div>
+<div class="line">   <span class="keyword">template</span>&lt;kyosu::concepts::real T&gt;                                       <span class="keyword">constexpr</span> <span class="keyword">auto</span> <a class="code hl_variable" href="#ga142fe18a19d74983fd0b09aeeb18ed8b">to_polar</a>(T z)      <span class="keyword">noexcept</span>; <span class="comment">//2</span></div>
+<div class="line">   <span class="keyword">template</span>&lt;kyosu::concepts::real T, kyosu::concepts::real U&gt;              <span class="keyword">constexpr</span> <span class="keyword">auto</span> <a class="code hl_variable" href="#ga142fe18a19d74983fd0b09aeeb18ed8b">to_polar</a>(T t, U u) <span class="keyword">noexcept</span>; <span class="comment">//3</span></div>
 <div class="line"> </div>
 <div class="line">   <span class="comment">// Semantic Modifier</span></div>
-<div class="line">   <span class="keyword">template</span>&lt;typenam T&gt;                        <span class="keyword">constexpr</span> T <a class="code hl_variable" href="#ga142fe18a19d74983fd0b09aeeb18ed8b">to_polar</a>[radpi](<span class="comment">/*any previous overload*/</span>)      <span class="keyword">noexcept</span>; <span class="comment">//4</span></div>
+<div class="line">   <span class="keyword">template</span>&lt;<span class="keyword">typename</span> T&gt;                       <span class="keyword">constexpr</span> <span class="keyword">auto</span> <a class="code hl_variable" href="#ga142fe18a19d74983fd0b09aeeb18ed8b">to_polar</a>[radpi](<span class="comment">/*any previous overload*/</span>)      <span class="keyword">noexcept</span>; <span class="comment">//4</span></div>
 <div class="line">}</div>
-<div class="ttc" id="agroup__kyosu__to__polar_html_ga142fe18a19d74983fd0b09aeeb18ed8b"><div class="ttname"><a href="#ga142fe18a19d74983fd0b09aeeb18ed8b">kyosu::to_polar</a></div><div class="ttdeci">constexpr auto to_polar</div><div class="ttdef"><b>Definition</b> to_polar.hpp:94</div></div>
+<div class="ttc" id="agroup__kyosu__to__polar_html_ga142fe18a19d74983fd0b09aeeb18ed8b"><div class="ttname"><a href="#ga142fe18a19d74983fd0b09aeeb18ed8b">kyosu::to_polar</a></div><div class="ttdeci">constexpr auto to_polar</div><div class="ttdef"><b>Definition</b> to_polar.hpp:97</div></div>
 <div class="ttc" id="anamespacekyosu_html"><div class="ttname"><a href="namespacekyosu.html">kyosu</a></div><div class="ttdoc">Main KYOSU namespace.</div><div class="ttdef"><b>Definition</b> cinf.hpp:13</div></div>
 </div><!-- fragment --><p><b>Parameters</b></p>
 <ul>
@@ -188,9 +188,9 @@ Variables</h2></td></tr>
 </ul>
 <p><b>Return value</b></p>
 <ol type="1">
-<li>Returns The kumi tuple <span class="tt">{rho, theta}</span>. for real and complex and <span class="tt">{rho, theta, I}</span> for other cayley-dickson where \(\textrm{I}\) is pure and \(\textrm{I}^2 = -1 \).</li>
-<li>same as <a class="el" href="#ga142fe18a19d74983fd0b09aeeb18ed8b">to_polar(complex(z))</a>;</li>
-<li>same as <a class="el" href="#ga142fe18a19d74983fd0b09aeeb18ed8b">to_polar(complex(t, u))</a>;</li>
+<li>Returns The kumi tuple <span class="tt">{rho, theta}</span>. for real and complex and <span class="tt">{rho, theta, I}</span> for other cayley-dickson where <span class="tt">rho</span> is the modulus of <span class="tt">z</span> and <span class="tt">theta</span> its argument, computed by <a class="el" href="group__kyosu__abs.html#gac70344c81b5cf55a5257cf54c6e6cb18">kyosu::abs</a> and <a class="el" href="group__kyosu__arg.html#gae6b016425d0a624d4391512f4afb64fc">kyosu::arg</a>. <span class="tt">I</span> is a pure unit, whose square is -1: the unit vector of the pure part of <span class="tt">z</span>, times the sign of the <span class="tt"><a class="el" href="group__kyosu__ipart.html#gac538e6a794844977cba0f5043a990c99">ipart</a></span> of <span class="tt">z</span>, its component on <span class="tt"><a class="el" href="group__kyosu__i.html#gaa17b17c2202168c33700e95ccce7322d">i</a></span>. A positive zero counts as 1 and a negative zero as -1. If the pure part of <span class="tt">z</span> is zero, <span class="tt">I</span> is <span class="tt"><a class="el" href="group__kyosu__i.html#gaa17b17c2202168c33700e95ccce7322d">i</a></span> times that sign.</li>
+<li>The result of <span class="tt"><a class="el" href="#ga142fe18a19d74983fd0b09aeeb18ed8b">to_polar(complex(z))</a></span>.</li>
+<li>The result of <span class="tt"><a class="el" href="#ga142fe18a19d74983fd0b09aeeb18ed8b">to_polar(complex(t, u))</a></span>.</li>
 <li>If the <span class="tt">radpi</span> option is used the <span class="tt">theta</span> is given in \(\pi\) multiples (rather than radians).</li>
 </ol>
 <h2 class="groupheader">Example </h2>
@@ -209,7 +209,6 @@ Variables</h2></td></tr>
 <div class="line">  <span class="keyword">using </span>we_t = <a class="code hl_structRef" href="https://jfalcou.github.io/eve/structeve_1_1wide.html">eve::wide&lt;float, 2&gt;</a>;</div>
 <div class="line">  <span class="keyword">using </span>wc_t = <a class="code hl_structRef" href="https://jfalcou.github.io/eve/structeve_1_1wide.html">eve::wide&lt;kyosu::complex_t&lt;float&gt;</a>, 2&gt;;</div>
 <div class="line">  <span class="keyword">using </span>wq_t = <a class="code hl_structRef" href="https://jfalcou.github.io/eve/structeve_1_1wide.html">eve::wide&lt;kyosu::quaternion_t&lt;float&gt;</a>, 2&gt;;</div>
-<div class="line">  <span class="keyword">using </span>wq_t = <a class="code hl_structRef" href="https://jfalcou.github.io/eve/structeve_1_1wide.html">eve::wide&lt;kyosu::quaternion_t&lt;float&gt;</a>, 2&gt;;</div>
 <div class="line"> </div>
 <div class="line">  {</div>
 <div class="line">    std::cout &lt;&lt; <span class="stringliteral">&quot;Real:        &quot;</span> &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
@@ -218,13 +217,13 @@ Variables</h2></td></tr>
 <div class="line">    <span class="keyword">auto</span> [r0, t0] = <a class="code hl_variable" href="#ga142fe18a19d74983fd0b09aeeb18ed8b">to_polar</a>(e0);</div>
 <div class="line">    std::cout &lt;&lt; e0 &lt;&lt; <span class="stringliteral">&quot; -&gt; r0 = &quot;</span> &lt;&lt; r0 &lt;&lt; <span class="stringliteral">&quot;,  t0 = &quot;</span> &lt;&lt; t0 &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
 <div class="line">    <span class="keyword">auto</span> [r1, t1] = <a class="code hl_variable" href="#ga142fe18a19d74983fd0b09aeeb18ed8b">to_polar</a>(e1);</div>
-<div class="line">    std::cout &lt;&lt; e1 &lt;&lt; <span class="stringliteral">&quot; -&gt; r0 = &quot;</span> &lt;&lt; r1 &lt;&lt; <span class="stringliteral">&quot;,  t1 = &quot;</span> &lt;&lt; t1 &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
+<div class="line">    std::cout &lt;&lt; e1 &lt;&lt; <span class="stringliteral">&quot; -&gt; r1 = &quot;</span> &lt;&lt; r1 &lt;&lt; <span class="stringliteral">&quot;,  t1 = &quot;</span> &lt;&lt; t1 &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
 <div class="line">    we_t we0(e0);</div>
 <div class="line">    we_t we1(e1);</div>
 <div class="line">    <span class="keyword">auto</span> [wr0, wt0] = <a class="code hl_variable" href="#ga142fe18a19d74983fd0b09aeeb18ed8b">to_polar</a>(we0);</div>
 <div class="line">    std::cout &lt;&lt; we0 &lt;&lt; <span class="stringliteral">&quot; -&gt; r0 = &quot;</span> &lt;&lt; wr0 &lt;&lt; <span class="stringliteral">&quot;,  wt0 = &quot;</span> &lt;&lt; wt0 &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
 <div class="line">    <span class="keyword">auto</span> [wr1, wt1] = <a class="code hl_variable" href="#ga142fe18a19d74983fd0b09aeeb18ed8b">to_polar</a>(we1);</div>
-<div class="line">    std::cout &lt;&lt; we1 &lt;&lt; <span class="stringliteral">&quot; -&gt; wr0 = &quot;</span> &lt;&lt; wr1 &lt;&lt; <span class="stringliteral">&quot;,  wt1 = &quot;</span> &lt;&lt; wt1 &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
+<div class="line">    std::cout &lt;&lt; we1 &lt;&lt; <span class="stringliteral">&quot; -&gt; wr1 = &quot;</span> &lt;&lt; wr1 &lt;&lt; <span class="stringliteral">&quot;,  wt1 = &quot;</span> &lt;&lt; wt1 &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
 <div class="line">  }</div>
 <div class="line">  {</div>
 <div class="line">    std::cout &lt;&lt; <span class="stringliteral">&quot;Complex:     &quot;</span> &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
@@ -233,35 +232,34 @@ Variables</h2></td></tr>
 <div class="line">    <span class="keyword">auto</span> [r0, t0] = to_polar(c0);</div>
 <div class="line">    std::cout &lt;&lt; c0 &lt;&lt; <span class="stringliteral">&quot; -&gt; r0 = &quot;</span> &lt;&lt; r0 &lt;&lt; <span class="stringliteral">&quot;,  t0 = &quot;</span> &lt;&lt; t0 &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
 <div class="line">    <span class="keyword">auto</span> [r1, t1] = to_polar(c1);</div>
-<div class="line">    std::cout &lt;&lt; c1 &lt;&lt; <span class="stringliteral">&quot; -&gt; r0 = &quot;</span> &lt;&lt; r1 &lt;&lt; <span class="stringliteral">&quot;,  t1 = &quot;</span> &lt;&lt; t1 &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
+<div class="line">    std::cout &lt;&lt; c1 &lt;&lt; <span class="stringliteral">&quot; -&gt; r1 = &quot;</span> &lt;&lt; r1 &lt;&lt; <span class="stringliteral">&quot;,  t1 = &quot;</span> &lt;&lt; t1 &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
 <div class="line">    wc_t wc0(c0, <a class="code hl_variable" href="group__kyosu__sqr.html#ga341e48919690498ce1a6cac915b3e58d">kyosu::sqr</a>(c0));</div>
 <div class="line">    wc_t wc1(c1, c0);</div>
 <div class="line">    <span class="keyword">auto</span> [wr0, wt0] = to_polar(wc0);</div>
 <div class="line">    std::cout &lt;&lt; wc0 &lt;&lt; <span class="stringliteral">&quot; -&gt; r0 = &quot;</span> &lt;&lt; wr0 &lt;&lt; <span class="stringliteral">&quot;,  wt0 = &quot;</span> &lt;&lt; wt0 &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
 <div class="line">    <span class="keyword">auto</span> [wr1, wt1] = to_polar(wc1);</div>
-<div class="line">    std::cout &lt;&lt; wc1 &lt;&lt; <span class="stringliteral">&quot; -&gt; wr0 = &quot;</span> &lt;&lt; wr1 &lt;&lt; <span class="stringliteral">&quot;,  wt1 = &quot;</span> &lt;&lt; wt1 &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
+<div class="line">    std::cout &lt;&lt; wc1 &lt;&lt; <span class="stringliteral">&quot; -&gt; wr1 = &quot;</span> &lt;&lt; wr1 &lt;&lt; <span class="stringliteral">&quot;,  wt1 = &quot;</span> &lt;&lt; wt1 &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
 <div class="line">  }</div>
 <div class="line">  {</div>
 <div class="line">    std::cout &lt;&lt; <span class="stringliteral">&quot;Quaternion:     &quot;</span> &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
 <div class="line">    q_t q0(3, -4, 2, -1);</div>
-<div class="line">    <span class="keyword">auto</span> [r, t, <a class="code hl_variable" href="group__kyosu__i.html#gaa17b17c2202168c33700e95ccce7322d">i</a>] = <a class="code hl_variable" href="#ga142fe18a19d74983fd0b09aeeb18ed8b">to_polar</a>(q0);</div>
+<div class="line">    <span class="keyword">auto</span> [r, t, dir] = <a class="code hl_variable" href="#ga142fe18a19d74983fd0b09aeeb18ed8b">to_polar</a>(q0);</div>
 <div class="line">    std::cout &lt;&lt; <span class="stringliteral">&quot;q0= &quot;</span> &lt;&lt; q0 &lt;&lt; std::endl;</div>
 <div class="line">    std::cout &lt;&lt; <span class="stringliteral">&quot;r = &quot;</span> &lt;&lt; r &lt;&lt; std::endl;</div>
 <div class="line">    std::cout &lt;&lt; <span class="stringliteral">&quot;t = &quot;</span> &lt;&lt; t &lt;&lt; std::endl;</div>
-<div class="line">    std::cout &lt;&lt; <span class="stringliteral">&quot;i = &quot;</span> &lt;&lt; <a class="code hl_variable" href="group__kyosu__i.html#gaa17b17c2202168c33700e95ccce7322d">i</a> &lt;&lt; std::endl;</div>
-<div class="line">    std::cout &lt;&lt; <span class="stringliteral">&quot;r*exp(i*t) = &quot;</span> &lt;&lt; r * <a class="code hl_variable" href="group__kyosu__exp.html#ga43bd0f5793b846caaf808a7f998734c0">kyosu::exp</a>(i * t) &lt;&lt; std::endl;</div>
+<div class="line">    std::cout &lt;&lt; <span class="stringliteral">&quot;dir = &quot;</span> &lt;&lt; dir &lt;&lt; std::endl;</div>
+<div class="line">    std::cout &lt;&lt; <span class="stringliteral">&quot;r*exp(dir*t) = &quot;</span> &lt;&lt; r * <a class="code hl_variable" href="group__kyosu__exp.html#ga43bd0f5793b846caaf808a7f998734c0">kyosu::exp</a>(dir * t) &lt;&lt; std::endl;</div>
 <div class="line">    wq_t wq0(q0, q0 * (1.0 - q0));</div>
-<div class="line">    <span class="keyword">auto</span> [wr, wt, wi] = <a class="code hl_variable" href="#ga142fe18a19d74983fd0b09aeeb18ed8b">to_polar</a>(wq0);</div>
+<div class="line">    <span class="keyword">auto</span> [wr, wt, wdir] = <a class="code hl_variable" href="#ga142fe18a19d74983fd0b09aeeb18ed8b">to_polar</a>(wq0);</div>
 <div class="line">    std::cout &lt;&lt; <span class="stringliteral">&quot;wq0= &quot;</span> &lt;&lt; wq0 &lt;&lt; std::endl;</div>
 <div class="line">    std::cout &lt;&lt; <span class="stringliteral">&quot;wr = &quot;</span> &lt;&lt; wr &lt;&lt; std::endl;</div>
 <div class="line">    std::cout &lt;&lt; <span class="stringliteral">&quot;wt = &quot;</span> &lt;&lt; wt &lt;&lt; std::endl;</div>
-<div class="line">    std::cout &lt;&lt; <span class="stringliteral">&quot;wi = &quot;</span> &lt;&lt; wi &lt;&lt; std::endl;</div>
-<div class="line">    std::cout &lt;&lt; <span class="stringliteral">&quot;wr*exp(wi*wt) = &quot;</span> &lt;&lt; wr * <a class="code hl_variable" href="group__kyosu__exp.html#ga43bd0f5793b846caaf808a7f998734c0">kyosu::exp</a>(wi * wt) &lt;&lt; std::endl;</div>
+<div class="line">    std::cout &lt;&lt; <span class="stringliteral">&quot;wdir = &quot;</span> &lt;&lt; wdir &lt;&lt; std::endl;</div>
+<div class="line">    std::cout &lt;&lt; <span class="stringliteral">&quot;wr*exp(wdir*wt) = &quot;</span> &lt;&lt; wr * <a class="code hl_variable" href="group__kyosu__exp.html#ga43bd0f5793b846caaf808a7f998734c0">kyosu::exp</a>(wdir * wt) &lt;&lt; std::endl;</div>
 <div class="line">  }</div>
 <div class="line">  <span class="keywordflow">return</span> 0;</div>
 <div class="line">}</div>
 <div class="ttc" id="agroup__kyosu__exp_html_ga43bd0f5793b846caaf808a7f998734c0"><div class="ttname"><a href="group__kyosu__exp.html#ga43bd0f5793b846caaf808a7f998734c0">kyosu::exp</a></div><div class="ttdeci">constexpr auto exp</div><div class="ttdef"><b>Definition</b> exp.hpp:88</div></div>
-<div class="ttc" id="agroup__kyosu__i_html_gaa17b17c2202168c33700e95ccce7322d"><div class="ttname"><a href="group__kyosu__i.html#gaa17b17c2202168c33700e95ccce7322d">kyosu::i</a></div><div class="ttdeci">constexpr auto i</div><div class="ttdef"><b>Definition</b> i.hpp:67</div></div>
 <div class="ttc" id="agroup__kyosu__sqr_html_ga341e48919690498ce1a6cac915b3e58d"><div class="ttname"><a href="group__kyosu__sqr.html#ga341e48919690498ce1a6cac915b3e58d">kyosu::sqr</a></div><div class="ttdeci">constexpr auto sqr</div><div class="ttdef"><b>Definition</b> sqr.hpp:57</div></div>
 <div class="ttc" id="agroup__kyosu__types_html_ga10a5d4f4bdbbbc385c544fb41c7d628e"><div class="ttname"><a href="group__kyosu__types.html#ga10a5d4f4bdbbbc385c544fb41c7d628e">kyosu::complex_t</a></div><div class="ttdeci">as_cayley_dickson_n_t&lt; 2, T &gt; complex_t</div><div class="ttdoc">Type alias for complex numbers.</div><div class="ttdef"><b>Definition</b> complex.hpp:26</div></div>
 <div class="ttc" id="agroup__kyosu__types_html_ga43659263f005aec8e7e223b889004a22"><div class="ttname"><a href="group__kyosu__types.html#ga43659263f005aec8e7e223b889004a22">kyosu::quaternion_t</a></div><div class="ttdeci">as_cayley_dickson_n_t&lt; 4, T &gt; quaternion_t</div><div class="ttdoc">Type alias for quaternion numbers.</div><div class="ttdef"><b>Definition</b> quaternion.hpp:23</div></div>

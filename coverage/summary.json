@@ -2552,9 +2552,9 @@
             "branch_percent": null,
             "branch_total": 0,
             "filename": "include/kyosu/functions/sign.hpp",
-            "function_covered": 56,
-            "function_percent": 98.2,
-            "function_total": 57,
+            "function_covered": 53,
+            "function_percent": 98.1,
+            "function_total": 54,
             "line_covered": 6,
             "line_percent": 100.0,
             "line_total": 6
@@ -3028,9 +3028,9 @@
             "line_total": 4
         }
     ],
-    "function_covered": 25832,
+    "function_covered": 25829,
     "function_percent": 98.1,
-    "function_total": 26331,
+    "function_total": 26328,
     "gcovr/summary_format_version": "0.6",
     "line_covered": 4848,
     "line_percent": 94.6,

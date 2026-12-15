@@ -192,12 +192,12 @@ Quantities</h2>
 <tr class="markdownTableRowOdd">
 <td class="markdownTableBodyNone">inverse  </td><td class="markdownTableBodyNone">\(z^{-1} = \overline{z}/\vert z\vert^2\), for \(z \neq 0\)  </td><td class="markdownTableBodyNone"><a class="el" href="group__kyosu__rec.html#ga8eac9efc63807af3af63afdc1df00785">kyosu::rec</a>  </td></tr>
 <tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">direction  </td><td class="markdownTableBodyNone">\(I_z = \mathrm{sign}(z_1)\,\underline{z}/\vert\underline{z}\vert\)  </td><td class="markdownTableBodyNone">third element of <a class="el" href="group__kyosu__to__polar.html#ga142fe18a19d74983fd0b09aeeb18ed8b">kyosu::to_polar</a>  </td></tr>
+<td class="markdownTableBodyNone">direction  </td><td class="markdownTableBodyNone">\(I_z = \mathrm{sign}(z_1)\,\underline{z}/\vert\underline{z}\vert\), and \(\mathrm{sign}(z_1)\,i\) for \(\underline{z} = 0\)  </td><td class="markdownTableBodyNone">third element of <a class="el" href="group__kyosu__to__polar.html#ga142fe18a19d74983fd0b09aeeb18ed8b">kyosu::to_polar</a>, from dimension 4  </td></tr>
 <tr class="markdownTableRowOdd">
 <td class="markdownTableBodyNone">argument  </td><td class="markdownTableBodyNone">\(\theta = \mathrm{sign}(z_1)\arccos(z_0/\vert z\vert)\), in \([-\pi, \pi]\)  </td><td class="markdownTableBodyNone"><a class="el" href="group__kyosu__arg.html#gae6b016425d0a624d4391512f4afb64fc">kyosu::arg</a>  </td></tr>
 </table>
-<p>The direction and the argument are defined here for \(z_1 \neq 0\). For a real \(z\), <a class="el" href="group__kyosu__arg.html#gae6b016425d0a624d4391512f4afb64fc">kyosu::arg</a> returns \(0\) or \(\pi\), and <a class="el" href="group__kyosu__to__polar.html#ga142fe18a19d74983fd0b09aeeb18ed8b">kyosu::to_polar</a> returns \(0\) as the direction.</p>
-<p>With \(e^{\theta I_z}\) defined as \(\cos\theta + I_z\sin\theta\), an element with \(z_1 \neq 0\) has the polar form</p>
+<p>The sign of \(z_1\) is \(+1\) for \(z_1 = +0\) and \(-1\) for \(z_1 = -0\), so the direction is defined for every \(z\), and the argument for every \(z \neq 0\). A real \(z\) has the direction \(i\) or \(-i\).</p>
+<p>With \(e^{\theta I_z}\) defined as \(\cos\theta + I_z\sin\theta\), every element has the polar form</p>
 <p class="formulaDsp">
 \[ z = |z|\,e^{\theta I_z} = |z|\,(\cos\theta + I_z\sin\theta), \]
 </p>
