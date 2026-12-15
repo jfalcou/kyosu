@@ -9,6 +9,7 @@
 #include <kyosu/details/bessel/bessel_utils2.hpp>
 #include <kyosu/details/with_alloca.hpp>
 #include <kyosu/details/bessel/besseln/cb_hn.hpp>
+#include <kyosu/functions/sign.hpp>
 namespace kyosu::_
 {
   /////////////////////////////////

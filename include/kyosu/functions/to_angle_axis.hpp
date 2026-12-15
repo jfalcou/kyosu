@@ -11,6 +11,7 @@
 #include <kyosu/functions/abs.hpp>
 #include <kyosu/functions/arg.hpp>
 #include <kyosu/details/axis.hpp>
+#include <kyosu/functions/sign.hpp>
 
 namespace kyosu
 {

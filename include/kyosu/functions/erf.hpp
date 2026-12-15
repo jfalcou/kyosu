@@ -10,6 +10,7 @@
 #include <kyosu/functions/to_complex.hpp>
 #include <kyosu/functions/faddeeva.hpp>
 #include <kyosu/functions/horner.hpp>
+#include <kyosu/functions/sign.hpp>
 
 #include <string_view>
 #include <string>
