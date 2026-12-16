@@ -50,7 +50,7 @@ namespace kyosu
   //!   @groupheader{Header file}
   //!
   //!   @code
-  //!   #include <eve/module/core.hpp>
+  //!   #include <kyosu/functions.hpp>
   //!   @endcode
   //!
   //!   @groupheader{Callable Signatures}
@@ -70,7 +70,7 @@ namespace kyosu
   //!   }
   //!   @endcode
   //!
-  //!!   **Parameters**
+  //!   **Parameters**
   //!
   //!     * `xs` :  real or cayley-dickson arguments.
   //!     * `tup` : kumi tuple of arguments.
