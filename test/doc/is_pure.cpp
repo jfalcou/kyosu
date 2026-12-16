@@ -4,17 +4,16 @@
 
 int main()
 {
-
   using wide_ft = eve::wide<float, 4>;
-  wide_ft ref1 = {3.0f, 0.0f, 1.0f, 0.5f};
-  wide_ft imf1 = {2.0f, -1.0, -5.0, 0.0};
-  wide_ft ref2 = {0.0, 1.0, 2.0, 3.0};
-  auto zc = kyosu::complex_t<wide_ft>(ref1, imf1);
+  wide_ft re = {3.0f, 0.0f, -0.0f, 0.5f};
+  wide_ft im = {2.0f, -1.0f, 0.0f, 0.0f};
+  auto zc = kyosu::complex(re, im);
+  auto q = kyosu::quaternion_t<float>(0.0f, 1.0f, 2.0f, 3.0f);
 
-  std::cout << "---- simd" << std::endl
-            << "<- zc            = " << zc << std::endl
-            << "-> is_imag(zc)      = " << kyosu::is_imag(zc) << std::endl
-            << "-> is_imag(ref2)    = " << kyosu::is_imag(ref2) << std::endl;
-
-  return 0;
+  std::cout << "<- zc          = " << zc << std::endl
+            << "-> is_pure(zc) = " << kyosu::is_pure(zc) << std::endl
+            << "<- re          = " << re << std::endl
+            << "-> is_pure(re) = " << kyosu::is_pure(re) << std::endl
+            << "<- q           = " << q << std::endl
+            << "-> is_pure(q)  = " << kyosu::is_pure(q) << std::endl;
 }

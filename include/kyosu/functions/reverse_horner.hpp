@@ -74,7 +74,7 @@ namespace kyosu
   //!   }
   //!   @endcode
   //!
-  //!!   **Parameters**
+  //!   **Parameters**
   //!
   //!     * `x` :  real or cayley-dickson argument.
   //!

@@ -71,7 +71,7 @@ namespace kyosu
   //!   }
   //!   @endcode
   //!
-  //!!   **Parameters**
+  //!   **Parameters**
   //!
   //!     * `x` :  real or cayley-dickson argument.
   //!     * `coefs...` :  real or cayley-dickson arguments. The coefficients by decreasing power order

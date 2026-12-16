@@ -38,11 +38,13 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @addtogroup kyosu_functions
+  //! @defgroup kyosu_bessel_y kyosu::bessel_y
+  //! @ingroup kyosu_agnostic
+  //! @brief Cylindrical and spherical Bessel functions of the second kind.
   //! @{
-  //!   @var  bessel_y
-  //!   @brief Computes the spherical or cylindrical Bessel functions of the second kind,
-  //!   extended to the complex plane and cayley_dickson  algebras.
+  //!   @var bessel_y
+  //!
+  //!   @groupheader{Header file}
   //!
   //!   @code
   //!   #include <kyosu/functions.hpp>
@@ -53,38 +55,43 @@ namespace kyosu
   //!   @code
   //!   namespace kyosu
   //!   {
-  //!      template<eve;scalar_value N, cayley_dickson_like T>    constexpr auto bessel_y(N n, T z)                                 noexcept; //1
-  //!      template<eve;scalar_value N, complex_like T, size_t S> constexpr auto bessel_y(N n, T z, std::span<Z, S> cis)            noexcept; //2
-  //!      template<eve;scalar_value N, cayley_dickson_like T>    constexpr auto bessel_y[spherical](N n, T z)                      noexcept; //3
-  //!      template<eve;scalar_value N, complex_like T, size_t S> constexpr auto bessel_y[spherical](N n, T z, std::span<Z, S> sis) noexcept; //4
+  //!     template<eve::scalar_value N, kyosu::concepts::cayley_dickson_like T>
+  //!     constexpr auto bessel_y(N n, T z) noexcept;                                    // 1
+  //!     template<eve::scalar_value N, kyosu::concepts::complex_like T, std::size_t S>
+  //!     constexpr auto bessel_y(N n, T z, std::span<T, S> ys) noexcept;                // 2
+  //!     template<eve::scalar_value N, kyosu::concepts::cayley_dickson_like T>
+  //!     constexpr auto bessel_y[spherical](N n, T z) noexcept;                         // 3
+  //!     template<eve::scalar_value N, kyosu::concepts::complex_like T, std::size_t S>
+  //!     constexpr auto bessel_y[spherical](N n, T z, std::span<T, S> ys) noexcept;     // 4
   //!   }
   //!   @endcode
   //!
   //!   **Parameters**
   //!
-  //!     * `n`: scalar  order (integral or floating)
-  //!     * `z`: Value to process.
-  //!     * `sys`, `cys`  : std::span of T
+  //!     * `n`: scalar order, integral or floating.
+  //!     * `z`: value to process.
+  //!     * `ys`: span of `T` that receives the values at the orders between 0 and `n` that differ from `n` by an
+  //!       integer.
   //!
   //!   **Return value**
   //!
-  //!     1. returns \f$Y_n\f$(z) (cylindrical).
-  //!     2. Same as 1,  but cys is filled by the lesser orders.
-  //!     3. returns \f$y_n\f$(z) (spherical).
-  //!     4. Same as 3,  but sys is filled by the lesser orders.
+  //!     1. \f$Y_n(z)\f$.
+  //!     2. \f$Y_n(z)\f$, and the values of \f$Y\f$ in `ys`.
+  //!     3. \f$y_n(z) = \sqrt{\pi/(2z)}\,Y_{n+1/2}(z)\f$, the spherical Bessel function of the second kind.
+  //!     4. \f$y_n(z)\f$, and the values of \f$y\f$ in `ys`.
   //!
   //!  @note
-  //!    * Let \f$ i =  \lfloor |n| \rfloor \f$ and \f$ j=|n|-i\f$. If \f$n\f$ is
-  //!        positive the lesser order are \f$(\pm j, \pm(j+1), \dots,  \pm(j+i)) \f$
-  //!        with \f$+\f$ sign if \f$n\f$ is positive and  \f$-\f$ sign if \f$n\f$ is negative.
-  //!    * The span parameters are filled according the minimum of their allocated size and \f$i\f$.
-  //!    * `cylindical` option can be used and its result is identical to the regular call (no option).
+  //!    * The orders of the span are \f$s\,f, s\,(f+1), \dots, s\,(f+m) = n\f$, with \f$m = \lfloor |n| \rfloor\f$,
+  //!      \f$f = |n| - m\f$, and \f$s\f$ the sign of \f$n\f$. Element \f$p\f$ of the span receives the order
+  //!      \f$s\,(f+p)\f$ for \f$p\f$ up to the lesser of \f$m\f$ and the size of the span minus one, and the other
+  //!      elements are left unchanged. A span of \f$m + 1\f$ elements receives every order.
+  //!    * The `cylindrical` option gives the result of the call without option.
+  //!    * For an element of dimension 4 or more, the result is the [extension](@ref math_background) of the complex
+  //!      function.
   //!
   //!  @groupheader{External references}
-  //!   *  [Wolfram MathWorld: Bessel Function of the Second
-  //!   Kind](https://mathworld.wolfram.com/BesselFunctionoftheSecondKind.html)
-  //!   *  [Wolfram MathWorld: Spherical Bessel Function of the Second
-  //!   Kind](https://mathworld.wolfram.com/SphericalBesselFunctionoftheSecondKind.html)
+  //!   *  [Wolfram MathWorld: Bessel Function of the Second Kind](https://mathworld.wolfram.com/BesselFunctionoftheSecondKind.html)
+  //!   *  [Wolfram MathWorld: Spherical Bessel Function of the Second Kind](https://mathworld.wolfram.com/SphericalBesselFunctionoftheSecondKind.html)
   //!   *  [Wikipedia: Bessel function](https://en.wikipedia.org/wiki/Bessel_function)
   //!   *  [DLMF: Bessel functions](https://dlmf.nist.gov/10.2)
   //!

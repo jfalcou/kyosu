@@ -13,15 +13,13 @@
 namespace kyosu
 {
   //====================================================================================================================
-  //! @addtogroup kyosu_types
+  //! @defgroup kyosu_complex_t kyosu::complex_t
+  //! @ingroup kyosu_types
+  //! @brief Type alias for complex numbers.
   //! @{
-  //====================================================================================================================
-
-  //====================================================================================================================
-  //! @typedef complex_t
-  //! @brief Type alias for complex numbers
+  //!   @typedef complex_t
   //!
-  //! Complex numbers are implemented as Cayley-dickson numbers of dimension 2.
+  //! [Complex numbers](@ref tutorial-complex) are implemented as Cayley-Dickson numbers of dimension 2.
   //====================================================================================================================
   template<eve::floating_value T> using complex_t = as_cayley_dickson_n_t<2, T>;
 

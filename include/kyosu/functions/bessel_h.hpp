@@ -39,11 +39,13 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @addtogroup kyosu_functions
+  //! @defgroup kyosu_bessel_h kyosu::bessel_h
+  //! @ingroup kyosu_agnostic
+  //! @brief Cylindrical and spherical Hankel functions.
   //! @{
-  //!   @var  bessel_h
-  //!   @brief Computes the spherical or cylindrical Hankel functions,
-  //!   extended to the complex plane and cayley_dickson  algebras.
+  //!   @var bessel_h
+  //!
+  //!   @groupheader{Header file}
   //!
   //!   @code
   //!   #include <kyosu/functions.hpp>
@@ -54,40 +56,46 @@ namespace kyosu
   //!   @code
   //!   namespace kyosu
   //!   {
-  //!     template<eve;scalar_value N, cayley_dickson_like T>    constexpr auto bessel_h(N n, T z)                                      noexcept; //1
-  //!     template<eve;scalar_value N, complex_like T, size_t S> constexpr auto bessel_h(N n, T z, std::span<Z, S> chs)                 noexcept; //2
-  //!     template<eve;scalar_value N, cayley_dickson_like T>    constexpr auto bessel_h[spherical](N n, T z)                           noexcept; //3
-  //!     template<eve;scalar_value N, complex_like T, size_t S> constexpr auto bessel_h[spherical](N n, T z, std::span<Z, S> shs)      noexcept; //4
-  //!     template<eve;scalar_value N, cayley_dickson_like T>    constexpr auto bessel_h[kind_2](/*any previous overloads*/)            noexcept; //5
-  //!     template<eve;scalar_value N, cayley_dickson_like T>    constexpr auto bessel_h[kind_2][spherical](/*any previous overloads*/) noexcept; //6
+  //!     template<eve::scalar_value N, kyosu::concepts::cayley_dickson_like T>
+  //!     constexpr auto bessel_h(N n, T z) noexcept;                                    // 1
+  //!     template<eve::scalar_value N, kyosu::concepts::complex_like T, std::size_t S>
+  //!     constexpr auto bessel_h(N n, T z, std::span<T, S> hs) noexcept;                // 2
+  //!     template<eve::scalar_value N, kyosu::concepts::cayley_dickson_like T>
+  //!     constexpr auto bessel_h[spherical](N n, T z) noexcept;                         // 3
+  //!     template<eve::scalar_value N, kyosu::concepts::complex_like T, std::size_t S>
+  //!     constexpr auto bessel_h[spherical](N n, T z, std::span<T, S> hs) noexcept;     // 4
+  //!     constexpr auto bessel_h[kind_2](/*any of the above overloads*/) noexcept;      // 5
   //!   }
   //!   @endcode
   //!
   //!   **Parameters**
   //!
-  //!     * `n`: scalar  order (integral or floating)
-  //!     * `z`: Value to process.
-  //!     * `shs`, `chs`  : std::span of T
+  //!     * `n`: scalar order, integral or floating.
+  //!     * `z`: value to process.
+  //!     * `hs`: span of `T` that receives the values at the orders between 0 and `n` that differ from `n` by an
+  //!       integer.
   //!
   //!   **Return value**
   //!
-  //!     1. returns \f$H_n\f$(z) (cylindrical first kind).
-  //!     2. Same as 1,  but chs is filled by the lesser orders.
-  //!     3. returns \f$h_n\f$(z) (spherical).
-  //!     4. Same as 3,  but shs is filled by the lesser orders.
-  //!     5. Same as 1., 2., 3., 4. but returns second kind Hankel functions values.
-  //!     6. Same as 1., 2., 3., 4. but returns second kind spherical Hankel functions values.
+  //!     1. \f$H^{(1)}_n(z) = J_n(z) + iY_n(z)\f$, the Hankel function of the first kind.
+  //!     2. \f$H^{(1)}_n(z)\f$, and the values of \f$H^{(1)}\f$ in `hs`.
+  //!     3. \f$h^{(1)}_n(z) = j_n(z) + iy_n(z)\f$, the spherical Hankel function of the first kind.
+  //!     4. \f$h^{(1)}_n(z)\f$, and the values of \f$h^{(1)}\f$ in `hs`.
+  //!     5. \f$H^{(2)}_n(z) = J_n(z) - iY_n(z)\f$, the Hankel function of the second kind, or
+  //!        \f$h^{(2)}_n(z) = j_n(z) - iy_n(z)\f$ with `spherical`.
   //!
   //!  @note
-  //!    * Let \f$ i =  \lfloor |n| \rfloor \f$ and \f$ j=|n|-i\f$. If \f$n\f$ is
-  //!        positive the lesser order are \f$(\pm j, \pm(j+1), \dots,  \pm(j+i)) \f$
-  //!        with \f$+\f$ sign if \f$n\f$ is positive and  \f$-\f$ sign if \f$n\f$ is negative.
-  //!    * The span parameters are filled according the minimum of their allocated size and \f$i\f$.
-  //!    * `cylindical` and `kind_1` options can be used and their results are identical to the regular call (no
-  //!    option).
+  //!    * The orders of the span are \f$s\,f, s\,(f+1), \dots, s\,(f+m) = n\f$, with \f$m = \lfloor |n| \rfloor\f$,
+  //!      \f$f = |n| - m\f$, and \f$s\f$ the sign of \f$n\f$. Element \f$p\f$ of the span receives the order
+  //!      \f$s\,(f+p)\f$ for \f$p\f$ up to the lesser of \f$m\f$ and the size of the span minus one, and the other
+  //!      elements are left unchanged. A span of \f$m + 1\f$ elements receives every order.
+  //!    * The `cylindrical` and `kind_1` options give the result of the call without option.
+  //!    * For an element of dimension 4 or more, the result is the [extension](@ref math_background) of the complex
+  //!      function.
   //!
   //!  @groupheader{External references}
   //!   *  [Wolfram MathWorld: Hankel Function](https://mathworld.wolfram.com/HankelFunction.html)
+  //!   *  [Wolfram MathWorld: Spherical Hankel Function of the First Kind](https://mathworld.wolfram.com/SphericalHankelFunctionoftheFirstKind.html)
   //!   *  [Wikipedia: Bessel function](https://en.wikipedia.org/wiki/Bessel_function)
   //!   *  [DLMF: Bessel functions](https://dlmf.nist.gov/10.2)
   //!

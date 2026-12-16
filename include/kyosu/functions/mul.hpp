@@ -83,6 +83,8 @@ namespace kyosu
   //!
   //! @note
   //!   * If all elements are real typed the result will be real typed, using a call to `eve::mul`
+  //!   * The arguments are multiplied from left to right: `mul(a, b, c)` is `(a * b) * c`. The
+  //!     [product of octonions](@ref math_background) is not associative, so `a * (b * c)` can differ from it.
   //!   * The product of two complex numbers is the formula \f$(a + ib)(c + id) = (ac - bd) + i(ad + bc)\f$ for every
   //!     value, without the special case that Annex G of the C standard adds for infinite operands. Both parts of the
   //!     result can be NaN where Annex G gives an infinite result.

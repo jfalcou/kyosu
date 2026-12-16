@@ -26,10 +26,11 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @addtogroup kyosu_functions
+  //! @defgroup kyosu_airy kyosu::airy
+  //! @ingroup kyosu_agnostic
+  //! @brief Airy functions \f$Ai\f$ and \f$Bi\f$, computed together.
   //! @{
   //!   @var airy
-  //!   @brief Computes simultaneously the airy functions \f$ Ai \f$ and \f$ Bi \f$
   //!
   //!   @groupheader{Header file}
   //!
@@ -48,12 +49,13 @@ namespace kyosu
   //!
   //!   **Parameters**
   //!
-  //!     * `z`: Value to process.
+  //!     * `z`: value to process.
   //!
   //!   **Return value**
   //!
-  //!     -  A real type input z calls [eve::airy(z)](@ref eve::airy).
-  //!     -  returns a kumi pair containing \f$ Ai(z) \f$ and \f$ Bi(z) \f$.
+  //!     - For a real `z`, the pair \f$(Ai(z), Bi(z))\f$ as a kumi::tuple, computed by [eve::airy](@ref eve::airy).
+  //!     - For a complex `z`, the pair \f$(Ai(z), Bi(z))\f$ as a kumi::tuple.
+  //!     - For an element of dimension 4 or more, the [extension](@ref math_background) of the complex function.
   //!
   //!  @groupheader{External references}
   //!   *  [Wolfram MathWorld: Airy Functions](https://mathworld.wolfram.com/AiryFunctions.html)
