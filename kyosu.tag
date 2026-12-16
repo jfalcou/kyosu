@@ -530,42 +530,42 @@
     <member kind="typedef">
       <type>typename as_cayley_dickson_n&lt; Dim, Ts... &gt;::type</type>
       <name>as_cayley_dickson_n_t</name>
-      <anchorfile>group__kyosu__traits.html</anchorfile>
+      <anchorfile>group__kyosu__as__cayley__dickson__n__t.html</anchorfile>
       <anchor>ga8f185ca9780dc6cec632805d9cd71463</anchor>
       <arglist></arglist>
     </member>
     <member kind="typedef">
       <type>typename as_cayley_dickson&lt; Ts... &gt;::type</type>
       <name>as_cayley_dickson_t</name>
-      <anchorfile>group__kyosu__traits.html</anchorfile>
+      <anchorfile>group__kyosu__as__cayley__dickson__t.html</anchorfile>
       <anchor>ga15c8de6cae864e2052c544b275ee2fb2</anchor>
       <arglist></arglist>
     </member>
     <member kind="typedef">
       <type>typename as_real_type&lt; T &gt;::type</type>
       <name>as_real_type_t</name>
-      <anchorfile>group__kyosu__traits.html</anchorfile>
+      <anchorfile>group__kyosu__as__real__type__t.html</anchorfile>
       <anchor>ga6637bd6d8f6205889825bef54cef64e6</anchor>
       <arglist></arglist>
     </member>
     <member kind="typedef">
       <type>as_cayley_dickson_n_t&lt; 2, T &gt;</type>
       <name>complex_t</name>
-      <anchorfile>group__kyosu__types.html</anchorfile>
+      <anchorfile>group__kyosu__complex__t.html</anchorfile>
       <anchor>ga10a5d4f4bdbbbc385c544fb41c7d628e</anchor>
       <arglist></arglist>
     </member>
     <member kind="typedef">
       <type>as_cayley_dickson_n_t&lt; 8, T &gt;</type>
       <name>octonion_t</name>
-      <anchorfile>group__kyosu__types.html</anchorfile>
+      <anchorfile>group__kyosu__octonion__t.html</anchorfile>
       <anchor>ga403b1334a805ef696b3ab5640d550cff</anchor>
       <arglist></arglist>
     </member>
     <member kind="typedef">
       <type>as_cayley_dickson_n_t&lt; 4, T &gt;</type>
       <name>quaternion_t</name>
-      <anchorfile>group__kyosu__types.html</anchorfile>
+      <anchorfile>group__kyosu__quaternion__t.html</anchorfile>
       <anchor>ga43659263f005aec8e7e223b889004a22</anchor>
       <arglist></arglist>
     </member>
@@ -635,21 +635,21 @@
     <member kind="variable">
       <type>constexpr auto</type>
       <name>airy</name>
-      <anchorfile>group__kyosu__functions.html</anchorfile>
+      <anchorfile>group__kyosu__airy.html</anchorfile>
       <anchor>ga5eaefb7155f0e19a08aac86894e15ea5</anchor>
       <arglist></arglist>
     </member>
     <member kind="variable">
       <type>constexpr auto</type>
       <name>airy_ai</name>
-      <anchorfile>group__kyosu__functions.html</anchorfile>
+      <anchorfile>group__kyosu__airy__ai.html</anchorfile>
       <anchor>ga5948fbb1b7a58b9ff1c9467a0b77be0f</anchor>
       <arglist></arglist>
     </member>
     <member kind="variable">
       <type>constexpr auto</type>
       <name>airy_bi</name>
-      <anchorfile>group__kyosu__functions.html</anchorfile>
+      <anchorfile>group__kyosu__airy__bi.html</anchorfile>
       <anchor>gac37d1f06afdad8528d6653a7aa222e3c</anchor>
       <arglist></arglist>
     </member>
@@ -733,35 +733,35 @@
     <member kind="variable">
       <type>constexpr auto</type>
       <name>bessel_h</name>
-      <anchorfile>group__kyosu__functions.html</anchorfile>
+      <anchorfile>group__kyosu__bessel__h.html</anchorfile>
       <anchor>gafe5569de01f5c7bfda7d45ea913efabd</anchor>
       <arglist></arglist>
     </member>
     <member kind="variable">
       <type>constexpr auto</type>
       <name>bessel_i</name>
-      <anchorfile>group__kyosu__functions.html</anchorfile>
+      <anchorfile>group__kyosu__bessel__i.html</anchorfile>
       <anchor>gade570e8c539c4f9b1dd3f9ecc39eb40d</anchor>
       <arglist></arglist>
     </member>
     <member kind="variable">
       <type>constexpr auto</type>
       <name>bessel_j</name>
-      <anchorfile>group__kyosu__functions.html</anchorfile>
+      <anchorfile>group__kyosu__bessel__j.html</anchorfile>
       <anchor>ga95e9a9abb18194231e8b69601f54e646</anchor>
       <arglist></arglist>
     </member>
     <member kind="variable">
       <type>constexpr auto</type>
       <name>bessel_k</name>
-      <anchorfile>group__kyosu__functions.html</anchorfile>
+      <anchorfile>group__kyosu__bessel__k.html</anchorfile>
       <anchor>gaa20ef30d4f5929be9633838012192da5</anchor>
       <arglist></arglist>
     </member>
     <member kind="variable">
       <type>constexpr auto</type>
       <name>bessel_y</name>
-      <anchorfile>group__kyosu__functions.html</anchorfile>
+      <anchorfile>group__kyosu__bessel__y.html</anchorfile>
       <anchor>ga7878fccd07f718a5c10d351e7433a022</anchor>
       <arglist></arglist>
     </member>
@@ -894,7 +894,7 @@
     <member kind="variable">
       <type>constexpr unsigned int</type>
       <name>dimension_v</name>
-      <anchorfile>group__kyosu__traits.html</anchorfile>
+      <anchorfile>group__kyosu__dimension__v.html</anchorfile>
       <anchor>gab76e6a5196c280967c692c2139d8301e</anchor>
       <arglist></arglist>
     </member>
@@ -2305,6 +2305,9 @@
     <subgroup>kyosu_acsch</subgroup>
     <subgroup>kyosu_add</subgroup>
     <subgroup>kyosu_agd</subgroup>
+    <subgroup>kyosu_airy</subgroup>
+    <subgroup>kyosu_airy_ai</subgroup>
+    <subgroup>kyosu_airy_bi</subgroup>
     <subgroup>kyosu_am</subgroup>
     <subgroup>kyosu_arg</subgroup>
     <subgroup>kyosu_asec</subgroup>
@@ -2315,6 +2318,11 @@
     <subgroup>kyosu_atan</subgroup>
     <subgroup>kyosu_atanh</subgroup>
     <subgroup>kyosu_average</subgroup>
+    <subgroup>kyosu_bessel_h</subgroup>
+    <subgroup>kyosu_bessel_i</subgroup>
+    <subgroup>kyosu_bessel_j</subgroup>
+    <subgroup>kyosu_bessel_k</subgroup>
+    <subgroup>kyosu_bessel_y</subgroup>
     <subgroup>kyosu_beta</subgroup>
     <subgroup>kyosu_cbrt</subgroup>
     <subgroup>kyosu_ceil</subgroup>
@@ -2483,62 +2491,6 @@
     <subgroup>kyosu_agnostic</subgroup>
     <subgroup>kyosu_complex</subgroup>
     <subgroup>kyosu_quaternion</subgroup>
-    <member kind="variable">
-      <type>constexpr auto</type>
-      <name>kyosu::airy</name>
-      <anchorfile>group__kyosu__functions.html</anchorfile>
-      <anchor>ga5eaefb7155f0e19a08aac86894e15ea5</anchor>
-      <arglist></arglist>
-    </member>
-    <member kind="variable">
-      <type>constexpr auto</type>
-      <name>kyosu::airy_ai</name>
-      <anchorfile>group__kyosu__functions.html</anchorfile>
-      <anchor>ga5948fbb1b7a58b9ff1c9467a0b77be0f</anchor>
-      <arglist></arglist>
-    </member>
-    <member kind="variable">
-      <type>constexpr auto</type>
-      <name>kyosu::airy_bi</name>
-      <anchorfile>group__kyosu__functions.html</anchorfile>
-      <anchor>gac37d1f06afdad8528d6653a7aa222e3c</anchor>
-      <arglist></arglist>
-    </member>
-    <member kind="variable">
-      <type>constexpr auto</type>
-      <name>kyosu::bessel_h</name>
-      <anchorfile>group__kyosu__functions.html</anchorfile>
-      <anchor>gafe5569de01f5c7bfda7d45ea913efabd</anchor>
-      <arglist></arglist>
-    </member>
-    <member kind="variable">
-      <type>constexpr auto</type>
-      <name>kyosu::bessel_i</name>
-      <anchorfile>group__kyosu__functions.html</anchorfile>
-      <anchor>gade570e8c539c4f9b1dd3f9ecc39eb40d</anchor>
-      <arglist></arglist>
-    </member>
-    <member kind="variable">
-      <type>constexpr auto</type>
-      <name>kyosu::bessel_j</name>
-      <anchorfile>group__kyosu__functions.html</anchorfile>
-      <anchor>ga95e9a9abb18194231e8b69601f54e646</anchor>
-      <arglist></arglist>
-    </member>
-    <member kind="variable">
-      <type>constexpr auto</type>
-      <name>kyosu::bessel_k</name>
-      <anchorfile>group__kyosu__functions.html</anchorfile>
-      <anchor>gaa20ef30d4f5929be9633838012192da5</anchor>
-      <arglist></arglist>
-    </member>
-    <member kind="variable">
-      <type>constexpr auto</type>
-      <name>kyosu::bessel_y</name>
-      <anchorfile>group__kyosu__functions.html</anchorfile>
-      <anchor>ga7878fccd07f718a5c10d351e7433a022</anchor>
-      <arglist></arglist>
-    </member>
   </compound>
   <compound kind="group">
     <name>kyosu_constants</name>
@@ -2555,37 +2507,13 @@
     <name>kyosu_traits</name>
     <title>Cayley-Dickson traits</title>
     <filename>group__kyosu__traits.html</filename>
+    <subgroup>kyosu_as_cayley_dickson_n_t</subgroup>
+    <subgroup>kyosu_as_cayley_dickson_t</subgroup>
+    <subgroup>kyosu_as_real_type_t</subgroup>
+    <subgroup>kyosu_dimension_v</subgroup>
     <class kind="struct">kyosu::as_real</class>
     <class kind="struct">kyosu::promoting_elementwise_callable</class>
     <class kind="struct">kyosu::promoting_strict_elementwise_callable</class>
-    <member kind="typedef">
-      <type>typename as_cayley_dickson_n&lt; Dim, Ts... &gt;::type</type>
-      <name>kyosu::as_cayley_dickson_n_t</name>
-      <anchorfile>group__kyosu__traits.html</anchorfile>
-      <anchor>ga8f185ca9780dc6cec632805d9cd71463</anchor>
-      <arglist></arglist>
-    </member>
-    <member kind="typedef">
-      <type>typename as_cayley_dickson&lt; Ts... &gt;::type</type>
-      <name>kyosu::as_cayley_dickson_t</name>
-      <anchorfile>group__kyosu__traits.html</anchorfile>
-      <anchor>ga15c8de6cae864e2052c544b275ee2fb2</anchor>
-      <arglist></arglist>
-    </member>
-    <member kind="typedef">
-      <type>typename as_real_type&lt; T &gt;::type</type>
-      <name>kyosu::as_real_type_t</name>
-      <anchorfile>group__kyosu__traits.html</anchorfile>
-      <anchor>ga6637bd6d8f6205889825bef54cef64e6</anchor>
-      <arglist></arglist>
-    </member>
-    <member kind="variable">
-      <type>constexpr unsigned int</type>
-      <name>kyosu::dimension_v</name>
-      <anchorfile>group__kyosu__traits.html</anchorfile>
-      <anchor>gab76e6a5196c280967c692c2139d8301e</anchor>
-      <arglist></arglist>
-    </member>
   </compound>
   <compound kind="group">
     <name>kyosu_complex</name>
@@ -2621,28 +2549,10 @@
     <name>kyosu_types</name>
     <title>Types</title>
     <filename>group__kyosu__types.html</filename>
+    <subgroup>kyosu_complex_t</subgroup>
+    <subgroup>kyosu_octonion_t</subgroup>
+    <subgroup>kyosu_quaternion_t</subgroup>
     <class kind="struct">kyosu::cayley_dickson</class>
-    <member kind="typedef">
-      <type>as_cayley_dickson_n_t&lt; 2, T &gt;</type>
-      <name>kyosu::complex_t</name>
-      <anchorfile>group__kyosu__types.html</anchorfile>
-      <anchor>ga10a5d4f4bdbbbc385c544fb41c7d628e</anchor>
-      <arglist></arglist>
-    </member>
-    <member kind="typedef">
-      <type>as_cayley_dickson_n_t&lt; 8, T &gt;</type>
-      <name>kyosu::octonion_t</name>
-      <anchorfile>group__kyosu__types.html</anchorfile>
-      <anchor>ga403b1334a805ef696b3ab5640d550cff</anchor>
-      <arglist></arglist>
-    </member>
-    <member kind="typedef">
-      <type>as_cayley_dickson_n_t&lt; 4, T &gt;</type>
-      <name>kyosu::quaternion_t</name>
-      <anchorfile>group__kyosu__types.html</anchorfile>
-      <anchor>ga43659263f005aec8e7e223b889004a22</anchor>
-      <arglist></arglist>
-    </member>
   </compound>
   <compound kind="group">
     <name>kyosu_abs</name>
@@ -2753,6 +2663,42 @@
     </member>
   </compound>
   <compound kind="group">
+    <name>kyosu_airy</name>
+    <title>kyosu::airy</title>
+    <filename>group__kyosu__airy.html</filename>
+    <member kind="variable">
+      <type>constexpr auto</type>
+      <name>kyosu::airy</name>
+      <anchorfile>group__kyosu__airy.html</anchorfile>
+      <anchor>ga5eaefb7155f0e19a08aac86894e15ea5</anchor>
+      <arglist></arglist>
+    </member>
+  </compound>
+  <compound kind="group">
+    <name>kyosu_airy_ai</name>
+    <title>kyosu::airy_ai</title>
+    <filename>group__kyosu__airy__ai.html</filename>
+    <member kind="variable">
+      <type>constexpr auto</type>
+      <name>kyosu::airy_ai</name>
+      <anchorfile>group__kyosu__airy__ai.html</anchorfile>
+      <anchor>ga5948fbb1b7a58b9ff1c9467a0b77be0f</anchor>
+      <arglist></arglist>
+    </member>
+  </compound>
+  <compound kind="group">
+    <name>kyosu_airy_bi</name>
+    <title>kyosu::airy_bi</title>
+    <filename>group__kyosu__airy__bi.html</filename>
+    <member kind="variable">
+      <type>constexpr auto</type>
+      <name>kyosu::airy_bi</name>
+      <anchorfile>group__kyosu__airy__bi.html</anchorfile>
+      <anchor>gac37d1f06afdad8528d6653a7aa222e3c</anchor>
+      <arglist></arglist>
+    </member>
+  </compound>
+  <compound kind="group">
     <name>kyosu_align</name>
     <title>kyosu::align</title>
     <filename>group__kyosu__align.html</filename>
@@ -2785,6 +2731,42 @@
       <name>kyosu::arg</name>
       <anchorfile>group__kyosu__arg.html</anchorfile>
       <anchor>gae6b016425d0a624d4391512f4afb64fc</anchor>
+      <arglist></arglist>
+    </member>
+  </compound>
+  <compound kind="group">
+    <name>kyosu_as_cayley_dickson_n_t</name>
+    <title>kyosu::as_cayley_dickson_n_t</title>
+    <filename>group__kyosu__as__cayley__dickson__n__t.html</filename>
+    <member kind="typedef">
+      <type>typename as_cayley_dickson_n&lt; Dim, Ts... &gt;::type</type>
+      <name>kyosu::as_cayley_dickson_n_t</name>
+      <anchorfile>group__kyosu__as__cayley__dickson__n__t.html</anchorfile>
+      <anchor>ga8f185ca9780dc6cec632805d9cd71463</anchor>
+      <arglist></arglist>
+    </member>
+  </compound>
+  <compound kind="group">
+    <name>kyosu_as_cayley_dickson_t</name>
+    <title>kyosu::as_cayley_dickson_t</title>
+    <filename>group__kyosu__as__cayley__dickson__t.html</filename>
+    <member kind="typedef">
+      <type>typename as_cayley_dickson&lt; Ts... &gt;::type</type>
+      <name>kyosu::as_cayley_dickson_t</name>
+      <anchorfile>group__kyosu__as__cayley__dickson__t.html</anchorfile>
+      <anchor>ga15c8de6cae864e2052c544b275ee2fb2</anchor>
+      <arglist></arglist>
+    </member>
+  </compound>
+  <compound kind="group">
+    <name>kyosu_as_real_type_t</name>
+    <title>kyosu::as_real_type_t</title>
+    <filename>group__kyosu__as__real__type__t.html</filename>
+    <member kind="typedef">
+      <type>typename as_real_type&lt; T &gt;::type</type>
+      <name>kyosu::as_real_type_t</name>
+      <anchorfile>group__kyosu__as__real__type__t.html</anchorfile>
+      <anchor>ga6637bd6d8f6205889825bef54cef64e6</anchor>
       <arglist></arglist>
     </member>
   </compound>
@@ -2885,6 +2867,66 @@
     </member>
   </compound>
   <compound kind="group">
+    <name>kyosu_bessel_h</name>
+    <title>kyosu::bessel_h</title>
+    <filename>group__kyosu__bessel__h.html</filename>
+    <member kind="variable">
+      <type>constexpr auto</type>
+      <name>kyosu::bessel_h</name>
+      <anchorfile>group__kyosu__bessel__h.html</anchorfile>
+      <anchor>gafe5569de01f5c7bfda7d45ea913efabd</anchor>
+      <arglist></arglist>
+    </member>
+  </compound>
+  <compound kind="group">
+    <name>kyosu_bessel_i</name>
+    <title>kyosu::bessel_i</title>
+    <filename>group__kyosu__bessel__i.html</filename>
+    <member kind="variable">
+      <type>constexpr auto</type>
+      <name>kyosu::bessel_i</name>
+      <anchorfile>group__kyosu__bessel__i.html</anchorfile>
+      <anchor>gade570e8c539c4f9b1dd3f9ecc39eb40d</anchor>
+      <arglist></arglist>
+    </member>
+  </compound>
+  <compound kind="group">
+    <name>kyosu_bessel_j</name>
+    <title>kyosu::bessel_j</title>
+    <filename>group__kyosu__bessel__j.html</filename>
+    <member kind="variable">
+      <type>constexpr auto</type>
+      <name>kyosu::bessel_j</name>
+      <anchorfile>group__kyosu__bessel__j.html</anchorfile>
+      <anchor>ga95e9a9abb18194231e8b69601f54e646</anchor>
+      <arglist></arglist>
+    </member>
+  </compound>
+  <compound kind="group">
+    <name>kyosu_bessel_k</name>
+    <title>kyosu::bessel_k</title>
+    <filename>group__kyosu__bessel__k.html</filename>
+    <member kind="variable">
+      <type>constexpr auto</type>
+      <name>kyosu::bessel_k</name>
+      <anchorfile>group__kyosu__bessel__k.html</anchorfile>
+      <anchor>gaa20ef30d4f5929be9633838012192da5</anchor>
+      <arglist></arglist>
+    </member>
+  </compound>
+  <compound kind="group">
+    <name>kyosu_bessel_y</name>
+    <title>kyosu::bessel_y</title>
+    <filename>group__kyosu__bessel__y.html</filename>
+    <member kind="variable">
+      <type>constexpr auto</type>
+      <name>kyosu::bessel_y</name>
+      <anchorfile>group__kyosu__bessel__y.html</anchorfile>
+      <anchor>ga7878fccd07f718a5c10d351e7433a022</anchor>
+      <arglist></arglist>
+    </member>
+  </compound>
+  <compound kind="group">
     <name>kyosu_beta</name>
     <title>kyosu::beta</title>
     <filename>group__kyosu__beta.html</filename>
@@ -2953,6 +2995,18 @@
       <name>kyosu::commutator</name>
       <anchorfile>group__kyosu__commutator.html</anchorfile>
       <anchor>gacdb90f1b3fb7481bdb308a74224e8b38</anchor>
+      <arglist></arglist>
+    </member>
+  </compound>
+  <compound kind="group">
+    <name>kyosu_complex_t</name>
+    <title>kyosu::complex_t</title>
+    <filename>group__kyosu__complex__t.html</filename>
+    <member kind="typedef">
+      <type>as_cayley_dickson_n_t&lt; 2, T &gt;</type>
+      <name>kyosu::complex_t</name>
+      <anchorfile>group__kyosu__complex__t.html</anchorfile>
+      <anchor>ga10a5d4f4bdbbbc385c544fb41c7d628e</anchor>
       <arglist></arglist>
     </member>
   </compound>
@@ -3085,6 +3139,18 @@
       <name>kyosu::digamma</name>
       <anchorfile>group__kyosu__digamma.html</anchorfile>
       <anchor>gab9af9dd4c0b41ba6ce2171fd8192e7de</anchor>
+      <arglist></arglist>
+    </member>
+  </compound>
+  <compound kind="group">
+    <name>kyosu_dimension_v</name>
+    <title>kyosu::dimension_v</title>
+    <filename>group__kyosu__dimension__v.html</filename>
+    <member kind="variable">
+      <type>constexpr unsigned int</type>
+      <name>kyosu::dimension_v</name>
+      <anchorfile>group__kyosu__dimension__v.html</anchorfile>
+      <anchor>gab76e6a5196c280967c692c2139d8301e</anchor>
       <arglist></arglist>
     </member>
   </compound>
@@ -4503,6 +4569,18 @@
     </member>
   </compound>
   <compound kind="group">
+    <name>kyosu_octonion_t</name>
+    <title>kyosu::octonion_t</title>
+    <filename>group__kyosu__octonion__t.html</filename>
+    <member kind="typedef">
+      <type>as_cayley_dickson_n_t&lt; 8, T &gt;</type>
+      <name>kyosu::octonion_t</name>
+      <anchorfile>group__kyosu__octonion__t.html</anchorfile>
+      <anchor>ga403b1334a805ef696b3ab5640d550cff</anchor>
+      <arglist></arglist>
+    </member>
+  </compound>
+  <compound kind="group">
     <name>kyosu_omega</name>
     <title>kyosu::omega</title>
     <filename>group__kyosu__omega.html</filename>
@@ -4595,6 +4673,18 @@
       <name>kyosu::pure</name>
       <anchorfile>group__kyosu__pure.html</anchorfile>
       <anchor>gab1c81e9ddeb944ba56779a613452909b</anchor>
+      <arglist></arglist>
+    </member>
+  </compound>
+  <compound kind="group">
+    <name>kyosu_quaternion_t</name>
+    <title>kyosu::quaternion_t</title>
+    <filename>group__kyosu__quaternion__t.html</filename>
+    <member kind="typedef">
+      <type>as_cayley_dickson_n_t&lt; 4, T &gt;</type>
+      <name>kyosu::quaternion_t</name>
+      <anchorfile>group__kyosu__quaternion__t.html</anchorfile>
+      <anchor>ga43659263f005aec8e7e223b889004a22</anchor>
       <arglist></arglist>
     </member>
   </compound>

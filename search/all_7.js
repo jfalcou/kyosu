@@ -12,7 +12,7 @@ var searchData=
   ['dimension_202_3a_20order_30',['Dimension 2: order',['../math_background.html#autotoc_md67',1,'']]],
   ['dimension_204_3a_20commutativity_31',['Dimension 4: commutativity',['../math_background.html#autotoc_md68',1,'']]],
   ['dimension_208_3a_20associativity_32',['Dimension 8: associativity',['../math_background.html#autotoc_md69',1,'']]],
-  ['dimension_5fv_33',['dimension_v',['../group__kyosu__traits.html#gab76e6a5196c280967c692c2139d8301e',1,'kyosu']]],
+  ['dimension_5fv_33',['dimension_v',['../group__kyosu__dimension__v.html#gab76e6a5196c280967c692c2139d8301e',1,'kyosu']]],
   ['dist_34',['dist',['../group__kyosu__dist.html#ga05d99d8cf767a2ec1d7806916bc22f00',1,'kyosu::dist']]],
   ['div_35',['div',['../group__kyosu__div.html#ga435faee7fb66f5162ffb64397a878db9',1,'kyosu::div']]],
   ['division_20and_20the_20norm_39',['Dimension 16: alternativity, division, and the norm',['../math_background.html#autotoc_md70',1,'']]],

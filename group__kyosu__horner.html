@@ -137,10 +137,9 @@ $(function(){initNavTree('group__kyosu__horner.html','',''); });
   <div class="headertitle"><div class="title">kyosu::horner <div class="ingroups"><a class="el" href="group__kyosu__functions.html">Cayley-Dickson Functions</a> &raquo; <a class="el" href="group__kyosu__agnostic.html">Algebra-agnostic functions</a></div></div></div>
 </div><!--header-->
 <div class="contents">
-
-<p>Implement the horner scheme to evaluate polynomials.  
-<a href="#details">More...</a></p>
-<table class="memberdecls">
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
+<div class="textblock"><p>Implement the horner scheme to evaluate polynomials. </p>
+</div><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
 Variables</h2></td></tr>
 <tr class="memitem:gaeed0a0dd100ddf05147ded0ba505a5af" id="r_gaeed0a0dd100ddf05147ded0ba505a5af"><td class="memItemLeft">constexpr auto&#160;</td><td class="memItemRight"><a class="el" href="#gaeed0a0dd100ddf05147ded0ba505a5af">kyosu::horner</a> = <a class="elRef" href="https://jfalcou.github.io/eve/group__eve__extensions.html#ga406269d77123b31f9bc18b38b78c8e25">eve::functor</a>&lt;horner_t&gt;</td></tr>
@@ -187,10 +186,13 @@ Variables</h2></td></tr>
 <div class="line">}</div>
 <div class="ttc" id="agroup__kyosu__horner_html_gaeed0a0dd100ddf05147ded0ba505a5af"><div class="ttname"><a href="#gaeed0a0dd100ddf05147ded0ba505a5af">kyosu::horner</a></div><div class="ttdeci">constexpr auto horner</div><div class="ttdef"><b>Definition</b> horner.hpp:105</div></div>
 <div class="ttc" id="anamespacekyosu_html"><div class="ttname"><a href="namespacekyosu.html">kyosu</a></div><div class="ttdoc">Main KYOSU namespace.</div><div class="ttdef"><b>Definition</b> cinf.hpp:13</div></div>
-</div><!-- fragment --><p>! <b>Parameters</b> </p><pre class="fragment"> * `x` :  real or cayley-dickson argument.
- * `coefs...` :  real or cayley-dickson arguments. The coefficients by decreasing power order
- * `tup` : kumi tuple containing The coefficients by decreasing power order.
-</pre><p><b>Return value</b></p>
+</div><!-- fragment --><p><b>Parameters</b></p>
+<ul>
+<li><span class="tt">x</span> : real or cayley-dickson argument.</li>
+<li><span class="tt">coefs...</span> : real or cayley-dickson arguments. The coefficients by decreasing power order</li>
+<li><span class="tt">tup</span> : kumi tuple containing The coefficients by decreasing power order.</li>
+</ul>
+<p><b>Return value</b></p>
 <ol type="1">
 <li>Polynom is evaluated at x the other inputs are the polynomial coefficients. The value of the polynom at <span class="tt">x</span> is returned, according to the formula: \(\displaystyle p(x) = (((a_0x+a_1)x+ ... )x + a_{n-1})\).<br  />
  For non commutative cases it is a left-horner scheme.</li>

@@ -133,16 +133,25 @@ $(function(){initNavTree('group__kyosu__traits.html','',''); });
 
 <div class="header">
   <div class="summary">
-<a href="#nested-classes">Classes</a> &#124;
-<a href="#typedef-members">Typedefs</a> &#124;
-<a href="#var-members">Variables</a>  </div>
+<a href="#groups">Topics</a> &#124;
+<a href="#nested-classes">Classes</a>  </div>
   <div class="headertitle"><div class="title">Cayley-Dickson traits </div></div>
 </div><!--header-->
 <div class="contents">
-
-<p>Type traits reporting on the algebra a type belongs to.  
-<a href="#details">More...</a></p>
-<table class="memberdecls">
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
+<div class="textblock"><p>Type traits reporting on the algebra a type belongs to. </p>
+</div><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-groups" class="groupheader"><a id="groups" name="groups"></a>
+Topics</h2></td></tr>
+<tr class="memitem:kyosu_5Fas_5Fcayley_5Fdickson_5Fn_5Ft" id="r_kyosu_5Fas_5Fcayley_5Fdickson_5Fn_5Ft"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__as__cayley__dickson__n__t.html">kyosu::as_cayley_dickson_n_t</a></td></tr>
+<tr class="memdesc:group__kyosu__as__cayley__dickson__n__t"><td class="mdescLeft">&#160;</td><td class="mdescRight">Cayley-Dickson type of a given dimension. <br /></td></tr>
+<tr class="memitem:kyosu_5Fas_5Fcayley_5Fdickson_5Ft" id="r_kyosu_5Fas_5Fcayley_5Fdickson_5Ft"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__as__cayley__dickson__t.html">kyosu::as_cayley_dickson_t</a></td></tr>
+<tr class="memdesc:group__kyosu__as__cayley__dickson__t"><td class="mdescLeft">&#160;</td><td class="mdescRight">Cayley-Dickson type of the largest dimension among a series of types. <br /></td></tr>
+<tr class="memitem:kyosu_5Fas_5Freal_5Ftype_5Ft" id="r_kyosu_5Fas_5Freal_5Ftype_5Ft"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__as__real__type__t.html">kyosu::as_real_type_t</a></td></tr>
+<tr class="memdesc:group__kyosu__as__real__type__t"><td class="mdescLeft">&#160;</td><td class="mdescRight">Real type associated to a Cayley-Dickson-like type. <br /></td></tr>
+<tr class="memitem:kyosu_5Fdimension_5Fv" id="r_kyosu_5Fdimension_5Fv"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__dimension__v.html">kyosu::dimension_v</a></td></tr>
+<tr class="memdesc:group__kyosu__dimension__v"><td class="mdescLeft">&#160;</td><td class="mdescRight">Number of dimensions of the algebra containing a given type. <br /></td></tr>
+</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
 <tr class="memitem:kyosu_3A_3Aas_5Freal_3C_20T_20_3E" id="r_kyosu_3A_3Aas_5Freal_3C_20T_20_3E"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structkyosu_1_1as__real.html">kyosu::as_real&lt; T &gt;</a></td></tr>
@@ -151,142 +160,7 @@ Classes</h2></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">CRTP base for a kyosu callable that answers a complex to a real argument.  <a href="structkyosu_1_1promoting__elementwise__callable.html#details">More...</a><br /></td></tr>
 <tr class="memitem:kyosu_3A_3Apromoting_5Fstrict_5Felementwise_5Fcallable_3C_20Func_2C_20OptionsValues_2C_20Options_20_3E" id="r_kyosu_3A_3Apromoting_5Fstrict_5Felementwise_5Fcallable_3C_20Func_2C_20OptionsValues_2C_20Options_20_3E"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structkyosu_1_1promoting__strict__elementwise__callable.html">kyosu::promoting_strict_elementwise_callable&lt; Func, OptionsValues, Options &gt;</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">The eve::strict_elementwise_callable counterpart of <a class="el" href="structkyosu_1_1promoting__elementwise__callable.html" title="CRTP base for a kyosu callable that answers a complex to a real argument.">kyosu::promoting_elementwise_callable</a>.  <a href="structkyosu_1_1promoting__strict__elementwise__callable.html#details">More...</a><br /></td></tr>
-</table><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 id="header-typedef-members" class="groupheader"><a id="typedef-members" name="typedef-members"></a>
-Typedefs</h2></td></tr>
-<tr class="memitem:ga8f185ca9780dc6cec632805d9cd71463" id="r_ga8f185ca9780dc6cec632805d9cd71463"><td class="memTemplParams" colspan="2">template&lt;unsigned int Dim, typename... Ts&gt; </td></tr>
-<tr class="memitem:ga8f185ca9780dc6cec632805d9cd71463 template"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="#ga8f185ca9780dc6cec632805d9cd71463">kyosu::as_cayley_dickson_n_t</a> = typename as_cayley_dickson_n&lt;Dim, Ts...&gt;<a class="el" href="structkyosu_1_1complexify__if.html">::type</a></td></tr>
-<tr class="memdesc:ga8f185ca9780dc6cec632805d9cd71463"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes a Cayley-Dickson type of a given dimension.  <br /></td></tr>
-<tr class="memitem:ga15c8de6cae864e2052c544b275ee2fb2" id="r_ga15c8de6cae864e2052c544b275ee2fb2"><td class="memTemplParams" colspan="2">template&lt;typename... Ts&gt; </td></tr>
-<tr class="memitem:ga15c8de6cae864e2052c544b275ee2fb2 template"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="#ga15c8de6cae864e2052c544b275ee2fb2">kyosu::as_cayley_dickson_t</a> = typename as_cayley_dickson&lt;Ts...&gt;<a class="el" href="structkyosu_1_1complexify__if.html">::type</a></td></tr>
-<tr class="memdesc:ga15c8de6cae864e2052c544b275ee2fb2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the best fitting Cayley-Dickson type from a series of types.  <br /></td></tr>
-<tr class="memitem:ga6637bd6d8f6205889825bef54cef64e6" id="r_ga6637bd6d8f6205889825bef54cef64e6"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
-<tr class="memitem:ga6637bd6d8f6205889825bef54cef64e6 template"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="#ga6637bd6d8f6205889825bef54cef64e6">kyosu::as_real_type_t</a> = typename as_real_type&lt;T&gt;<a class="el" href="structkyosu_1_1complexify__if.html">::type</a></td></tr>
-<tr class="memdesc:ga6637bd6d8f6205889825bef54cef64e6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compute the real type associated to a Cayley-Dickson-like type.  <br /></td></tr>
-</table><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
-Variables</h2></td></tr>
-<tr class="memitem:gab76e6a5196c280967c692c2139d8301e" id="r_gab76e6a5196c280967c692c2139d8301e"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
-<tr class="memitem:gab76e6a5196c280967c692c2139d8301e template"><td class="memItemLeft">constexpr unsigned int&#160;</td><td class="memItemRight"><a class="el" href="#gab76e6a5196c280967c692c2139d8301e">kyosu::dimension_v</a> = *implementation - defined*</td></tr>
-<tr class="memdesc:gab76e6a5196c280967c692c2139d8301e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Obtains the number of dimensions of the algebra containing a given type.  <br /></td></tr>
 </table>
-<a name="doc-typedef-members" id="doc-typedef-members"></a><h2 id="header-doc-typedef-members" class="groupheader">Typedef Documentation</h2>
-<a id="ga8f185ca9780dc6cec632805d9cd71463" name="ga8f185ca9780dc6cec632805d9cd71463"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga8f185ca9780dc6cec632805d9cd71463">&#9670;&#160;</a></span>as_cayley_dickson_n_t</h2>
-
-<div class="memitem">
-<div class="memproto">
-<div class="memtemplate">
-template&lt;unsigned int Dim, typename... Ts&gt; </div>
-      <table class="memname">
-        <tr>
-          <td class="memname">using <a class="el" href="#ga8f185ca9780dc6cec632805d9cd71463">kyosu::as_cayley_dickson_n_t</a> = typename as_cayley_dickson_n&lt;Dim, Ts...&gt;<a class="el" href="structkyosu_1_1complexify__if.html">::type</a></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p><code>#include &lt;kyosu/types/traits.hpp&gt;</code></p>
-
-<p>Computes a Cayley-Dickson type of a given dimension. </p>
-<dl class="tparams"><dt>Template Parameters</dt><dd>
-  <table class="tparams">
-    <tr><td class="paramname">Dim</td><td>Dimension of the Cayley-Dickson algebra to use. </td></tr>
-    <tr><td class="paramname">Ts</td><td>Types used to compute the Cayley-Dickson underlying type. </td></tr>
-  </table>
-  </dd>
-</dl>
-
-</div>
-</div>
-<a id="ga15c8de6cae864e2052c544b275ee2fb2" name="ga15c8de6cae864e2052c544b275ee2fb2"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga15c8de6cae864e2052c544b275ee2fb2">&#9670;&#160;</a></span>as_cayley_dickson_t</h2>
-
-<div class="memitem">
-<div class="memproto">
-<div class="memtemplate">
-template&lt;typename... Ts&gt; </div>
-      <table class="memname">
-        <tr>
-          <td class="memname">using <a class="el" href="#ga15c8de6cae864e2052c544b275ee2fb2">kyosu::as_cayley_dickson_t</a> = typename as_cayley_dickson&lt;Ts...&gt;<a class="el" href="structkyosu_1_1complexify__if.html">::type</a></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p><code>#include &lt;kyosu/types/traits.hpp&gt;</code></p>
-
-<p>Computes the best fitting Cayley-Dickson type from a series of types. </p>
-<dl class="tparams"><dt>Template Parameters</dt><dd>
-  <table class="tparams">
-    <tr><td class="paramname">Ts</td><td>Types used to compute the Cayley-Dickson underlying type. </td></tr>
-  </table>
-  </dd>
-</dl>
-
-</div>
-</div>
-<a id="ga6637bd6d8f6205889825bef54cef64e6" name="ga6637bd6d8f6205889825bef54cef64e6"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga6637bd6d8f6205889825bef54cef64e6">&#9670;&#160;</a></span>as_real_type_t</h2>
-
-<div class="memitem">
-<div class="memproto">
-<div class="memtemplate">
-template&lt;typename T&gt; </div>
-      <table class="memname">
-        <tr>
-          <td class="memname">using <a class="el" href="#ga6637bd6d8f6205889825bef54cef64e6">kyosu::as_real_type_t</a> = typename as_real_type&lt;T&gt;<a class="el" href="structkyosu_1_1complexify__if.html">::type</a></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p><code>#include &lt;kyosu/types/traits.hpp&gt;</code></p>
-
-<p>Compute the real type associated to a Cayley-Dickson-like type. </p>
-<dl class="tparams"><dt>Template Parameters</dt><dd>
-  <table class="tparams">
-    <tr><td class="paramname">T</td><td>Type to convert to a real type. </td></tr>
-  </table>
-  </dd>
-</dl>
-
-</div>
-</div>
-<a name="doc-var-members" id="doc-var-members"></a><h2 id="header-doc-var-members" class="groupheader">Variable Documentation</h2>
-<a id="gab76e6a5196c280967c692c2139d8301e" name="gab76e6a5196c280967c692c2139d8301e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gab76e6a5196c280967c692c2139d8301e">&#9670;&#160;</a></span>dimension_v</h2>
-
-<div class="memitem">
-<div class="memproto">
-<div class="memtemplate">
-template&lt;typename T&gt; </div>
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">unsigned int kyosu::dimension_v = *implementation - defined*</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p><code>#include &lt;kyosu/types/traits.hpp&gt;</code></p>
-
-<p>Obtains the number of dimensions of the algebra containing a given type. </p>
-<p>If <span class="tt">T</span> satisfies <a class="el" href="conceptkyosu_1_1concepts_1_1cayley__dickson.html" title="General Cayley-dickson concept.">kyosu::concepts::cayley_dickson</a>, evaluates to the number of dimension of the smallest Cayley-Dickson algebra in which any instance of <span class="tt">T</span> can be represented.</p>
-<p>If <span class="tt">T</span> models a value of \(\mathbb{R}\), evaluates to 1.</p>
-<dl class="tparams"><dt>Template Parameters</dt><dd>
-  <table class="tparams">
-    <tr><td class="paramname">T</td><td>Type to analyze. </td></tr>
-  </table>
-  </dd>
-</dl>
-
-</div>
-</div>
 </div><!-- contents -->
 </div><!-- doc-content -->
 </div><!-- container -->

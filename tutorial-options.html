@@ -167,7 +167,7 @@ raw</h1>
 <div class="line"> </div>
 <div class="line"><span class="keywordtype">int</span> main()</div>
 <div class="line">{</div>
-<div class="line">  <span class="keyword">using </span>c_t = <a class="code hl_typedef" href="group__kyosu__types.html#ga10a5d4f4bdbbbc385c544fb41c7d628e">kyosu::complex_t&lt;double&gt;</a>;</div>
+<div class="line">  <span class="keyword">using </span>c_t = <a class="code hl_typedef" href="group__kyosu__complex__t.html#ga10a5d4f4bdbbbc385c544fb41c7d628e">kyosu::complex_t&lt;double&gt;</a>;</div>
 <div class="line"> </div>
 <div class="line">  <span class="comment">// An ordinary value, inside the domain.</span></div>
 <div class="line">  <span class="keyword">auto</span> z = c_t(3., 4.);</div>
@@ -179,8 +179,8 @@ raw</h1>
 <div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;log(0)            = &quot;</span> &lt;&lt; <a class="code hl_variable" href="group__kyosu__log.html#gabc0fe7e42be704597604cc8dec55f4ae">kyosu::log</a>(o)             &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
 <div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;log[raw](0)       = &quot;</span> &lt;&lt; <a class="code hl_variable" href="group__kyosu__log.html#gabc0fe7e42be704597604cc8dec55f4ae">kyosu::log</a>[kyosu::raw](o) &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
 <div class="line">}</div>
+<div class="ttc" id="agroup__kyosu__complex__t_html_ga10a5d4f4bdbbbc385c544fb41c7d628e"><div class="ttname"><a href="group__kyosu__complex__t.html#ga10a5d4f4bdbbbc385c544fb41c7d628e">kyosu::complex_t</a></div><div class="ttdeci">as_cayley_dickson_n_t&lt; 2, T &gt; complex_t</div><div class="ttdef"><b>Definition</b> complex.hpp:24</div></div>
 <div class="ttc" id="agroup__kyosu__log_html_gabc0fe7e42be704597604cc8dec55f4ae"><div class="ttname"><a href="group__kyosu__log.html#gabc0fe7e42be704597604cc8dec55f4ae">kyosu::log</a></div><div class="ttdeci">constexpr auto log</div><div class="ttdef"><b>Definition</b> log.hpp:102</div></div>
-<div class="ttc" id="agroup__kyosu__types_html_ga10a5d4f4bdbbbc385c544fb41c7d628e"><div class="ttname"><a href="group__kyosu__types.html#ga10a5d4f4bdbbbc385c544fb41c7d628e">kyosu::complex_t</a></div><div class="ttdeci">as_cayley_dickson_n_t&lt; 2, T &gt; complex_t</div><div class="ttdoc">Type alias for complex numbers.</div><div class="ttdef"><b>Definition</b> complex.hpp:26</div></div>
 </div><!-- fragment --><p>With the option, the imaginary part loses accuracy on \(3 + 4i\), and turns into a NaN at the origin.</p>
 <h1 class="doxsection"><a class="anchor" id="autotoc_md51"></a>
 radpi</h1>
@@ -196,7 +196,7 @@ radpi</h1>
 <div class="line"><span class="keywordtype">int</span> main()</div>
 <div class="line">{</div>
 <div class="line">  <span class="keyword">auto</span> pi = <a class="code hl_variableRef" href="https://jfalcou.github.io/eve/group__eve__math__constants.html#gad32687fc782ada2bb223abb7722ac694">eve::pi</a>(<a class="code hl_structRef" href="https://jfalcou.github.io/eve/structeve_1_1as.html">eve::as&lt;double&gt;</a>());</div>
-<div class="line">  <span class="keyword">auto</span> z  = <a class="code hl_typedef" href="group__kyosu__types.html#ga10a5d4f4bdbbbc385c544fb41c7d628e">kyosu::complex_t&lt;double&gt;</a>(1., 0.);</div>
+<div class="line">  <span class="keyword">auto</span> z  = <a class="code hl_typedef" href="group__kyosu__complex__t.html#ga10a5d4f4bdbbbc385c544fb41c7d628e">kyosu::complex_t&lt;double&gt;</a>(1., 0.);</div>
 <div class="line"> </div>
 <div class="line">  <span class="comment">// A half turn, where the sine is zero.</span></div>
 <div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;sin(pi * z)          = &quot;</span> &lt;&lt; <a class="code hl_variable" href="group__kyosu__sin.html#ga02b482e44325ab868b423995a9cf9df2">kyosu::sin</a>(pi * z)                &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>

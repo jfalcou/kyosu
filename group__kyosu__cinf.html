@@ -137,10 +137,9 @@ $(function(){initNavTree('group__kyosu__cinf.html','',''); });
   <div class="headertitle"><div class="title">kyosu::cinf <div class="ingroups"><a class="el" href="group__kyosu__constants.html">Cayley-Dickson constants</a></div></div></div>
 </div><!--header-->
 <div class="contents">
-
-<p>Computes the complex-infinite defined as \(\textrm{NaN} + i\, \textrm{inf}\) in the chosen type.  
-<a href="#details">More...</a></p>
-<table class="memberdecls">
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
+<div class="textblock"><p>Computes the complex-infinite defined as \(\textrm{NaN} + i\, \textrm{inf}\) in the chosen type. </p>
+</div><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
 Variables</h2></td></tr>
 <tr class="memitem:ga0c9ef916832ff4cbfbf575bc77f4fb4f" id="r_ga0c9ef916832ff4cbfbf575bc77f4fb4f"><td class="memItemLeft">constexpr auto&#160;</td><td class="memItemRight"><a class="el" href="#ga0c9ef916832ff4cbfbf575bc77f4fb4f">kyosu::cinf</a> = <a class="elRef" href="https://jfalcou.github.io/eve/group__eve__extensions.html#ga406269d77123b31f9bc18b38b78c8e25">eve::functor</a>&lt;cinf_t&gt;</td></tr>
@@ -198,40 +197,40 @@ Variables</h2></td></tr>
 <div class="line"><span class="keywordtype">int</span> main()</div>
 <div class="line">{</div>
 <div class="line">  <span class="keyword">using </span><a class="code hl_structRef" href="https://jfalcou.github.io/eve/structeve_1_1as.html">kyosu::as</a>;</div>
-<div class="line">  <span class="keyword">using </span><a class="code hl_typedef" href="group__kyosu__types.html#ga10a5d4f4bdbbbc385c544fb41c7d628e">kyosu::complex_t</a>;</div>
-<div class="line">  <span class="keyword">using </span><a class="code hl_typedef" href="group__kyosu__types.html#ga43659263f005aec8e7e223b889004a22">kyosu::quaternion_t</a>;</div>
+<div class="line">  <span class="keyword">using </span><a class="code hl_typedef" href="group__kyosu__complex__t.html#ga10a5d4f4bdbbbc385c544fb41c7d628e">kyosu::complex_t</a>;</div>
+<div class="line">  <span class="keyword">using </span><a class="code hl_typedef" href="group__kyosu__quaternion__t.html#ga43659263f005aec8e7e223b889004a22">kyosu::quaternion_t</a>;</div>
 <div class="line"> </div>
 <div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;Real:        \n&quot;</span>;</div>
 <div class="line">  <span class="keyword">auto</span> <a class="code hl_variable" href="#ga0c9ef916832ff4cbfbf575bc77f4fb4f">cinf</a> = <a class="code hl_variable" href="#ga0c9ef916832ff4cbfbf575bc77f4fb4f">kyosu::cinf</a>(<a class="code hl_structRef" href="https://jfalcou.github.io/eve/structeve_1_1as.html">kyosu::as</a>(72.9f));</div>
 <div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;cinf  = &quot;</span> &lt;&lt; <a class="code hl_variable" href="#ga0c9ef916832ff4cbfbf575bc77f4fb4f">cinf</a> &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
 <div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;rec(cinf) = &quot;</span> &lt;&lt; <a class="code hl_variable" href="group__kyosu__rec.html#ga8eac9efc63807af3af63afdc1df00785">kyosu::rec</a>(<a class="code hl_variable" href="#ga0c9ef916832ff4cbfbf575bc77f4fb4f">cinf</a>) &lt;&lt; std::endl;</div>
 <div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;1.0f/cinf = &quot;</span> &lt;&lt; 1.0 / <a class="code hl_variable" href="#ga0c9ef916832ff4cbfbf575bc77f4fb4f">cinf</a> &lt;&lt; std::endl;</div>
-<div class="line">  std::cout &lt;&lt; 1.0f / <a class="code hl_typedef" href="group__kyosu__types.html#ga10a5d4f4bdbbbc385c544fb41c7d628e">kyosu::complex_t&lt;float&gt;</a>(0.0, 0.0) &lt;&lt; std::endl;</div>
+<div class="line">  std::cout &lt;&lt; 1.0f / <a class="code hl_typedef" href="group__kyosu__complex__t.html#ga10a5d4f4bdbbbc385c544fb41c7d628e">kyosu::complex_t&lt;float&gt;</a>(0.0, 0.0) &lt;&lt; std::endl;</div>
 <div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;kyosu::abs(cinf) &quot;</span> &lt;&lt; <a class="code hl_variable" href="group__kyosu__abs.html#gac70344c81b5cf55a5257cf54c6e6cb18">kyosu::abs</a>(<a class="code hl_variable" href="#ga0c9ef916832ff4cbfbf575bc77f4fb4f">cinf</a>) &lt;&lt; std::endl;</div>
 <div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;kyosu::arg(cinf) &quot;</span> &lt;&lt; <a class="code hl_variable" href="group__kyosu__arg.html#gae6b016425d0a624d4391512f4afb64fc">kyosu::arg</a>(<a class="code hl_variable" href="#ga0c9ef916832ff4cbfbf575bc77f4fb4f">cinf</a>) &lt;&lt; std::endl;</div>
 <div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;Complex:     \n&quot;</span>;</div>
-<div class="line">  <span class="keyword">auto</span> c = <a class="code hl_typedef" href="group__kyosu__types.html#ga10a5d4f4bdbbbc385c544fb41c7d628e">kyosu::complex_t&lt;float&gt;</a>(3.5f, -2.9f);</div>
+<div class="line">  <span class="keyword">auto</span> c = <a class="code hl_typedef" href="group__kyosu__complex__t.html#ga10a5d4f4bdbbbc385c544fb41c7d628e">kyosu::complex_t&lt;float&gt;</a>(3.5f, -2.9f);</div>
 <div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;c       = &quot;</span> &lt;&lt; c &lt;&lt; std::endl;</div>
 <div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;cinf(as(c)) &quot;</span> &lt;&lt; <span class="stringliteral">&quot; -&gt; &quot;</span> &lt;&lt; <a class="code hl_variable" href="#ga0c9ef916832ff4cbfbf575bc77f4fb4f">kyosu::cinf</a>(<a class="code hl_structRef" href="https://jfalcou.github.io/eve/structeve_1_1as.html">as</a>(c)) &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
-<div class="line">  std::cout &lt;&lt; c / <a class="code hl_typedef" href="group__kyosu__types.html#ga10a5d4f4bdbbbc385c544fb41c7d628e">kyosu::complex_t&lt;float&gt;</a>(0.0, 0.0) &lt;&lt; std::endl;</div>
+<div class="line">  std::cout &lt;&lt; c / <a class="code hl_typedef" href="group__kyosu__complex__t.html#ga10a5d4f4bdbbbc385c544fb41c7d628e">kyosu::complex_t&lt;float&gt;</a>(0.0, 0.0) &lt;&lt; std::endl;</div>
 <div class="line">  std::cout &lt;&lt; c / 0.0f &lt;&lt; std::endl;</div>
 <div class="line"> </div>
 <div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;Quaternion:  \n&quot;</span>;</div>
-<div class="line">  <span class="keyword">auto</span> z = <a class="code hl_typedef" href="group__kyosu__types.html#ga43659263f005aec8e7e223b889004a22">kyosu::quaternion_t&lt;double&gt;</a>(1., 2., 3., 4.);</div>
+<div class="line">  <span class="keyword">auto</span> z = <a class="code hl_typedef" href="group__kyosu__quaternion__t.html#ga43659263f005aec8e7e223b889004a22">kyosu::quaternion_t&lt;double&gt;</a>(1., 2., 3., 4.);</div>
 <div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;cinf(as(z)) &quot;</span> &lt;&lt; <span class="stringliteral">&quot; -&gt; &quot;</span> &lt;&lt; <a class="code hl_variable" href="#ga0c9ef916832ff4cbfbf575bc77f4fb4f">kyosu::cinf</a>(<a class="code hl_structRef" href="https://jfalcou.github.io/eve/structeve_1_1as.html">as</a>(z)) &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
 <div class="line"> </div>
 <div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;SIMD:        &quot;</span>;</div>
 <div class="line">  <span class="keyword">using </span>wc_t = <a class="code hl_structRef" href="https://jfalcou.github.io/eve/structeve_1_1wide.html">eve::wide&lt;kyosu::complex_t&lt;double&gt;</a>, 2&gt;;</div>
-<div class="line">  <span class="keyword">auto</span> wz = wc_t(<a class="code hl_typedef" href="group__kyosu__types.html#ga10a5d4f4bdbbbc385c544fb41c7d628e">complex_t&lt;double&gt;</a>(1.3, -3.7));</div>
+<div class="line">  <span class="keyword">auto</span> wz = wc_t(<a class="code hl_typedef" href="group__kyosu__complex__t.html#ga10a5d4f4bdbbbc385c544fb41c7d628e">complex_t&lt;double&gt;</a>(1.3, -3.7));</div>
 <div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;cinf(as(wz)) &quot;</span> &lt;&lt; <span class="stringliteral">&quot; -&gt; &quot;</span> &lt;&lt; <a class="code hl_variable" href="#ga0c9ef916832ff4cbfbf575bc77f4fb4f">kyosu::cinf</a>(<a class="code hl_structRef" href="https://jfalcou.github.io/eve/structeve_1_1as.html">as</a>(wz)) &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
 <div class="line"> </div>
 <div class="line">  <span class="keywordflow">return</span> 0;</div>
 <div class="line">}</div>
 <div class="ttc" id="agroup__kyosu__abs_html_gac70344c81b5cf55a5257cf54c6e6cb18"><div class="ttname"><a href="group__kyosu__abs.html#gac70344c81b5cf55a5257cf54c6e6cb18">kyosu::abs</a></div><div class="ttdeci">constexpr auto abs</div><div class="ttdef"><b>Definition</b> abs.hpp:71</div></div>
 <div class="ttc" id="agroup__kyosu__arg_html_gae6b016425d0a624d4391512f4afb64fc"><div class="ttname"><a href="group__kyosu__arg.html#gae6b016425d0a624d4391512f4afb64fc">kyosu::arg</a></div><div class="ttdeci">constexpr auto arg</div><div class="ttdef"><b>Definition</b> arg.hpp:75</div></div>
+<div class="ttc" id="agroup__kyosu__complex__t_html_ga10a5d4f4bdbbbc385c544fb41c7d628e"><div class="ttname"><a href="group__kyosu__complex__t.html#ga10a5d4f4bdbbbc385c544fb41c7d628e">kyosu::complex_t</a></div><div class="ttdeci">as_cayley_dickson_n_t&lt; 2, T &gt; complex_t</div><div class="ttdef"><b>Definition</b> complex.hpp:24</div></div>
+<div class="ttc" id="agroup__kyosu__quaternion__t_html_ga43659263f005aec8e7e223b889004a22"><div class="ttname"><a href="group__kyosu__quaternion__t.html#ga43659263f005aec8e7e223b889004a22">kyosu::quaternion_t</a></div><div class="ttdeci">as_cayley_dickson_n_t&lt; 4, T &gt; quaternion_t</div><div class="ttdef"><b>Definition</b> quaternion.hpp:24</div></div>
 <div class="ttc" id="agroup__kyosu__rec_html_ga8eac9efc63807af3af63afdc1df00785"><div class="ttname"><a href="group__kyosu__rec.html#ga8eac9efc63807af3af63afdc1df00785">kyosu::rec</a></div><div class="ttdeci">constexpr auto rec</div><div class="ttdef"><b>Definition</b> rec.hpp:76</div></div>
-<div class="ttc" id="agroup__kyosu__types_html_ga10a5d4f4bdbbbc385c544fb41c7d628e"><div class="ttname"><a href="group__kyosu__types.html#ga10a5d4f4bdbbbc385c544fb41c7d628e">kyosu::complex_t</a></div><div class="ttdeci">as_cayley_dickson_n_t&lt; 2, T &gt; complex_t</div><div class="ttdoc">Type alias for complex numbers.</div><div class="ttdef"><b>Definition</b> complex.hpp:26</div></div>
-<div class="ttc" id="agroup__kyosu__types_html_ga43659263f005aec8e7e223b889004a22"><div class="ttname"><a href="group__kyosu__types.html#ga43659263f005aec8e7e223b889004a22">kyosu::quaternion_t</a></div><div class="ttdeci">as_cayley_dickson_n_t&lt; 4, T &gt; quaternion_t</div><div class="ttdoc">Type alias for quaternion numbers.</div><div class="ttdef"><b>Definition</b> quaternion.hpp:23</div></div>
 <div class="ttc" id="astructeve_1_1wide_html"><div class="ttname"><a href="https://jfalcou.github.io/eve/structeve_1_1wide.html">eve::wide</a></div></div>
 </div><!-- fragment --> 
 </div>

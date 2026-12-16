@@ -23,7 +23,7 @@ var searchData=
   ['complex_20numbers_71',['Complex numbers',['../tutorial-complex.html',1,'']]],
   ['complex_20numbers_72',['Registers of complex numbers',['../tutorial-simd.html#autotoc_md34',1,'']]],
   ['complex_20specific_20functions_73',['Complex-specific functions',['../group__kyosu__complex.html',1,'']]],
-  ['complex_5ft_74',['complex_t',['../group__kyosu__types.html#ga10a5d4f4bdbbbc385c544fb41c7d628e',1,'kyosu']]],
+  ['complex_5ft_74',['complex_t',['../group__kyosu__complex__t.html#ga10a5d4f4bdbbbc385c544fb41c7d628e',1,'kyosu']]],
   ['complexify_75',['complexify',['../structkyosu_1_1complexify.html',1,'kyosu']]],
   ['complexify_5fif_76',['complexify_if',['../structkyosu_1_1complexify__if.html',1,'kyosu']]],
   ['composition_78',['Composition',['../tutorial-rotation.html#autotoc_md43',1,'']]],

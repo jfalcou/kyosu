@@ -2,7 +2,7 @@ var searchData=
 [
   ['obtain_20poor_20precision_20with_20float_20based_20computations_0',['to obtain poor precision with float based computations.',['..//__w/kyosu/kyosu/include/kyosu/details/bessel.hpp#autotoc_md3',1,'']]],
   ['octonion_1',['octonion',['../conceptkyosu_1_1concepts_1_1octonion.html',1,'kyosu::concepts']]],
-  ['octonion_5ft_2',['octonion_t',['../group__kyosu__types.html#ga403b1334a805ef696b3ab5640d550cff',1,'kyosu']]],
+  ['octonion_5ft_2',['octonion_t',['../group__kyosu__octonion__t.html#ga403b1334a805ef696b3ab5640d550cff',1,'kyosu']]],
   ['octonions_3',['Octonions',['../tutorial-beyond.html#autotoc_md46',1,'']]],
   ['octonions_20and_20higher_20algebras_4',['Octonions and higher algebras',['../tutorial-beyond.html',1,'']]],
   ['of_20cayley_20dickson_20algebras_5',['Mathematics of Cayley-Dickson Algebras',['../math_background.html',1,'']]],

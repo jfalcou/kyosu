@@ -137,10 +137,9 @@ $(function(){initNavTree('group__kyosu__to__rotation__matrix.html','',''); });
   <div class="headertitle"><div class="title">kyosu::to_rotation_matrix <div class="ingroups"><a class="el" href="group__kyosu__functions.html">Cayley-Dickson Functions</a> &raquo; <a class="el" href="group__kyosu__quaternion.html">Quaternion-specific functions</a></div></div></div>
 </div><!--header-->
 <div class="contents">
-
-<p>Callable object computing a quaternion from its to_rotation_matrix representation.  
-<a href="#details">More...</a></p>
-<table class="memberdecls">
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
+<div class="textblock"><p>Callable object computing a quaternion from its to_rotation_matrix representation. </p>
+</div><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
 Variables</h2></td></tr>
 <tr class="memitem:ga50cf8709672a806974dc93f77c0d6e5b" id="r_ga50cf8709672a806974dc93f77c0d6e5b"><td class="memItemLeft">constexpr auto&#160;</td><td class="memItemRight"><a class="el" href="#ga50cf8709672a806974dc93f77c0d6e5b">kyosu::to_rotation_matrix</a> = <a class="elRef" href="https://jfalcou.github.io/eve/group__eve__extensions.html#ga406269d77123b31f9bc18b38b78c8e25">eve::functor</a>&lt;to_rotation_matrix_t&gt;</td></tr>
@@ -196,10 +195,10 @@ Variables</h2></td></tr>
 <div class="line"> </div>
 <div class="line"><span class="keywordtype">int</span> main()</div>
 <div class="line">{</div>
-<div class="line">  <span class="keyword">using </span><a class="code hl_typedef" href="group__kyosu__types.html#ga10a5d4f4bdbbbc385c544fb41c7d628e">kyosu::complex_t</a>;</div>
-<div class="line">  <span class="keyword">using </span><a class="code hl_typedef" href="group__kyosu__types.html#ga43659263f005aec8e7e223b889004a22">kyosu::quaternion_t</a>;</div>
+<div class="line">  <span class="keyword">using </span><a class="code hl_typedef" href="group__kyosu__complex__t.html#ga10a5d4f4bdbbbc385c544fb41c7d628e">kyosu::complex_t</a>;</div>
+<div class="line">  <span class="keyword">using </span><a class="code hl_typedef" href="group__kyosu__quaternion__t.html#ga43659263f005aec8e7e223b889004a22">kyosu::quaternion_t</a>;</div>
 <div class="line">  <span class="keyword">using </span><a class="code hl_variable" href="#ga50cf8709672a806974dc93f77c0d6e5b">kyosu::to_rotation_matrix</a>;</div>
-<div class="line">  <span class="keyword">using </span>q_t = <a class="code hl_typedef" href="group__kyosu__types.html#ga43659263f005aec8e7e223b889004a22">kyosu::quaternion_t&lt;float&gt;</a>;</div>
+<div class="line">  <span class="keyword">using </span>q_t = <a class="code hl_typedef" href="group__kyosu__quaternion__t.html#ga43659263f005aec8e7e223b889004a22">kyosu::quaternion_t&lt;float&gt;</a>;</div>
 <div class="line"> </div>
 <div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;Quaternion:  &quot;</span> &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
 <div class="line">  q_t q0(1, 5, 2, 3);</div>
@@ -214,10 +213,10 @@ Variables</h2></td></tr>
 <div class="line">  }</div>
 <div class="line">  <span class="keywordflow">return</span> 0;</div>
 <div class="line">}</div>
+<div class="ttc" id="agroup__kyosu__complex__t_html_ga10a5d4f4bdbbbc385c544fb41c7d628e"><div class="ttname"><a href="group__kyosu__complex__t.html#ga10a5d4f4bdbbbc385c544fb41c7d628e">kyosu::complex_t</a></div><div class="ttdeci">as_cayley_dickson_n_t&lt; 2, T &gt; complex_t</div><div class="ttdef"><b>Definition</b> complex.hpp:24</div></div>
 <div class="ttc" id="agroup__kyosu__i_html_gaa17b17c2202168c33700e95ccce7322d"><div class="ttname"><a href="group__kyosu__i.html#gaa17b17c2202168c33700e95ccce7322d">kyosu::i</a></div><div class="ttdeci">constexpr auto i</div><div class="ttdef"><b>Definition</b> i.hpp:67</div></div>
 <div class="ttc" id="agroup__kyosu__j_html_gad984a2daa62e2ee33ee4577d87cb0533"><div class="ttname"><a href="group__kyosu__j.html#gad984a2daa62e2ee33ee4577d87cb0533">kyosu::j</a></div><div class="ttdeci">constexpr auto j</div><div class="ttdef"><b>Definition</b> j.hpp:73</div></div>
-<div class="ttc" id="agroup__kyosu__types_html_ga10a5d4f4bdbbbc385c544fb41c7d628e"><div class="ttname"><a href="group__kyosu__types.html#ga10a5d4f4bdbbbc385c544fb41c7d628e">kyosu::complex_t</a></div><div class="ttdeci">as_cayley_dickson_n_t&lt; 2, T &gt; complex_t</div><div class="ttdoc">Type alias for complex numbers.</div><div class="ttdef"><b>Definition</b> complex.hpp:26</div></div>
-<div class="ttc" id="agroup__kyosu__types_html_ga43659263f005aec8e7e223b889004a22"><div class="ttname"><a href="group__kyosu__types.html#ga43659263f005aec8e7e223b889004a22">kyosu::quaternion_t</a></div><div class="ttdeci">as_cayley_dickson_n_t&lt; 4, T &gt; quaternion_t</div><div class="ttdoc">Type alias for quaternion numbers.</div><div class="ttdef"><b>Definition</b> quaternion.hpp:23</div></div>
+<div class="ttc" id="agroup__kyosu__quaternion__t_html_ga43659263f005aec8e7e223b889004a22"><div class="ttname"><a href="group__kyosu__quaternion__t.html#ga43659263f005aec8e7e223b889004a22">kyosu::quaternion_t</a></div><div class="ttdeci">as_cayley_dickson_n_t&lt; 4, T &gt; quaternion_t</div><div class="ttdef"><b>Definition</b> quaternion.hpp:24</div></div>
 </div><!-- fragment --> 
 </div>
 </div>

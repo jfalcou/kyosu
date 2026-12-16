@@ -137,10 +137,9 @@ $(function(){initNavTree('group__kyosu__from__spherical.html','',''); });
   <div class="headertitle"><div class="title">kyosu::from_spherical <div class="ingroups"><a class="el" href="group__kyosu__functions.html">Cayley-Dickson Functions</a> &raquo; <a class="el" href="group__kyosu__quaternion.html">Quaternion-specific functions</a></div></div></div>
 </div><!--header-->
 <div class="contents">
-
-<p>Callable object computing a quaternion from its spherical representation.  
-<a href="#details">More...</a></p>
-<table class="memberdecls">
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
+<div class="textblock"><p>Callable object computing a quaternion from its spherical representation. </p>
+</div><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
 Variables</h2></td></tr>
 <tr class="memitem:gaed1e70b2f6b903ef24ce33d7937d8958" id="r_gaed1e70b2f6b903ef24ce33d7937d8958"><td class="memItemLeft">constexpr auto&#160;</td><td class="memItemRight"><a class="el" href="#gaed1e70b2f6b903ef24ce33d7937d8958">kyosu::from_spherical</a> = <a class="elRef" href="https://jfalcou.github.io/eve/group__eve__extensions.html#ga406269d77123b31f9bc18b38b78c8e25">eve::functor</a>&lt;from_spherical_t&gt;</td></tr>
@@ -194,9 +193,9 @@ Example</h4>
 <div class="line"> </div>
 <div class="line"><span class="keywordtype">int</span> main()</div>
 <div class="line">{</div>
-<div class="line">  <span class="keyword">using </span><a class="code hl_typedef" href="group__kyosu__types.html#ga10a5d4f4bdbbbc385c544fb41c7d628e">kyosu::complex_t</a>;</div>
+<div class="line">  <span class="keyword">using </span><a class="code hl_typedef" href="group__kyosu__complex__t.html#ga10a5d4f4bdbbbc385c544fb41c7d628e">kyosu::complex_t</a>;</div>
 <div class="line">  <span class="keyword">using </span><a class="code hl_variable" href="#gaed1e70b2f6b903ef24ce33d7937d8958">kyosu::from_spherical</a>;</div>
-<div class="line">  <span class="keyword">using </span><a class="code hl_typedef" href="group__kyosu__types.html#ga43659263f005aec8e7e223b889004a22">kyosu::quaternion_t</a>;</div>
+<div class="line">  <span class="keyword">using </span><a class="code hl_typedef" href="group__kyosu__quaternion__t.html#ga43659263f005aec8e7e223b889004a22">kyosu::quaternion_t</a>;</div>
 <div class="line"> </div>
 <div class="line">  <span class="keyword">auto</span> r = 2.0;</div>
 <div class="line">  <span class="keyword">auto</span> theta = <a class="code hl_variableRef" href="https://jfalcou.github.io/eve/group__eve__math__constants.html#gac30b29df2f7d7903ac7e0097a51b22e4">eve::pio_3</a>(<a class="code hl_structRef" href="https://jfalcou.github.io/eve/structeve_1_1as.html">eve::as</a>(r));</div>
@@ -213,8 +212,8 @@ Example</h4>
 <div class="ttc" id="agroup__eve__math__constants_html_ga2a706e8a2c1d95d557f32f1aa54d1ada"><div class="ttname"><a href="https://jfalcou.github.io/eve/group__eve__math__constants.html#ga2a706e8a2c1d95d557f32f1aa54d1ada">eve::pio_4</a></div><div class="ttdeci">constexpr auto pio_4</div></div>
 <div class="ttc" id="agroup__eve__math__constants_html_gabd8e0faaa62af384db4334f953957003"><div class="ttname"><a href="https://jfalcou.github.io/eve/group__eve__math__constants.html#gabd8e0faaa62af384db4334f953957003">eve::pio_2</a></div><div class="ttdeci">constexpr auto pio_2</div></div>
 <div class="ttc" id="agroup__eve__math__constants_html_gac30b29df2f7d7903ac7e0097a51b22e4"><div class="ttname"><a href="https://jfalcou.github.io/eve/group__eve__math__constants.html#gac30b29df2f7d7903ac7e0097a51b22e4">eve::pio_3</a></div><div class="ttdeci">constexpr auto pio_3</div></div>
-<div class="ttc" id="agroup__kyosu__types_html_ga10a5d4f4bdbbbc385c544fb41c7d628e"><div class="ttname"><a href="group__kyosu__types.html#ga10a5d4f4bdbbbc385c544fb41c7d628e">kyosu::complex_t</a></div><div class="ttdeci">as_cayley_dickson_n_t&lt; 2, T &gt; complex_t</div><div class="ttdoc">Type alias for complex numbers.</div><div class="ttdef"><b>Definition</b> complex.hpp:26</div></div>
-<div class="ttc" id="agroup__kyosu__types_html_ga43659263f005aec8e7e223b889004a22"><div class="ttname"><a href="group__kyosu__types.html#ga43659263f005aec8e7e223b889004a22">kyosu::quaternion_t</a></div><div class="ttdeci">as_cayley_dickson_n_t&lt; 4, T &gt; quaternion_t</div><div class="ttdoc">Type alias for quaternion numbers.</div><div class="ttdef"><b>Definition</b> quaternion.hpp:23</div></div>
+<div class="ttc" id="agroup__kyosu__complex__t_html_ga10a5d4f4bdbbbc385c544fb41c7d628e"><div class="ttname"><a href="group__kyosu__complex__t.html#ga10a5d4f4bdbbbc385c544fb41c7d628e">kyosu::complex_t</a></div><div class="ttdeci">as_cayley_dickson_n_t&lt; 2, T &gt; complex_t</div><div class="ttdef"><b>Definition</b> complex.hpp:24</div></div>
+<div class="ttc" id="agroup__kyosu__quaternion__t_html_ga43659263f005aec8e7e223b889004a22"><div class="ttname"><a href="group__kyosu__quaternion__t.html#ga43659263f005aec8e7e223b889004a22">kyosu::quaternion_t</a></div><div class="ttdeci">as_cayley_dickson_n_t&lt; 4, T &gt; quaternion_t</div><div class="ttdef"><b>Definition</b> quaternion.hpp:24</div></div>
 <div class="ttc" id="astructeve_1_1as_html"><div class="ttname"><a href="https://jfalcou.github.io/eve/structeve_1_1as.html">eve::as</a></div></div>
 </div><!-- fragment --> 
 </div>

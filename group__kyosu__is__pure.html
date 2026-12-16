@@ -137,10 +137,9 @@ $(function(){initNavTree('group__kyosu__is__pure.html','',''); });
   <div class="headertitle"><div class="title">kyosu::is_pure <div class="ingroups"><a class="el" href="group__kyosu__functions.html">Cayley-Dickson Functions</a> &raquo; <a class="el" href="group__kyosu__agnostic.html">Algebra-agnostic functions</a></div></div></div>
 </div><!--header-->
 <div class="contents">
-
-<p>test if the parameter is pure.  
-<a href="#details">More...</a></p>
-<table class="memberdecls">
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
+<div class="textblock"><p>test if the parameter is pure. </p>
+</div><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
 Variables</h2></td></tr>
 <tr class="memitem:ga5d01b83f2f41b991e96a16caa279388a" id="r_ga5d01b83f2f41b991e96a16caa279388a"><td class="memItemLeft">constexpr auto&#160;</td><td class="memItemRight"><a class="el" href="#ga5d01b83f2f41b991e96a16caa279388a">kyosu::is_pure</a> = <a class="elRef" href="https://jfalcou.github.io/eve/group__eve__extensions.html#ga406269d77123b31f9bc18b38b78c8e25">eve::functor</a>&lt;is_pure_t&gt;</td></tr>
@@ -189,22 +188,21 @@ Variables</h2></td></tr>
 <div class="line"> </div>
 <div class="line"><span class="keywordtype">int</span> main()</div>
 <div class="line">{</div>
-<div class="line"> </div>
 <div class="line">  <span class="keyword">using </span>wide_ft = <a class="code hl_structRef" href="https://jfalcou.github.io/eve/structeve_1_1wide.html">eve::wide&lt;float, 4&gt;</a>;</div>
-<div class="line">  wide_ft ref1 = {3.0f, 0.0f, 1.0f, 0.5f};</div>
-<div class="line">  wide_ft imf1 = {2.0f, -1.0, -5.0, 0.0};</div>
-<div class="line">  wide_ft ref2 = {0.0, 1.0, 2.0, 3.0};</div>
-<div class="line">  <span class="keyword">auto</span> zc = <a class="code hl_typedef" href="group__kyosu__types.html#ga10a5d4f4bdbbbc385c544fb41c7d628e">kyosu::complex_t&lt;wide_ft&gt;</a>(ref1, imf1);</div>
+<div class="line">  wide_ft re = {3.0f, 0.0f, -0.0f, 0.5f};</div>
+<div class="line">  wide_ft im = {2.0f, -1.0f, 0.0f, 0.0f};</div>
+<div class="line">  <span class="keyword">auto</span> zc = <a class="code hl_variable" href="group__kyosu__to__complex.html#gad34d6e0109b4b00e61a647cac6197786">kyosu::complex</a>(re, im);</div>
+<div class="line">  <span class="keyword">auto</span> q = <a class="code hl_typedef" href="group__kyosu__quaternion__t.html#ga43659263f005aec8e7e223b889004a22">kyosu::quaternion_t&lt;float&gt;</a>(0.0f, 1.0f, 2.0f, 3.0f);</div>
 <div class="line"> </div>
-<div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;---- simd&quot;</span> &lt;&lt; std::endl</div>
-<div class="line">            &lt;&lt; <span class="stringliteral">&quot;&lt;- zc            = &quot;</span> &lt;&lt; zc &lt;&lt; std::endl</div>
-<div class="line">            &lt;&lt; <span class="stringliteral">&quot;-&gt; is_imag(zc)      = &quot;</span> &lt;&lt; <a class="code hl_variable" href="group__kyosu__is__imag.html#ga08071c945a2f66b655b93b2a51800d03">kyosu::is_imag</a>(zc) &lt;&lt; std::endl</div>
-<div class="line">            &lt;&lt; <span class="stringliteral">&quot;-&gt; is_imag(ref2)    = &quot;</span> &lt;&lt; <a class="code hl_variable" href="group__kyosu__is__imag.html#ga08071c945a2f66b655b93b2a51800d03">kyosu::is_imag</a>(ref2) &lt;&lt; std::endl;</div>
-<div class="line"> </div>
-<div class="line">  <span class="keywordflow">return</span> 0;</div>
+<div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;&lt;- zc          = &quot;</span> &lt;&lt; zc &lt;&lt; std::endl</div>
+<div class="line">            &lt;&lt; <span class="stringliteral">&quot;-&gt; is_pure(zc) = &quot;</span> &lt;&lt; <a class="code hl_variable" href="#ga5d01b83f2f41b991e96a16caa279388a">kyosu::is_pure</a>(zc) &lt;&lt; std::endl</div>
+<div class="line">            &lt;&lt; <span class="stringliteral">&quot;&lt;- re          = &quot;</span> &lt;&lt; re &lt;&lt; std::endl</div>
+<div class="line">            &lt;&lt; <span class="stringliteral">&quot;-&gt; is_pure(re) = &quot;</span> &lt;&lt; <a class="code hl_variable" href="#ga5d01b83f2f41b991e96a16caa279388a">kyosu::is_pure</a>(re) &lt;&lt; std::endl</div>
+<div class="line">            &lt;&lt; <span class="stringliteral">&quot;&lt;- q           = &quot;</span> &lt;&lt; q &lt;&lt; std::endl</div>
+<div class="line">            &lt;&lt; <span class="stringliteral">&quot;-&gt; is_pure(q)  = &quot;</span> &lt;&lt; <a class="code hl_variable" href="#ga5d01b83f2f41b991e96a16caa279388a">kyosu::is_pure</a>(q) &lt;&lt; std::endl;</div>
 <div class="line">}</div>
-<div class="ttc" id="agroup__kyosu__is__imag_html_ga08071c945a2f66b655b93b2a51800d03"><div class="ttname"><a href="group__kyosu__is__imag.html#ga08071c945a2f66b655b93b2a51800d03">kyosu::is_imag</a></div><div class="ttdeci">constexpr auto is_imag</div><div class="ttdef"><b>Definition</b> is_imag.hpp:59</div></div>
-<div class="ttc" id="agroup__kyosu__types_html_ga10a5d4f4bdbbbc385c544fb41c7d628e"><div class="ttname"><a href="group__kyosu__types.html#ga10a5d4f4bdbbbc385c544fb41c7d628e">kyosu::complex_t</a></div><div class="ttdeci">as_cayley_dickson_n_t&lt; 2, T &gt; complex_t</div><div class="ttdoc">Type alias for complex numbers.</div><div class="ttdef"><b>Definition</b> complex.hpp:26</div></div>
+<div class="ttc" id="agroup__kyosu__quaternion__t_html_ga43659263f005aec8e7e223b889004a22"><div class="ttname"><a href="group__kyosu__quaternion__t.html#ga43659263f005aec8e7e223b889004a22">kyosu::quaternion_t</a></div><div class="ttdeci">as_cayley_dickson_n_t&lt; 4, T &gt; quaternion_t</div><div class="ttdef"><b>Definition</b> quaternion.hpp:24</div></div>
+<div class="ttc" id="agroup__kyosu__to__complex_html_gad34d6e0109b4b00e61a647cac6197786"><div class="ttname"><a href="group__kyosu__to__complex.html#gad34d6e0109b4b00e61a647cac6197786">kyosu::complex</a></div><div class="ttdeci">constexpr auto complex</div><div class="ttdef"><b>Definition</b> to_complex.hpp:70</div></div>
 <div class="ttc" id="astructeve_1_1wide_html"><div class="ttname"><a href="https://jfalcou.github.io/eve/structeve_1_1wide.html">eve::wide</a></div></div>
 </div><!-- fragment --> 
 </div>

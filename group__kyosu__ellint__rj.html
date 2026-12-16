@@ -137,11 +137,10 @@ $(function(){initNavTree('group__kyosu__ellint__rj.html','',''); });
   <div class="headertitle"><div class="title">kyosu::ellint_rj <div class="ingroups"><a class="el" href="group__kyosu__functions.html">Cayley-Dickson Functions</a> &raquo; <a class="el" href="group__kyosu__agnostic.html">Algebra-agnostic functions</a></div></div></div>
 </div><!--header-->
 <div class="contents">
-
-<p>Computes the Carlson's elliptic integral  \( \mathbf{R}_\mathbf{J}(x, y) = \frac32 \int_{0}^{\infty}
-       \scriptstyle(t+p)^{-1}[(t+x)(t+y)(t+z)]^{-1/2}\scriptstyle\;\mathrm{d}t\).  
-<a href="#details">More...</a></p>
-<table class="memberdecls">
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
+<div class="textblock"><p>Computes the Carlson's elliptic integral  \( \mathbf{R}_\mathbf{J}(x, y) = \frac32 \int_{0}^{\infty}
+       \scriptstyle(t+p)^{-1}[(t+x)(t+y)(t+z)]^{-1/2}\scriptstyle\;\mathrm{d}t\). </p>
+</div><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
 Variables</h2></td></tr>
 <tr class="memitem:gaea54d1c027a77c63a592fc8e933fc384" id="r_gaea54d1c027a77c63a592fc8e933fc384"><td class="memItemLeft">constexpr auto&#160;</td><td class="memItemRight"><a class="el" href="#gaea54d1c027a77c63a592fc8e933fc384">kyosu::ellint_rj</a> = <a class="elRef" href="https://jfalcou.github.io/eve/group__eve__extensions.html#ga406269d77123b31f9bc18b38b78c8e25">eve::functor</a>&lt;ellint_rj_t&gt;</td></tr>
@@ -219,10 +218,10 @@ Variables</h2></td></tr>
 <div class="line">wide_t im3 = {2.0, -4.0, -3.0, 0.0};</div>
 <div class="line">wide_t re4 = {0.1, -1.5, 2.3, 0.5};</div>
 <div class="line">wide_t im4 = {0.0, -1.0, -2.0, 0.0};</div>
-<div class="line"><span class="keyword">auto</span> p = <a class="code hl_typedef" href="group__kyosu__types.html#ga10a5d4f4bdbbbc385c544fb41c7d628e">kyosu::complex_t&lt;wide_t&gt;</a>(re1, im1);</div>
-<div class="line"><span class="keyword">auto</span> q = <a class="code hl_typedef" href="group__kyosu__types.html#ga10a5d4f4bdbbbc385c544fb41c7d628e">kyosu::complex_t&lt;wide_t&gt;</a>(re2, im2);</div>
-<div class="line"><span class="keyword">auto</span> r = <a class="code hl_typedef" href="group__kyosu__types.html#ga10a5d4f4bdbbbc385c544fb41c7d628e">kyosu::complex_t&lt;wide_t&gt;</a>(re3, im3);</div>
-<div class="line"><span class="keyword">auto</span> s = <a class="code hl_typedef" href="group__kyosu__types.html#ga10a5d4f4bdbbbc385c544fb41c7d628e">kyosu::complex_t&lt;wide_t&gt;</a>(re4, im4);</div>
+<div class="line"><span class="keyword">auto</span> p = <a class="code hl_typedef" href="group__kyosu__complex__t.html#ga10a5d4f4bdbbbc385c544fb41c7d628e">kyosu::complex_t&lt;wide_t&gt;</a>(re1, im1);</div>
+<div class="line"><span class="keyword">auto</span> q = <a class="code hl_typedef" href="group__kyosu__complex__t.html#ga10a5d4f4bdbbbc385c544fb41c7d628e">kyosu::complex_t&lt;wide_t&gt;</a>(re2, im2);</div>
+<div class="line"><span class="keyword">auto</span> r = <a class="code hl_typedef" href="group__kyosu__complex__t.html#ga10a5d4f4bdbbbc385c544fb41c7d628e">kyosu::complex_t&lt;wide_t&gt;</a>(re3, im3);</div>
+<div class="line"><span class="keyword">auto</span> s = <a class="code hl_typedef" href="group__kyosu__complex__t.html#ga10a5d4f4bdbbbc385c544fb41c7d628e">kyosu::complex_t&lt;wide_t&gt;</a>(re4, im4);</div>
 <div class="line"> </div>
 <div class="line"><span class="keywordtype">int</span> main()</div>
 <div class="line">{</div>
@@ -236,7 +235,7 @@ Variables</h2></td></tr>
 <div class="line">            &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
 <div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;-&gt; ellint_rj[q != 4.0](p, q, r, s)    = &quot;</span> &lt;&lt; <a class="code hl_variable" href="#gaea54d1c027a77c63a592fc8e933fc384">kyosu::ellint_rj</a>[q != 4.0](p, q, r, s) &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
 <div class="line">}</div>
-<div class="ttc" id="agroup__kyosu__types_html_ga10a5d4f4bdbbbc385c544fb41c7d628e"><div class="ttname"><a href="group__kyosu__types.html#ga10a5d4f4bdbbbc385c544fb41c7d628e">kyosu::complex_t</a></div><div class="ttdeci">as_cayley_dickson_n_t&lt; 2, T &gt; complex_t</div><div class="ttdoc">Type alias for complex numbers.</div><div class="ttdef"><b>Definition</b> complex.hpp:26</div></div>
+<div class="ttc" id="agroup__kyosu__complex__t_html_ga10a5d4f4bdbbbc385c544fb41c7d628e"><div class="ttname"><a href="group__kyosu__complex__t.html#ga10a5d4f4bdbbbc385c544fb41c7d628e">kyosu::complex_t</a></div><div class="ttdeci">as_cayley_dickson_n_t&lt; 2, T &gt; complex_t</div><div class="ttdef"><b>Definition</b> complex.hpp:24</div></div>
 <div class="ttc" id="astructeve_1_1ignore__last_html"><div class="ttname"><a href="https://jfalcou.github.io/eve/structeve_1_1ignore__last.html">eve::ignore_last</a></div></div>
 <div class="ttc" id="astructeve_1_1wide_html"><div class="ttname"><a href="https://jfalcou.github.io/eve/structeve_1_1wide.html">eve::wide</a></div></div>
 </div><!-- fragment --> 

@@ -137,10 +137,9 @@ $(function(){initNavTree('group__kyosu__muli.html','',''); });
   <div class="headertitle"><div class="title">kyosu::muli <div class="ingroups"><a class="el" href="group__kyosu__functions.html">Cayley-Dickson Functions</a> &raquo; <a class="el" href="group__kyosu__agnostic.html">Algebra-agnostic functions</a></div></div></div>
 </div><!--header-->
 <div class="contents">
-
-<p>Computes the value of the parameter multiplied by i on the left or right side. For real, complex and quaternion the computation is an optimization over the call to * operator.  
-<a href="#details">More...</a></p>
-<table class="memberdecls">
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
+<div class="textblock"><p>Computes the value of the parameter multiplied by i on the left or right side. For real, complex and quaternion the computation is an optimization over the call to * operator. </p>
+</div><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
 Variables</h2></td></tr>
 <tr class="memitem:ga5d7e27fded33a32379427adc16edec6f" id="r_ga5d7e27fded33a32379427adc16edec6f"><td class="memItemLeft">constexpr auto&#160;</td><td class="memItemRight"><a class="el" href="#ga5d7e27fded33a32379427adc16edec6f">kyosu::muli</a> = <a class="elRef" href="https://jfalcou.github.io/eve/group__eve__extensions.html#ga406269d77123b31f9bc18b38b78c8e25">eve::functor</a>&lt;muli_t&gt;</td></tr>
@@ -202,7 +201,7 @@ Variables</h2></td></tr>
 <div class="line">  <span class="keyword">using </span>wide_ft = <a class="code hl_structRef" href="https://jfalcou.github.io/eve/structeve_1_1wide.html">eve::wide&lt;float, 4&gt;</a>;</div>
 <div class="line">  wide_ft r = {3.0f, 2.0f, 1.0f, 0.5f};</div>
 <div class="line">  wide_ft i = {2.0f, -1.0, -5.0, 0.0};</div>
-<div class="line">  <span class="keyword">auto</span> zc = <a class="code hl_typedef" href="group__kyosu__types.html#ga10a5d4f4bdbbbc385c544fb41c7d628e">kyosu::complex_t&lt;wide_ft&gt;</a>(r, i);</div>
+<div class="line">  <span class="keyword">auto</span> zc = <a class="code hl_typedef" href="group__kyosu__complex__t.html#ga10a5d4f4bdbbbc385c544fb41c7d628e">kyosu::complex_t&lt;wide_ft&gt;</a>(r, i);</div>
 <div class="line">  <span class="keyword">auto</span> zq = <a class="code hl_variable" href="group__kyosu__to__quaternion.html#ga74ebf9f07f4d05907402cdf7844990d8">kyosu::quaternion</a>(1.0f, 2.0f, 3.0f, 4.0f);</div>
 <div class="line"> </div>
 <div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;---- simd&quot;</span> &lt;&lt; std::endl</div>
@@ -219,8 +218,8 @@ Variables</h2></td></tr>
 <div class="line">}</div>
 <div class="ttc" id="agroup__eve__core__decorators_html_gab5e572fda344a8c912d08dd9331165be"><div class="ttname"><a href="https://jfalcou.github.io/eve/group__eve__core__decorators.html#gab5e572fda344a8c912d08dd9331165be">eve::right</a></div><div class="ttdeci">constexpr auto right</div></div>
 <div class="ttc" id="agroup__eve__core__decorators_html_gaeb2797ca4b0926a5ae0e0e962693223c"><div class="ttname"><a href="https://jfalcou.github.io/eve/group__eve__core__decorators.html#gaeb2797ca4b0926a5ae0e0e962693223c">eve::left</a></div><div class="ttdeci">constexpr auto left</div></div>
+<div class="ttc" id="agroup__kyosu__complex__t_html_ga10a5d4f4bdbbbc385c544fb41c7d628e"><div class="ttname"><a href="group__kyosu__complex__t.html#ga10a5d4f4bdbbbc385c544fb41c7d628e">kyosu::complex_t</a></div><div class="ttdeci">as_cayley_dickson_n_t&lt; 2, T &gt; complex_t</div><div class="ttdef"><b>Definition</b> complex.hpp:24</div></div>
 <div class="ttc" id="agroup__kyosu__to__quaternion_html_ga74ebf9f07f4d05907402cdf7844990d8"><div class="ttname"><a href="group__kyosu__to__quaternion.html#ga74ebf9f07f4d05907402cdf7844990d8">kyosu::quaternion</a></div><div class="ttdeci">constexpr auto quaternion</div><div class="ttdef"><b>Definition</b> to_quaternion.hpp:83</div></div>
-<div class="ttc" id="agroup__kyosu__types_html_ga10a5d4f4bdbbbc385c544fb41c7d628e"><div class="ttname"><a href="group__kyosu__types.html#ga10a5d4f4bdbbbc385c544fb41c7d628e">kyosu::complex_t</a></div><div class="ttdeci">as_cayley_dickson_n_t&lt; 2, T &gt; complex_t</div><div class="ttdoc">Type alias for complex numbers.</div><div class="ttdef"><b>Definition</b> complex.hpp:26</div></div>
 <div class="ttc" id="astructeve_1_1wide_html"><div class="ttname"><a href="https://jfalcou.github.io/eve/structeve_1_1wide.html">eve::wide</a></div></div>
 </div><!-- fragment --> 
 </div>

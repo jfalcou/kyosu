@@ -135,7 +135,7 @@ $(function(){initNavTree('tutorial-complex.html','',''); });
   <div class="headertitle"><div class="title">Complex numbers </div></div>
 </div><!--header-->
 <div class="contents">
-<div class="textblock"><p>A complex number is a number \(a + bi\) with two real components, on the basis \(1, i\) with \(i^2 = -1\). In the <a class="el" href="math_background.html" title="Mathematics of Cayley-Dickson Algebras">Cayley-Dickson construction</a> it is a pair of reals. <b>KYOSU</b> represents it by <span class="tt"><a class="el" href="group__kyosu__types.html#ga10a5d4f4bdbbbc385c544fb41c7d628e" title="Type alias for complex numbers.">kyosu::complex_t</a>&lt;T&gt;</span>, where <span class="tt">T</span> is <span class="tt">float</span> or <span class="tt">double</span>.</p>
+<div class="textblock"><p>A complex number is a number \(a + bi\) with two real components, on the basis \(1, i\) with \(i^2 = -1\). In the <a class="el" href="math_background.html" title="Mathematics of Cayley-Dickson Algebras">Cayley-Dickson construction</a> it is a pair of reals. <b>KYOSU</b> represents it by <span class="tt"><a class="el" href="group__kyosu__complex__t.html#ga10a5d4f4bdbbbc385c544fb41c7d628e">kyosu::complex_t</a>&lt;T&gt;</span>, where <span class="tt">T</span> is <span class="tt">float</span> or <span class="tt">double</span>.</p>
 <h1 class="doxsection"><a class="anchor" id="autotoc_md29"></a>
 Construction and printing</h1>
 <p>A complex number is built from its real and imaginary parts:</p>
@@ -144,7 +144,7 @@ Construction and printing</h1>
 <div class="line"> </div>
 <div class="line"><span class="keywordtype">int</span> main()</div>
 <div class="line">{</div>
-<div class="line">  <span class="keyword">auto</span> z = <a class="code hl_typedef" href="group__kyosu__types.html#ga10a5d4f4bdbbbc385c544fb41c7d628e">kyosu::complex_t&lt;double&gt;</a>(3., 4.);</div>
+<div class="line">  <span class="keyword">auto</span> z = <a class="code hl_typedef" href="group__kyosu__complex__t.html#ga10a5d4f4bdbbbc385c544fb41c7d628e">kyosu::complex_t&lt;double&gt;</a>(3., 4.);</div>
 <div class="line"> </div>
 <div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;z         = &quot;</span> &lt;&lt; z                 &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
 <div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;real(z)   = &quot;</span> &lt;&lt; <a class="code hl_variable" href="group__kyosu__real.html#ga4121e4e64916c81e31b622b9b45c93fb">kyosu::real</a>(z)    &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
@@ -156,10 +156,10 @@ Construction and printing</h1>
 <div class="line">}</div>
 <div class="ttc" id="agroup__kyosu__abs_html_gac70344c81b5cf55a5257cf54c6e6cb18"><div class="ttname"><a href="group__kyosu__abs.html#gac70344c81b5cf55a5257cf54c6e6cb18">kyosu::abs</a></div><div class="ttdeci">constexpr auto abs</div><div class="ttdef"><b>Definition</b> abs.hpp:71</div></div>
 <div class="ttc" id="agroup__kyosu__arg_html_gae6b016425d0a624d4391512f4afb64fc"><div class="ttname"><a href="group__kyosu__arg.html#gae6b016425d0a624d4391512f4afb64fc">kyosu::arg</a></div><div class="ttdeci">constexpr auto arg</div><div class="ttdef"><b>Definition</b> arg.hpp:75</div></div>
+<div class="ttc" id="agroup__kyosu__complex__t_html_ga10a5d4f4bdbbbc385c544fb41c7d628e"><div class="ttname"><a href="group__kyosu__complex__t.html#ga10a5d4f4bdbbbc385c544fb41c7d628e">kyosu::complex_t</a></div><div class="ttdeci">as_cayley_dickson_n_t&lt; 2, T &gt; complex_t</div><div class="ttdef"><b>Definition</b> complex.hpp:24</div></div>
 <div class="ttc" id="agroup__kyosu__conj_html_ga7e324b44c677cab7cf646a1cb87e9405"><div class="ttname"><a href="group__kyosu__conj.html#ga7e324b44c677cab7cf646a1cb87e9405">kyosu::conj</a></div><div class="ttdeci">constexpr auto conj</div><div class="ttdef"><b>Definition</b> conj.hpp:66</div></div>
 <div class="ttc" id="agroup__kyosu__imag_html_gaff94a2685c6d030458b388a4a4079efe"><div class="ttname"><a href="group__kyosu__imag.html#gaff94a2685c6d030458b388a4a4079efe">kyosu::imag</a></div><div class="ttdeci">constexpr auto imag</div><div class="ttdef"><b>Definition</b> parts.hpp:130</div></div>
 <div class="ttc" id="agroup__kyosu__real_html_ga4121e4e64916c81e31b622b9b45c93fb"><div class="ttname"><a href="group__kyosu__real.html#ga4121e4e64916c81e31b622b9b45c93fb">kyosu::real</a></div><div class="ttdeci">constexpr auto real</div><div class="ttdef"><b>Definition</b> parts.hpp:71</div></div>
-<div class="ttc" id="agroup__kyosu__types_html_ga10a5d4f4bdbbbc385c544fb41c7d628e"><div class="ttname"><a href="group__kyosu__types.html#ga10a5d4f4bdbbbc385c544fb41c7d628e">kyosu::complex_t</a></div><div class="ttdeci">as_cayley_dickson_n_t&lt; 2, T &gt; complex_t</div><div class="ttdoc">Type alias for complex numbers.</div><div class="ttdef"><b>Definition</b> complex.hpp:26</div></div>
 </div><!-- fragment --><p>The functions of the example behave as their namesakes on <span class="tt">std::complex</span>:</p>
 <ul>
 <li><a class="el" href="group__kyosu__real.html#ga4121e4e64916c81e31b622b9b45c93fb">kyosu::real</a> and <a class="el" href="group__kyosu__imag.html#gaff94a2685c6d030458b388a4a4079efe">kyosu::imag</a> return the two components,</li>
@@ -180,7 +180,7 @@ Elementary functions</h1>
 <div class="line"> </div>
 <div class="line"><span class="keywordtype">int</span> main()</div>
 <div class="line">{</div>
-<div class="line">  <span class="keyword">auto</span> z = <a class="code hl_typedef" href="group__kyosu__types.html#ga10a5d4f4bdbbbc385c544fb41c7d628e">kyosu::complex_t&lt;double&gt;</a>(0.5, 0.25);</div>
+<div class="line">  <span class="keyword">auto</span> z = <a class="code hl_typedef" href="group__kyosu__complex__t.html#ga10a5d4f4bdbbbc385c544fb41c7d628e">kyosu::complex_t&lt;double&gt;</a>(0.5, 0.25);</div>
 <div class="line"> </div>
 <div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;exp(z)       = &quot;</span> &lt;&lt; <a class="code hl_variable" href="group__kyosu__exp.html#ga43bd0f5793b846caaf808a7f998734c0">kyosu::exp</a>(z)         &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
 <div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;log(z)       = &quot;</span> &lt;&lt; <a class="code hl_variable" href="group__kyosu__log.html#gabc0fe7e42be704597604cc8dec55f4ae">kyosu::log</a>(z)         &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
@@ -199,7 +199,7 @@ Elementary functions</h1>
 <div class="ttc" id="agroup__kyosu__tgamma_html_ga2592a73fafd38f5dcff68431ce527a41"><div class="ttname"><a href="group__kyosu__tgamma.html#ga2592a73fafd38f5dcff68431ce527a41">kyosu::tgamma</a></div><div class="ttdeci">constexpr auto tgamma</div><div class="ttdef"><b>Definition</b> tgamma.hpp:72</div></div>
 </div><!-- fragment --><h1 class="doxsection"><a class="anchor" id="autotoc_md31"></a>
 Real arguments</h1>
-<p>A function applied to a real argument outside its real domain returns a complex result. <span class="tt"><a class="el" href="group__kyosu__sqrt.html#ga2281638c0373dd457ae6394e159a0010">kyosu::sqrt</a>(-1.0)</span> returns \(i\), while <span class="tt">std::sqrt(-1.0)</span> returns NaN. The return type widens from <span class="tt">double</span> to <span class="tt"><a class="el" href="group__kyosu__types.html#ga10a5d4f4bdbbbc385c544fb41c7d628e" title="Type alias for complex numbers.">kyosu::complex_t</a>&lt;double&gt;</span>, since no <span class="tt">double</span> holds \(i\).</p>
+<p>A function applied to a real argument outside its real domain returns a complex result. <span class="tt"><a class="el" href="group__kyosu__sqrt.html#ga2281638c0373dd457ae6394e159a0010">kyosu::sqrt</a>(-1.0)</span> returns \(i\), while <span class="tt">std::sqrt(-1.0)</span> returns NaN. The return type widens from <span class="tt">double</span> to <span class="tt"><a class="el" href="group__kyosu__complex__t.html#ga10a5d4f4bdbbbc385c544fb41c7d628e">kyosu::complex_t</a>&lt;double&gt;</span>, since no <span class="tt">double</span> holds \(i\).</p>
 <p>The <a class="el" href="tutorial-options.html" title="Options">option</a> <span class="tt">kyosu::real_only</span> selects the real function, which returns NaN outside the real domain:</p>
 <div class="fragment"><div class="line"><span class="preprocessor">#include &lt;iostream&gt;</span></div>
 <div class="line"><span class="preprocessor">#include &lt;kyosu/kyosu.hpp&gt;</span></div>
@@ -226,8 +226,8 @@ Comparison</h1>
 <div class="line"> </div>
 <div class="line"><span class="keywordtype">int</span> main()</div>
 <div class="line">{</div>
-<div class="line">  <span class="keyword">auto</span> z = <a class="code hl_typedef" href="group__kyosu__types.html#ga10a5d4f4bdbbbc385c544fb41c7d628e">kyosu::complex_t&lt;double&gt;</a>(3., 4.);</div>
-<div class="line">  <span class="keyword">auto</span> w = <a class="code hl_typedef" href="group__kyosu__types.html#ga10a5d4f4bdbbbc385c544fb41c7d628e">kyosu::complex_t&lt;double&gt;</a>(3., 0.);</div>
+<div class="line">  <span class="keyword">auto</span> z = <a class="code hl_typedef" href="group__kyosu__complex__t.html#ga10a5d4f4bdbbbc385c544fb41c7d628e">kyosu::complex_t&lt;double&gt;</a>(3., 4.);</div>
+<div class="line">  <span class="keyword">auto</span> w = <a class="code hl_typedef" href="group__kyosu__complex__t.html#ga10a5d4f4bdbbbc385c544fb41c7d628e">kyosu::complex_t&lt;double&gt;</a>(3., 0.);</div>
 <div class="line"> </div>
 <div class="line">  std::cout &lt;&lt; std::boolalpha;</div>
 <div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;z == w        : &quot;</span> &lt;&lt; (z == w)              &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>

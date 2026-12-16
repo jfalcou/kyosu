@@ -135,7 +135,7 @@ $(function(){initNavTree('tutorial-quaternion.html','',''); });
   <div class="headertitle"><div class="title">Quaternions </div></div>
 </div><!--header-->
 <div class="contents">
-<div class="textblock"><p>A quaternion is a number with four real components, written \(a + bi + cj + dk\) on the basis \(1, i, j, k\), whose product extends the complex product with \(i^2 = j^2 = k^2 = ijk = -1\). In the <a class="el" href="math_background.html" title="Mathematics of Cayley-Dickson Algebras">Cayley-Dickson construction</a> it is a pair of complex numbers. <b>KYOSU</b> represents it by <span class="tt"><a class="el" href="group__kyosu__types.html#ga43659263f005aec8e7e223b889004a22" title="Type alias for quaternion numbers.">kyosu::quaternion_t</a>&lt;T&gt;</span>.</p>
+<div class="textblock"><p>A quaternion is a number with four real components, written \(a + bi + cj + dk\) on the basis \(1, i, j, k\), whose product extends the complex product with \(i^2 = j^2 = k^2 = ijk = -1\). In the <a class="el" href="math_background.html" title="Mathematics of Cayley-Dickson Algebras">Cayley-Dickson construction</a> it is a pair of complex numbers. <b>KYOSU</b> represents it by <span class="tt"><a class="el" href="group__kyosu__quaternion__t.html#ga43659263f005aec8e7e223b889004a22">kyosu::quaternion_t</a>&lt;T&gt;</span>.</p>
 <h1 class="doxsection"><a class="anchor" id="autotoc_md36"></a>
 Construction and functions</h1>
 <p>A quaternion is built from its four components:</p>
@@ -144,7 +144,7 @@ Construction and functions</h1>
 <div class="line"> </div>
 <div class="line"><span class="keywordtype">int</span> main()</div>
 <div class="line">{</div>
-<div class="line">  <span class="keyword">auto</span> q = <a class="code hl_typedef" href="group__kyosu__types.html#ga43659263f005aec8e7e223b889004a22">kyosu::quaternion_t&lt;double&gt;</a>(1., 2., 3., 4.);</div>
+<div class="line">  <span class="keyword">auto</span> q = <a class="code hl_typedef" href="group__kyosu__quaternion__t.html#ga43659263f005aec8e7e223b889004a22">kyosu::quaternion_t&lt;double&gt;</a>(1., 2., 3., 4.);</div>
 <div class="line"> </div>
 <div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;q          = &quot;</span> &lt;&lt; q                  &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
 <div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;abs(q)     = &quot;</span> &lt;&lt; <a class="code hl_variable" href="group__kyosu__abs.html#gac70344c81b5cf55a5257cf54c6e6cb18">kyosu::abs</a>(q)      &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
@@ -158,9 +158,9 @@ Construction and functions</h1>
 <div class="ttc" id="agroup__kyosu__conj_html_ga7e324b44c677cab7cf646a1cb87e9405"><div class="ttname"><a href="group__kyosu__conj.html#ga7e324b44c677cab7cf646a1cb87e9405">kyosu::conj</a></div><div class="ttdeci">constexpr auto conj</div><div class="ttdef"><b>Definition</b> conj.hpp:66</div></div>
 <div class="ttc" id="agroup__kyosu__log_html_gabc0fe7e42be704597604cc8dec55f4ae"><div class="ttname"><a href="group__kyosu__log.html#gabc0fe7e42be704597604cc8dec55f4ae">kyosu::log</a></div><div class="ttdeci">constexpr auto log</div><div class="ttdef"><b>Definition</b> log.hpp:102</div></div>
 <div class="ttc" id="agroup__kyosu__pure_html_gab1c81e9ddeb944ba56779a613452909b"><div class="ttname"><a href="group__kyosu__pure.html#gab1c81e9ddeb944ba56779a613452909b">kyosu::pure</a></div><div class="ttdeci">constexpr auto pure</div><div class="ttdef"><b>Definition</b> pure.hpp:59</div></div>
+<div class="ttc" id="agroup__kyosu__quaternion__t_html_ga43659263f005aec8e7e223b889004a22"><div class="ttname"><a href="group__kyosu__quaternion__t.html#ga43659263f005aec8e7e223b889004a22">kyosu::quaternion_t</a></div><div class="ttdeci">as_cayley_dickson_n_t&lt; 4, T &gt; quaternion_t</div><div class="ttdef"><b>Definition</b> quaternion.hpp:24</div></div>
 <div class="ttc" id="agroup__kyosu__rec_html_ga8eac9efc63807af3af63afdc1df00785"><div class="ttname"><a href="group__kyosu__rec.html#ga8eac9efc63807af3af63afdc1df00785">kyosu::rec</a></div><div class="ttdeci">constexpr auto rec</div><div class="ttdef"><b>Definition</b> rec.hpp:76</div></div>
 <div class="ttc" id="agroup__kyosu__sqrt_html_ga2281638c0373dd457ae6394e159a0010"><div class="ttname"><a href="group__kyosu__sqrt.html#ga2281638c0373dd457ae6394e159a0010">kyosu::sqrt</a></div><div class="ttdeci">constexpr auto sqrt</div><div class="ttdef"><b>Definition</b> sqrt.hpp:105</div></div>
-<div class="ttc" id="agroup__kyosu__types_html_ga43659263f005aec8e7e223b889004a22"><div class="ttname"><a href="group__kyosu__types.html#ga43659263f005aec8e7e223b889004a22">kyosu::quaternion_t</a></div><div class="ttdeci">as_cayley_dickson_n_t&lt; 4, T &gt; quaternion_t</div><div class="ttdoc">Type alias for quaternion numbers.</div><div class="ttdef"><b>Definition</b> quaternion.hpp:23</div></div>
 </div><!-- fragment --><p><a class="el" href="group__kyosu__rec.html#ga8eac9efc63807af3af63afdc1df00785">kyosu::rec</a> returns the inverse, the conjugate divided by the squared modulus. The arithmetic, the equality, the componentwise predicates, and the functions of the complex numbers also apply to a quaternion, with the same API.</p>
 <h1 class="doxsection"><a class="anchor" id="autotoc_md37"></a>
 Noncommutativity</h1>
@@ -170,7 +170,7 @@ Noncommutativity</h1>
 <div class="line"> </div>
 <div class="line"><span class="keywordtype">int</span> main()</div>
 <div class="line">{</div>
-<div class="line">  <span class="keyword">using </span>q_t = <a class="code hl_typedef" href="group__kyosu__types.html#ga43659263f005aec8e7e223b889004a22">kyosu::quaternion_t&lt;double&gt;</a>;</div>
+<div class="line">  <span class="keyword">using </span>q_t = <a class="code hl_typedef" href="group__kyosu__quaternion__t.html#ga43659263f005aec8e7e223b889004a22">kyosu::quaternion_t&lt;double&gt;</a>;</div>
 <div class="line"> </div>
 <div class="line">  <span class="keyword">auto</span> i = <a class="code hl_variable" href="group__kyosu__i.html#gaa17b17c2202168c33700e95ccce7322d">kyosu::i</a>(<a class="code hl_structRef" href="https://jfalcou.github.io/eve/structeve_1_1as.html">kyosu::as&lt;q_t&gt;</a>());</div>
 <div class="line">  <span class="keyword">auto</span> j = <a class="code hl_variable" href="group__kyosu__j.html#gad984a2daa62e2ee33ee4577d87cb0533">kyosu::j</a>(<a class="code hl_structRef" href="https://jfalcou.github.io/eve/structeve_1_1as.html">kyosu::as&lt;q_t&gt;</a>());</div>
@@ -200,7 +200,7 @@ Divisions</h1>
 <div class="line"> </div>
 <div class="line"><span class="keywordtype">int</span> main()</div>
 <div class="line">{</div>
-<div class="line">  <span class="keyword">using </span>q_t = <a class="code hl_typedef" href="group__kyosu__types.html#ga43659263f005aec8e7e223b889004a22">kyosu::quaternion_t&lt;double&gt;</a>;</div>
+<div class="line">  <span class="keyword">using </span>q_t = <a class="code hl_typedef" href="group__kyosu__quaternion__t.html#ga43659263f005aec8e7e223b889004a22">kyosu::quaternion_t&lt;double&gt;</a>;</div>
 <div class="line">  <span class="keyword">auto</span> a = q_t(1., 2., 3., 4.);</div>
 <div class="line">  <span class="keyword">auto</span> b = q_t(0., 1., 0., 1.);</div>
 <div class="line"> </div>
@@ -224,8 +224,8 @@ Mixed operands</h1>
 <div class="line"> </div>
 <div class="line"><span class="keywordtype">int</span> main()</div>
 <div class="line">{</div>
-<div class="line">  <span class="keyword">auto</span> c = <a class="code hl_typedef" href="group__kyosu__types.html#ga10a5d4f4bdbbbc385c544fb41c7d628e">kyosu::complex_t&lt;double&gt;</a>(1., 2.);</div>
-<div class="line">  <span class="keyword">auto</span> q = <a class="code hl_typedef" href="group__kyosu__types.html#ga43659263f005aec8e7e223b889004a22">kyosu::quaternion_t&lt;double&gt;</a>(1., 2., 3., 4.);</div>
+<div class="line">  <span class="keyword">auto</span> c = <a class="code hl_typedef" href="group__kyosu__complex__t.html#ga10a5d4f4bdbbbc385c544fb41c7d628e">kyosu::complex_t&lt;double&gt;</a>(1., 2.);</div>
+<div class="line">  <span class="keyword">auto</span> q = <a class="code hl_typedef" href="group__kyosu__quaternion__t.html#ga43659263f005aec8e7e223b889004a22">kyosu::quaternion_t&lt;double&gt;</a>(1., 2., 3., 4.);</div>
 <div class="line"> </div>
 <div class="line">  <span class="comment">// A complex number is a quaternion whose last two components are zero.</span></div>
 <div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;c + q = &quot;</span> &lt;&lt; c + q &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
@@ -234,7 +234,7 @@ Mixed operands</h1>
 <div class="line">  <span class="comment">// A real mixes the same way.</span></div>
 <div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;2. * q = &quot;</span> &lt;&lt; 2. * q &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
 <div class="line">}</div>
-<div class="ttc" id="agroup__kyosu__types_html_ga10a5d4f4bdbbbc385c544fb41c7d628e"><div class="ttname"><a href="group__kyosu__types.html#ga10a5d4f4bdbbbc385c544fb41c7d628e">kyosu::complex_t</a></div><div class="ttdeci">as_cayley_dickson_n_t&lt; 2, T &gt; complex_t</div><div class="ttdoc">Type alias for complex numbers.</div><div class="ttdef"><b>Definition</b> complex.hpp:26</div></div>
+<div class="ttc" id="agroup__kyosu__complex__t_html_ga10a5d4f4bdbbbc385c544fb41c7d628e"><div class="ttname"><a href="group__kyosu__complex__t.html#ga10a5d4f4bdbbbc385c544fb41c7d628e">kyosu::complex_t</a></div><div class="ttdeci">as_cayley_dickson_n_t&lt; 2, T &gt; complex_t</div><div class="ttdef"><b>Definition</b> complex.hpp:24</div></div>
 </div><!-- fragment --><p>The sum and the product of a complex number and a quaternion are quaternions, and so is the product of a real and a quaternion.</p>
 <div class="section_buttons"></div><div class="section_buttons"><table class="markdownTable">
 <tr class="markdownTableHead">

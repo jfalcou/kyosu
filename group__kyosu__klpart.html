@@ -137,10 +137,9 @@ $(function(){initNavTree('group__kyosu__klpart.html','',''); });
   <div class="headertitle"><div class="title">kyosu::klpart <div class="ingroups"><a class="el" href="group__kyosu__functions.html">Cayley-Dickson Functions</a> &raquo; <a class="el" href="group__kyosu__agnostic.html">Algebra-agnostic functions</a></div></div></div>
 </div><!--header-->
 <div class="contents">
-
-<p>Extracts the \(kl\) part of a value.  
-<a href="#details">More...</a></p>
-<table class="memberdecls">
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
+<div class="textblock"><p>Extracts the \(kl\) part of a value. </p>
+</div><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
 Variables</h2></td></tr>
 <tr class="memitem:ga6b7017f23f31fc3244b487d6f3607544" id="r_ga6b7017f23f31fc3244b487d6f3607544"><td class="memItemLeft">constexpr auto&#160;</td><td class="memItemRight"><a class="el" href="#ga6b7017f23f31fc3244b487d6f3607544">kyosu::klpart</a> = extractor&lt;7&gt;{}</td></tr>
@@ -202,16 +201,16 @@ constexpr auto&#160;</td><td class="memItemRight"><b>kyosu::lkpart</b> = extract
 <div class="line"><span class="keywordtype">int</span> main()</div>
 <div class="line">{</div>
 <div class="line">  <span class="comment">// The kl component of an octonion, printed with the label kl.</span></div>
-<div class="line">  <span class="keyword">auto</span> o = <a class="code hl_typedef" href="group__kyosu__types.html#ga403b1334a805ef696b3ab5640d550cff">kyosu::octonion_t&lt;double&gt;</a>(1., 2., 3., 4., 11., 12., 13., 14.);</div>
+<div class="line">  <span class="keyword">auto</span> o = <a class="code hl_typedef" href="group__kyosu__octonion__t.html#ga403b1334a805ef696b3ab5640d550cff">kyosu::octonion_t&lt;double&gt;</a>(1., 2., 3., 4., 11., 12., 13., 14.);</div>
 <div class="line">  std::cout &lt;&lt; o &lt;&lt; <span class="stringliteral">&quot; -&gt; &quot;</span> &lt;&lt; <a class="code hl_variable" href="#ga6b7017f23f31fc3244b487d6f3607544">kyosu::klpart</a>(o) &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
 <div class="line"> </div>
 <div class="line">  <span class="comment">// Below the octonions, the kl part is zero.</span></div>
-<div class="line">  <span class="keyword">auto</span> q = <a class="code hl_typedef" href="group__kyosu__types.html#ga43659263f005aec8e7e223b889004a22">kyosu::quaternion_t&lt;double&gt;</a>(1., 2., 3., 4.);</div>
+<div class="line">  <span class="keyword">auto</span> q = <a class="code hl_typedef" href="group__kyosu__quaternion__t.html#ga43659263f005aec8e7e223b889004a22">kyosu::quaternion_t&lt;double&gt;</a>(1., 2., 3., 4.);</div>
 <div class="line">  std::cout &lt;&lt; q &lt;&lt; <span class="stringliteral">&quot; -&gt; &quot;</span> &lt;&lt; <a class="code hl_variable" href="#ga6b7017f23f31fc3244b487d6f3607544">kyosu::klpart</a>(q) &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
 <div class="line">  std::cout &lt;&lt; 72.9f &lt;&lt; <span class="stringliteral">&quot; -&gt; &quot;</span> &lt;&lt; <a class="code hl_variable" href="#ga6b7017f23f31fc3244b487d6f3607544">kyosu::klpart</a>(72.9f) &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
 <div class="line">}</div>
-<div class="ttc" id="agroup__kyosu__types_html_ga403b1334a805ef696b3ab5640d550cff"><div class="ttname"><a href="group__kyosu__types.html#ga403b1334a805ef696b3ab5640d550cff">kyosu::octonion_t</a></div><div class="ttdeci">as_cayley_dickson_n_t&lt; 8, T &gt; octonion_t</div><div class="ttdoc">Type alias for octonion numbers.</div><div class="ttdef"><b>Definition</b> octonion.hpp:22</div></div>
-<div class="ttc" id="agroup__kyosu__types_html_ga43659263f005aec8e7e223b889004a22"><div class="ttname"><a href="group__kyosu__types.html#ga43659263f005aec8e7e223b889004a22">kyosu::quaternion_t</a></div><div class="ttdeci">as_cayley_dickson_n_t&lt; 4, T &gt; quaternion_t</div><div class="ttdoc">Type alias for quaternion numbers.</div><div class="ttdef"><b>Definition</b> quaternion.hpp:23</div></div>
+<div class="ttc" id="agroup__kyosu__octonion__t_html_ga403b1334a805ef696b3ab5640d550cff"><div class="ttname"><a href="group__kyosu__octonion__t.html#ga403b1334a805ef696b3ab5640d550cff">kyosu::octonion_t</a></div><div class="ttdeci">as_cayley_dickson_n_t&lt; 8, T &gt; octonion_t</div><div class="ttdef"><b>Definition</b> octonion.hpp:23</div></div>
+<div class="ttc" id="agroup__kyosu__quaternion__t_html_ga43659263f005aec8e7e223b889004a22"><div class="ttname"><a href="group__kyosu__quaternion__t.html#ga43659263f005aec8e7e223b889004a22">kyosu::quaternion_t</a></div><div class="ttdeci">as_cayley_dickson_n_t&lt; 4, T &gt; quaternion_t</div><div class="ttdef"><b>Definition</b> quaternion.hpp:24</div></div>
 </div><!-- fragment --> 
 </div>
 </div>

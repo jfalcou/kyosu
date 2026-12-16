@@ -135,16 +135,16 @@ $(function(){initNavTree('tutorial-beyond.html','',''); });
   <div class="headertitle"><div class="title">Octonions and higher algebras </div></div>
 </div><!--header-->
 <div class="contents">
-<div class="textblock"><p>An <a href="https://en.wikipedia.org/wiki/Octonion">octonion</a> is a number with eight real components, whose product extends the quaternion product and is no longer associative. A <a href="https://en.wikipedia.org/wiki/Sedenion">sedenion</a> has sixteen components, and its product has <a href="https://en.wikipedia.org/wiki/Sedenion#Zero_divisors">zero divisors</a>. In the <a class="el" href="math_background.html" title="Mathematics of Cayley-Dickson Algebras">Cayley-Dickson construction</a> each is a pair of values of the previous algebra, in a sequence without end. <b>KYOSU</b> represents every dimension by <span class="tt"><a class="el" href="group__kyosu__traits.html#ga8f185ca9780dc6cec632805d9cd71463" title="Computes a Cayley-Dickson type of a given dimension.">kyosu::as_cayley_dickson_n_t</a>&lt;N, T&gt;</span>, and the octonions by <span class="tt"><a class="el" href="group__kyosu__types.html#ga403b1334a805ef696b3ab5640d550cff" title="Type alias for octonion numbers.">kyosu::octonion_t</a>&lt;T&gt;</span>.</p>
+<div class="textblock"><p>An <a href="https://en.wikipedia.org/wiki/Octonion">octonion</a> is a number with eight real components, whose product extends the quaternion product and is no longer associative. A <a href="https://en.wikipedia.org/wiki/Sedenion">sedenion</a> has sixteen components, and its product has <a href="https://en.wikipedia.org/wiki/Sedenion#Zero_divisors">zero divisors</a>. In the <a class="el" href="math_background.html" title="Mathematics of Cayley-Dickson Algebras">Cayley-Dickson construction</a> each is a pair of values of the previous algebra, in a sequence without end. <b>KYOSU</b> represents every dimension by <span class="tt"><a class="el" href="group__kyosu__as__cayley__dickson__n__t.html#ga8f185ca9780dc6cec632805d9cd71463">kyosu::as_cayley_dickson_n_t</a>&lt;N, T&gt;</span>, and the octonions by <span class="tt"><a class="el" href="group__kyosu__octonion__t.html#ga403b1334a805ef696b3ab5640d550cff">kyosu::octonion_t</a>&lt;T&gt;</span>.</p>
 <h1 class="doxsection"><a class="anchor" id="autotoc_md46"></a>
 Octonions</h1>
-<p>An octonion, <span class="tt"><a class="el" href="group__kyosu__types.html#ga403b1334a805ef696b3ab5640d550cff" title="Type alias for octonion numbers.">kyosu::octonion_t</a>&lt;T&gt;</span>, has eight components on the basis \(1, i, j, k, l, il, jl, kl\), and is built from them:</p>
+<p>An octonion, <span class="tt"><a class="el" href="group__kyosu__octonion__t.html#ga403b1334a805ef696b3ab5640d550cff">kyosu::octonion_t</a>&lt;T&gt;</span>, has eight components on the basis \(1, i, j, k, l, il, jl, kl\), and is built from them:</p>
 <div class="fragment"><div class="line"><span class="preprocessor">#include &lt;iostream&gt;</span></div>
 <div class="line"><span class="preprocessor">#include &lt;kyosu/kyosu.hpp&gt;</span></div>
 <div class="line"> </div>
 <div class="line"><span class="keywordtype">int</span> main()</div>
 <div class="line">{</div>
-<div class="line">  <span class="keyword">auto</span> o = <a class="code hl_typedef" href="group__kyosu__types.html#ga403b1334a805ef696b3ab5640d550cff">kyosu::octonion_t&lt;double&gt;</a>(1., 2., 3., 4., 5., 6., 7., 8.);</div>
+<div class="line">  <span class="keyword">auto</span> o = <a class="code hl_typedef" href="group__kyosu__octonion__t.html#ga403b1334a805ef696b3ab5640d550cff">kyosu::octonion_t&lt;double&gt;</a>(1., 2., 3., 4., 5., 6., 7., 8.);</div>
 <div class="line"> </div>
 <div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;o       = &quot;</span> &lt;&lt; o              &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
 <div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;abs(o)  = &quot;</span> &lt;&lt; <a class="code hl_variable" href="group__kyosu__abs.html#gac70344c81b5cf55a5257cf54c6e6cb18">kyosu::abs</a>(o)  &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
@@ -154,17 +154,17 @@ Octonions</h1>
 <div class="ttc" id="agroup__kyosu__abs_html_gac70344c81b5cf55a5257cf54c6e6cb18"><div class="ttname"><a href="group__kyosu__abs.html#gac70344c81b5cf55a5257cf54c6e6cb18">kyosu::abs</a></div><div class="ttdeci">constexpr auto abs</div><div class="ttdef"><b>Definition</b> abs.hpp:71</div></div>
 <div class="ttc" id="agroup__kyosu__conj_html_ga7e324b44c677cab7cf646a1cb87e9405"><div class="ttname"><a href="group__kyosu__conj.html#ga7e324b44c677cab7cf646a1cb87e9405">kyosu::conj</a></div><div class="ttdeci">constexpr auto conj</div><div class="ttdef"><b>Definition</b> conj.hpp:66</div></div>
 <div class="ttc" id="agroup__kyosu__exp_html_ga43bd0f5793b846caaf808a7f998734c0"><div class="ttname"><a href="group__kyosu__exp.html#ga43bd0f5793b846caaf808a7f998734c0">kyosu::exp</a></div><div class="ttdeci">constexpr auto exp</div><div class="ttdef"><b>Definition</b> exp.hpp:88</div></div>
-<div class="ttc" id="agroup__kyosu__types_html_ga403b1334a805ef696b3ab5640d550cff"><div class="ttname"><a href="group__kyosu__types.html#ga403b1334a805ef696b3ab5640d550cff">kyosu::octonion_t</a></div><div class="ttdeci">as_cayley_dickson_n_t&lt; 8, T &gt; octonion_t</div><div class="ttdoc">Type alias for octonion numbers.</div><div class="ttdef"><b>Definition</b> octonion.hpp:22</div></div>
+<div class="ttc" id="agroup__kyosu__octonion__t_html_ga403b1334a805ef696b3ab5640d550cff"><div class="ttname"><a href="group__kyosu__octonion__t.html#ga403b1334a805ef696b3ab5640d550cff">kyosu::octonion_t</a></div><div class="ttdeci">as_cayley_dickson_n_t&lt; 8, T &gt; octonion_t</div><div class="ttdef"><b>Definition</b> octonion.hpp:23</div></div>
 </div><!-- fragment --><p>The conjugate negates the seven imaginary components.</p>
 <h1 class="doxsection"><a class="anchor" id="autotoc_md47"></a>
 Higher algebras</h1>
-<p>Only the basis elements up to dimension 8 have a letter. The type is <span class="tt"><a class="el" href="group__kyosu__traits.html#ga8f185ca9780dc6cec632805d9cd71463" title="Computes a Cayley-Dickson type of a given dimension.">kyosu::as_cayley_dickson_n_t</a>&lt;N, T&gt;</span> with <span class="tt">N</span> the dimension. A component is read and written through <span class="tt">kyosu::get&lt;I&gt;</span>. A value prints each component followed by its label, \(z_0\) to \(z_{N-1}\):</p>
+<p>Only the basis elements up to dimension 8 have a letter. The type is <span class="tt"><a class="el" href="group__kyosu__as__cayley__dickson__n__t.html#ga8f185ca9780dc6cec632805d9cd71463">kyosu::as_cayley_dickson_n_t</a>&lt;N, T&gt;</span> with <span class="tt">N</span> the dimension. A component is read and written through <span class="tt">kyosu::get&lt;I&gt;</span>. A value prints each component followed by its label, \(z_0\) to \(z_{N-1}\):</p>
 <div class="fragment"><div class="line"><span class="preprocessor">#include &lt;iostream&gt;</span></div>
 <div class="line"><span class="preprocessor">#include &lt;kyosu/kyosu.hpp&gt;</span></div>
 <div class="line"> </div>
 <div class="line"><span class="keywordtype">int</span> main()</div>
 <div class="line">{</div>
-<div class="line">  <span class="keyword">using </span>s_t = <a class="code hl_typedef" href="group__kyosu__traits.html#ga8f185ca9780dc6cec632805d9cd71463">kyosu::as_cayley_dickson_n_t&lt;16, double&gt;</a>;</div>
+<div class="line">  <span class="keyword">using </span>s_t = <a class="code hl_typedef" href="group__kyosu__as__cayley__dickson__n__t.html#ga8f185ca9780dc6cec632805d9cd71463">kyosu::as_cayley_dickson_n_t&lt;16, double&gt;</a>;</div>
 <div class="line">  s_t s{};</div>
 <div class="line">  kyosu::get&lt;0&gt;(s) = 1.;</div>
 <div class="line">  kyosu::get&lt;9&gt;(s) = 2.;</div>
@@ -174,7 +174,7 @@ Higher algebras</h1>
 <div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;abs(s)  = &quot;</span> &lt;&lt; <a class="code hl_variable" href="group__kyosu__abs.html#gac70344c81b5cf55a5257cf54c6e6cb18">kyosu::abs</a>(s)  &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
 <div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;exp(s)  = &quot;</span> &lt;&lt; <a class="code hl_variable" href="group__kyosu__exp.html#ga43bd0f5793b846caaf808a7f998734c0">kyosu::exp</a>(s)  &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
 <div class="line">}</div>
-<div class="ttc" id="agroup__kyosu__traits_html_ga8f185ca9780dc6cec632805d9cd71463"><div class="ttname"><a href="group__kyosu__traits.html#ga8f185ca9780dc6cec632805d9cd71463">kyosu::as_cayley_dickson_n_t</a></div><div class="ttdeci">typename as_cayley_dickson_n&lt; Dim, Ts... &gt;::type as_cayley_dickson_n_t</div><div class="ttdoc">Computes a Cayley-Dickson type of a given dimension.</div><div class="ttdef"><b>Definition</b> traits.hpp:149</div></div>
+<div class="ttc" id="agroup__kyosu__as__cayley__dickson__n__t_html_ga8f185ca9780dc6cec632805d9cd71463"><div class="ttname"><a href="group__kyosu__as__cayley__dickson__n__t.html#ga8f185ca9780dc6cec632805d9cd71463">kyosu::as_cayley_dickson_n_t</a></div><div class="ttdeci">typename as_cayley_dickson_n&lt; Dim, Ts... &gt;::type as_cayley_dickson_n_t</div><div class="ttdef"><b>Definition</b> traits.hpp:174</div></div>
 </div><!-- fragment --><p>The <a class="el" href="group__kyosu__agnostic.html" title="Algebra-agnostic functions">algebra-agnostic functions</a> apply in every dimension, <span class="tt"><a class="el" href="group__kyosu__exp.html#ga43bd0f5793b846caaf808a7f998734c0">kyosu::exp</a></span> among them.</p>
 <h1 class="doxsection"><a class="anchor" id="autotoc_md48"></a>
 Associativity</h1>
@@ -183,7 +183,7 @@ Associativity</h1>
 <div class="fragment"><div class="line"><span class="preprocessor">#include &lt;iostream&gt;</span></div>
 <div class="line"><span class="preprocessor">#include &lt;kyosu/kyosu.hpp&gt;</span></div>
 <div class="line"> </div>
-<div class="line"><span class="keyword">using </span>o_t = <a class="code hl_typedef" href="group__kyosu__types.html#ga403b1334a805ef696b3ab5640d550cff">kyosu::octonion_t&lt;double&gt;</a>;</div>
+<div class="line"><span class="keyword">using </span>o_t = <a class="code hl_typedef" href="group__kyosu__octonion__t.html#ga403b1334a805ef696b3ab5640d550cff">kyosu::octonion_t&lt;double&gt;</a>;</div>
 <div class="line"><span class="keyword">template</span>&lt;<span class="keywordtype">int</span> N&gt; o_t e() { o_t z{}; kyosu::get&lt;N&gt;(z) = 1.; <span class="keywordflow">return</span> z; }</div>
 <div class="line"> </div>
 <div class="line"><span class="keywordtype">int</span> main()</div>
@@ -195,13 +195,13 @@ Associativity</h1>
 <div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;associator       = &quot;</span> &lt;&lt; <a class="code hl_variable" href="group__kyosu__associator.html#gac1477076e48284b3ea6b0304e24188c1">kyosu::associator</a>(a, b, c) &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
 <div class="line"> </div>
 <div class="line">  <span class="comment">// On quaternions the associator vanishes: they are associative.</span></div>
-<div class="line">  <span class="keyword">auto</span> p = <a class="code hl_typedef" href="group__kyosu__types.html#ga43659263f005aec8e7e223b889004a22">kyosu::quaternion_t&lt;double&gt;</a>(1., 2., 3., 4.);</div>
-<div class="line">  <span class="keyword">auto</span> q = <a class="code hl_typedef" href="group__kyosu__types.html#ga43659263f005aec8e7e223b889004a22">kyosu::quaternion_t&lt;double&gt;</a>(0., 1., -1., 2.);</div>
-<div class="line">  <span class="keyword">auto</span> r = <a class="code hl_typedef" href="group__kyosu__types.html#ga43659263f005aec8e7e223b889004a22">kyosu::quaternion_t&lt;double&gt;</a>(3., 0., 1., 1.);</div>
+<div class="line">  <span class="keyword">auto</span> p = <a class="code hl_typedef" href="group__kyosu__quaternion__t.html#ga43659263f005aec8e7e223b889004a22">kyosu::quaternion_t&lt;double&gt;</a>(1., 2., 3., 4.);</div>
+<div class="line">  <span class="keyword">auto</span> q = <a class="code hl_typedef" href="group__kyosu__quaternion__t.html#ga43659263f005aec8e7e223b889004a22">kyosu::quaternion_t&lt;double&gt;</a>(0., 1., -1., 2.);</div>
+<div class="line">  <span class="keyword">auto</span> r = <a class="code hl_typedef" href="group__kyosu__quaternion__t.html#ga43659263f005aec8e7e223b889004a22">kyosu::quaternion_t&lt;double&gt;</a>(3., 0., 1., 1.);</div>
 <div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;on quaternions   = &quot;</span> &lt;&lt; <a class="code hl_variable" href="group__kyosu__associator.html#gac1477076e48284b3ea6b0304e24188c1">kyosu::associator</a>(p, q, r) &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
 <div class="line">}</div>
 <div class="ttc" id="agroup__kyosu__associator_html_gac1477076e48284b3ea6b0304e24188c1"><div class="ttname"><a href="group__kyosu__associator.html#gac1477076e48284b3ea6b0304e24188c1">kyosu::associator</a></div><div class="ttdeci">constexpr auto associator</div><div class="ttdef"><b>Definition</b> associator.hpp:71</div></div>
-<div class="ttc" id="agroup__kyosu__types_html_ga43659263f005aec8e7e223b889004a22"><div class="ttname"><a href="group__kyosu__types.html#ga43659263f005aec8e7e223b889004a22">kyosu::quaternion_t</a></div><div class="ttdeci">as_cayley_dickson_n_t&lt; 4, T &gt; quaternion_t</div><div class="ttdoc">Type alias for quaternion numbers.</div><div class="ttdef"><b>Definition</b> quaternion.hpp:23</div></div>
+<div class="ttc" id="agroup__kyosu__quaternion__t_html_ga43659263f005aec8e7e223b889004a22"><div class="ttname"><a href="group__kyosu__quaternion__t.html#ga43659263f005aec8e7e223b889004a22">kyosu::quaternion_t</a></div><div class="ttdeci">as_cayley_dickson_n_t&lt; 4, T &gt; quaternion_t</div><div class="ttdef"><b>Definition</b> quaternion.hpp:24</div></div>
 </div><!-- fragment --><dl class="section warning"><dt>Warning</dt><dd>An expression is evaluated with its parentheses as written and never re-associated: moving a parenthesis changes the result.</dd></dl>
 <h1 class="doxsection"><a class="anchor" id="autotoc_md49"></a>
 Elementary functions</h1>
@@ -211,7 +211,7 @@ Elementary functions</h1>
 <div class="line"> </div>
 <div class="line"><span class="keywordtype">int</span> main()</div>
 <div class="line">{</div>
-<div class="line">  <span class="keyword">using </span>s_t = <a class="code hl_typedef" href="group__kyosu__traits.html#ga8f185ca9780dc6cec632805d9cd71463">kyosu::as_cayley_dickson_n_t&lt;32, double&gt;</a>;</div>
+<div class="line">  <span class="keyword">using </span>s_t = <a class="code hl_typedef" href="group__kyosu__as__cayley__dickson__n__t.html#ga8f185ca9780dc6cec632805d9cd71463">kyosu::as_cayley_dickson_n_t&lt;32, double&gt;</a>;</div>
 <div class="line">  s_t z{};</div>
 <div class="line">  kyosu::get&lt;0&gt;(z) = 0.5;</div>
 <div class="line">  kyosu::get&lt;7&gt;(z) = 0.25;</div>

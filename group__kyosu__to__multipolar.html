@@ -137,10 +137,9 @@ $(function(){initNavTree('group__kyosu__to__multipolar.html','',''); });
   <div class="headertitle"><div class="title">kyosu::to_multipolar <div class="ingroups"><a class="el" href="group__kyosu__functions.html">Cayley-Dickson Functions</a> &raquo; <a class="el" href="group__kyosu__quaternion.html">Quaternion-specific functions</a></div></div></div>
 </div><!--header-->
 <div class="contents">
-
-<p>Callable object computing the multipolar coordinates to a quaternion.  
-<a href="#details">More...</a></p>
-<table class="memberdecls">
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
+<div class="textblock"><p>Callable object computing the multipolar coordinates to a quaternion. </p>
+</div><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
 Variables</h2></td></tr>
 <tr class="memitem:ga37dfba013d9e8f32d84fed33e7c27032" id="r_ga37dfba013d9e8f32d84fed33e7c27032"><td class="memItemLeft">constexpr auto&#160;</td><td class="memItemRight"><a class="el" href="#ga37dfba013d9e8f32d84fed33e7c27032">kyosu::to_multipolar</a> = <a class="elRef" href="https://jfalcou.github.io/eve/group__eve__extensions.html#ga406269d77123b31f9bc18b38b78c8e25">eve::functor</a>&lt;to_multipolar_t&gt;</td></tr>
@@ -189,54 +188,36 @@ Variables</h2></td></tr>
 <div class="line"> </div>
 <div class="line"><span class="keywordtype">int</span> main()</div>
 <div class="line">{</div>
-<div class="line">  <span class="keyword">using </span><a class="code hl_variable" href="group__kyosu__average.html#ga215f5e846e2b272e4e669c36a4d2afc1">kyosu::average</a>;</div>
-<div class="line">  <span class="keyword">using </span><a class="code hl_typedef" href="group__kyosu__types.html#ga10a5d4f4bdbbbc385c544fb41c7d628e">kyosu::complex_t</a>;</div>
-<div class="line">  <span class="keyword">using </span><a class="code hl_typedef" href="group__kyosu__types.html#ga43659263f005aec8e7e223b889004a22">kyosu::quaternion_t</a>;</div>
+<div class="line">  <span class="keyword">using </span><a class="code hl_typedef" href="group__kyosu__complex__t.html#ga10a5d4f4bdbbbc385c544fb41c7d628e">kyosu::complex_t</a>;</div>
+<div class="line">  <span class="keyword">using </span><a class="code hl_typedef" href="group__kyosu__quaternion__t.html#ga43659263f005aec8e7e223b889004a22">kyosu::quaternion_t</a>;</div>
+<div class="line">  <span class="keyword">using </span><a class="code hl_variable" href="#ga37dfba013d9e8f32d84fed33e7c27032">kyosu::to_multipolar</a>;</div>
 <div class="line">  <span class="keyword">using </span>e_t = float;</div>
-<div class="line">  <span class="keyword">using </span>c_t = <a class="code hl_typedef" href="group__kyosu__types.html#ga10a5d4f4bdbbbc385c544fb41c7d628e">kyosu::complex_t&lt;float&gt;</a>;</div>
-<div class="line">  <span class="keyword">using </span>q_t = <a class="code hl_typedef" href="group__kyosu__types.html#ga43659263f005aec8e7e223b889004a22">kyosu::quaternion_t&lt;float&gt;</a>;</div>
+<div class="line">  <span class="keyword">using </span>c_t = <a class="code hl_typedef" href="group__kyosu__complex__t.html#ga10a5d4f4bdbbbc385c544fb41c7d628e">kyosu::complex_t&lt;float&gt;</a>;</div>
+<div class="line">  <span class="keyword">using </span>q_t = <a class="code hl_typedef" href="group__kyosu__quaternion__t.html#ga43659263f005aec8e7e223b889004a22">kyosu::quaternion_t&lt;float&gt;</a>;</div>
 <div class="line">  <span class="keyword">using </span>we_t = <a class="code hl_structRef" href="https://jfalcou.github.io/eve/structeve_1_1wide.html">eve::wide&lt;float, 2&gt;</a>;</div>
 <div class="line">  <span class="keyword">using </span>wc_t = <a class="code hl_structRef" href="https://jfalcou.github.io/eve/structeve_1_1wide.html">eve::wide&lt;kyosu::complex_t&lt;float&gt;</a>, 2&gt;;</div>
 <div class="line">  <span class="keyword">using </span>wq_t = <a class="code hl_structRef" href="https://jfalcou.github.io/eve/structeve_1_1wide.html">eve::wide&lt;kyosu::quaternion_t&lt;float&gt;</a>, 2&gt;;</div>
 <div class="line"> </div>
 <div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;Real:        &quot;</span> &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
 <div class="line">  e_t e0(1);</div>
-<div class="line">  e_t e1(2);</div>
-<div class="line">  std::cout &lt;&lt; e0 &lt;&lt; <span class="stringliteral">&quot;, &quot;</span> &lt;&lt; e1 &lt;&lt; <span class="stringliteral">&quot; -&gt; &quot;</span> &lt;&lt; <a class="code hl_variable" href="group__kyosu__average.html#ga215f5e846e2b272e4e669c36a4d2afc1">average</a>(e0, e1) &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
-<div class="line">  std::cout &lt;&lt; e0 &lt;&lt; <span class="stringliteral">&quot;, &quot;</span> &lt;&lt; e0 &lt;&lt; <span class="stringliteral">&quot; -&gt; &quot;</span> &lt;&lt; <a class="code hl_variable" href="group__kyosu__average.html#ga215f5e846e2b272e4e669c36a4d2afc1">average</a>(e0, e0) &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
+<div class="line">  std::cout &lt;&lt; e0 &lt;&lt; <span class="stringliteral">&quot; -&gt; &quot;</span> &lt;&lt; <a class="code hl_variable" href="#ga37dfba013d9e8f32d84fed33e7c27032">to_multipolar</a>(e0) &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
 <div class="line">  we_t we0(e0);</div>
-<div class="line">  we_t we1(e1);</div>
-<div class="line">  std::cout &lt;&lt; we0 &lt;&lt; <span class="stringliteral">&quot;, &quot;</span> &lt;&lt; we1 &lt;&lt; <span class="stringliteral">&quot; -&gt; &quot;</span> &lt;&lt; <a class="code hl_variable" href="group__kyosu__average.html#ga215f5e846e2b272e4e669c36a4d2afc1">average</a>(we0, we1) &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
+<div class="line">  std::cout &lt;&lt; we0 &lt;&lt; <span class="stringliteral">&quot; -&gt; &quot;</span> &lt;&lt; <a class="code hl_variable" href="#ga37dfba013d9e8f32d84fed33e7c27032">to_multipolar</a>(we0) &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
 <div class="line"> </div>
 <div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;Complex:     &quot;</span> &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
 <div class="line">  c_t c0(1, 5);</div>
-<div class="line">  c_t c1(5, 9);</div>
-<div class="line">  std::cout &lt;&lt; c0 &lt;&lt; <span class="stringliteral">&quot;, &quot;</span> &lt;&lt; c1 &lt;&lt; <span class="stringliteral">&quot; -&gt; &quot;</span> &lt;&lt; <a class="code hl_variable" href="group__kyosu__average.html#ga215f5e846e2b272e4e669c36a4d2afc1">average</a>(c0, c1) &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
-<div class="line">  std::cout &lt;&lt; c0 &lt;&lt; <span class="stringliteral">&quot;, &quot;</span> &lt;&lt; c0 &lt;&lt; <span class="stringliteral">&quot; -&gt; &quot;</span> &lt;&lt; <a class="code hl_variable" href="group__kyosu__average.html#ga215f5e846e2b272e4e669c36a4d2afc1">average</a>(c0, c0) &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
-<div class="line">  wc_t wc0(c0, c1);</div>
-<div class="line">  wc_t wc1(c1, c1);</div>
-<div class="line">  std::cout &lt;&lt; wc0 &lt;&lt; <span class="stringliteral">&quot;, &quot;</span> &lt;&lt; wc1 &lt;&lt; <span class="stringliteral">&quot; -&gt; &quot;</span> &lt;&lt; <a class="code hl_variable" href="group__kyosu__average.html#ga215f5e846e2b272e4e669c36a4d2afc1">average</a>(wc0, wc1) &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
+<div class="line">  std::cout &lt;&lt; c0 &lt;&lt; <span class="stringliteral">&quot; -&gt; &quot;</span> &lt;&lt; <a class="code hl_variable" href="#ga37dfba013d9e8f32d84fed33e7c27032">to_multipolar</a>(c0) &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
+<div class="line">  wc_t wc0(c0);</div>
+<div class="line">  std::cout &lt;&lt; wc0 &lt;&lt; <span class="stringliteral">&quot; -&gt; &quot;</span> &lt;&lt; <a class="code hl_variable" href="#ga37dfba013d9e8f32d84fed33e7c27032">to_multipolar</a>(wc0) &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
 <div class="line"> </div>
 <div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;Quaternion:  &quot;</span> &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
 <div class="line">  q_t q0(1, 5, 2, 3);</div>
-<div class="line">  q_t q1(5, 9, 6, 7);</div>
-<div class="line">  std::cout &lt;&lt; q0 &lt;&lt; <span class="stringliteral">&quot;, &quot;</span> &lt;&lt; q1 &lt;&lt; <span class="stringliteral">&quot; -&gt; &quot;</span> &lt;&lt; <a class="code hl_variable" href="group__kyosu__average.html#ga215f5e846e2b272e4e669c36a4d2afc1">average</a>(q0, q1) &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
-<div class="line">  std::cout &lt;&lt; q0 &lt;&lt; <span class="stringliteral">&quot;, &quot;</span> &lt;&lt; q0 &lt;&lt; <span class="stringliteral">&quot; -&gt; &quot;</span> &lt;&lt; <a class="code hl_variable" href="group__kyosu__average.html#ga215f5e846e2b272e4e669c36a4d2afc1">average</a>(q0, q0) &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
-<div class="line">  wq_t wq0(q0, q1);</div>
-<div class="line">  wq_t wq1(q1, q1);</div>
-<div class="line">  std::cout &lt;&lt; wq0 &lt;&lt; <span class="stringliteral">&quot;, &quot;</span> &lt;&lt; wq1 &lt;&lt; <span class="stringliteral">&quot; -&gt; &quot;</span> &lt;&lt; <a class="code hl_variable" href="group__kyosu__average.html#ga215f5e846e2b272e4e669c36a4d2afc1">average</a>(wq0, wq1) &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
-<div class="line"> </div>
-<div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;Mixed:  &quot;</span> &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
-<div class="line">  std::cout &lt;&lt; <a class="code hl_variable" href="group__kyosu__average.html#ga215f5e846e2b272e4e669c36a4d2afc1">kyosu::average</a>(c0, q1) &lt;&lt; std::endl;</div>
-<div class="line">  std::cout &lt;&lt; <a class="code hl_variable" href="group__kyosu__average.html#ga215f5e846e2b272e4e669c36a4d2afc1">kyosu::average</a>(e0, q1) &lt;&lt; std::endl;</div>
-<div class="line">  std::cout &lt;&lt; <a class="code hl_variable" href="group__kyosu__average.html#ga215f5e846e2b272e4e669c36a4d2afc1">kyosu::average</a>(c0, wq1) &lt;&lt; std::endl;</div>
-<div class="line">  std::cout &lt;&lt; <a class="code hl_variable" href="group__kyosu__average.html#ga215f5e846e2b272e4e669c36a4d2afc1">kyosu::average</a>(we0, q1) &lt;&lt; std::endl;</div>
-<div class="line"> </div>
-<div class="line">  <span class="keywordflow">return</span> 0;</div>
+<div class="line">  std::cout &lt;&lt; q0 &lt;&lt; <span class="stringliteral">&quot; -&gt; &quot;</span> &lt;&lt; <a class="code hl_variable" href="#ga37dfba013d9e8f32d84fed33e7c27032">to_multipolar</a>(q0) &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
+<div class="line">  wq_t wq0(q0);</div>
+<div class="line">  std::cout &lt;&lt; wq0 &lt;&lt; <span class="stringliteral">&quot; -&gt; &quot;</span> &lt;&lt; <a class="code hl_variable" href="#ga37dfba013d9e8f32d84fed33e7c27032">to_multipolar</a>(wq0) &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
 <div class="line">}</div>
-<div class="ttc" id="agroup__kyosu__average_html_ga215f5e846e2b272e4e669c36a4d2afc1"><div class="ttname"><a href="group__kyosu__average.html#ga215f5e846e2b272e4e669c36a4d2afc1">kyosu::average</a></div><div class="ttdeci">constexpr auto average</div><div class="ttdef"><b>Definition</b> average.hpp:93</div></div>
-<div class="ttc" id="agroup__kyosu__types_html_ga10a5d4f4bdbbbc385c544fb41c7d628e"><div class="ttname"><a href="group__kyosu__types.html#ga10a5d4f4bdbbbc385c544fb41c7d628e">kyosu::complex_t</a></div><div class="ttdeci">as_cayley_dickson_n_t&lt; 2, T &gt; complex_t</div><div class="ttdoc">Type alias for complex numbers.</div><div class="ttdef"><b>Definition</b> complex.hpp:26</div></div>
-<div class="ttc" id="agroup__kyosu__types_html_ga43659263f005aec8e7e223b889004a22"><div class="ttname"><a href="group__kyosu__types.html#ga43659263f005aec8e7e223b889004a22">kyosu::quaternion_t</a></div><div class="ttdeci">as_cayley_dickson_n_t&lt; 4, T &gt; quaternion_t</div><div class="ttdoc">Type alias for quaternion numbers.</div><div class="ttdef"><b>Definition</b> quaternion.hpp:23</div></div>
+<div class="ttc" id="agroup__kyosu__complex__t_html_ga10a5d4f4bdbbbc385c544fb41c7d628e"><div class="ttname"><a href="group__kyosu__complex__t.html#ga10a5d4f4bdbbbc385c544fb41c7d628e">kyosu::complex_t</a></div><div class="ttdeci">as_cayley_dickson_n_t&lt; 2, T &gt; complex_t</div><div class="ttdef"><b>Definition</b> complex.hpp:24</div></div>
+<div class="ttc" id="agroup__kyosu__quaternion__t_html_ga43659263f005aec8e7e223b889004a22"><div class="ttname"><a href="group__kyosu__quaternion__t.html#ga43659263f005aec8e7e223b889004a22">kyosu::quaternion_t</a></div><div class="ttdeci">as_cayley_dickson_n_t&lt; 4, T &gt; quaternion_t</div><div class="ttdef"><b>Definition</b> quaternion.hpp:24</div></div>
 <div class="ttc" id="astructeve_1_1wide_html"><div class="ttname"><a href="https://jfalcou.github.io/eve/structeve_1_1wide.html">eve::wide</a></div></div>
 </div><!-- fragment --> 
 </div>

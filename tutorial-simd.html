@@ -169,7 +169,8 @@ Registers of reals</h1>
 </div><!-- fragment --><p><span class="tt"><a class="elRef" href="https://jfalcou.github.io/eve/structeve_1_1wide.html">eve::wide</a>&lt;double&gt;::size()</span> is the number of <span class="tt">double</span> in the register. The square root of a register of reals is a register of complex numbers, since a lane may be negative. With <span class="tt">kyosu::real_only</span>, the result is a register of reals.</p>
 <h1 class="doxsection"><a class="anchor" id="autotoc_md34"></a>
 Registers of complex numbers</h1>
-<p><span class="tt"><a class="elRef" href="https://jfalcou.github.io/eve/structeve_1_1wide.html">eve::wide</a>&lt;<a class="el" href="group__kyosu__types.html#ga10a5d4f4bdbbbc385c544fb41c7d628e" title="Type alias for complex numbers.">kyosu::complex_t</a>&lt;double&gt;&gt;</span> is a register of complex numbers. <span class="tt"><a class="el" href="group__kyosu__to__complex.html#gad34d6e0109b4b00e61a647cac6197786">kyosu::complex</a></span> builds it from two registers of reals, and the functions are applied to all its lanes:</p>
+<p><span class="tt"><a class="elRef" href="https://jfalcou.github.io/eve/structeve_1_1wide.html">eve::wide</a>&lt;<a class="el" href="group__kyosu__complex__t.html#ga10a5d4f4bdbbbc385c544fb41c7d628e">kyosu::complex_t</a>&lt;double&gt;&gt;</span> is a register of complex numbers. <span class="tt"><a class="el" href="group__kyosu__to__complex.html#gad34d6e0109b4b00e61a647cac6197786">kyosu::complex</a></span> builds it from two registers of reals, and the functions are applied to all its lanes. The source differs from the scalar case only by the type of the components.</p>
+<p><span class="tt">auto z = <a class="el" href="group__kyosu__to__complex.html#gad34d6e0109b4b00e61a647cac6197786">kyosu::complex(re, im)</a>;</span> builds the same register while deducing its type from the components, and is the preferred form. Below, the type of <span class="tt">z</span> is written out:</p>
 <div class="fragment"><div class="line"><span class="preprocessor">#include &lt;iostream&gt;</span></div>
 <div class="line"><span class="preprocessor">#include &lt;kyosu/kyosu.hpp&gt;</span></div>
 <div class="line"> </div>
@@ -187,9 +188,7 @@ Registers of complex numbers</h1>
 <div class="ttc" id="agroup__kyosu__abs_html_gac70344c81b5cf55a5257cf54c6e6cb18"><div class="ttname"><a href="group__kyosu__abs.html#gac70344c81b5cf55a5257cf54c6e6cb18">kyosu::abs</a></div><div class="ttdeci">constexpr auto abs</div><div class="ttdef"><b>Definition</b> abs.hpp:71</div></div>
 <div class="ttc" id="agroup__kyosu__exp_html_ga43bd0f5793b846caaf808a7f998734c0"><div class="ttname"><a href="group__kyosu__exp.html#ga43bd0f5793b846caaf808a7f998734c0">kyosu::exp</a></div><div class="ttdeci">constexpr auto exp</div><div class="ttdef"><b>Definition</b> exp.hpp:88</div></div>
 <div class="ttc" id="agroup__kyosu__to__complex_html_gad34d6e0109b4b00e61a647cac6197786"><div class="ttname"><a href="group__kyosu__to__complex.html#gad34d6e0109b4b00e61a647cac6197786">kyosu::complex</a></div><div class="ttdeci">constexpr auto complex</div><div class="ttdef"><b>Definition</b> to_complex.hpp:70</div></div>
-</div><!-- fragment --><p>The source differs from the scalar case only by the type of the components.</p>
-<dl class="section note"><dt>Note</dt><dd><span class="tt">auto z = <a class="el" href="group__kyosu__to__complex.html#gad34d6e0109b4b00e61a647cac6197786">kyosu::complex(re, im)</a>;</span> builds the same register while deducing its type from the components, and is the preferred form.</dd></dl>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md35"></a>
+</div><!-- fragment --><h1 class="doxsection"><a class="anchor" id="autotoc_md35"></a>
 Generic code</h1>
 <p>A <a href="https://en.cppreference.com/w/cpp/language/function_template">function template</a> accepts scalars and registers with the same body:</p>
 <div class="fragment"><div class="line"><span class="preprocessor">#include &lt;iostream&gt;</span></div>
@@ -200,16 +199,16 @@ Generic code</h1>
 <div class="line"> </div>
 <div class="line"><span class="keywordtype">int</span> main()</div>
 <div class="line">{</div>
-<div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;scalar : &quot;</span> &lt;&lt; energy(<a class="code hl_typedef" href="group__kyosu__types.html#ga10a5d4f4bdbbbc385c544fb41c7d628e">kyosu::complex_t&lt;double&gt;</a>(1., 2.)) &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
+<div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;scalar : &quot;</span> &lt;&lt; energy(<a class="code hl_typedef" href="group__kyosu__complex__t.html#ga10a5d4f4bdbbbc385c544fb41c7d628e">kyosu::complex_t&lt;double&gt;</a>(1., 2.)) &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
 <div class="line"> </div>
 <div class="line">  <a class="code hl_structRef" href="https://jfalcou.github.io/eve/structeve_1_1wide.html">eve::wide&lt;double&gt;</a> re = [](<span class="keyword">auto</span> i, <span class="keyword">auto</span>) { <span class="keywordflow">return</span> 1.0 + i; };</div>
 <div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;re                     &quot;</span> &lt;&lt; re &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
 <div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;kyosu::complex(re, re) &quot;</span> &lt;&lt; <a class="code hl_variable" href="group__kyosu__to__complex.html#gad34d6e0109b4b00e61a647cac6197786">kyosu::complex</a>(re, re) &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
 <div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;wide energy            &quot;</span> &lt;&lt; energy(<a class="code hl_variable" href="group__kyosu__to__complex.html#gad34d6e0109b4b00e61a647cac6197786">kyosu::complex</a>(re, re)) &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
 <div class="line">}</div>
+<div class="ttc" id="agroup__kyosu__complex__t_html_ga10a5d4f4bdbbbc385c544fb41c7d628e"><div class="ttname"><a href="group__kyosu__complex__t.html#ga10a5d4f4bdbbbc385c544fb41c7d628e">kyosu::complex_t</a></div><div class="ttdeci">as_cayley_dickson_n_t&lt; 2, T &gt; complex_t</div><div class="ttdef"><b>Definition</b> complex.hpp:24</div></div>
 <div class="ttc" id="agroup__kyosu__real_html_ga4121e4e64916c81e31b622b9b45c93fb"><div class="ttname"><a href="group__kyosu__real.html#ga4121e4e64916c81e31b622b9b45c93fb">kyosu::real</a></div><div class="ttdeci">constexpr auto real</div><div class="ttdef"><b>Definition</b> parts.hpp:71</div></div>
 <div class="ttc" id="agroup__kyosu__sqr__abs_html_ga3ec084980c244c7393b5c039d69c4aa5"><div class="ttname"><a href="group__kyosu__sqr__abs.html#ga3ec084980c244c7393b5c039d69c4aa5">kyosu::sqr_abs</a></div><div class="ttdeci">constexpr auto sqr_abs</div><div class="ttdef"><b>Definition</b> sqr_abs.hpp:61</div></div>
-<div class="ttc" id="agroup__kyosu__types_html_ga10a5d4f4bdbbbc385c544fb41c7d628e"><div class="ttname"><a href="group__kyosu__types.html#ga10a5d4f4bdbbbc385c544fb41c7d628e">kyosu::complex_t</a></div><div class="ttdeci">as_cayley_dickson_n_t&lt; 2, T &gt; complex_t</div><div class="ttdoc">Type alias for complex numbers.</div><div class="ttdef"><b>Definition</b> complex.hpp:26</div></div>
 </div><!-- fragment --><p><span class="tt">energy</span> returns a <span class="tt">double</span> when given a complex number, and an <span class="tt"><a class="elRef" href="https://jfalcou.github.io/eve/structeve_1_1wide.html">eve::wide</a>&lt;double&gt;</span> when given a register of complex numbers. The template is instantiated once for each argument type, and no code is written per width.</p>
 <div class="section_buttons"></div><div class="section_buttons"><table class="markdownTable">
 <tr class="markdownTableHead">
