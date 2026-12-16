@@ -71,7 +71,7 @@ namespace kyosu
   //!
   //! Use it for a callable whose return type is complexify_t or complexify_if_t. One that answers a real - abs, arg -
   //! keeps eve::elementwise_callable: promoting its argument would create the very mismatch this removes. One that
-  //! cannot honour a condition at all uses eve::callable, which refuses `operator[]`.
+  //! cannot honor a condition at all uses eve::callable, which refuses `operator[]`.
   //!
   //! @tparam Func          The callable being defined
   //! @tparam OptionsValues Type of the stored options

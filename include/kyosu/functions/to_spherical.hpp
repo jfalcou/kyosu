@@ -81,7 +81,7 @@ namespace kyosu
   //! **Return value**
   //!
   //!  a tuple containing in this order `rho`, `theta`, `ph1` `ph2`:  the components
-  //!  of the spherical parametrisation of \f$\mathbb{R}^4\f$ coordinates
+  //!  of the spherical parametrization of \f$\mathbb{R}^4\f$ coordinates
   //!  If the `radpi` is used  `theta1`, `phi1` and  `phi2`
   //!   are expressed in \f$\pi\f$ multiples else in radian.
   //!

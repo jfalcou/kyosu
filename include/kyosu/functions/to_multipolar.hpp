@@ -76,7 +76,7 @@ namespace kyosu
   //! **Return value**
   //!
   //!   a tuple containing in this order `rho1`, `theta1`,  `rho2`, `theta2` :  the components
-  //!   of the multipolar parametrisation of \f$\mathbb{R}^4\f$ coordinates. If `radpi` is used  `theta1`, `theta2`
+  //!   of the multipolar parametrization of \f$\mathbb{R}^4\f$ coordinates. If `radpi` is used  `theta1`, `theta2`
   //!   are in  \f$\pi\f$ multiples else in radian.
   //!
   //!  @groupheader{Example}

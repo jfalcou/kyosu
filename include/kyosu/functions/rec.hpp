@@ -63,7 +63,7 @@ namespace kyosu
   //!   **Return value**
   //!
   //!     1. Returns the inverse of the argument.
-  //!     2. std::complex like behaviour with infinite or na entries entries
+  //!     2. std::complex like behavior with infinite or na entries entries
   //!
   //!     @note the regular inverse call applied to \f$\pm 0\f$ does not follow
   //!      std::complex standard: the imaginary part is 0.

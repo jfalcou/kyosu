@@ -75,7 +75,7 @@ namespace kyosu
   //! **Return value**
   //!
   //!   a tuple containing in this order `rho1`, `theta1`, `h1`, `h2`:  the components
-  //!   of the cylindrical parametrisation of \f$\mathbb{R}^4\f$ coordinates. If `radpi` is present
+  //!   of the cylindrical parametrization of \f$\mathbb{R}^4\f$ coordinates. If `radpi` is present
   //!   `theta1` is expressed in \f$\pi\f$ multiples else in radian.
   //!
   //!  @groupheader{Example}

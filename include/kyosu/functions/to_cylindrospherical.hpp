@@ -78,7 +78,7 @@ namespace kyosu
   //! **Return value**
   //!
   //!   a tuple containing in this order `t`, `radius`, `longitude`, `latitude`:  the components
-  //!   of the cylindrospherical parametrisation of \f$\mathbb{R}^4\f$ coordinates. If `radpi` is present
+  //!   of the cylindrospherical parametrization of \f$\mathbb{R}^4\f$ coordinates. If `radpi` is present
   //!  `longitude` and `latitude`are expressed in \f$\pi\f$ multiples else in radian.
   //!
   //! #### Example

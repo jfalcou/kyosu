@@ -37,7 +37,7 @@ constexpr double expected_speedup(int kernel)
 
 struct view
 {
-  double cx = -0.75, cy = 0.0; // centre of the window, in the plane
+  double cx = -0.75, cy = 0.0; // center of the window, in the plane
   double scale = 3.5 / 960;    // plane units per pixel
   int max_iter = 200;
 };
