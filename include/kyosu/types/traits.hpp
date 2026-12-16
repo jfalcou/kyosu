@@ -61,7 +61,11 @@ namespace kyosu
   //====================================================================================================================
 
   //====================================================================================================================
-  //! @brief Obtains the number of dimensions of the algebra containing a given type
+  //! @defgroup kyosu_dimension_v kyosu::dimension_v
+  //! @ingroup kyosu_traits
+  //! @brief Number of dimensions of the algebra containing a given type.
+  //! @{
+  //!   @var dimension_v
   //!
   //! If `T` satisfies kyosu::concepts::cayley_dickson, evaluates to the number of dimension of the smallest
   //! Cayley-Dickson algebra in which any instance of `T` can be represented.
@@ -79,6 +83,9 @@ namespace kyosu
 
   template<concepts::cayley_dickson T>
   inline constexpr auto dimension_v<T> = eve::element_type_t<std::remove_cvref_t<T>>::static_dimension;
+  //====================================================================================================================
+  //! @}
+  //====================================================================================================================
 
   template<typename T> struct as_real_type
   {
@@ -94,11 +101,25 @@ namespace kyosu
   };
 
   //====================================================================================================================
-  //! @brief Compute the real type associated to a Cayley-Dickson-like type
+  //! @defgroup kyosu_as_real_type_t kyosu::as_real_type_t
+  //! @ingroup kyosu_traits
+  //! @brief Real type associated to a Cayley-Dickson-like type.
+  //! @{
+  //!   @typedef as_real_type_t
+  //!
+  //! If `T` is a Cayley-Dickson type, `as_real_type_t<T>` is its underlying type.
+  //!
+  //! If `T` is a register of Cayley-Dickson values, `as_real_type_t<T>` is the register of their underlying type, with
+  //! as many lanes.
+  //!
+  //! Otherwise, `as_real_type_t<T>` is `T`.
   //!
   //! @tparam T Type to convert to a real type.
   //====================================================================================================================
   template<typename T> using as_real_type_t = typename as_real_type<T>::type;
+  //====================================================================================================================
+  //! @}
+  //====================================================================================================================
 
   template<unsigned int Dim, typename... Ts> struct as_cayley_dickson_n;
 
@@ -140,13 +161,20 @@ namespace kyosu
 #endif
 
   //====================================================================================================================
-  //! @brief Computes a Cayley-Dickson type of a given dimension
+  //! @defgroup kyosu_as_cayley_dickson_n_t kyosu::as_cayley_dickson_n_t
+  //! @ingroup kyosu_traits
+  //! @brief Cayley-Dickson type of a given dimension.
+  //! @{
+  //!   @typedef as_cayley_dickson_n_t
   //!
   //! @tparam Dim Dimension of the Cayley-Dickson algebra to use.
   //! @tparam Ts  Types used to compute the Cayley-Dickson underlying type.
   //====================================================================================================================
   template<unsigned int Dim, typename... Ts>
   using as_cayley_dickson_n_t = typename as_cayley_dickson_n<Dim, Ts...>::type;
+  //====================================================================================================================
+  //! @}
+  //====================================================================================================================
 
   template<typename... Ts>
   requires(requires(Ts... ts) { typename as_cayley_dickson_n<std::max({dimension_v<Ts>...}), Ts...>::type; })
@@ -163,11 +191,26 @@ namespace kyosu
   }
 
   //====================================================================================================================
-  //! @brief Computes the best fitting Cayley-Dickson type from a series of types.
+  //! @defgroup kyosu_as_cayley_dickson_t kyosu::as_cayley_dickson_t
+  //! @ingroup kyosu_traits
+  //! @brief Cayley-Dickson type of the largest dimension among a series of types.
+  //! @{
+  //!   @typedef as_cayley_dickson_t
+  //!
+  //! If the largest kyosu::dimension_v of `Ts` is greater than 1, `as_cayley_dickson_t<Ts...>` is the Cayley-Dickson
+  //! type of that dimension whose underlying type is the type of a sum of the underlying types of `Ts`.
+  //!
+  //! Otherwise, `as_cayley_dickson_t<Ts...>` is the common real type of `Ts`.
+  //!
+  //! In both cases, if one of `Ts` is a register, the result is a register with the largest number of lanes among
+  //! `Ts`.
   //!
   //! @tparam Ts  Types used to compute the Cayley-Dickson underlying type.
   //====================================================================================================================
   template<typename... Ts> using as_cayley_dickson_t = typename as_cayley_dickson<Ts...>::type;
+  //====================================================================================================================
+  //! @}
+  //====================================================================================================================
 
   template<auto Callable, typename... Ts>
   using expected_result_t =
