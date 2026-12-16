@@ -34,14 +34,13 @@
 //! # Registers of complex numbers
 //!
 //! `eve::wide<kyosu::complex_t<double>>` is a register of complex numbers. `kyosu::complex` builds
-//! it from two registers of reals, and the functions are applied to all its lanes:
+//! it from two registers of reals, and the functions are applied to all its lanes. The source
+//! differs from the scalar case only by the type of the components.
+//!
+//! `auto z = kyosu::complex(re, im);` builds the same register while deducing its type from the
+//! components, and is the preferred form. Below, the type of `z` is written out:
 //!
 //! @godbolt{doc/tut_simd_complex.cpp}
-//!
-//! The source differs from the scalar case only by the type of the components.
-//!
-//! @note `auto z = kyosu::complex(re, im);` builds the same register while deducing its type from
-//! the components, and is the preferred form.
 //!
 //! # Generic code
 //!
