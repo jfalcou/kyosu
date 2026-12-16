@@ -18,9 +18,9 @@ int main()
   std::cout << kyosu::complex_t<float>(3.5f, -2.9f) << " -> " << airy(kyosu::complex_t<float>(3.5f, -2.9f)) << "\n";
   std::cout << kyosu::complex_t<float>(3.5f, -2.9f) << " -> " << airy_ai(kyosu::complex_t<float>(3.5f, -2.9f)) << "\n";
   std::cout << kyosu::complex_t<float>(3.5f, -2.9f) << " -> " << airy_bi(kyosu::complex_t<float>(3.5f, -2.9f)) << "\n";
-  std::cout << kyosu::complex_t<float>(0.5, 0.3)    << " -> " << airy(kyosu::complex_t<double>(0.5, 0.3)) << "\n";
-  std::cout << kyosu::complex_t<float>(0.5, 0.3)    << " -> " << airy_ai(kyosu::complex_t<double>(0.5, 0.3)) << "\n";
-  std::cout << kyosu::complex_t<float>(0.5, 0.3)    << " -> " << airy_bi(kyosu::complex_t<double>(0.5, 0.3)) << "\n";
+  std::cout << kyosu::complex_t<double>(0.5, 0.3) << " -> " << airy(kyosu::complex_t<double>(0.5, 0.3)) << "\n";
+  std::cout << kyosu::complex_t<double>(0.5, 0.3) << " -> " << airy_ai(kyosu::complex_t<double>(0.5, 0.3)) << "\n";
+  std::cout << kyosu::complex_t<double>(0.5, 0.3) << " -> " << airy_bi(kyosu::complex_t<double>(0.5, 0.3)) << "\n";
 
   std::cout << "Quaternion: \n ";
   std::cout << kyosu::quaternion_t<double>(1., 2., 3., 4.) << " -> "

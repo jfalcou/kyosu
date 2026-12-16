@@ -22,10 +22,11 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @addtogroup kyosu_functions
+  //! @defgroup kyosu_airy_ai kyosu::airy_ai
+  //! @ingroup kyosu_agnostic
+  //! @brief Airy function \f$Ai\f$.
   //! @{
   //!   @var airy_ai
-  //!   @brief Computes the airy function \f$Ai\f$
   //!
   //!   @groupheader{Header file}
   //!
@@ -44,20 +45,20 @@ namespace kyosu
   //!
   //!   **Parameters**
   //!
-  //!     * `z`: Value to process.
+  //!     * `z`: value to process.
   //!
   //!   **Return value**
   //!
-  //!     - A real type input z calls [eve::airy(z)](@ref eve::airy_ai).
-  //!     - returns  \f$Ai(z)\f$.
+  //!     - For a real `z`, \f$Ai(z)\f$, computed by [eve::airy_ai](@ref eve::airy_ai).
+  //!     - For a complex `z`, \f$Ai(z)\f$.
+  //!     - For an element of dimension 4 or more, the [extension](@ref math_background) of the complex function.
   //!
-  //!   @groupheader{External references}
-  //!    *  [Wolfram MathWorld: Airy Functions](https://mathworld.wolfram.com/AiryFunctions.html)
-  //!    *  [Wikipedia: Airy function](https://en.wikipedia.org/wiki/Airy_function)
-  //!    *  [DLMF: Inverse trigonometric functions](https://dlmf.nist.gov/9.2)
+  //!  @groupheader{External references}
+  //!   *  [Wolfram MathWorld: Airy Functions](https://mathworld.wolfram.com/AiryFunctions.html)
+  //!   *  [Wikipedia: Airy function](https://en.wikipedia.org/wiki/Airy_function)
+  //!   *  [DLMF: Airy and Related Functions](https://dlmf.nist.gov/9.2)
   //!
   //!  @groupheader{Example}
-  //!
   //!  @godbolt{doc/airy_ai.cpp}
   //======================================================================================================================
   inline constexpr auto airy_ai = eve::functor<airy_ai_t>;

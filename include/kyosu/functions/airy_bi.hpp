@@ -22,10 +22,11 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @addtogroup kyosu_functions
+  //! @defgroup kyosu_airy_bi kyosu::airy_bi
+  //! @ingroup kyosu_agnostic
+  //! @brief Airy function \f$Bi\f$.
   //! @{
   //!   @var airy_bi
-  //!   @brief Computes the airy function \f$Bi\f$
   //!
   //!   @groupheader{Header file}
   //!
@@ -38,18 +39,19 @@ namespace kyosu
   //!   @code
   //!   namespace kyosu
   //!   {
-  //!      template<kyosu::concepts::cayley_dickson_like T> constexpr auto airy_bi(T z) noexcept;
+  //!      template<kyosu::concepts::cayley_dickson_like T> constexpr T airy_bi(T z) noexcept;
   //!   }
   //!   @endcode
   //!
   //!   **Parameters**
   //!
-  //!     * `z`: Value to process.
+  //!     * `z`: value to process.
   //!
   //!   **Return value**
   //!
-  //!     -  A real type input z calls [eve::airy_bi(z)](@ref eve::airy_bi).
-  //!     -  returns \f$ Bi(z) \f$.
+  //!     - For a real `z`, \f$Bi(z)\f$, computed by [eve::airy_bi](@ref eve::airy_bi).
+  //!     - For a complex `z`, \f$Bi(z)\f$.
+  //!     - For an element of dimension 4 or more, the [extension](@ref math_background) of the complex function.
   //!
   //!  @groupheader{External references}
   //!   *  [Wolfram MathWorld: Airy Functions](https://mathworld.wolfram.com/AiryFunctions.html)
