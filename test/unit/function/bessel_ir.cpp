@@ -368,3 +368,13 @@ TTS_CASE_TPL("Check kyosu::bessel_ir over real negative order", kyosu::scalar_re
     }
   }
 };
+
+TTS_CASE_TPL("Check kyosu::bessel_i over the real order zero with a span", kyosu::scalar_real_types)
+<typename T>(tts::type<T>)
+{
+  using c_t = kyosu::complex_t<T>;
+  auto z = kyosu::complex(T(1.5), T(0.5));
+  std::array<c_t, 1> is;
+  TTS_RELATIVE_EQUAL(kyosu::bessel_i(T(0), z, std::span(is)), kyosu::bessel_i(T(0), z), tts::prec<T>());
+  TTS_RELATIVE_EQUAL(is[0], kyosu::bessel_i(T(0), z), tts::prec<T>());
+};

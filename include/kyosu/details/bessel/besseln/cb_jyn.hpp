@@ -548,6 +548,7 @@ namespace kyosu::_
   template<eve::integral_scalar_value N, typename Z, std::size_t S> Z cb_jn(N n, Z z, std::span<Z, S> js)
   {
     std::size_t an = eve::abs(n);
+    if (size(js) == 0) return _::cb_jn(n, z);
     if (size(js) > an)
     {
       auto doit = [n, z, &js](auto ys) { _::cb_jyn(n, z, js, ys); };
@@ -569,7 +570,7 @@ namespace kyosu::_
     std::size_t an = eve::abs(n);
     auto doit = [an, n, z, &rys](auto js, auto ys) {
       _::cb_jyn(n, z, js, ys);
-      for (int ii = 0; ii < int(size(rys)); ++ii) rys[ii] = ys[ii]; //comparison
+      for (int ii = 0; ii < int(eve::min(size(rys), an + 1)); ++ii) rys[ii] = ys[ii];
       return ys[an];
     };
     return _::with_alloca<Z>(an + 1, doit);
