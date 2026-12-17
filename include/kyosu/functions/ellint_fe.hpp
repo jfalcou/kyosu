@@ -24,7 +24,10 @@ namespace kyosu
     template<eve::floating_value T0, eve::floating_value T1>
     KYOSU_ABI constexpr auto operator()(T0 a, T1 b) const noexcept
     {
-      return eve::zip(eve::ellint_1(a, b), eve::ellint_2(a, b));
+      auto modulus = eve::abs(b);
+      if constexpr (Options::contains(eve::modular)) modulus = eve::sin(modulus);
+      else if constexpr (Options::contains(eve::eccentric)) modulus = eve::sqrt(modulus);
+      return eve::zip(eve::ellint_1(a, modulus), eve::ellint_2(a, modulus));
     }
 
     template<concepts::complex T0, concepts::real T1>
@@ -119,7 +122,7 @@ namespace kyosu::_
       auto [phi, psi] = u;
 
       if (eve::all(is_real(u)))
-        return eve::zip(kyosu::complex(eve::ellint_1[o](phi, m)), kyosu::complex(eve::ellint_2[o](phi, m)));
+        return eve::zip(kyosu::complex(eve::ellint_1(phi, m)), kyosu::complex(eve::ellint_2(phi, m)));
       auto m2 = eve::sqr(m);
       auto thresh = eve::eps(eve::as(phi));
       phi = if_else(eve::abs(phi) < thresh, thresh, phi); //avoiding singularity at 0
@@ -138,10 +141,10 @@ namespace kyosu::_
       mu = eve::sign(psi) * mu;
       auto mc = eve::sqrt(eve::oneminus(m2));
       lambda = if_else(is_real(u), phi, lambda);
-      auto f1 = eve::ellint_1[o](lambda, m);
-      auto e1 = eve::ellint_2[o](lambda, m);
-      auto f2 = eve::ellint_1[o](mu, mc);
-      auto e2 = eve::ellint_2[o](mu, mc);
+      auto f1 = eve::ellint_1(lambda, m);
+      auto e1 = eve::ellint_2(lambda, m);
+      auto f2 = eve::ellint_1(mu, mc);
+      auto e2 = eve::ellint_2(mu, mc);
       f1 = if_else(is_imag(u), zero, f1);
       e2 = if_else(is_eqz(mu), zero, e2);
 
