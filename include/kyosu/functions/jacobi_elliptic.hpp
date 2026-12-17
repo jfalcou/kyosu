@@ -32,10 +32,12 @@ namespace kyosu
 
   //======================================================================================================================
   //! @defgroup kyosu_jacobi_elliptic kyosu::jacobi_elliptic
-  //! @ingroup kyosu_agnostic
+  //! @ingroup kyosu_complex
   //! @brief Computes the Jacobi elliptic functions sn, cn, and dn.
   //! @{
   //!   @var  jacobi_elliptic
+  //!
+  //!   @groupheader{Header file}
   //!
   //!   @code
   //!   #include <kyosu/functions.hpp>
@@ -46,41 +48,37 @@ namespace kyosu
   //!   @code
   //!   namespace kyosu
   //!   {
-  //!      // Regular Call
-  //!      template<concepts::complex_like Z, concepts::real U> constexpr auto jacobi_elliptic Z z, U m)                             noexcept;
-  //!
-  //!      // Semantic Modifiers
-  //!      template<concepts::complex_like Z, concepts::real U> constexpr Z jacobi_elliptic[modular](Z z, U alpha)                   noexcept;
-  //!      template<concepts::complex_like Z, concepts::real U> constexpr Z jacobi_elliptic[eccentric](Z z, U k)                     noexcept;
-  //!      template<concepts::complex_like Z, concepts::real U> constexpr Z jacobi_elliptic[threshold = tol](Z z, U m)               noexcept;
-  //!      template<concepts::complex_like Z, concepts::real U> constexpr Z jacobi_elliptic[threshold = tol][modular](Z z, U alpha)  noexcept;
-  //!      template<concepts::complex_like Z, concepts::real U> constexpr Z jacobi_elliptic[threshold = tol][eccentric](Z z, U k)    noexcept;
+  //!     template<kyosu::concepts::complex_like Z, kyosu::concepts::real U>
+  //!     constexpr auto jacobi_elliptic(Z z, U modulus) noexcept;                              // 1
+  //!     template<kyosu::concepts::complex_like Z, kyosu::concepts::real U>
+  //!     constexpr auto jacobi_elliptic[eccentric](Z z, U m) noexcept;                         // 2
+  //!     template<kyosu::concepts::complex_like Z, kyosu::concepts::real U>
+  //!     constexpr auto jacobi_elliptic[modular](Z z, U alpha) noexcept;                       // 3
+  //!     constexpr auto jacobi_elliptic[threshold = tol](/*any of the above overloads*/) noexcept; // 4
   //!   }
   //!   @endcode
   //!
   //!   **Parameters**
   //!
-  //!     * `u`: argument.
-  //!     * `m`: amplitude parameter (\f$0\le m\le 1\f$).
-  //!     * `alpha `: modular angle in radian.
-  //!     * `k`: elliptic modulus (eccentricity) .
-  //!     * `tol`: accuracy tolerance (by defaut [epsilon](@ref eve::epsilon).
-  //!     * `c`: [Conditional expression](@ref eve::conditional_expr) masking the operation.
-  //!     * `l`: [Logical value](@ref eve::logical_value) masking the operation.
-  //!
+  //!     * `z`: argument, real or complex.
+  //!     * `modulus`: elliptic modulus \f$k\f$, with \f$|k| \le 1\f$.
+  //!     * `m`: parameter \f$m = k^2\f$.
+  //!     * `alpha`: modular angle \f$\alpha\f$ in radians, with \f$k = \sin\alpha\f$.
+  //!     * `tol`: absolute tolerance of the arithmetic-geometric mean iteration, by default the
+  //!       [epsilon](@ref eve::epsilon) of the largest second argument.
   //!
   //!   **Return value**
   //!
-  //!      - Returns the tuple of the Jacobi elliptic functions sn, cn, and dn. The meaning of the second parameter
-  //!         depends on the option(s) used (see note below).
-  //!      - The threshold option can be used to choose an accuracy tolerance.
+  //!     1. The kumi::tuple of \f$\mathrm{sn}(z, k)\f$, \f$\mathrm{cn}(z, k)\f$, and \f$\mathrm{dn}(z, k)\f$, as
+  //!        complex values.
+  //!     2. The same functions for \f$k = \sqrt{m}\f$.
+  //!     3. The same functions for \f$k = \sin\alpha\f$.
+  //!     4. The functions computed to the tolerance `tol`.
   //!
-  //! @note
-  //!   * \f$\alpha\f$ is named the modular angle given in radian (modular option).
-  //!   * \f$ k = \sin\alpha \f$ is named the elliptic modulus or eccentricity (eccentric option).
-  //!   * \f$ m = k^2 = \sin^2\alpha\f$ is named the parameter (no option).
-  //!   Each of the above three quantities is completely determined by any of the others (given that they are non-negative).
-  //!   Thus, they can be used interchangeably up to roundings errors by giving the right option.
+  //!  @note
+  //!    * The modulus, the parameter, and the modular angle are taken in absolute value.
+  //!    * For \f$|k| > 1\f$, the result is NaN.
+  //!    * The plain call takes the modulus, as [eve::jacobi_elliptic](@ref eve::jacobi_elliptic) does.
   //!
   //!  @groupheader{External references}
   //!   *  [DLMF: Jacobian Elliptic Functions](https://dlmf.nist.gov/22.2)

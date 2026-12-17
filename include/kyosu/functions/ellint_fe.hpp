@@ -41,10 +41,12 @@ namespace kyosu
 
   //======================================================================================================================
   //! @defgroup kyosu_ellint_fe kyosu::ellint_fe
-  //! @ingroup kyosu_agnostic
+  //! @ingroup kyosu_complex
   //! @brief Computes the incomplete elliptic integrals of the first and of the second kind.
   //! @{
   //!   @var  ellint_fe
+  //!
+  //!   @groupheader{Header file}
   //!
   //!   @code
   //!   #include <kyosu/functions.hpp>
@@ -55,42 +57,36 @@ namespace kyosu
   //!   @code
   //!   namespace kyosu
   //!   {
-  //!      // Regular Calls
-  //!       constexpr Z       ellint_fe( real<Z>   z, real<U> m)               noexcept; //1
-  //!       constexpr auto    ellint_fe(complex<Z> z, real<U> m)               noexcept; //1
-  //!
-  //!      // Semantic Modifiers
-  //!      constexpr Z    ellint_fe[modular]( real<Z>      z, real<U> alpha)   noexcept; //1
-  //!      constexpr auto ellint_fe[modular](complex<Z>    z, real<U> alpha)   noexcept; //1
-  //!      constexpr Z    ellint_fe[eccentric]( real<Z>    z, real<U> m)       noexcept; //1
-  //!      constexpr auto ellint_fe[eccentric](complex<Z>  z, real<U> m)       noexcept; //1
-  //!      constexpr auto ellint_fe[threshold = tol]( real<Z>   z, real<U> k)  noexcept; //1
-  //!      constexpr auto ellint_fe[threshold = tol](complex<Z> z, real<U> k)  noexcept; //1
+  //!     template<kyosu::concepts::complex_like Z, kyosu::concepts::real U>
+  //!     constexpr auto ellint_fe(Z z, U modulus) noexcept;                // 1
+  //!     template<kyosu::concepts::complex_like Z, kyosu::concepts::real U>
+  //!     constexpr auto ellint_fe[eccentric](Z z, U m) noexcept;           // 2
+  //!     template<kyosu::concepts::complex_like Z, kyosu::concepts::real U>
+  //!     constexpr auto ellint_fe[modular](Z z, U alpha) noexcept;         // 3
   //!   }
   //!   @endcode
   //!
   //!   **Parameters**
   //!
-  //!     * `u`: argument.
-  //!     * `m`: amplitude parameter (\f$0\le m\le 1\f$).
-  //!     * `alpha `: modular angle in radian.
-  //!     * `k`: elliptic modulus (eccentricity) .
-  //!     * `tol`: accuracy tolerance (by defaut [epsilon](@ref eve::epsilon).
-  //!     * `c`: [Conditional expression](@ref eve::conditional_expr) masking the operation.
-  //!     * `l`: [Logical value](@ref eve::logical_value) masking the operation.
-  //!
+  //!     * `z`: amplitude \f$\phi\f$, real or complex.
+  //!     * `modulus`: elliptic modulus \f$k\f$, with \f$|k| \le 1\f$.
+  //!     * `m`: parameter \f$m = k^2\f$.
+  //!     * `alpha`: modular angle \f$\alpha\f$ in radians, with \f$k = \sin\alpha\f$.
   //!
   //!   **Return value**
   //!
-  //!      1. The tuple of the incomplete elliptic integrals of the first and of the second kind. The meaning of the
-  //!         second parameter depends on the option used (see note below).
+  //!     1. The kumi::tuple of \f$F(\phi, k) = \int_0^{\phi} \frac{\mathrm{d}t}{\sqrt{1-k^2\sin^2 t}}\f$ and
+  //!        \f$E(\phi, k) = \int_0^{\phi} \sqrt{1-k^2\sin^2 t}\,\mathrm{d}t\f$, real for a real `z` and complex
+  //!        otherwise.
+  //!     2. The same pair for \f$k = \sqrt{m}\f$.
+  //!     3. The same pair for \f$k = \sin\alpha\f$.
   //!
-  //! @note
-  //!   * \f$\alpha\f$ is named the modular angle given in radian (modular option).
-  //!   * \f$ k = \sin\alpha \f$ is named the elliptic modulus or eccentricity (eccentric option).
-  //!   * \f$ m = k^2 = \sin^2\alpha\f$ is named the parameter (no option).
-  //!   Each of the above three quantities is completely determined by any of the others (given that they are non-negative).
-  //!   Thus, they can be used interchangeably up to roundings errors by giving the right option.
+  //!  @note
+  //!    * The modulus, the parameter, and the modular angle are taken in absolute value.
+  //!    * For a complex \f$\phi\f$, \f$F\f$ and \f$E\f$ are the analytic continuations of the integrals, with
+  //!      \f$F(\phi + n\pi, k) = F(\phi, k) + 2nK(k)\f$ and \f$E(\phi + n\pi, k) = E(\phi, k) + 2nE(k)\f$.
+  //!    * For \f$|k| > 1\f$, the result has NaN parts.
+  //!    * The plain call takes the modulus, as [eve::ellint_1](@ref eve::ellint_1) does.
   //!
   //!  @groupheader{External references}
   //!   *  [DLMF: Legendre Integrals](https://dlmf.nist.gov/19.2#ii)
