@@ -22,7 +22,8 @@ namespace kyosu::_
     auto fac = sqrt(pio_2(as(real(z))) * rec(z));
     auto v = n + eve::half(eve::as<eve::underlying_type_t<Z>>());
     auto r = _::cb_jr(v, z, vjs);
-    for (int i = 0; i < int(size(vjs)); ++i) vjs[i] *= fac;
+    auto s = eve::min(size(vjs), eve::inc(std::size_t(eve::abs(v))));
+    for (int ii = 0; ii < int(s); ++ii) vjs[ii] *= fac;
     return fac * r;
   }
 
@@ -43,7 +44,8 @@ namespace kyosu::_
     auto fac = sqrt(pio_2(as(real(z))) * rec(z));
     auto v = n + eve::half(eve::as<eve::underlying_type_t<Z>>());
     auto r = _::cb_yr(v, z, vys);
-    for (int i = 0; i < int(size(vys)); ++i) vys[i] *= fac;
+    auto s = eve::min(size(vys), eve::inc(std::size_t(eve::abs(v))));
+    for (int ii = 0; ii < int(s); ++ii) vys[ii] *= fac;
     return fac * r;
   }
 

@@ -152,3 +152,16 @@ TTS_CASE_TPL("Check kyosu::bessel_j over integral order with an empty span", kyo
   TTS_RELATIVE_EQUAL(kyosu::bessel_j(3, z, js), kyosu::bessel_j(3, z), tts::prec<T>());
   TTS_RELATIVE_EQUAL(kyosu::bessel_j(-3, z, js), kyosu::bessel_j(-3, z), tts::prec<T>());
 };
+
+TTS_CASE_TPL("Check kyosu::bessel_j over negative integral order with a span", kyosu::scalar_real_types)
+<typename T>(tts::type<T>)
+{
+  using c_t = kyosu::complex_t<T>;
+  auto z = kyosu::complex(T(1.5), T(0.5));
+  std::array<c_t, 4> js;
+  std::array<c_t, 2> short_js;
+  TTS_RELATIVE_EQUAL(kyosu::bessel_j(-3, z, std::span(js)), kyosu::bessel_j(-3, z), tts::prec<T>());
+  TTS_RELATIVE_EQUAL(kyosu::bessel_j(-3, z, std::span(short_js)), kyosu::bessel_j(-3, z), tts::prec<T>());
+  for (int p = 0; p < 4; ++p) TTS_RELATIVE_EQUAL(js[p], kyosu::bessel_j(-p, z), tts::prec<T>());
+  for (int p = 0; p < 2; ++p) TTS_RELATIVE_EQUAL(short_js[p], kyosu::bessel_j(-p, z), tts::prec<T>());
+};
