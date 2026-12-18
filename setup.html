@@ -29,6 +29,8 @@
 <script type="text/javascript" src="doxygen-awesome-fragment-copy-button.js"></script>
 <script type="text/javascript" src="doxygen-awesome-paragraph-link.js"></script>
 <script type="text/javascript" src="doxygen-awesome-tabs.js"></script>
+<script type="text/javascript" src="highlight.min.js"></script>
+<script type="text/javascript" src="cmake.min.js"></script>
 <script type="text/javascript" src="copacabana.js"></script>
 <script type="text/javascript">
   DoxygenAwesomeParagraphLink.init()
@@ -36,6 +38,7 @@
   DoxygenAwesomeFragmentCopyButton.init()
   SendToGodbolt.init(GODBOLT_LIBRARIES, GODBOLT_COMPILER, GODBOLT_OPTIONS)
   Copacabana.hideImplementationDefined()
+  Copacabana.highlight()
 </script>
 <link href="navtree.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="navtreedata.js"></script>
@@ -67,7 +70,7 @@ MathJax.Hub.Config({
 <table cellspacing="0" cellpadding="0">
  <tbody>
  <tr id="projectrow">
-  <td id="projectlogo"><img alt="Logo" src="logo.svg"/></td>
+  <td id="projectlogo"><a href="index.html"><img alt="Logo" src="logo.svg"/></a></td>
   <td id="projectalign">
    <div id="projectname">kyosu<span id="projectnumber">&#160;v0.1.0</span>
    </div>
@@ -158,7 +161,7 @@ Installation</h1>
 <p>The target to link is <span class="tt">kyosu::kyosu</span>, with <span class="tt">eve::eve</span> beside it.</p>
 <h2 class="doxsection"><a class="anchor" id="autotoc_md75"></a>
 With CPM</h2>
-<div class="fragment"><div class="line">CPMAddPackage ( NAME kyosu</div>
+<div data-language="cmake"></div><div class="fragment"><div class="line">CPMAddPackage ( NAME kyosu</div>
 <div class="line">                GIT_REPOSITORY &quot;https://github.com/jfalcou/kyosu.git&quot;</div>
 <div class="line">                GIT_TAG main</div>
 <div class="line">              )</div>
@@ -166,7 +169,7 @@ With CPM</h2>
 <div class="line">target_link_libraries(my_app PUBLIC kyosu::kyosu eve::eve)</div>
 </div><!-- fragment --><h2 class="doxsection"><a class="anchor" id="autotoc_md76"></a>
 With FetchContent</h2>
-<div class="fragment"><div class="line">include(FetchContent)</div>
+<div data-language="cmake"></div><div class="fragment"><div class="line">include(FetchContent)</div>
 <div class="line"> </div>
 <div class="line">FetchContent_Declare(kyosu GIT_REPOSITORY &quot;https://github.com/jfalcou/kyosu.git&quot; GIT_TAG main)</div>
 <div class="line">FetchContent_Declare(eve   GIT_REPOSITORY &quot;https://github.com/jfalcou/eve.git&quot;   GIT_TAG main)</div>
@@ -181,11 +184,11 @@ With FetchContent</h2>
 <div class="line">target_link_libraries(my_app PUBLIC kyosu::kyosu eve::eve)</div>
 </div><!-- fragment --><h2 class="doxsection"><a class="anchor" id="autotoc_md77"></a>
 With a git clone</h2>
-<div class="fragment"><div class="line">git clone https://github.com/jfalcou/kyosu.git</div>
+<div data-language="bash"></div><div class="fragment"><div class="line">git clone https://github.com/jfalcou/kyosu.git</div>
 <div class="line">cmake -S kyosu -B build -DCMAKE_INSTALL_PREFIX=&lt;prefix&gt;</div>
 <div class="line">cmake --install build</div>
 </div><!-- fragment --><p>then</p>
-<div class="fragment"><div class="line">find_package(kyosu CONFIG REQUIRED)</div>
+<div data-language="cmake"></div><div class="fragment"><div class="line">find_package(kyosu CONFIG REQUIRED)</div>
 <div class="line">target_link_libraries(my_app PUBLIC kyosu::kyosu eve::eve)</div>
 </div><!-- fragment --><h1 class="doxsection"><a class="anchor" id="autotoc_md78"></a>
 First program</h1>

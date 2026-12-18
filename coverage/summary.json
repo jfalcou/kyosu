@@ -1,7 +1,7 @@
 {
-    "branch_covered": 2037,
-    "branch_percent": 63.8,
-    "branch_total": 3194,
+    "branch_covered": 2143,
+    "branch_percent": 64.9,
+    "branch_total": 3302,
     "files": [
         {
             "branch_covered": 2,
@@ -124,28 +124,28 @@
             "line_total": 5
         },
         {
-            "branch_covered": 53,
-            "branch_percent": 100.0,
-            "branch_total": 53,
+            "branch_covered": 73,
+            "branch_percent": 94.8,
+            "branch_total": 77,
             "filename": "include/kyosu/details/bessel/besseln/cb_ikn.hpp",
-            "function_covered": 6,
+            "function_covered": 8,
             "function_percent": 100.0,
-            "function_total": 6,
+            "function_total": 8,
             "line_covered": 31,
             "line_percent": 100.0,
             "line_total": 31
         },
         {
-            "branch_covered": 117,
-            "branch_percent": 44.3,
-            "branch_total": 264,
+            "branch_covered": 185,
+            "branch_percent": 58.2,
+            "branch_total": 318,
             "filename": "include/kyosu/details/bessel/besseln/cb_jyn.hpp",
-            "function_covered": 32,
-            "function_percent": 41.6,
-            "function_total": 77,
-            "line_covered": 248,
-            "line_percent": 80.3,
-            "line_total": 309
+            "function_covered": 52,
+            "function_percent": 54.7,
+            "function_total": 95,
+            "line_covered": 251,
+            "line_percent": 80.4,
+            "line_total": 312
         },
         {
             "branch_covered": 5,
@@ -208,13 +208,13 @@
             "line_total": 16
         },
         {
-            "branch_covered": 36,
-            "branch_percent": 81.8,
-            "branch_total": 44,
+            "branch_covered": 46,
+            "branch_percent": 71.9,
+            "branch_total": 64,
             "filename": "include/kyosu/details/bessel/besselr/cb_ikr.hpp",
-            "function_covered": 19,
+            "function_covered": 21,
             "function_percent": 100.0,
-            "function_total": 19,
+            "function_total": 21,
             "line_covered": 52,
             "line_percent": 100.0,
             "line_total": 52
@@ -232,15 +232,15 @@
             "line_total": 123
         },
         {
-            "branch_covered": 56,
-            "branch_percent": 76.7,
-            "branch_total": 73,
+            "branch_covered": 68,
+            "branch_percent": 80.0,
+            "branch_total": 85,
             "filename": "include/kyosu/details/bessel/besselr/cb_jyr.hpp",
-            "function_covered": 36,
+            "function_covered": 40,
             "function_percent": 100.0,
-            "function_total": 36,
-            "line_covered": 95,
-            "line_percent": 97.9,
+            "function_total": 40,
+            "line_covered": 96,
+            "line_percent": 99.0,
             "line_total": 97
         },
         {
@@ -268,16 +268,16 @@
             "line_total": 8
         },
         {
-            "branch_covered": 2,
-            "branch_percent": 50.0,
+            "branch_covered": 4,
+            "branch_percent": 100.0,
             "branch_total": 4,
             "filename": "include/kyosu/details/bessel/besselr/sb_jyr.hpp",
-            "function_covered": 8,
+            "function_covered": 12,
             "function_percent": 100.0,
-            "function_total": 8,
-            "line_covered": 18,
+            "function_total": 12,
+            "line_covered": 20,
             "line_percent": 100.0,
-            "line_total": 18
+            "line_total": 20
         },
         {
             "branch_covered": 1,
@@ -308,9 +308,9 @@
             "branch_percent": null,
             "branch_total": 0,
             "filename": "include/kyosu/details/cayleyify.hpp",
-            "function_covered": 251,
+            "function_covered": 257,
             "function_percent": 99.2,
-            "function_total": 253,
+            "function_total": 259,
             "line_covered": 16,
             "line_percent": 100.0,
             "line_total": 16
@@ -536,9 +536,9 @@
             "branch_percent": 100.0,
             "branch_total": 2,
             "filename": "include/kyosu/details/with_alloca.hpp",
-            "function_covered": 31,
-            "function_percent": 93.9,
-            "function_total": 33,
+            "function_covered": 49,
+            "function_percent": 96.1,
+            "function_total": 51,
             "line_covered": 10,
             "line_percent": 100.0,
             "line_total": 10
@@ -836,9 +836,9 @@
             "branch_percent": 100.0,
             "branch_total": 2,
             "filename": "include/kyosu/functions/bessel_i.hpp",
-            "function_covered": 42,
+            "function_covered": 54,
             "function_percent": 100.0,
-            "function_total": 42,
+            "function_total": 54,
             "line_covered": 17,
             "line_percent": 100.0,
             "line_total": 17
@@ -848,12 +848,12 @@
             "branch_percent": 100.0,
             "branch_total": 2,
             "filename": "include/kyosu/functions/bessel_j.hpp",
-            "function_covered": 42,
+            "function_covered": 66,
             "function_percent": 100.0,
-            "function_total": 42,
-            "line_covered": 15,
+            "function_total": 66,
+            "line_covered": 16,
             "line_percent": 100.0,
-            "line_total": 15
+            "line_total": 16
         },
         {
             "branch_covered": 2,
@@ -872,12 +872,12 @@
             "branch_percent": 100.0,
             "branch_total": 2,
             "filename": "include/kyosu/functions/bessel_y.hpp",
-            "function_covered": 42,
+            "function_covered": 60,
             "function_percent": 100.0,
-            "function_total": 42,
-            "line_covered": 15,
+            "function_total": 60,
+            "line_covered": 16,
             "line_percent": 100.0,
-            "line_total": 15
+            "line_total": 16
         },
         {
             "branch_covered": 0,
@@ -1580,8 +1580,8 @@
             "branch_percent": 100.0,
             "branch_total": 1,
             "filename": "include/kyosu/functions/horner.hpp",
-            "function_covered": 541,
-            "function_percent": 91.7,
+            "function_covered": 535,
+            "function_percent": 90.7,
             "function_total": 590,
             "line_covered": 16,
             "line_percent": 100.0,
@@ -1612,13 +1612,13 @@
             "line_total": 6
         },
         {
-            "branch_covered": 111,
-            "branch_percent": 96.5,
-            "branch_total": 115,
+            "branch_covered": 108,
+            "branch_percent": 95.6,
+            "branch_total": 113,
             "filename": "include/kyosu/functions/if_else.hpp",
-            "function_covered": 638,
-            "function_percent": 86.2,
-            "function_total": 740,
+            "function_covered": 656,
+            "function_percent": 86.5,
+            "function_total": 758,
             "line_covered": 15,
             "line_percent": 100.0,
             "line_total": 15
@@ -2308,8 +2308,8 @@
             "line_total": 23
         },
         {
-            "branch_covered": 159,
-            "branch_percent": 91.9,
+            "branch_covered": 156,
+            "branch_percent": 90.2,
             "branch_total": 173,
             "filename": "include/kyosu/functions/omega.hpp",
             "function_covered": 43,
@@ -2360,12 +2360,12 @@
             "branch_percent": 100.0,
             "branch_total": 4,
             "filename": "include/kyosu/functions/pow.hpp",
-            "function_covered": 250,
+            "function_covered": 286,
             "function_percent": 100.0,
-            "function_total": 250,
-            "line_covered": 53,
+            "function_total": 286,
+            "line_covered": 54,
             "line_percent": 100.0,
-            "line_total": 53
+            "line_total": 54
         },
         {
             "branch_covered": 2,
@@ -2456,8 +2456,8 @@
             "branch_percent": null,
             "branch_total": 0,
             "filename": "include/kyosu/functions/reverse_horner.hpp",
-            "function_covered": 369,
-            "function_percent": 88.5,
+            "function_covered": 363,
+            "function_percent": 87.1,
             "function_total": 417,
             "line_covered": 10,
             "line_percent": 100.0,
@@ -3028,12 +3028,12 @@
             "line_total": 4
         }
     ],
-    "function_covered": 25839,
+    "function_covered": 25991,
     "function_percent": 98.1,
-    "function_total": 26338,
+    "function_total": 26500,
     "gcovr/summary_format_version": "0.6",
-    "line_covered": 4848,
+    "line_covered": 4857,
     "line_percent": 94.6,
-    "line_total": 5125,
+    "line_total": 5133,
     "root": "../../.."
 }
