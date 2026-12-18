@@ -157,7 +157,7 @@ namespace kyosu::_
           while (true)
           {
             if (eve::all(eve::is_eqz(expo))) break;
-            result = kyosu::if_else(eve::is_odd(expo), result * base, o);
+            result = kyosu::if_else(eve::is_odd(expo), result * base, result);
             expo = (expo >> 1);
             base = kyosu::sqr(base);
           }
@@ -172,7 +172,7 @@ namespace kyosu::_
       {
         using ic1_t = eve::as_integer_t<C1, unsigned>;
         C0 tmp = kyosu::pow[o](c0, eve::bit_cast(eve::abs(c1), eve::as<ic1_t>()));
-        return complex(kyosu::if_else(eve::is_ltz(c1), kyosu::rec(tmp), tmp));
+        return kyosu::if_else(eve::is_ltz(c1), kyosu::rec(tmp), tmp);
       }
     }
   }

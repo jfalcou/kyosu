@@ -38,6 +38,10 @@ TTS_CASE_WITH("Check kyosu::pow over complex",
   TTS_RELATIVE_EQUAL(kyosu::pow(c0, c1), kyosu::exp(kyosu::log(c0) * c1), tts::prec<T>());
   TTS_RELATIVE_EQUAL(kyosu::pow(r0, c1), kyosu::exp(kyosu::log(r0) * c1), tts::prec<T>());
   TTS_RELATIVE_EQUAL(kyosu::pow(c0, r1), kyosu::exp(kyosu::log(c0) * r1), tts::prec<T>());
+  auto c5 = c0 * kyosu::sqr(kyosu::sqr(c0));
+  TTS_RELATIVE_EQUAL(kyosu::pow(c0, 5), c5, tts::prec<T>());
+  TTS_RELATIVE_EQUAL(kyosu::pow(c0, 5u), c5, tts::prec<T>());
+  TTS_RELATIVE_EQUAL(kyosu::pow(c0, -5), kyosu::rec(c5), tts::prec<T>());
   TTS_RELATIVE_EQUAL(kyosu::pow(c0, 4), kyosu::sqr(kyosu::sqr(c0)), tts::prec<T>());
 };
 
@@ -58,5 +62,6 @@ TTS_CASE_WITH("Check kyosu::pow over quaternion",
   using type = kyosu::quaternion_t<T>;
   auto q0 = type(r0, i0, j0, k0);
   auto q1 = type(r1, i1, j1, k1);
+  TTS_RELATIVE_EQUAL(kyosu::pow(q0, 5), q0 * kyosu::sqr(kyosu::sqr(q0)), tts::prec<T>());
   TTS_RELATIVE_EQUAL(kyosu::pow(q0, q1), kyosu::exp(kyosu::log(q0) * q1), tts::prec<T>());
 };
