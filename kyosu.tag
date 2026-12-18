@@ -2308,7 +2308,6 @@
     <subgroup>kyosu_airy</subgroup>
     <subgroup>kyosu_airy_ai</subgroup>
     <subgroup>kyosu_airy_bi</subgroup>
-    <subgroup>kyosu_am</subgroup>
     <subgroup>kyosu_arg</subgroup>
     <subgroup>kyosu_asec</subgroup>
     <subgroup>kyosu_asech</subgroup>
@@ -2342,7 +2341,6 @@
     <subgroup>kyosu_dist</subgroup>
     <subgroup>kyosu_div</subgroup>
     <subgroup>kyosu_dot</subgroup>
-    <subgroup>kyosu_ellint_fe</subgroup>
     <subgroup>kyosu_ellint_rc</subgroup>
     <subgroup>kyosu_ellint_rd</subgroup>
     <subgroup>kyosu_ellint_rf</subgroup>
@@ -2404,7 +2402,6 @@
     <subgroup>kyosu_is_pure</subgroup>
     <subgroup>kyosu_is_real</subgroup>
     <subgroup>kyosu_is_unitary</subgroup>
-    <subgroup>kyosu_jacobi_elliptic</subgroup>
     <subgroup>kyosu_jlpart</subgroup>
     <subgroup>kyosu_jpart</subgroup>
     <subgroup>kyosu_klpart</subgroup>
@@ -2519,7 +2516,10 @@
     <name>kyosu_complex</name>
     <title>Complex-specific functions</title>
     <filename>group__kyosu__complex.html</filename>
+    <subgroup>kyosu_am</subgroup>
+    <subgroup>kyosu_ellint_fe</subgroup>
     <subgroup>kyosu_from_polar</subgroup>
+    <subgroup>kyosu_jacobi_elliptic</subgroup>
   </compound>
   <compound kind="group">
     <name>kyosu_quaternion</name>

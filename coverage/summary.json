@@ -1,6 +1,6 @@
 {
-    "branch_covered": 2143,
-    "branch_percent": 64.9,
+    "branch_covered": 2145,
+    "branch_percent": 65.0,
     "branch_total": 3302,
     "files": [
         {
@@ -1108,16 +1108,16 @@
             "line_total": 17
         },
         {
-            "branch_covered": 5,
-            "branch_percent": 62.5,
+            "branch_covered": 7,
+            "branch_percent": 87.5,
             "branch_total": 8,
             "filename": "include/kyosu/functions/ellint_fe.hpp",
-            "function_covered": 10,
+            "function_covered": 32,
             "function_percent": 100.0,
-            "function_total": 10,
-            "line_covered": 45,
-            "line_percent": 95.7,
-            "line_total": 47
+            "function_total": 32,
+            "line_covered": 50,
+            "line_percent": 96.2,
+            "line_total": 52
         },
         {
             "branch_covered": 11,
@@ -3028,12 +3028,12 @@
             "line_total": 4
         }
     ],
-    "function_covered": 25991,
+    "function_covered": 26013,
     "function_percent": 98.1,
-    "function_total": 26500,
+    "function_total": 26522,
     "gcovr/summary_format_version": "0.6",
-    "line_covered": 4857,
+    "line_covered": 4862,
     "line_percent": 94.6,
-    "line_total": 5133,
+    "line_total": 5138,
     "root": "../../.."
 }
