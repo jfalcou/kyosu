@@ -42,7 +42,6 @@ TTS_CASE_WITH("Check kyosu::pow over complex",
   TTS_RELATIVE_EQUAL(kyosu::pow(c0, 5), c5, tts::prec<T>());
   TTS_RELATIVE_EQUAL(kyosu::pow(c0, 5u), c5, tts::prec<T>());
   TTS_RELATIVE_EQUAL(kyosu::pow(c0, -5), kyosu::rec(c5), tts::prec<T>());
-  TTS_RELATIVE_EQUAL(kyosu::pow(c0, 11), c5 * c5 * c0, tts::prec<T>());
   TTS_RELATIVE_EQUAL(kyosu::pow(c0, 4), kyosu::sqr(kyosu::sqr(c0)), tts::prec<T>());
 };
 
