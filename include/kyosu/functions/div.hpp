@@ -89,6 +89,7 @@ namespace kyosu
   //!     modulus underflows, the result loses accuracy, then has infinite or NaN parts. Neither happens if the modulus
   //!     of the divisor is between `1e-153` and `1e154` in double precision, or between `1e-18` and `1e19` in single
   //!     precision.
+  //!   * If the divisor is zero, each component of the first argument is divided by zero, as by the operator `/`.
   //!
   //!  @groupheader{Example}
   //!  @godbolt{doc/div.cpp}
@@ -113,14 +114,13 @@ namespace kyosu::_
     using r_t = as_cayley_dickson_t<T0, Ts...>;
     if constexpr (concepts::real<r_t>) return eve::div(t0, ts...);
     else if constexpr (sizeof...(Ts) == 0) return t0;
-    else if constexpr (sizeof...(Ts) == 1)
-    {
-      return kyosu::mul[o](t0, if_else(is_infinite(ts...), eve::zero, conj(ts...)) / sqr_abs(ts...));
-    }
     else
     {
-      auto p = conj(kyosu::mul[o](ts...));
-      return kyosu::mul[o](t0, if_else(is_infinite(p), eve::zero, p) / sqr_abs(p));
+      auto p = kyosu::mul[o](ts...);
+      auto r = kyosu::mul[o](t0, if_else(is_infinite(p), eve::zero, conj(p)) / sqr_abs(p));
+      auto z = is_eqz(p);
+      if (eve::none(z)) return r;
+      else return if_else(z, r_t{kyosu::convert(t0, eve::as<eve::element_type_t<r_t>>())} / real(p), r);
     }
   }
 
