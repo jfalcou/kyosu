@@ -1,5 +1,5 @@
 {
-    "branch_covered": 2146,
+    "branch_covered": 2145,
     "branch_percent": 65.0,
     "branch_total": 3302,
     "files": [
@@ -1108,16 +1108,16 @@
             "line_total": 17
         },
         {
-            "branch_covered": 5,
-            "branch_percent": 62.5,
+            "branch_covered": 7,
+            "branch_percent": 87.5,
             "branch_total": 8,
             "filename": "include/kyosu/functions/ellint_fe.hpp",
-            "function_covered": 10,
+            "function_covered": 32,
             "function_percent": 100.0,
-            "function_total": 10,
-            "line_covered": 45,
-            "line_percent": 95.7,
-            "line_total": 47
+            "function_total": 32,
+            "line_covered": 50,
+            "line_percent": 96.2,
+            "line_total": 52
         },
         {
             "branch_covered": 11,
@@ -1580,8 +1580,8 @@
             "branch_percent": 100.0,
             "branch_total": 1,
             "filename": "include/kyosu/functions/horner.hpp",
-            "function_covered": 541,
-            "function_percent": 91.7,
+            "function_covered": 535,
+            "function_percent": 90.7,
             "function_total": 590,
             "line_covered": 16,
             "line_percent": 100.0,
@@ -2308,8 +2308,8 @@
             "line_total": 23
         },
         {
-            "branch_covered": 159,
-            "branch_percent": 91.9,
+            "branch_covered": 156,
+            "branch_percent": 90.2,
             "branch_total": 173,
             "filename": "include/kyosu/functions/omega.hpp",
             "function_covered": 43,
@@ -2456,8 +2456,8 @@
             "branch_percent": null,
             "branch_total": 0,
             "filename": "include/kyosu/functions/reverse_horner.hpp",
-            "function_covered": 369,
-            "function_percent": 88.5,
+            "function_covered": 363,
+            "function_percent": 87.1,
             "function_total": 417,
             "line_covered": 10,
             "line_percent": 100.0,
@@ -3028,12 +3028,12 @@
             "line_total": 4
         }
     ],
-    "function_covered": 26003,
+    "function_covered": 26013,
     "function_percent": 98.1,
-    "function_total": 26500,
+    "function_total": 26522,
     "gcovr/summary_format_version": "0.6",
-    "line_covered": 4857,
+    "line_covered": 4862,
     "line_percent": 94.6,
-    "line_total": 5133,
+    "line_total": 5138,
     "root": "../../.."
 }

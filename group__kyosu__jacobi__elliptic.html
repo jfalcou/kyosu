@@ -29,6 +29,8 @@
 <script type="text/javascript" src="doxygen-awesome-fragment-copy-button.js"></script>
 <script type="text/javascript" src="doxygen-awesome-paragraph-link.js"></script>
 <script type="text/javascript" src="doxygen-awesome-tabs.js"></script>
+<script type="text/javascript" src="highlight.min.js"></script>
+<script type="text/javascript" src="cmake.min.js"></script>
 <script type="text/javascript" src="copacabana.js"></script>
 <script type="text/javascript">
   DoxygenAwesomeParagraphLink.init()
@@ -36,6 +38,7 @@
   DoxygenAwesomeFragmentCopyButton.init()
   SendToGodbolt.init(GODBOLT_LIBRARIES, GODBOLT_COMPILER, GODBOLT_OPTIONS)
   Copacabana.hideImplementationDefined()
+  Copacabana.highlight()
 </script>
 <link href="navtree.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="navtreedata.js"></script>
@@ -67,7 +70,7 @@ MathJax.Hub.Config({
 <table cellspacing="0" cellpadding="0">
  <tbody>
  <tr id="projectrow">
-  <td id="projectlogo"><img alt="Logo" src="logo.svg"/></td>
+  <td id="projectlogo"><a href="index.html"><img alt="Logo" src="logo.svg"/></a></td>
   <td id="projectalign">
    <div id="projectname">kyosu<span id="projectnumber">&#160;v0.1.0</span>
    </div>
@@ -134,7 +137,7 @@ $(function(){initNavTree('group__kyosu__jacobi__elliptic.html','',''); });
 <div class="header">
   <div class="summary">
 <a href="#var-members">Variables</a>  </div>
-  <div class="headertitle"><div class="title">kyosu::jacobi_elliptic <div class="ingroups"><a class="el" href="group__kyosu__functions.html">Cayley-Dickson Functions</a> &raquo; <a class="el" href="group__kyosu__agnostic.html">Algebra-agnostic functions</a></div></div></div>
+  <div class="headertitle"><div class="title">kyosu::jacobi_elliptic <div class="ingroups"><a class="el" href="group__kyosu__functions.html">Cayley-Dickson Functions</a> &raquo; <a class="el" href="group__kyosu__complex.html">Complex-specific functions</a></div></div></div>
 </div><!--header-->
 <div class="contents">
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
@@ -166,42 +169,40 @@ Variables</h2></td></tr>
 </div><div class="memdoc">
 
 <p><code>#include &lt;kyosu/functions/jacobi_elliptic.hpp&gt;</code></p>
+<h2 class="groupheader">Header file </h2>
 <div class="fragment"><div class="line"><span class="preprocessor">#include &lt;kyosu/functions.hpp&gt;</span></div>
 </div><!-- fragment --><h2 class="groupheader">Callable Signatures </h2>
 <div class="fragment"><div class="line"><span class="keyword">namespace </span><a class="code hl_namespace" href="namespacekyosu.html">kyosu</a></div>
 <div class="line">{</div>
-<div class="line">   <span class="comment">// Regular Call</span></div>
-<div class="line">   <span class="keyword">template</span>&lt;concepts::complex_like Z, concepts::real U&gt; <span class="keyword">constexpr</span> <span class="keyword">auto</span> <a class="code hl_variable" href="#ga9ebb9efdd6da680620540b07dd9c34fc">jacobi_elliptic</a> Z z, U m)                             <span class="keyword">noexcept</span>;</div>
-<div class="line"> </div>
-<div class="line">   <span class="comment">// Semantic Modifiers</span></div>
-<div class="line">   <span class="keyword">template</span>&lt;concepts::complex_like Z, concepts::real U&gt; <span class="keyword">constexpr</span> Z <a class="code hl_variable" href="#ga9ebb9efdd6da680620540b07dd9c34fc">jacobi_elliptic</a>[modular](Z z, U alpha)                   <span class="keyword">noexcept</span>;</div>
-<div class="line">   <span class="keyword">template</span>&lt;concepts::complex_like Z, concepts::real U&gt; <span class="keyword">constexpr</span> Z <a class="code hl_variable" href="#ga9ebb9efdd6da680620540b07dd9c34fc">jacobi_elliptic</a>[eccentric](Z z, U <a class="code hl_variable" href="group__kyosu__k.html#gabb75241dcb99709608d07d0a94af3813">k</a>)                     <span class="keyword">noexcept</span>;</div>
-<div class="line">   <span class="keyword">template</span>&lt;concepts::complex_like Z, concepts::real U&gt; <span class="keyword">constexpr</span> Z <a class="code hl_variable" href="#ga9ebb9efdd6da680620540b07dd9c34fc">jacobi_elliptic</a>[threshold = tol](Z z, U m)               <span class="keyword">noexcept</span>;</div>
-<div class="line">   <span class="keyword">template</span>&lt;concepts::complex_like Z, concepts::real U&gt; <span class="keyword">constexpr</span> Z <a class="code hl_variable" href="#ga9ebb9efdd6da680620540b07dd9c34fc">jacobi_elliptic</a>[threshold = tol][modular](Z z, U alpha)  <span class="keyword">noexcept</span>;</div>
-<div class="line">   <span class="keyword">template</span>&lt;concepts::complex_like Z, concepts::real U&gt; <span class="keyword">constexpr</span> Z <a class="code hl_variable" href="#ga9ebb9efdd6da680620540b07dd9c34fc">jacobi_elliptic</a>[threshold = tol][eccentric](Z z, U <a class="code hl_variable" href="group__kyosu__k.html#gabb75241dcb99709608d07d0a94af3813">k</a>)    <span class="keyword">noexcept</span>;</div>
+<div class="line">  <span class="keyword">template</span>&lt;kyosu::concepts::complex_like Z, kyosu::concepts::real U&gt;</div>
+<div class="line">  <span class="keyword">constexpr</span> <span class="keyword">auto</span> <a class="code hl_variable" href="#ga9ebb9efdd6da680620540b07dd9c34fc">jacobi_elliptic</a>(Z z, U modulus) <span class="keyword">noexcept</span>;                              <span class="comment">// 1</span></div>
+<div class="line">  <span class="keyword">template</span>&lt;kyosu::concepts::complex_like Z, kyosu::concepts::real U&gt;</div>
+<div class="line">  <span class="keyword">constexpr</span> <span class="keyword">auto</span> <a class="code hl_variable" href="#ga9ebb9efdd6da680620540b07dd9c34fc">jacobi_elliptic</a>[eccentric](Z z, U m) <span class="keyword">noexcept</span>;                         <span class="comment">// 2</span></div>
+<div class="line">  <span class="keyword">template</span>&lt;kyosu::concepts::complex_like Z, kyosu::concepts::real U&gt;</div>
+<div class="line">  <span class="keyword">constexpr</span> <span class="keyword">auto</span> <a class="code hl_variable" href="#ga9ebb9efdd6da680620540b07dd9c34fc">jacobi_elliptic</a>[modular](Z z, U alpha) <span class="keyword">noexcept</span>;                       <span class="comment">// 3</span></div>
+<div class="line">  <span class="keyword">constexpr</span> <span class="keyword">auto</span> <a class="code hl_variable" href="#ga9ebb9efdd6da680620540b07dd9c34fc">jacobi_elliptic</a>[threshold = tol](<span class="comment">/*any of the above overloads*/</span>) <span class="keyword">noexcept</span>; <span class="comment">// 4</span></div>
 <div class="line">}</div>
-<div class="ttc" id="agroup__kyosu__jacobi__elliptic_html_ga9ebb9efdd6da680620540b07dd9c34fc"><div class="ttname"><a href="#ga9ebb9efdd6da680620540b07dd9c34fc">kyosu::jacobi_elliptic</a></div><div class="ttdeci">constexpr auto jacobi_elliptic</div><div class="ttdef"><b>Definition</b> jacobi_elliptic.hpp:93</div></div>
-<div class="ttc" id="agroup__kyosu__k_html_gabb75241dcb99709608d07d0a94af3813"><div class="ttname"><a href="group__kyosu__k.html#gabb75241dcb99709608d07d0a94af3813">kyosu::k</a></div><div class="ttdeci">constexpr auto k</div><div class="ttdef"><b>Definition</b> k.hpp:72</div></div>
+<div class="ttc" id="agroup__kyosu__jacobi__elliptic_html_ga9ebb9efdd6da680620540b07dd9c34fc"><div class="ttname"><a href="#ga9ebb9efdd6da680620540b07dd9c34fc">kyosu::jacobi_elliptic</a></div><div class="ttdeci">constexpr auto jacobi_elliptic</div><div class="ttdef"><b>Definition</b> jacobi_elliptic.hpp:91</div></div>
 <div class="ttc" id="anamespacekyosu_html"><div class="ttname"><a href="namespacekyosu.html">kyosu</a></div><div class="ttdoc">Main KYOSU namespace.</div><div class="ttdef"><b>Definition</b> cinf.hpp:13</div></div>
 </div><!-- fragment --><p><b>Parameters</b></p>
 <ul>
-<li><span class="tt">u</span>: argument.</li>
-<li><span class="tt">m</span>: amplitude parameter ( \(0\le m\le 1\)).</li>
-<li><span class="tt">alpha </span>: modular angle in radian.</li>
-<li><span class="tt"><a class="el" href="group__kyosu__k.html#gabb75241dcb99709608d07d0a94af3813">k</a></span>: elliptic modulus (eccentricity) .</li>
-<li><span class="tt">tol</span>: accuracy tolerance (by defaut <a class="elRef" href="https://jfalcou.github.io/eve/group__eve__core__fma__internal.html#ga331b89f386f0ee1b5b8fe337383df088" title="eve::epsilon">epsilon</a>.</li>
-<li><span class="tt">c</span>: <a class="elRef" href="https://jfalcou.github.io/eve/concepteve_1_1conditional__expr.html" title="eve::conditional_expr">Conditional expression</a> masking the operation.</li>
-<li><span class="tt">l</span>: <a class="elRef" href="https://jfalcou.github.io/eve/concepteve_1_1logical__value.html" title="eve::logical_value">Logical value</a> masking the operation.</li>
+<li><span class="tt">z</span>: argument, real or complex.</li>
+<li><span class="tt">modulus</span>: elliptic modulus \(k\), with \(|k| \le 1\).</li>
+<li><span class="tt">m</span>: parameter \(m = k^2\).</li>
+<li><span class="tt">alpha</span>: modular angle \(\alpha\) in radians, with \(k = \sin\alpha\).</li>
+<li><span class="tt">tol</span>: absolute tolerance of the arithmetic-geometric mean iteration, by default the <a class="elRef" href="https://jfalcou.github.io/eve/group__eve__core__fma__internal.html#ga331b89f386f0ee1b5b8fe337383df088" title="eve::epsilon">epsilon</a> of the largest second argument.</li>
 </ul>
 <p><b>Return value</b></p>
-<ul>
-<li>Returns the tuple of the Jacobi elliptic functions sn, cn, and dn. The meaning of the second parameter depends on the option(s) used (see note below).</li>
-<li>The threshold option can be used to choose an accuracy tolerance.</li>
-</ul>
+<ol type="1">
+<li>The kumi::tuple of \(\mathrm{sn}(z, k)\), \(\mathrm{cn}(z, k)\), and \(\mathrm{dn}(z, k)\), as complex values.</li>
+<li>The same functions for \(k = \sqrt{m}\).</li>
+<li>The same functions for \(k = \sin\alpha\).</li>
+<li>The functions computed to the tolerance <span class="tt">tol</span>.</li>
+</ol>
 <dl class="section note"><dt>Note</dt><dd><ul>
-<li>\(\alpha\) is named the modular angle given in radian (modular option).</li>
-<li>\( k = \sin\alpha \) is named the elliptic modulus or eccentricity (eccentric option).</li>
-<li>\( m = k^2 = \sin^2\alpha\) is named the parameter (no option). Each of the above three quantities is completely determined by any of the others (given that they are non-negative). Thus, they can be used interchangeably up to roundings errors by giving the right option.</li>
+<li>The modulus, the parameter, and the modular angle are taken in absolute value.</li>
+<li>For \(|k| &gt; 1\), the result is NaN.</li>
+<li>The plain call takes the modulus, as <a class="elRef" href="https://jfalcou.github.io/eve/group__eve__elliptic.html#gaeec8a87b0fc27df584c3ace240a2fda8" title="eve::jacobi_elliptic">eve::jacobi_elliptic</a> does.</li>
 </ul>
 </dd></dl>
 <h2 class="groupheader">External references </h2>
@@ -221,14 +222,13 @@ Variables</h2></td></tr>
 <div class="line">  std::cout &lt;&lt; std::setprecision(16) &lt;&lt; std::endl;</div>
 <div class="line">  <span class="keyword">using </span>w_t = <a class="code hl_structRef" href="https://jfalcou.github.io/eve/structeve_1_1wide.html">eve::wide&lt;double, 2&gt;</a>;</div>
 <div class="line">  <span class="keyword">auto</span> z = <a class="code hl_variable" href="group__kyosu__to__complex.html#gad34d6e0109b4b00e61a647cac6197786">kyosu::complex</a>(w_t(2.0, 1.0), w_t(0.0, 1.0));</div>
-<div class="line">  <span class="keyword">auto</span> m = w_t(0.5, 0.7);</div>
-<div class="line">  <span class="keyword">auto</span> [sn, cn, dn] = <a class="code hl_variable" href="#ga9ebb9efdd6da680620540b07dd9c34fc">kyosu::jacobi_elliptic</a>(z, m);</div>
+<div class="line">  <span class="keyword">auto</span> modulus = w_t(0.5, 0.7);</div>
+<div class="line">  <span class="keyword">auto</span> [sn, cn, dn] = <a class="code hl_variable" href="#ga9ebb9efdd6da680620540b07dd9c34fc">kyosu::jacobi_elliptic</a>(z, modulus);</div>
 <div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot; z               &quot;</span> &lt;&lt; z &lt;&lt; std::endl;</div>
-<div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot; m               &quot;</span> &lt;&lt; m &lt;&lt; std::endl;</div>
-<div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;sn(z, m)         &quot;</span> &lt;&lt; sn &lt;&lt; std::endl;</div>
-<div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;cn(z, m)         &quot;</span> &lt;&lt; cn &lt;&lt; std::endl;</div>
-<div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;dn(z, m)         &quot;</span> &lt;&lt; dn &lt;&lt; std::endl;</div>
-<div class="line">  <span class="keywordflow">return</span> 0;</div>
+<div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot; k               &quot;</span> &lt;&lt; modulus &lt;&lt; std::endl;</div>
+<div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;sn(z, k)         &quot;</span> &lt;&lt; sn &lt;&lt; std::endl;</div>
+<div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;cn(z, k)         &quot;</span> &lt;&lt; cn &lt;&lt; std::endl;</div>
+<div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;dn(z, k)         &quot;</span> &lt;&lt; dn &lt;&lt; std::endl;</div>
 <div class="line">}</div>
 <div class="ttc" id="agroup__kyosu__to__complex_html_gad34d6e0109b4b00e61a647cac6197786"><div class="ttname"><a href="group__kyosu__to__complex.html#gad34d6e0109b4b00e61a647cac6197786">kyosu::complex</a></div><div class="ttdeci">constexpr auto complex</div><div class="ttdef"><b>Definition</b> to_complex.hpp:70</div></div>
 <div class="ttc" id="astructeve_1_1wide_html"><div class="ttname"><a href="https://jfalcou.github.io/eve/structeve_1_1wide.html">eve::wide</a></div></div>

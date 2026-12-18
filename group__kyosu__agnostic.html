@@ -29,6 +29,8 @@
 <script type="text/javascript" src="doxygen-awesome-fragment-copy-button.js"></script>
 <script type="text/javascript" src="doxygen-awesome-paragraph-link.js"></script>
 <script type="text/javascript" src="doxygen-awesome-tabs.js"></script>
+<script type="text/javascript" src="highlight.min.js"></script>
+<script type="text/javascript" src="cmake.min.js"></script>
 <script type="text/javascript" src="copacabana.js"></script>
 <script type="text/javascript">
   DoxygenAwesomeParagraphLink.init()
@@ -36,6 +38,7 @@
   DoxygenAwesomeFragmentCopyButton.init()
   SendToGodbolt.init(GODBOLT_LIBRARIES, GODBOLT_COMPILER, GODBOLT_OPTIONS)
   Copacabana.hideImplementationDefined()
+  Copacabana.highlight()
 </script>
 <link href="navtree.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="navtreedata.js"></script>
@@ -67,7 +70,7 @@ MathJax.Hub.Config({
 <table cellspacing="0" cellpadding="0">
  <tbody>
  <tr id="projectrow">
-  <td id="projectlogo"><img alt="Logo" src="logo.svg"/></td>
+  <td id="projectlogo"><a href="index.html"><img alt="Logo" src="logo.svg"/></a></td>
   <td id="projectalign">
    <div id="projectname">kyosu<span id="projectnumber">&#160;v0.1.0</span>
    </div>
@@ -166,8 +169,6 @@ Topics</h2></td></tr>
 <tr class="memdesc:group__kyosu__airy__ai"><td class="mdescLeft">&#160;</td><td class="mdescRight">Airy function \(Ai\). <br /></td></tr>
 <tr class="memitem:kyosu_5Fairy_5Fbi" id="r_kyosu_5Fairy_5Fbi"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__airy__bi.html">kyosu::airy_bi</a></td></tr>
 <tr class="memdesc:group__kyosu__airy__bi"><td class="mdescLeft">&#160;</td><td class="mdescRight">Airy function \(Bi\). <br /></td></tr>
-<tr class="memitem:kyosu_5Fam" id="r_kyosu_5Fam"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__am.html">kyosu::am</a></td></tr>
-<tr class="memdesc:group__kyosu__am"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes Jacobi's Amplitude function. <br /></td></tr>
 <tr class="memitem:kyosu_5Farg" id="r_kyosu_5Farg"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__arg.html">kyosu::arg</a></td></tr>
 <tr class="memdesc:group__kyosu__arg"><td class="mdescLeft">&#160;</td><td class="mdescRight">argument. <br /></td></tr>
 <tr class="memitem:kyosu_5Fasec" id="r_kyosu_5Fasec"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__asec.html">kyosu::asec</a></td></tr>
@@ -234,8 +235,6 @@ Topics</h2></td></tr>
 <tr class="memdesc:group__kyosu__div"><td class="mdescLeft">&#160;</td><td class="mdescRight"><span class="tt">tuple_callable</span> computing the division of its first argument with the product of the others. <br /></td></tr>
 <tr class="memitem:kyosu_5Fdot" id="r_kyosu_5Fdot"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__dot.html">kyosu::dot</a></td></tr>
 <tr class="memdesc:group__kyosu__dot"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the elementwise dot product of two sequences of arguments, with the second sequence conjugated. <br /></td></tr>
-<tr class="memitem:kyosu_5Fellint_5Ffe" id="r_kyosu_5Fellint_5Ffe"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__ellint__fe.html">kyosu::ellint_fe</a></td></tr>
-<tr class="memdesc:group__kyosu__ellint__fe"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the incomplete elliptic integrals of the first and of the second kind. <br /></td></tr>
 <tr class="memitem:kyosu_5Fellint_5Frc" id="r_kyosu_5Fellint_5Frc"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__ellint__rc.html">kyosu::ellint_rc</a></td></tr>
 <tr class="memdesc:group__kyosu__ellint__rc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the Carlson's elliptic integral  \(  \mathbf{R}_\mathbf{C}(x, y) =
        \frac12 \int_{0}^{\infty} \scriptstyle(t+x)^{-1/2}(t+y)]^{-1}\;\mathrm{d}t\). <br /></td></tr>
@@ -306,8 +305,6 @@ Topics</h2></td></tr>
 <tr class="memdesc:group__kyosu__harmmean"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the harmonic mean of the parameters. <br /></td></tr>
 <tr class="memitem:kyosu_5Fhorner" id="r_kyosu_5Fhorner"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__horner.html">kyosu::horner</a></td></tr>
 <tr class="memdesc:group__kyosu__horner"><td class="mdescLeft">&#160;</td><td class="mdescRight">Implement the horner scheme to evaluate polynomials. <br /></td></tr>
-<tr class="memitem:kyosu_5Fhypergeometric" id="r_kyosu_5Fhypergeometric"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__hypergeometric.html">kyosu::hypergeometric</a></td></tr>
-<tr class="memdesc:group__kyosu__hypergeometric"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the hypergeometric function \({}_pF_q(a_1, \dots, a_p; b_1,\dots, b_p; z)\) for \( 0 \le p,  q \le 2\). <br /></td></tr>
 <tr class="memitem:kyosu_5Fhypot" id="r_kyosu_5Fhypot"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__hypot.html">kyosu::hypot</a></td></tr>
 <tr class="memdesc:group__kyosu__hypot"><td class="mdescLeft">&#160;</td><td class="mdescRight">Callable object computing the hypot operation. <br /></td></tr>
 <tr class="memitem:kyosu_5Fif_5Felse" id="r_kyosu_5Fif_5Felse"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__if__else.html">kyosu::if_else</a></td></tr>
@@ -366,8 +363,6 @@ Topics</h2></td></tr>
 <tr class="memdesc:group__kyosu__is__real"><td class="mdescLeft">&#160;</td><td class="mdescRight">test if the parameter is real. <br /></td></tr>
 <tr class="memitem:kyosu_5Fis_5Funitary" id="r_kyosu_5Fis_5Funitary"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__is__unitary.html">kyosu::is_unitary</a></td></tr>
 <tr class="memdesc:group__kyosu__is__unitary"><td class="mdescLeft">&#160;</td><td class="mdescRight">{ <br /></td></tr>
-<tr class="memitem:kyosu_5Fjacobi_5Felliptic" id="r_kyosu_5Fjacobi_5Felliptic"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__jacobi__elliptic.html">kyosu::jacobi_elliptic</a></td></tr>
-<tr class="memdesc:group__kyosu__jacobi__elliptic"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the Jacobi elliptic functions sn, cn, and dn. <br /></td></tr>
 <tr class="memitem:kyosu_5Fjlpart" id="r_kyosu_5Fjlpart"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__jlpart.html">kyosu::jlpart</a></td></tr>
 <tr class="memdesc:group__kyosu__jlpart"><td class="mdescLeft">&#160;</td><td class="mdescRight">Extracts the \(jl\) part of a value. <br /></td></tr>
 <tr class="memitem:kyosu_5Fjpart" id="r_kyosu_5Fjpart"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__jpart.html">kyosu::jpart</a></td></tr>
@@ -516,8 +511,6 @@ Topics</h2></td></tr>
 <tr class="memdesc:group__kyosu__to__polar"><td class="mdescLeft">&#160;</td><td class="mdescRight">returns modulus and argument of the input. <br /></td></tr>
 <tr class="memitem:kyosu_5Fto_5Fquaternion" id="r_kyosu_5Fto_5Fquaternion"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__to__quaternion.html">kyosu::to_quaternion</a></td></tr>
 <tr class="memdesc:group__kyosu__to__quaternion"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructs a <a class="el" href="group__kyosu__quaternion__t.html#ga43659263f005aec8e7e223b889004a22">kyosu::quaternion_t</a> instance. <br /></td></tr>
-<tr class="memitem:kyosu_5Ftricomi" id="r_kyosu_5Ftricomi"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__tricomi.html">kyosu::tricomi</a></td></tr>
-<tr class="memdesc:group__kyosu__tricomi"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the tricomi function \(U\) also called confluent hypergeometric function of the second kind. <br /></td></tr>
 <tr class="memitem:kyosu_5Ftrunc" id="r_kyosu_5Ftrunc"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__trunc.html">kyosu::trunc</a></td></tr>
 <tr class="memdesc:group__kyosu__trunc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the trunc value. <br /></td></tr>
 <tr class="memitem:kyosu_5Fxi" id="r_kyosu_5Fxi"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="group__kyosu__xi.html">kyosu::xi</a></td></tr>

@@ -29,6 +29,8 @@
 <script type="text/javascript" src="doxygen-awesome-fragment-copy-button.js"></script>
 <script type="text/javascript" src="doxygen-awesome-paragraph-link.js"></script>
 <script type="text/javascript" src="doxygen-awesome-tabs.js"></script>
+<script type="text/javascript" src="highlight.min.js"></script>
+<script type="text/javascript" src="cmake.min.js"></script>
 <script type="text/javascript" src="copacabana.js"></script>
 <script type="text/javascript">
   DoxygenAwesomeParagraphLink.init()
@@ -36,6 +38,7 @@
   DoxygenAwesomeFragmentCopyButton.init()
   SendToGodbolt.init(GODBOLT_LIBRARIES, GODBOLT_COMPILER, GODBOLT_OPTIONS)
   Copacabana.hideImplementationDefined()
+  Copacabana.highlight()
 </script>
 <link href="navtree.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="navtreedata.js"></script>
@@ -67,7 +70,7 @@ MathJax.Hub.Config({
 <table cellspacing="0" cellpadding="0">
  <tbody>
  <tr id="projectrow">
-  <td id="projectlogo"><img alt="Logo" src="logo.svg"/></td>
+  <td id="projectlogo"><a href="index.html"><img alt="Logo" src="logo.svg"/></a></td>
   <td id="projectalign">
    <div id="projectname">kyosu<span id="projectnumber">&#160;v0.1.0</span>
    </div>
@@ -202,34 +205,34 @@ template&lt;typename T0, std::convertible_to&lt; T0 &gt;... Ts&gt; </td></tr>
 <tr class="memitem:aa72548959abb0145c1eef8e8cf2928b4 template"><td class="memItemLeft">&#160;</td><td class="memItemRight"><b>cayley_dickson</b> (T0, Ts...) -&gt; cayley_dickson&lt; T0, 1+sizeof...(Ts)&gt;</td></tr>
 <tr class="memdesc:aa72548959abb0145c1eef8e8cf2928b4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Deduction guide for constructing from sequence of values. <br /></td></tr>
 <tr id="related-1" class="groupHeader"><td colspan="2"><div class="groupHeader">Compound Assignment Operators</div></td></tr>
-<tr class="memitem:ae63ee48e9508d712beb22e125d596276" id="r_ae63ee48e9508d712beb22e125d596276"><td class="memItemLeft"><a id="ae63ee48e9508d712beb22e125d596276" name="ae63ee48e9508d712beb22e125d596276"></a>
-constexpr auto &amp;&#160;</td><td class="memItemRight"><b>operator+=</b> (concepts::cayley_dickson auto &amp;self, concepts::real auto other) noexcept</td></tr>
-<tr class="memdesc:ae63ee48e9508d712beb22e125d596276"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds the real value <span class="tt">other</span> to <span class="tt">self</span> and returns the new value of <span class="tt">self</span>. <br /></td></tr>
-<tr class="memitem:a127b8375b7ef7d42f5044ebc5770da1a" id="r_a127b8375b7ef7d42f5044ebc5770da1a"><td class="memTemplParams" colspan="2"><a id="a127b8375b7ef7d42f5044ebc5770da1a" name="a127b8375b7ef7d42f5044ebc5770da1a"></a>
+<tr class="memitem:a41d4a3fadf79be66b10cd01addf326f8" id="r_a41d4a3fadf79be66b10cd01addf326f8"><td class="memItemLeft"><a id="a41d4a3fadf79be66b10cd01addf326f8" name="a41d4a3fadf79be66b10cd01addf326f8"></a>
+KYOSU_ABI constexpr auto &amp;&#160;</td><td class="memItemRight"><b>operator+=</b> (concepts::cayley_dickson auto &amp;self, concepts::real auto other) noexcept</td></tr>
+<tr class="memdesc:a41d4a3fadf79be66b10cd01addf326f8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds the real value <span class="tt">other</span> to <span class="tt">self</span> and returns the new value of <span class="tt">self</span>. <br /></td></tr>
+<tr class="memitem:a9d07b77689324f9020a2318a8ae3d2c1" id="r_a9d07b77689324f9020a2318a8ae3d2c1"><td class="memTemplParams" colspan="2"><a id="a9d07b77689324f9020a2318a8ae3d2c1" name="a9d07b77689324f9020a2318a8ae3d2c1"></a>
 template&lt;concepts::cayley_dickson Self, concepts::cayley_dickson Other&gt; </td></tr>
-<tr class="memitem:a127b8375b7ef7d42f5044ebc5770da1a template"><td class="memItemLeft">constexpr auto &amp;&#160;</td><td class="memItemRight"><b>operator+=</b> (Self &amp;self, Other const &amp;other) noexcept</td></tr>
-<tr class="memdesc:a127b8375b7ef7d42f5044ebc5770da1a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds the Cayley-dickson value <span class="tt">other</span> to <span class="tt">self</span> and returns the new value of <span class="tt">self</span>. <br /></td></tr>
-<tr class="memitem:ab15d8bbe6f7602cf1f7b7c0ac4744bb2" id="r_ab15d8bbe6f7602cf1f7b7c0ac4744bb2"><td class="memItemLeft"><a id="ab15d8bbe6f7602cf1f7b7c0ac4744bb2" name="ab15d8bbe6f7602cf1f7b7c0ac4744bb2"></a>
-constexpr auto &amp;&#160;</td><td class="memItemRight"><b>operator-=</b> (concepts::cayley_dickson auto &amp;self, concepts::real auto other) noexcept</td></tr>
-<tr class="memdesc:ab15d8bbe6f7602cf1f7b7c0ac4744bb2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Substracts the real value <span class="tt">other</span> from <span class="tt">self</span> and returns the new value of <span class="tt">self</span>. <br /></td></tr>
-<tr class="memitem:a715044a74f36e890e0fa86f68e60c2d1" id="r_a715044a74f36e890e0fa86f68e60c2d1"><td class="memTemplParams" colspan="2"><a id="a715044a74f36e890e0fa86f68e60c2d1" name="a715044a74f36e890e0fa86f68e60c2d1"></a>
+<tr class="memitem:a9d07b77689324f9020a2318a8ae3d2c1 template"><td class="memItemLeft">KYOSU_ABI constexpr auto &amp;&#160;</td><td class="memItemRight"><b>operator+=</b> (Self &amp;self, Other const &amp;other) noexcept</td></tr>
+<tr class="memdesc:a9d07b77689324f9020a2318a8ae3d2c1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds the Cayley-dickson value <span class="tt">other</span> to <span class="tt">self</span> and returns the new value of <span class="tt">self</span>. <br /></td></tr>
+<tr class="memitem:ada75bdddc563fffb6aef83d70a6b6f35" id="r_ada75bdddc563fffb6aef83d70a6b6f35"><td class="memItemLeft"><a id="ada75bdddc563fffb6aef83d70a6b6f35" name="ada75bdddc563fffb6aef83d70a6b6f35"></a>
+KYOSU_ABI constexpr auto &amp;&#160;</td><td class="memItemRight"><b>operator-=</b> (concepts::cayley_dickson auto &amp;self, concepts::real auto other) noexcept</td></tr>
+<tr class="memdesc:ada75bdddc563fffb6aef83d70a6b6f35"><td class="mdescLeft">&#160;</td><td class="mdescRight">Substracts the real value <span class="tt">other</span> from <span class="tt">self</span> and returns the new value of <span class="tt">self</span>. <br /></td></tr>
+<tr class="memitem:a0523d4dd6b338b065e7ef28209b6b475" id="r_a0523d4dd6b338b065e7ef28209b6b475"><td class="memTemplParams" colspan="2"><a id="a0523d4dd6b338b065e7ef28209b6b475" name="a0523d4dd6b338b065e7ef28209b6b475"></a>
 template&lt;concepts::cayley_dickson Self, concepts::cayley_dickson Other&gt; </td></tr>
-<tr class="memitem:a715044a74f36e890e0fa86f68e60c2d1 template"><td class="memItemLeft">constexpr auto &amp;&#160;</td><td class="memItemRight"><b>operator-=</b> (Self &amp;self, Other const &amp;other) noexcept</td></tr>
-<tr class="memdesc:a715044a74f36e890e0fa86f68e60c2d1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Substracts the Cayley-dickson value <span class="tt">other</span> from <span class="tt">self</span> and returns the new value of <span class="tt">self</span>. <br /></td></tr>
-<tr class="memitem:a5f0dd77597800b916c4cebc5e0634cde" id="r_a5f0dd77597800b916c4cebc5e0634cde"><td class="memItemLeft"><a id="a5f0dd77597800b916c4cebc5e0634cde" name="a5f0dd77597800b916c4cebc5e0634cde"></a>
-constexpr auto &amp;&#160;</td><td class="memItemRight"><b>operator*=</b> (concepts::cayley_dickson auto &amp;self, concepts::real auto other) noexcept</td></tr>
-<tr class="memdesc:a5f0dd77597800b916c4cebc5e0634cde"><td class="mdescLeft">&#160;</td><td class="mdescRight">Multiplies <span class="tt">self</span> by the real value <span class="tt">other</span> and returns the new value of <span class="tt">self</span>. <br /></td></tr>
-<tr class="memitem:a7fb7201475d4bac42ec931f542a0c24f" id="r_a7fb7201475d4bac42ec931f542a0c24f"><td class="memTemplParams" colspan="2"><a id="a7fb7201475d4bac42ec931f542a0c24f" name="a7fb7201475d4bac42ec931f542a0c24f"></a>
+<tr class="memitem:a0523d4dd6b338b065e7ef28209b6b475 template"><td class="memItemLeft">KYOSU_ABI constexpr auto &amp;&#160;</td><td class="memItemRight"><b>operator-=</b> (Self &amp;self, Other const &amp;other) noexcept</td></tr>
+<tr class="memdesc:a0523d4dd6b338b065e7ef28209b6b475"><td class="mdescLeft">&#160;</td><td class="mdescRight">Substracts the Cayley-dickson value <span class="tt">other</span> from <span class="tt">self</span> and returns the new value of <span class="tt">self</span>. <br /></td></tr>
+<tr class="memitem:a87bb0b012ca6a1310422672159cd49d3" id="r_a87bb0b012ca6a1310422672159cd49d3"><td class="memItemLeft"><a id="a87bb0b012ca6a1310422672159cd49d3" name="a87bb0b012ca6a1310422672159cd49d3"></a>
+KYOSU_ABI constexpr auto &amp;&#160;</td><td class="memItemRight"><b>operator*=</b> (concepts::cayley_dickson auto &amp;self, concepts::real auto other) noexcept</td></tr>
+<tr class="memdesc:a87bb0b012ca6a1310422672159cd49d3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Multiplies <span class="tt">self</span> by the real value <span class="tt">other</span> and returns the new value of <span class="tt">self</span>. <br /></td></tr>
+<tr class="memitem:a4c87d1878074b1166752917bd8b75ab8" id="r_a4c87d1878074b1166752917bd8b75ab8"><td class="memTemplParams" colspan="2"><a id="a4c87d1878074b1166752917bd8b75ab8" name="a4c87d1878074b1166752917bd8b75ab8"></a>
 template&lt;concepts::cayley_dickson Self, concepts::cayley_dickson Other&gt; </td></tr>
-<tr class="memitem:a7fb7201475d4bac42ec931f542a0c24f template"><td class="memItemLeft">constexpr Self &amp;&#160;</td><td class="memItemRight"><b>operator*=</b> (Self &amp;self, Other const &amp;other) noexcept</td></tr>
-<tr class="memdesc:a7fb7201475d4bac42ec931f542a0c24f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Multiplies <span class="tt">self</span> by the Cayley-dickson value <span class="tt">other</span> and returns the new value of <span class="tt">self</span>. <br /></td></tr>
-<tr class="memitem:a30f4c360cf0019deefa476acf571c387" id="r_a30f4c360cf0019deefa476acf571c387"><td class="memItemLeft"><a id="a30f4c360cf0019deefa476acf571c387" name="a30f4c360cf0019deefa476acf571c387"></a>
-constexpr auto &amp;&#160;</td><td class="memItemRight"><b>operator/=</b> (concepts::cayley_dickson auto &amp;self, concepts::real auto other) noexcept</td></tr>
-<tr class="memdesc:a30f4c360cf0019deefa476acf571c387"><td class="mdescLeft">&#160;</td><td class="mdescRight">Divides <span class="tt">self</span> by the real value <span class="tt">other</span> and returns the new value of <span class="tt">self</span>. <br /></td></tr>
-<tr class="memitem:a29ff75dcd5392b350f8775c8d0fc331a" id="r_a29ff75dcd5392b350f8775c8d0fc331a"><td class="memTemplParams" colspan="2"><a id="a29ff75dcd5392b350f8775c8d0fc331a" name="a29ff75dcd5392b350f8775c8d0fc331a"></a>
+<tr class="memitem:a4c87d1878074b1166752917bd8b75ab8 template"><td class="memItemLeft">KYOSU_ABI constexpr Self &amp;&#160;</td><td class="memItemRight"><b>operator*=</b> (Self &amp;self, Other const &amp;other) noexcept</td></tr>
+<tr class="memdesc:a4c87d1878074b1166752917bd8b75ab8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Multiplies <span class="tt">self</span> by the Cayley-dickson value <span class="tt">other</span> and returns the new value of <span class="tt">self</span>. <br /></td></tr>
+<tr class="memitem:ad20f3da8ed0e7e4a6ac0b62bfbfec5a2" id="r_ad20f3da8ed0e7e4a6ac0b62bfbfec5a2"><td class="memItemLeft"><a id="ad20f3da8ed0e7e4a6ac0b62bfbfec5a2" name="ad20f3da8ed0e7e4a6ac0b62bfbfec5a2"></a>
+KYOSU_ABI constexpr auto &amp;&#160;</td><td class="memItemRight"><b>operator/=</b> (concepts::cayley_dickson auto &amp;self, concepts::real auto other) noexcept</td></tr>
+<tr class="memdesc:ad20f3da8ed0e7e4a6ac0b62bfbfec5a2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Divides <span class="tt">self</span> by the real value <span class="tt">other</span> and returns the new value of <span class="tt">self</span>. <br /></td></tr>
+<tr class="memitem:ad184e4c4298b1fd83b18ff011b80f537" id="r_ad184e4c4298b1fd83b18ff011b80f537"><td class="memTemplParams" colspan="2"><a id="ad184e4c4298b1fd83b18ff011b80f537" name="ad184e4c4298b1fd83b18ff011b80f537"></a>
 template&lt;concepts::cayley_dickson Self, concepts::cayley_dickson Other&gt; </td></tr>
-<tr class="memitem:a29ff75dcd5392b350f8775c8d0fc331a template"><td class="memItemLeft">constexpr Self &amp;&#160;</td><td class="memItemRight"><b>operator/=</b> (Self &amp;self, Other const &amp;other) noexcept</td></tr>
-<tr class="memdesc:a29ff75dcd5392b350f8775c8d0fc331a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Divides <span class="tt">self</span> by the Cayley-dickson value <span class="tt">other</span> and returns the new value of <span class="tt">self</span>. <br /></td></tr>
+<tr class="memitem:ad184e4c4298b1fd83b18ff011b80f537 template"><td class="memItemLeft">KYOSU_ABI constexpr Self &amp;&#160;</td><td class="memItemRight"><b>operator/=</b> (Self &amp;self, Other const &amp;other) noexcept</td></tr>
+<tr class="memdesc:ad184e4c4298b1fd83b18ff011b80f537"><td class="mdescLeft">&#160;</td><td class="mdescRight">Divides <span class="tt">self</span> by the Cayley-dickson value <span class="tt">other</span> and returns the new value of <span class="tt">self</span>. <br /></td></tr>
 <tr id="related-2" class="groupHeader"><td colspan="2"><div class="groupHeader">Streaming Operators</div></td></tr>
 <tr class="memitem:a1d50add5f2f5370f64b20919751ccdcf" id="r_a1d50add5f2f5370f64b20919751ccdcf"><td class="memTemplParams" colspan="2"><a id="a1d50add5f2f5370f64b20919751ccdcf" name="a1d50add5f2f5370f64b20919751ccdcf"></a>
 template&lt;typename C, typename Ct, concepts::cayley_dickson CD&gt; </td></tr>
@@ -255,47 +258,47 @@ constexpr <a class="el" href="group__kyosu__quaternion__t.html#ga43659263f005aec
 constexpr <a class="el" href="group__kyosu__quaternion__t.html#ga43659263f005aec8e7e223b889004a22">kyosu::quaternion_t</a>&lt; float &gt;&#160;</td><td class="memItemRight"><b>operator&quot;&quot;_kf</b> (long double d) noexcept</td></tr>
 <tr class="memdesc:a810e99156f3dfbd5d36030c0b585a9f7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Forms a <a class="el" href="group__kyosu__quaternion__t.html#ga43659263f005aec8e7e223b889004a22">kyosu::quaternion_t&lt;float&gt;</a> with all parts zero and \(k\) part equals to <span class="tt">d</span>. <br /></td></tr>
 <tr id="related-4" class="groupHeader"><td colspan="2"><div class="groupHeader">Unary Operators</div></td></tr>
-<tr class="memitem:a18cec006320794126c85b238a68fc91c" id="r_a18cec006320794126c85b238a68fc91c"><td class="memTemplParams" colspan="2"><a id="a18cec006320794126c85b238a68fc91c" name="a18cec006320794126c85b238a68fc91c"></a>
+<tr class="memitem:a09f4620b46caeb6f285aa2d04a02f708" id="r_a09f4620b46caeb6f285aa2d04a02f708"><td class="memTemplParams" colspan="2"><a id="a09f4620b46caeb6f285aa2d04a02f708" name="a09f4620b46caeb6f285aa2d04a02f708"></a>
 template&lt;concepts::cayley_dickson Z&gt; </td></tr>
-<tr class="memitem:a18cec006320794126c85b238a68fc91c template"><td class="memItemLeft">constexpr auto&#160;</td><td class="memItemRight"><b>operator+</b> (Z const &amp;z) noexcept</td></tr>
-<tr class="memdesc:a18cec006320794126c85b238a68fc91c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Identity for Cayley-Dickson value. <br /></td></tr>
-<tr class="memitem:a3032325260646fe3f0832b076a2b146a" id="r_a3032325260646fe3f0832b076a2b146a"><td class="memTemplParams" colspan="2"><a id="a3032325260646fe3f0832b076a2b146a" name="a3032325260646fe3f0832b076a2b146a"></a>
+<tr class="memitem:a09f4620b46caeb6f285aa2d04a02f708 template"><td class="memItemLeft">KYOSU_ABI constexpr auto&#160;</td><td class="memItemRight"><b>operator+</b> (Z const &amp;z) noexcept</td></tr>
+<tr class="memdesc:a09f4620b46caeb6f285aa2d04a02f708"><td class="mdescLeft">&#160;</td><td class="mdescRight">Identity for Cayley-Dickson value. <br /></td></tr>
+<tr class="memitem:a64b2d2ad49a90331544de7c1c0aff01b" id="r_a64b2d2ad49a90331544de7c1c0aff01b"><td class="memTemplParams" colspan="2"><a id="a64b2d2ad49a90331544de7c1c0aff01b" name="a64b2d2ad49a90331544de7c1c0aff01b"></a>
 template&lt;concepts::cayley_dickson Z&gt; </td></tr>
-<tr class="memitem:a3032325260646fe3f0832b076a2b146a template"><td class="memItemLeft">constexpr auto&#160;</td><td class="memItemRight"><b>operator-</b> (Z const &amp;z) noexcept</td></tr>
-<tr class="memdesc:a3032325260646fe3f0832b076a2b146a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compute the opposite of a given Cayley-Dickson value. <br /></td></tr>
+<tr class="memitem:a64b2d2ad49a90331544de7c1c0aff01b template"><td class="memItemLeft">KYOSU_ABI constexpr auto&#160;</td><td class="memItemRight"><b>operator-</b> (Z const &amp;z) noexcept</td></tr>
+<tr class="memdesc:a64b2d2ad49a90331544de7c1c0aff01b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compute the opposite of a given Cayley-Dickson value. <br /></td></tr>
 <tr id="related-5" class="groupHeader"><td colspan="2"><div class="groupHeader">Binary Operators</div></td></tr>
-<tr class="memitem:a3ee8e2fe476ebb1011c476e093227822" id="r_a3ee8e2fe476ebb1011c476e093227822"><td class="memTemplParams" colspan="2"><a id="a3ee8e2fe476ebb1011c476e093227822" name="a3ee8e2fe476ebb1011c476e093227822"></a>
+<tr class="memitem:afda1b7c3efb151e25dc5a01961eb8536" id="r_afda1b7c3efb151e25dc5a01961eb8536"><td class="memTemplParams" colspan="2"><a id="afda1b7c3efb151e25dc5a01961eb8536" name="afda1b7c3efb151e25dc5a01961eb8536"></a>
 template&lt;<a class="elRef" href="https://jfalcou.github.io/eve/concepteve_1_1value.html">eve::value</a> T1, <a class="elRef" href="https://jfalcou.github.io/eve/concepteve_1_1value.html">eve::value</a> T2&gt; </td></tr>
-<tr class="memitem:a3ee8e2fe476ebb1011c476e093227822 template"><td class="memItemLeft"><a class="el" href="group__kyosu__as__cayley__dickson__t.html#ga15c8de6cae864e2052c544b275ee2fb2">as_cayley_dickson_t</a>&lt; T1, T2 &gt;&#160;</td><td class="memItemRight"><b>operator+</b> (T1 const &amp;a, T2 const &amp;b) noexcept</td></tr>
-<tr class="memdesc:a3ee8e2fe476ebb1011c476e093227822"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the sum of two Cayley-Dickson values. <br /></td></tr>
-<tr class="memitem:a36ef300ed76ad52be7293d1a1fac8331" id="r_a36ef300ed76ad52be7293d1a1fac8331"><td class="memTemplParams" colspan="2"><a id="a36ef300ed76ad52be7293d1a1fac8331" name="a36ef300ed76ad52be7293d1a1fac8331"></a>
+<tr class="memitem:afda1b7c3efb151e25dc5a01961eb8536 template"><td class="memItemLeft">KYOSU_ABI <a class="el" href="group__kyosu__as__cayley__dickson__t.html#ga15c8de6cae864e2052c544b275ee2fb2">as_cayley_dickson_t</a>&lt; T1, T2 &gt;&#160;</td><td class="memItemRight"><b>operator+</b> (T1 const &amp;a, T2 const &amp;b) noexcept</td></tr>
+<tr class="memdesc:afda1b7c3efb151e25dc5a01961eb8536"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the sum of two Cayley-Dickson values. <br /></td></tr>
+<tr class="memitem:ac920407c6f3c0902d73d845bb5230107" id="r_ac920407c6f3c0902d73d845bb5230107"><td class="memTemplParams" colspan="2"><a id="ac920407c6f3c0902d73d845bb5230107" name="ac920407c6f3c0902d73d845bb5230107"></a>
 template&lt;<a class="elRef" href="https://jfalcou.github.io/eve/concepteve_1_1value.html">eve::value</a> T1, <a class="elRef" href="https://jfalcou.github.io/eve/concepteve_1_1value.html">eve::value</a> T2&gt; </td></tr>
-<tr class="memitem:a36ef300ed76ad52be7293d1a1fac8331 template"><td class="memItemLeft"><a class="el" href="group__kyosu__as__cayley__dickson__t.html#ga15c8de6cae864e2052c544b275ee2fb2">as_cayley_dickson_t</a>&lt; T1, T2 &gt;&#160;</td><td class="memItemRight"><b>operator-</b> (T1 const &amp;a, T2 const &amp;b) noexcept</td></tr>
-<tr class="memdesc:a36ef300ed76ad52be7293d1a1fac8331"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the difference of two Cayley-Dickson values. <br /></td></tr>
-<tr class="memitem:a2fb59110f4a618933f413b3c409ae8e6" id="r_a2fb59110f4a618933f413b3c409ae8e6"><td class="memTemplParams" colspan="2"><a id="a2fb59110f4a618933f413b3c409ae8e6" name="a2fb59110f4a618933f413b3c409ae8e6"></a>
+<tr class="memitem:ac920407c6f3c0902d73d845bb5230107 template"><td class="memItemLeft">KYOSU_ABI <a class="el" href="group__kyosu__as__cayley__dickson__t.html#ga15c8de6cae864e2052c544b275ee2fb2">as_cayley_dickson_t</a>&lt; T1, T2 &gt;&#160;</td><td class="memItemRight"><b>operator-</b> (T1 const &amp;a, T2 const &amp;b) noexcept</td></tr>
+<tr class="memdesc:ac920407c6f3c0902d73d845bb5230107"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the difference of two Cayley-Dickson values. <br /></td></tr>
+<tr class="memitem:a76526abf896d747e16493258fd31ffd3" id="r_a76526abf896d747e16493258fd31ffd3"><td class="memTemplParams" colspan="2"><a id="a76526abf896d747e16493258fd31ffd3" name="a76526abf896d747e16493258fd31ffd3"></a>
 template&lt;<a class="elRef" href="https://jfalcou.github.io/eve/concepteve_1_1value.html">eve::value</a> T1, <a class="elRef" href="https://jfalcou.github.io/eve/concepteve_1_1value.html">eve::value</a> T2&gt; </td></tr>
-<tr class="memitem:a2fb59110f4a618933f413b3c409ae8e6 template"><td class="memItemLeft"><a class="el" href="group__kyosu__as__cayley__dickson__t.html#ga15c8de6cae864e2052c544b275ee2fb2">as_cayley_dickson_t</a>&lt; T1, T2 &gt;&#160;</td><td class="memItemRight"><b>operator*</b> (T1 const &amp;a, T2 const &amp;b) noexcept</td></tr>
-<tr class="memdesc:a2fb59110f4a618933f413b3c409ae8e6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the product of two Cayley-Dickson values. <br /></td></tr>
-<tr class="memitem:abccb6441a9eaf55aec6a7aea780bd145" id="r_abccb6441a9eaf55aec6a7aea780bd145"><td class="memTemplParams" colspan="2"><a id="abccb6441a9eaf55aec6a7aea780bd145" name="abccb6441a9eaf55aec6a7aea780bd145"></a>
+<tr class="memitem:a76526abf896d747e16493258fd31ffd3 template"><td class="memItemLeft">KYOSU_ABI <a class="el" href="group__kyosu__as__cayley__dickson__t.html#ga15c8de6cae864e2052c544b275ee2fb2">as_cayley_dickson_t</a>&lt; T1, T2 &gt;&#160;</td><td class="memItemRight"><b>operator*</b> (T1 const &amp;a, T2 const &amp;b) noexcept</td></tr>
+<tr class="memdesc:a76526abf896d747e16493258fd31ffd3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the product of two Cayley-Dickson values. <br /></td></tr>
+<tr class="memitem:aa180c5a8c22f657d9394052185f8fd5a" id="r_aa180c5a8c22f657d9394052185f8fd5a"><td class="memTemplParams" colspan="2"><a id="aa180c5a8c22f657d9394052185f8fd5a" name="aa180c5a8c22f657d9394052185f8fd5a"></a>
 template&lt;<a class="elRef" href="https://jfalcou.github.io/eve/concepteve_1_1value.html">eve::value</a> T1, <a class="elRef" href="https://jfalcou.github.io/eve/concepteve_1_1value.html">eve::value</a> T2&gt; </td></tr>
-<tr class="memitem:abccb6441a9eaf55aec6a7aea780bd145 template"><td class="memItemLeft"><a class="el" href="group__kyosu__as__cayley__dickson__t.html#ga15c8de6cae864e2052c544b275ee2fb2">as_cayley_dickson_t</a>&lt; T1, T2 &gt;&#160;</td><td class="memItemRight"><b>operator/</b> (T1 const &amp;a, T2 const &amp;b) noexcept</td></tr>
-<tr class="memdesc:abccb6441a9eaf55aec6a7aea780bd145"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the ratio of two Cayley-Dickson values. <br /></td></tr>
-<tr class="memitem:a561363de989d2101775d8b85655ea08e" id="r_a561363de989d2101775d8b85655ea08e"><td class="memTemplParams" colspan="2"><a id="a561363de989d2101775d8b85655ea08e" name="a561363de989d2101775d8b85655ea08e"></a>
+<tr class="memitem:aa180c5a8c22f657d9394052185f8fd5a template"><td class="memItemLeft">KYOSU_ABI <a class="el" href="group__kyosu__as__cayley__dickson__t.html#ga15c8de6cae864e2052c544b275ee2fb2">as_cayley_dickson_t</a>&lt; T1, T2 &gt;&#160;</td><td class="memItemRight"><b>operator/</b> (T1 const &amp;a, T2 const &amp;b) noexcept</td></tr>
+<tr class="memdesc:aa180c5a8c22f657d9394052185f8fd5a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the ratio of two Cayley-Dickson values. <br /></td></tr>
+<tr class="memitem:aef37b309892eb0f2d6a33dc7ddc4f8f3" id="r_aef37b309892eb0f2d6a33dc7ddc4f8f3"><td class="memTemplParams" colspan="2"><a id="aef37b309892eb0f2d6a33dc7ddc4f8f3" name="aef37b309892eb0f2d6a33dc7ddc4f8f3"></a>
 template&lt;concepts::cayley_dickson T1, concepts::real T2&gt; </td></tr>
-<tr class="memitem:a561363de989d2101775d8b85655ea08e template"><td class="memItemLeft">constexpr auto&#160;</td><td class="memItemRight"><b>operator==</b> (T1 const &amp;a, T2 b)</td></tr>
-<tr class="memdesc:a561363de989d2101775d8b85655ea08e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compares a Cayley-Dickson value and a real for equality. <br /></td></tr>
-<tr class="memitem:a561363de989d2101775d8b85655ea08e" id="r_a561363de989d2101775d8b85655ea08e"><td class="memTemplParams" colspan="2"><a id="a561363de989d2101775d8b85655ea08e" name="a561363de989d2101775d8b85655ea08e"></a>
+<tr class="memitem:aef37b309892eb0f2d6a33dc7ddc4f8f3 template"><td class="memItemLeft">KYOSU_ABI constexpr auto&#160;</td><td class="memItemRight"><b>operator==</b> (T1 const &amp;a, T2 b)</td></tr>
+<tr class="memdesc:aef37b309892eb0f2d6a33dc7ddc4f8f3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compares a Cayley-Dickson value and a real for equality. <br /></td></tr>
+<tr class="memitem:aef37b309892eb0f2d6a33dc7ddc4f8f3" id="r_aef37b309892eb0f2d6a33dc7ddc4f8f3"><td class="memTemplParams" colspan="2"><a id="aef37b309892eb0f2d6a33dc7ddc4f8f3" name="aef37b309892eb0f2d6a33dc7ddc4f8f3"></a>
 template&lt;concepts::real T1, concepts::cayley_dickson T2&gt; </td></tr>
-<tr class="memitem:a561363de989d2101775d8b85655ea08e template"><td class="memItemLeft">constexpr auto&#160;</td><td class="memItemRight"><b>operator==</b> (T1 const &amp;a, T2 b)</td></tr>
-<tr class="memdesc:a561363de989d2101775d8b85655ea08e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compares a real and a Cayley-Dickson value for equality. <br /></td></tr>
-<tr class="memitem:ac345e6a953c0ec69ee85d43be131c6c6" id="r_ac345e6a953c0ec69ee85d43be131c6c6"><td class="memTemplParams" colspan="2"><a id="ac345e6a953c0ec69ee85d43be131c6c6" name="ac345e6a953c0ec69ee85d43be131c6c6"></a>
+<tr class="memitem:aef37b309892eb0f2d6a33dc7ddc4f8f3 template"><td class="memItemLeft">KYOSU_ABI constexpr auto&#160;</td><td class="memItemRight"><b>operator==</b> (T1 const &amp;a, T2 b)</td></tr>
+<tr class="memdesc:aef37b309892eb0f2d6a33dc7ddc4f8f3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compares a real and a Cayley-Dickson value for equality. <br /></td></tr>
+<tr class="memitem:ab2e9ef04f942095c7af4e11052d8da38" id="r_ab2e9ef04f942095c7af4e11052d8da38"><td class="memTemplParams" colspan="2"><a id="ab2e9ef04f942095c7af4e11052d8da38" name="ab2e9ef04f942095c7af4e11052d8da38"></a>
 template&lt;concepts::cayley_dickson T1, concepts::real T2&gt; </td></tr>
-<tr class="memitem:ac345e6a953c0ec69ee85d43be131c6c6 template"><td class="memItemLeft">constexpr auto&#160;</td><td class="memItemRight"><b>operator!=</b> (T1 const &amp;a, T2 b)</td></tr>
-<tr class="memdesc:ac345e6a953c0ec69ee85d43be131c6c6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compares a Cayley-Dickson value and a real for inequality. <br /></td></tr>
-<tr class="memitem:ac345e6a953c0ec69ee85d43be131c6c6" id="r_ac345e6a953c0ec69ee85d43be131c6c6"><td class="memTemplParams" colspan="2"><a id="ac345e6a953c0ec69ee85d43be131c6c6" name="ac345e6a953c0ec69ee85d43be131c6c6"></a>
+<tr class="memitem:ab2e9ef04f942095c7af4e11052d8da38 template"><td class="memItemLeft">KYOSU_ABI constexpr auto&#160;</td><td class="memItemRight"><b>operator!=</b> (T1 const &amp;a, T2 b)</td></tr>
+<tr class="memdesc:ab2e9ef04f942095c7af4e11052d8da38"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compares a Cayley-Dickson value and a real for inequality. <br /></td></tr>
+<tr class="memitem:ab2e9ef04f942095c7af4e11052d8da38" id="r_ab2e9ef04f942095c7af4e11052d8da38"><td class="memTemplParams" colspan="2"><a id="ab2e9ef04f942095c7af4e11052d8da38" name="ab2e9ef04f942095c7af4e11052d8da38"></a>
 template&lt;concepts::real T1, concepts::cayley_dickson T2&gt; </td></tr>
-<tr class="memitem:ac345e6a953c0ec69ee85d43be131c6c6 template"><td class="memItemLeft">constexpr auto&#160;</td><td class="memItemRight"><b>operator!=</b> (T1 const &amp;a, T2 b)</td></tr>
-<tr class="memdesc:ac345e6a953c0ec69ee85d43be131c6c6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compares a real and a Cayley-Dickson value for inequality. <br /></td></tr>
+<tr class="memitem:ab2e9ef04f942095c7af4e11052d8da38 template"><td class="memItemLeft">KYOSU_ABI constexpr auto&#160;</td><td class="memItemRight"><b>operator!=</b> (T1 const &amp;a, T2 b)</td></tr>
+<tr class="memdesc:ab2e9ef04f942095c7af4e11052d8da38"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compares a real and a Cayley-Dickson value for inequality. <br /></td></tr>
 </table>
 </div><!-- contents -->
 </div><!-- doc-content -->
