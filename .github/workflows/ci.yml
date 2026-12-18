@@ -27,7 +27,7 @@ jobs:
   ##################################################################################################
   precommit:
     name: Meta Checks
-    uses: jfalcou/copacabana/.github/workflows/precommit.yml@e31f959a3c84f5c18c47b7dea3a342a60bb4fa9a
+    uses: jfalcou/copacabana/.github/workflows/precommit.yml@3e327595d3ab57218ac786f7fe53317da0a4f33d
 
   ##################################################################################################
   ## Unit Tests
@@ -35,28 +35,28 @@ jobs:
   linux-tests:
     name: Linux
     needs: precommit
-    uses: jfalcou/copacabana/.github/workflows/matrix.yml@e31f959a3c84f5c18c47b7dea3a342a60bb4fa9a
+    uses: jfalcou/copacabana/.github/workflows/matrix.yml@3e327595d3ab57218ac786f7fe53317da0a4f33d
     with:
       file: .github/matrices/linux.yml
 
   no-pch-tests:
     name: Linux
     needs: precommit
-    uses: jfalcou/copacabana/.github/workflows/matrix.yml@e31f959a3c84f5c18c47b7dea3a342a60bb4fa9a
+    uses: jfalcou/copacabana/.github/workflows/matrix.yml@3e327595d3ab57218ac786f7fe53317da0a4f33d
     with:
       file: .github/matrices/linux-no-pch.yml
 
   macos-tests:
     name: MacOS
     needs: precommit
-    uses: jfalcou/copacabana/.github/workflows/matrix.yml@e31f959a3c84f5c18c47b7dea3a342a60bb4fa9a
+    uses: jfalcou/copacabana/.github/workflows/matrix.yml@3e327595d3ab57218ac786f7fe53317da0a4f33d
     with:
       file: .github/matrices/macos.yml
 
   demos:
     name: Demos
     needs: precommit
-    uses: jfalcou/copacabana/.github/workflows/matrix.yml@e31f959a3c84f5c18c47b7dea3a342a60bb4fa9a
+    uses: jfalcou/copacabana/.github/workflows/matrix.yml@3e327595d3ab57218ac786f7fe53317da0a4f33d
     with:
       file: .github/matrices/demos.yml
 
@@ -65,7 +65,7 @@ jobs:
   ##################################################################################################
   sanitizer-tests:
     name: Sanitizers
-    uses: jfalcou/copacabana/.github/workflows/sanitizers.yml@e31f959a3c84f5c18c47b7dea3a342a60bb4fa9a
+    uses: jfalcou/copacabana/.github/workflows/sanitizers.yml@3e327595d3ab57218ac786f7fe53317da0a4f33d
     with:
       build-targets: unit.exe doc.exe
       test-targets: unit|doc
@@ -76,7 +76,7 @@ jobs:
   ##################################################################################################
   coverage-report:
     name: Coverage
-    uses: jfalcou/copacabana/.github/workflows/coverage.yml@e31f959a3c84f5c18c47b7dea3a342a60bb4fa9a
+    uses: jfalcou/copacabana/.github/workflows/coverage.yml@3e327595d3ab57218ac786f7fe53317da0a4f33d
     with:
       project: kyosu
       build-targets: kyosu-test
