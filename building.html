@@ -29,8 +29,6 @@
 <script type="text/javascript" src="doxygen-awesome-fragment-copy-button.js"></script>
 <script type="text/javascript" src="doxygen-awesome-paragraph-link.js"></script>
 <script type="text/javascript" src="doxygen-awesome-tabs.js"></script>
-<script type="text/javascript" src="highlight.min.js"></script>
-<script type="text/javascript" src="cmake.min.js"></script>
 <script type="text/javascript" src="copacabana.js"></script>
 <script type="text/javascript">
   DoxygenAwesomeParagraphLink.init()
@@ -38,7 +36,6 @@
   DoxygenAwesomeFragmentCopyButton.init()
   SendToGodbolt.init(GODBOLT_LIBRARIES, GODBOLT_COMPILER, GODBOLT_OPTIONS)
   Copacabana.hideImplementationDefined()
-  Copacabana.highlight()
 </script>
 <link href="navtree.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="navtreedata.js"></script>
@@ -70,7 +67,7 @@ MathJax.Hub.Config({
 <table cellspacing="0" cellpadding="0">
  <tbody>
  <tr id="projectrow">
-  <td id="projectlogo"><a href="index.html"><img alt="Logo" src="logo.svg"/></a></td>
+  <td id="projectlogo"><img alt="Logo" src="logo.svg"/></td>
   <td id="projectalign">
    <div id="projectname">kyosu<span id="projectnumber">&#160;v0.1.0</span>
    </div>
@@ -163,10 +160,10 @@ CMake setup</h1>
 <tr class="markdownTableRowEven">
 <td class="markdownTableBodyNone"><span class="tt">clang-macos</span>, <span class="tt">clang-macos-libc++</span>  </td><td class="markdownTableBodyNone">macOS, against libstdc++ and libc++  </td></tr>
 </table>
-<div data-language="bash"></div><div class="fragment"><div class="line">cmake --preset=gcc</div>
+<div class="fragment"><div class="line">cmake --preset=gcc</div>
 </div><!-- fragment --><p>Each also settles the generator, a build directory named after itself, and <span class="tt">Debug</span> as the configuration built by default. The compilers they name are the ones in the CI image, which is published as a Docker image and described on <a href="https://jfalcou.github.io/eve/dev_environment.html">EVE's development environment page</a>.</p>
 <p>Without one, the equivalent by hand is:</p>
-<div data-language="bash"></div><div class="fragment"><div class="line">cmake -S . -B build -G Ninja \</div>
+<div class="fragment"><div class="line">cmake -S . -B build -G Ninja \</div>
 <div class="line">      -DCMAKE_CXX_COMPILER=g++ \</div>
 <div class="line">      -DCMAKE_CXX_FLAGS=&quot;-O0 -DEVE_NO_FORCEINLINE&quot;</div>
 </div><!-- fragment --><p><span class="tt">EVE_NO_FORCEINLINE</span> is the flag worth knowing about there. It takes the forced inlining off EVE's functions, which the tests do not need and which otherwise dominates their compilation time. <span class="tt">clang++</span> works in place of <span class="tt">g++</span>, and any version meeting the requirements in <a class="el" href="setup.html" title="Installation">Installation</a>.</p>
@@ -211,18 +208,18 @@ Compiling the tests</h1>
 <td class="markdownTableBodyNone"><span class="tt">doc.&lt;function&gt;.exe</span>  </td><td class="markdownTableBodyNone">the examples of one function, <span class="tt">doc.sqrt.exe</span> and so on  </td></tr>
 </table>
 <p>For example, the unit test of <span class="tt"><a class="el" href="group__kyosu__acos.html#gaa6527f2975e878d560e025dba9def6cd">kyosu::acos</a></span> over complex numbers is one file, and it compiles on its own:</p>
-<div data-language="bash"></div><div class="fragment"><div class="line">ninja -C build unit.complex.acos.exe</div>
+<div class="fragment"><div class="line">ninja -C build unit.complex.acos.exe</div>
 </div><!-- fragment --><p><span class="tt">unit.exe</span> and <span class="tt">kyosu-test</span> are very large and want a comfortable number of cores. Working on a single function is almost always a matter of building its own target rather than either of them.</p>
 <h1 class="doxsection"><a class="anchor" id="autotoc_md59"></a>
 Running the tests</h1>
 <p>The executables land in <span class="tt">build/unit</span>, and each can be run directly:</p>
-<div data-language="bash"></div><div class="fragment"><div class="line">./build/unit/unit.complex.acos.exe</div>
+<div class="fragment"><div class="line">./build/unit/unit.complex.acos.exe</div>
 </div><!-- fragment --><p><span class="tt">ctest</span> runs them all, and takes the same preset as the build:</p>
-<div data-language="bash"></div><div class="fragment"><div class="line">ctest --test-dir build</div>
+<div class="fragment"><div class="line">ctest --test-dir build</div>
 <div class="line">ctest --preset=gcc</div>
 </div><!-- fragment --><h1 class="doxsection"><a class="anchor" id="autotoc_md60"></a>
 Building the documentation</h1>
-<div data-language="bash"></div><div class="fragment"><div class="line">cmake -S . -B build -G Ninja -DKYOSU_BUILD_TEST=OFF -DKYOSU_BUILD_DOCUMENTATION=ON</div>
+<div class="fragment"><div class="line">cmake -S . -B build -G Ninja -DKYOSU_BUILD_TEST=OFF -DKYOSU_BUILD_DOCUMENTATION=ON</div>
 <div class="line">cmake --build build --target kyosu-doxygen</div>
 </div><!-- fragment --><p>The pages land in <span class="tt">build/doc</span>. EVE's tagfile is downloaded while configuring, which is what makes the <span class="tt"><a class="elRef" href="https://jfalcou.github.io/eve/namespaceeve.html">eve</a>::</span> references resolve; with no network they degrade to plain text and a warning says so. </p>
 </div></div><!-- contents -->

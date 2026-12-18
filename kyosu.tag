@@ -108,59 +108,59 @@
       <arglist>(T0, Ts...) -&gt; cayley_dickson&lt; T0, 1+sizeof...(Ts)&gt;</arglist>
     </member>
     <member kind="function">
-      <type>KYOSU_ABI constexpr auto &amp;</type>
+      <type>constexpr auto &amp;</type>
       <name>operator+=</name>
       <anchorfile>structkyosu_1_1cayley__dickson.html</anchorfile>
-      <anchor>a41d4a3fadf79be66b10cd01addf326f8</anchor>
+      <anchor>ae63ee48e9508d712beb22e125d596276</anchor>
       <arglist>(concepts::cayley_dickson auto &amp;self, concepts::real auto other) noexcept</arglist>
     </member>
     <member kind="function">
-      <type>KYOSU_ABI constexpr auto &amp;</type>
+      <type>constexpr auto &amp;</type>
       <name>operator+=</name>
       <anchorfile>structkyosu_1_1cayley__dickson.html</anchorfile>
-      <anchor>a9d07b77689324f9020a2318a8ae3d2c1</anchor>
+      <anchor>a127b8375b7ef7d42f5044ebc5770da1a</anchor>
       <arglist>(Self &amp;self, Other const &amp;other) noexcept</arglist>
     </member>
     <member kind="function">
-      <type>KYOSU_ABI constexpr auto &amp;</type>
+      <type>constexpr auto &amp;</type>
       <name>operator-=</name>
       <anchorfile>structkyosu_1_1cayley__dickson.html</anchorfile>
-      <anchor>ada75bdddc563fffb6aef83d70a6b6f35</anchor>
+      <anchor>ab15d8bbe6f7602cf1f7b7c0ac4744bb2</anchor>
       <arglist>(concepts::cayley_dickson auto &amp;self, concepts::real auto other) noexcept</arglist>
     </member>
     <member kind="function">
-      <type>KYOSU_ABI constexpr auto &amp;</type>
+      <type>constexpr auto &amp;</type>
       <name>operator-=</name>
       <anchorfile>structkyosu_1_1cayley__dickson.html</anchorfile>
-      <anchor>a0523d4dd6b338b065e7ef28209b6b475</anchor>
+      <anchor>a715044a74f36e890e0fa86f68e60c2d1</anchor>
       <arglist>(Self &amp;self, Other const &amp;other) noexcept</arglist>
     </member>
     <member kind="function">
-      <type>KYOSU_ABI constexpr auto &amp;</type>
+      <type>constexpr auto &amp;</type>
       <name>operator*=</name>
       <anchorfile>structkyosu_1_1cayley__dickson.html</anchorfile>
-      <anchor>a87bb0b012ca6a1310422672159cd49d3</anchor>
+      <anchor>a5f0dd77597800b916c4cebc5e0634cde</anchor>
       <arglist>(concepts::cayley_dickson auto &amp;self, concepts::real auto other) noexcept</arglist>
     </member>
     <member kind="function">
-      <type>KYOSU_ABI constexpr Self &amp;</type>
+      <type>constexpr Self &amp;</type>
       <name>operator*=</name>
       <anchorfile>structkyosu_1_1cayley__dickson.html</anchorfile>
-      <anchor>a4c87d1878074b1166752917bd8b75ab8</anchor>
+      <anchor>a7fb7201475d4bac42ec931f542a0c24f</anchor>
       <arglist>(Self &amp;self, Other const &amp;other) noexcept</arglist>
     </member>
     <member kind="function">
-      <type>KYOSU_ABI constexpr auto &amp;</type>
+      <type>constexpr auto &amp;</type>
       <name>operator/=</name>
       <anchorfile>structkyosu_1_1cayley__dickson.html</anchorfile>
-      <anchor>ad20f3da8ed0e7e4a6ac0b62bfbfec5a2</anchor>
+      <anchor>a30f4c360cf0019deefa476acf571c387</anchor>
       <arglist>(concepts::cayley_dickson auto &amp;self, concepts::real auto other) noexcept</arglist>
     </member>
     <member kind="function">
-      <type>KYOSU_ABI constexpr Self &amp;</type>
+      <type>constexpr Self &amp;</type>
       <name>operator/=</name>
       <anchorfile>structkyosu_1_1cayley__dickson.html</anchorfile>
-      <anchor>ad184e4c4298b1fd83b18ff011b80f537</anchor>
+      <anchor>a29ff75dcd5392b350f8775c8d0fc331a</anchor>
       <arglist>(Self &amp;self, Other const &amp;other) noexcept</arglist>
     </member>
     <member kind="function">
@@ -213,73 +213,73 @@
       <arglist>(long double d) noexcept</arglist>
     </member>
     <member kind="function">
-      <type>KYOSU_ABI constexpr auto</type>
+      <type>constexpr auto</type>
       <name>operator+</name>
       <anchorfile>structkyosu_1_1cayley__dickson.html</anchorfile>
-      <anchor>a09f4620b46caeb6f285aa2d04a02f708</anchor>
+      <anchor>a18cec006320794126c85b238a68fc91c</anchor>
       <arglist>(Z const &amp;z) noexcept</arglist>
     </member>
     <member kind="function">
-      <type>KYOSU_ABI constexpr auto</type>
+      <type>constexpr auto</type>
       <name>operator-</name>
       <anchorfile>structkyosu_1_1cayley__dickson.html</anchorfile>
-      <anchor>a64b2d2ad49a90331544de7c1c0aff01b</anchor>
+      <anchor>a3032325260646fe3f0832b076a2b146a</anchor>
       <arglist>(Z const &amp;z) noexcept</arglist>
     </member>
     <member kind="function">
-      <type>KYOSU_ABI as_cayley_dickson_t&lt; T1, T2 &gt;</type>
+      <type>as_cayley_dickson_t&lt; T1, T2 &gt;</type>
       <name>operator+</name>
       <anchorfile>structkyosu_1_1cayley__dickson.html</anchorfile>
-      <anchor>afda1b7c3efb151e25dc5a01961eb8536</anchor>
+      <anchor>a3ee8e2fe476ebb1011c476e093227822</anchor>
       <arglist>(T1 const &amp;a, T2 const &amp;b) noexcept</arglist>
     </member>
     <member kind="function">
-      <type>KYOSU_ABI as_cayley_dickson_t&lt; T1, T2 &gt;</type>
+      <type>as_cayley_dickson_t&lt; T1, T2 &gt;</type>
       <name>operator-</name>
       <anchorfile>structkyosu_1_1cayley__dickson.html</anchorfile>
-      <anchor>ac920407c6f3c0902d73d845bb5230107</anchor>
+      <anchor>a36ef300ed76ad52be7293d1a1fac8331</anchor>
       <arglist>(T1 const &amp;a, T2 const &amp;b) noexcept</arglist>
     </member>
     <member kind="function">
-      <type>KYOSU_ABI as_cayley_dickson_t&lt; T1, T2 &gt;</type>
+      <type>as_cayley_dickson_t&lt; T1, T2 &gt;</type>
       <name>operator*</name>
       <anchorfile>structkyosu_1_1cayley__dickson.html</anchorfile>
-      <anchor>a76526abf896d747e16493258fd31ffd3</anchor>
+      <anchor>a2fb59110f4a618933f413b3c409ae8e6</anchor>
       <arglist>(T1 const &amp;a, T2 const &amp;b) noexcept</arglist>
     </member>
     <member kind="function">
-      <type>KYOSU_ABI as_cayley_dickson_t&lt; T1, T2 &gt;</type>
+      <type>as_cayley_dickson_t&lt; T1, T2 &gt;</type>
       <name>operator/</name>
       <anchorfile>structkyosu_1_1cayley__dickson.html</anchorfile>
-      <anchor>aa180c5a8c22f657d9394052185f8fd5a</anchor>
+      <anchor>abccb6441a9eaf55aec6a7aea780bd145</anchor>
       <arglist>(T1 const &amp;a, T2 const &amp;b) noexcept</arglist>
     </member>
     <member kind="function">
-      <type>KYOSU_ABI constexpr auto</type>
+      <type>constexpr auto</type>
       <name>operator==</name>
       <anchorfile>structkyosu_1_1cayley__dickson.html</anchorfile>
-      <anchor>aef37b309892eb0f2d6a33dc7ddc4f8f3</anchor>
+      <anchor>a561363de989d2101775d8b85655ea08e</anchor>
       <arglist>(T1 const &amp;a, T2 b)</arglist>
     </member>
     <member kind="function">
-      <type>KYOSU_ABI constexpr auto</type>
+      <type>constexpr auto</type>
       <name>operator==</name>
       <anchorfile>structkyosu_1_1cayley__dickson.html</anchorfile>
-      <anchor>aef37b309892eb0f2d6a33dc7ddc4f8f3</anchor>
+      <anchor>a561363de989d2101775d8b85655ea08e</anchor>
       <arglist>(T1 const &amp;a, T2 b)</arglist>
     </member>
     <member kind="function">
-      <type>KYOSU_ABI constexpr auto</type>
+      <type>constexpr auto</type>
       <name>operator!=</name>
       <anchorfile>structkyosu_1_1cayley__dickson.html</anchorfile>
-      <anchor>ab2e9ef04f942095c7af4e11052d8da38</anchor>
+      <anchor>ac345e6a953c0ec69ee85d43be131c6c6</anchor>
       <arglist>(T1 const &amp;a, T2 b)</arglist>
     </member>
     <member kind="function">
-      <type>KYOSU_ABI constexpr auto</type>
+      <type>constexpr auto</type>
       <name>operator!=</name>
       <anchorfile>structkyosu_1_1cayley__dickson.html</anchorfile>
-      <anchor>ab2e9ef04f942095c7af4e11052d8da38</anchor>
+      <anchor>ac345e6a953c0ec69ee85d43be131c6c6</anchor>
       <arglist>(T1 const &amp;a, T2 b)</arglist>
     </member>
     <member kind="function">
@@ -297,59 +297,59 @@
       <arglist>(T0, Ts...) -&gt; cayley_dickson&lt; T0, 1+sizeof...(Ts)&gt;</arglist>
     </member>
     <member kind="function">
-      <type>KYOSU_ABI constexpr auto &amp;</type>
+      <type>constexpr auto &amp;</type>
       <name>operator+=</name>
       <anchorfile>structkyosu_1_1cayley__dickson.html</anchorfile>
-      <anchor>a41d4a3fadf79be66b10cd01addf326f8</anchor>
+      <anchor>ae63ee48e9508d712beb22e125d596276</anchor>
       <arglist>(concepts::cayley_dickson auto &amp;self, concepts::real auto other) noexcept</arglist>
     </member>
     <member kind="function">
-      <type>KYOSU_ABI constexpr auto &amp;</type>
+      <type>constexpr auto &amp;</type>
       <name>operator+=</name>
       <anchorfile>structkyosu_1_1cayley__dickson.html</anchorfile>
-      <anchor>a9d07b77689324f9020a2318a8ae3d2c1</anchor>
+      <anchor>a127b8375b7ef7d42f5044ebc5770da1a</anchor>
       <arglist>(Self &amp;self, Other const &amp;other) noexcept</arglist>
     </member>
     <member kind="function">
-      <type>KYOSU_ABI constexpr auto &amp;</type>
+      <type>constexpr auto &amp;</type>
       <name>operator-=</name>
       <anchorfile>structkyosu_1_1cayley__dickson.html</anchorfile>
-      <anchor>ada75bdddc563fffb6aef83d70a6b6f35</anchor>
+      <anchor>ab15d8bbe6f7602cf1f7b7c0ac4744bb2</anchor>
       <arglist>(concepts::cayley_dickson auto &amp;self, concepts::real auto other) noexcept</arglist>
     </member>
     <member kind="function">
-      <type>KYOSU_ABI constexpr auto &amp;</type>
+      <type>constexpr auto &amp;</type>
       <name>operator-=</name>
       <anchorfile>structkyosu_1_1cayley__dickson.html</anchorfile>
-      <anchor>a0523d4dd6b338b065e7ef28209b6b475</anchor>
+      <anchor>a715044a74f36e890e0fa86f68e60c2d1</anchor>
       <arglist>(Self &amp;self, Other const &amp;other) noexcept</arglist>
     </member>
     <member kind="function">
-      <type>KYOSU_ABI constexpr auto &amp;</type>
+      <type>constexpr auto &amp;</type>
       <name>operator*=</name>
       <anchorfile>structkyosu_1_1cayley__dickson.html</anchorfile>
-      <anchor>a87bb0b012ca6a1310422672159cd49d3</anchor>
+      <anchor>a5f0dd77597800b916c4cebc5e0634cde</anchor>
       <arglist>(concepts::cayley_dickson auto &amp;self, concepts::real auto other) noexcept</arglist>
     </member>
     <member kind="function">
-      <type>KYOSU_ABI constexpr Self &amp;</type>
+      <type>constexpr Self &amp;</type>
       <name>operator*=</name>
       <anchorfile>structkyosu_1_1cayley__dickson.html</anchorfile>
-      <anchor>a4c87d1878074b1166752917bd8b75ab8</anchor>
+      <anchor>a7fb7201475d4bac42ec931f542a0c24f</anchor>
       <arglist>(Self &amp;self, Other const &amp;other) noexcept</arglist>
     </member>
     <member kind="function">
-      <type>KYOSU_ABI constexpr auto &amp;</type>
+      <type>constexpr auto &amp;</type>
       <name>operator/=</name>
       <anchorfile>structkyosu_1_1cayley__dickson.html</anchorfile>
-      <anchor>ad20f3da8ed0e7e4a6ac0b62bfbfec5a2</anchor>
+      <anchor>a30f4c360cf0019deefa476acf571c387</anchor>
       <arglist>(concepts::cayley_dickson auto &amp;self, concepts::real auto other) noexcept</arglist>
     </member>
     <member kind="function">
-      <type>KYOSU_ABI constexpr Self &amp;</type>
+      <type>constexpr Self &amp;</type>
       <name>operator/=</name>
       <anchorfile>structkyosu_1_1cayley__dickson.html</anchorfile>
-      <anchor>ad184e4c4298b1fd83b18ff011b80f537</anchor>
+      <anchor>a29ff75dcd5392b350f8775c8d0fc331a</anchor>
       <arglist>(Self &amp;self, Other const &amp;other) noexcept</arglist>
     </member>
     <member kind="function">
@@ -402,73 +402,73 @@
       <arglist>(long double d) noexcept</arglist>
     </member>
     <member kind="function">
-      <type>KYOSU_ABI constexpr auto</type>
+      <type>constexpr auto</type>
       <name>operator+</name>
       <anchorfile>structkyosu_1_1cayley__dickson.html</anchorfile>
-      <anchor>a09f4620b46caeb6f285aa2d04a02f708</anchor>
+      <anchor>a18cec006320794126c85b238a68fc91c</anchor>
       <arglist>(Z const &amp;z) noexcept</arglist>
     </member>
     <member kind="function">
-      <type>KYOSU_ABI constexpr auto</type>
+      <type>constexpr auto</type>
       <name>operator-</name>
       <anchorfile>structkyosu_1_1cayley__dickson.html</anchorfile>
-      <anchor>a64b2d2ad49a90331544de7c1c0aff01b</anchor>
+      <anchor>a3032325260646fe3f0832b076a2b146a</anchor>
       <arglist>(Z const &amp;z) noexcept</arglist>
     </member>
     <member kind="function">
-      <type>KYOSU_ABI as_cayley_dickson_t&lt; T1, T2 &gt;</type>
+      <type>as_cayley_dickson_t&lt; T1, T2 &gt;</type>
       <name>operator+</name>
       <anchorfile>structkyosu_1_1cayley__dickson.html</anchorfile>
-      <anchor>afda1b7c3efb151e25dc5a01961eb8536</anchor>
+      <anchor>a3ee8e2fe476ebb1011c476e093227822</anchor>
       <arglist>(T1 const &amp;a, T2 const &amp;b) noexcept</arglist>
     </member>
     <member kind="function">
-      <type>KYOSU_ABI as_cayley_dickson_t&lt; T1, T2 &gt;</type>
+      <type>as_cayley_dickson_t&lt; T1, T2 &gt;</type>
       <name>operator-</name>
       <anchorfile>structkyosu_1_1cayley__dickson.html</anchorfile>
-      <anchor>ac920407c6f3c0902d73d845bb5230107</anchor>
+      <anchor>a36ef300ed76ad52be7293d1a1fac8331</anchor>
       <arglist>(T1 const &amp;a, T2 const &amp;b) noexcept</arglist>
     </member>
     <member kind="function">
-      <type>KYOSU_ABI as_cayley_dickson_t&lt; T1, T2 &gt;</type>
+      <type>as_cayley_dickson_t&lt; T1, T2 &gt;</type>
       <name>operator*</name>
       <anchorfile>structkyosu_1_1cayley__dickson.html</anchorfile>
-      <anchor>a76526abf896d747e16493258fd31ffd3</anchor>
+      <anchor>a2fb59110f4a618933f413b3c409ae8e6</anchor>
       <arglist>(T1 const &amp;a, T2 const &amp;b) noexcept</arglist>
     </member>
     <member kind="function">
-      <type>KYOSU_ABI as_cayley_dickson_t&lt; T1, T2 &gt;</type>
+      <type>as_cayley_dickson_t&lt; T1, T2 &gt;</type>
       <name>operator/</name>
       <anchorfile>structkyosu_1_1cayley__dickson.html</anchorfile>
-      <anchor>aa180c5a8c22f657d9394052185f8fd5a</anchor>
+      <anchor>abccb6441a9eaf55aec6a7aea780bd145</anchor>
       <arglist>(T1 const &amp;a, T2 const &amp;b) noexcept</arglist>
     </member>
     <member kind="function">
-      <type>KYOSU_ABI constexpr auto</type>
+      <type>constexpr auto</type>
       <name>operator==</name>
       <anchorfile>structkyosu_1_1cayley__dickson.html</anchorfile>
-      <anchor>aef37b309892eb0f2d6a33dc7ddc4f8f3</anchor>
+      <anchor>a561363de989d2101775d8b85655ea08e</anchor>
       <arglist>(T1 const &amp;a, T2 b)</arglist>
     </member>
     <member kind="function">
-      <type>KYOSU_ABI constexpr auto</type>
+      <type>constexpr auto</type>
       <name>operator==</name>
       <anchorfile>structkyosu_1_1cayley__dickson.html</anchorfile>
-      <anchor>aef37b309892eb0f2d6a33dc7ddc4f8f3</anchor>
+      <anchor>a561363de989d2101775d8b85655ea08e</anchor>
       <arglist>(T1 const &amp;a, T2 b)</arglist>
     </member>
     <member kind="function">
-      <type>KYOSU_ABI constexpr auto</type>
+      <type>constexpr auto</type>
       <name>operator!=</name>
       <anchorfile>structkyosu_1_1cayley__dickson.html</anchorfile>
-      <anchor>ab2e9ef04f942095c7af4e11052d8da38</anchor>
+      <anchor>ac345e6a953c0ec69ee85d43be131c6c6</anchor>
       <arglist>(T1 const &amp;a, T2 b)</arglist>
     </member>
     <member kind="function">
-      <type>KYOSU_ABI constexpr auto</type>
+      <type>constexpr auto</type>
       <name>operator!=</name>
       <anchorfile>structkyosu_1_1cayley__dickson.html</anchorfile>
-      <anchor>ab2e9ef04f942095c7af4e11052d8da38</anchor>
+      <anchor>ac345e6a953c0ec69ee85d43be131c6c6</anchor>
       <arglist>(T1 const &amp;a, T2 b)</arglist>
     </member>
   </compound>
@@ -2138,66 +2138,66 @@
       <arglist>(long double d) noexcept</arglist>
     </member>
     <member kind="function">
-      <type>KYOSU_ABI as_cayley_dickson_t&lt; T1, T2 &gt;</type>
+      <type>as_cayley_dickson_t&lt; T1, T2 &gt;</type>
       <name>operator*</name>
       <anchorfile>namespacekyosu.html</anchorfile>
-      <anchor>aec5df262b921c87c4cd68916ea42bbb8</anchor>
+      <anchor>a8e7d7d4929d7d4683837ab23d9323336</anchor>
       <arglist>(T1 const &amp;a, T2 const &amp;b) noexcept</arglist>
     </member>
     <member kind="function">
-      <type>KYOSU_ABI as_cayley_dickson_t&lt; T1, T2 &gt;</type>
+      <type>as_cayley_dickson_t&lt; T1, T2 &gt;</type>
       <name>operator+</name>
       <anchorfile>structkyosu_1_1cayley__dickson.html</anchorfile>
-      <anchor>afda1b7c3efb151e25dc5a01961eb8536</anchor>
+      <anchor>a3ee8e2fe476ebb1011c476e093227822</anchor>
       <arglist>(T1 const &amp;a, T2 const &amp;b) noexcept</arglist>
     </member>
     <member kind="function">
-      <type>KYOSU_ABI as_cayley_dickson_t&lt; T1, T2 &gt;</type>
+      <type>as_cayley_dickson_t&lt; T1, T2 &gt;</type>
       <name>operator-</name>
       <anchorfile>structkyosu_1_1cayley__dickson.html</anchorfile>
-      <anchor>ac920407c6f3c0902d73d845bb5230107</anchor>
+      <anchor>a36ef300ed76ad52be7293d1a1fac8331</anchor>
       <arglist>(T1 const &amp;a, T2 const &amp;b) noexcept</arglist>
     </member>
     <member kind="function">
-      <type>KYOSU_ABI as_cayley_dickson_t&lt; T1, T2 &gt;</type>
+      <type>as_cayley_dickson_t&lt; T1, T2 &gt;</type>
       <name>operator*</name>
       <anchorfile>structkyosu_1_1cayley__dickson.html</anchorfile>
-      <anchor>a76526abf896d747e16493258fd31ffd3</anchor>
+      <anchor>a2fb59110f4a618933f413b3c409ae8e6</anchor>
       <arglist>(T1 const &amp;a, T2 const &amp;b) noexcept</arglist>
     </member>
     <member kind="function">
-      <type>KYOSU_ABI as_cayley_dickson_t&lt; T1, T2 &gt;</type>
+      <type>as_cayley_dickson_t&lt; T1, T2 &gt;</type>
       <name>operator/</name>
       <anchorfile>structkyosu_1_1cayley__dickson.html</anchorfile>
-      <anchor>aa180c5a8c22f657d9394052185f8fd5a</anchor>
+      <anchor>abccb6441a9eaf55aec6a7aea780bd145</anchor>
       <arglist>(T1 const &amp;a, T2 const &amp;b) noexcept</arglist>
     </member>
     <member kind="function">
-      <type>KYOSU_ABI constexpr auto</type>
+      <type>constexpr auto</type>
       <name>operator==</name>
       <anchorfile>structkyosu_1_1cayley__dickson.html</anchorfile>
-      <anchor>aef37b309892eb0f2d6a33dc7ddc4f8f3</anchor>
+      <anchor>a561363de989d2101775d8b85655ea08e</anchor>
       <arglist>(T1 const &amp;a, T2 b)</arglist>
     </member>
     <member kind="function">
-      <type>KYOSU_ABI constexpr auto</type>
+      <type>constexpr auto</type>
       <name>operator==</name>
       <anchorfile>structkyosu_1_1cayley__dickson.html</anchorfile>
-      <anchor>aef37b309892eb0f2d6a33dc7ddc4f8f3</anchor>
+      <anchor>a561363de989d2101775d8b85655ea08e</anchor>
       <arglist>(T1 const &amp;a, T2 b)</arglist>
     </member>
     <member kind="function">
-      <type>KYOSU_ABI constexpr auto</type>
+      <type>constexpr auto</type>
       <name>operator!=</name>
       <anchorfile>structkyosu_1_1cayley__dickson.html</anchorfile>
-      <anchor>ab2e9ef04f942095c7af4e11052d8da38</anchor>
+      <anchor>ac345e6a953c0ec69ee85d43be131c6c6</anchor>
       <arglist>(T1 const &amp;a, T2 b)</arglist>
     </member>
     <member kind="function">
-      <type>KYOSU_ABI constexpr auto</type>
+      <type>constexpr auto</type>
       <name>operator!=</name>
       <anchorfile>structkyosu_1_1cayley__dickson.html</anchorfile>
-      <anchor>ab2e9ef04f942095c7af4e11052d8da38</anchor>
+      <anchor>ac345e6a953c0ec69ee85d43be131c6c6</anchor>
       <arglist>(T1 const &amp;a, T2 b)</arglist>
     </member>
     <member kind="function">
@@ -2215,59 +2215,59 @@
       <arglist>(T0, Ts...) -&gt; cayley_dickson&lt; T0, 1+sizeof...(Ts)&gt;</arglist>
     </member>
     <member kind="function">
-      <type>KYOSU_ABI constexpr auto &amp;</type>
+      <type>constexpr auto &amp;</type>
       <name>operator+=</name>
       <anchorfile>structkyosu_1_1cayley__dickson.html</anchorfile>
-      <anchor>a41d4a3fadf79be66b10cd01addf326f8</anchor>
+      <anchor>ae63ee48e9508d712beb22e125d596276</anchor>
       <arglist>(concepts::cayley_dickson auto &amp;self, concepts::real auto other) noexcept</arglist>
     </member>
     <member kind="function">
-      <type>KYOSU_ABI constexpr auto &amp;</type>
+      <type>constexpr auto &amp;</type>
       <name>operator+=</name>
       <anchorfile>structkyosu_1_1cayley__dickson.html</anchorfile>
-      <anchor>a9d07b77689324f9020a2318a8ae3d2c1</anchor>
+      <anchor>a127b8375b7ef7d42f5044ebc5770da1a</anchor>
       <arglist>(Self &amp;self, Other const &amp;other) noexcept</arglist>
     </member>
     <member kind="function">
-      <type>KYOSU_ABI constexpr auto &amp;</type>
+      <type>constexpr auto &amp;</type>
       <name>operator-=</name>
       <anchorfile>structkyosu_1_1cayley__dickson.html</anchorfile>
-      <anchor>ada75bdddc563fffb6aef83d70a6b6f35</anchor>
+      <anchor>ab15d8bbe6f7602cf1f7b7c0ac4744bb2</anchor>
       <arglist>(concepts::cayley_dickson auto &amp;self, concepts::real auto other) noexcept</arglist>
     </member>
     <member kind="function">
-      <type>KYOSU_ABI constexpr auto &amp;</type>
+      <type>constexpr auto &amp;</type>
       <name>operator-=</name>
       <anchorfile>structkyosu_1_1cayley__dickson.html</anchorfile>
-      <anchor>a0523d4dd6b338b065e7ef28209b6b475</anchor>
+      <anchor>a715044a74f36e890e0fa86f68e60c2d1</anchor>
       <arglist>(Self &amp;self, Other const &amp;other) noexcept</arglist>
     </member>
     <member kind="function">
-      <type>KYOSU_ABI constexpr auto &amp;</type>
+      <type>constexpr auto &amp;</type>
       <name>operator*=</name>
       <anchorfile>structkyosu_1_1cayley__dickson.html</anchorfile>
-      <anchor>a87bb0b012ca6a1310422672159cd49d3</anchor>
+      <anchor>a5f0dd77597800b916c4cebc5e0634cde</anchor>
       <arglist>(concepts::cayley_dickson auto &amp;self, concepts::real auto other) noexcept</arglist>
     </member>
     <member kind="function">
-      <type>KYOSU_ABI constexpr Self &amp;</type>
+      <type>constexpr Self &amp;</type>
       <name>operator*=</name>
       <anchorfile>structkyosu_1_1cayley__dickson.html</anchorfile>
-      <anchor>a4c87d1878074b1166752917bd8b75ab8</anchor>
+      <anchor>a7fb7201475d4bac42ec931f542a0c24f</anchor>
       <arglist>(Self &amp;self, Other const &amp;other) noexcept</arglist>
     </member>
     <member kind="function">
-      <type>KYOSU_ABI constexpr auto &amp;</type>
+      <type>constexpr auto &amp;</type>
       <name>operator/=</name>
       <anchorfile>structkyosu_1_1cayley__dickson.html</anchorfile>
-      <anchor>ad20f3da8ed0e7e4a6ac0b62bfbfec5a2</anchor>
+      <anchor>a30f4c360cf0019deefa476acf571c387</anchor>
       <arglist>(concepts::cayley_dickson auto &amp;self, concepts::real auto other) noexcept</arglist>
     </member>
     <member kind="function">
-      <type>KYOSU_ABI constexpr Self &amp;</type>
+      <type>constexpr Self &amp;</type>
       <name>operator/=</name>
       <anchorfile>structkyosu_1_1cayley__dickson.html</anchorfile>
-      <anchor>ad184e4c4298b1fd83b18ff011b80f537</anchor>
+      <anchor>a29ff75dcd5392b350f8775c8d0fc331a</anchor>
       <arglist>(Self &amp;self, Other const &amp;other) noexcept</arglist>
     </member>
     <member kind="function">
@@ -2278,17 +2278,17 @@
       <arglist>(std::basic_ostream&lt; C, Ct &gt; &amp;os, CD const &amp;z)</arglist>
     </member>
     <member kind="function">
-      <type>KYOSU_ABI constexpr auto</type>
+      <type>constexpr auto</type>
       <name>operator+</name>
       <anchorfile>structkyosu_1_1cayley__dickson.html</anchorfile>
-      <anchor>a09f4620b46caeb6f285aa2d04a02f708</anchor>
+      <anchor>a18cec006320794126c85b238a68fc91c</anchor>
       <arglist>(Z const &amp;z) noexcept</arglist>
     </member>
     <member kind="function">
-      <type>KYOSU_ABI constexpr auto</type>
+      <type>constexpr auto</type>
       <name>operator-</name>
       <anchorfile>structkyosu_1_1cayley__dickson.html</anchorfile>
-      <anchor>a64b2d2ad49a90331544de7c1c0aff01b</anchor>
+      <anchor>a3032325260646fe3f0832b076a2b146a</anchor>
       <arglist>(Z const &amp;z) noexcept</arglist>
     </member>
   </compound>
@@ -2308,6 +2308,7 @@
     <subgroup>kyosu_airy</subgroup>
     <subgroup>kyosu_airy_ai</subgroup>
     <subgroup>kyosu_airy_bi</subgroup>
+    <subgroup>kyosu_am</subgroup>
     <subgroup>kyosu_arg</subgroup>
     <subgroup>kyosu_asec</subgroup>
     <subgroup>kyosu_asech</subgroup>
@@ -2341,6 +2342,7 @@
     <subgroup>kyosu_dist</subgroup>
     <subgroup>kyosu_div</subgroup>
     <subgroup>kyosu_dot</subgroup>
+    <subgroup>kyosu_ellint_fe</subgroup>
     <subgroup>kyosu_ellint_rc</subgroup>
     <subgroup>kyosu_ellint_rd</subgroup>
     <subgroup>kyosu_ellint_rf</subgroup>
@@ -2402,6 +2404,7 @@
     <subgroup>kyosu_is_pure</subgroup>
     <subgroup>kyosu_is_real</subgroup>
     <subgroup>kyosu_is_unitary</subgroup>
+    <subgroup>kyosu_jacobi_elliptic</subgroup>
     <subgroup>kyosu_jlpart</subgroup>
     <subgroup>kyosu_jpart</subgroup>
     <subgroup>kyosu_klpart</subgroup>
@@ -2516,10 +2519,7 @@
     <name>kyosu_complex</name>
     <title>Complex-specific functions</title>
     <filename>group__kyosu__complex.html</filename>
-    <subgroup>kyosu_am</subgroup>
-    <subgroup>kyosu_ellint_fe</subgroup>
     <subgroup>kyosu_from_polar</subgroup>
-    <subgroup>kyosu_jacobi_elliptic</subgroup>
   </compound>
   <compound kind="group">
     <name>kyosu_quaternion</name>
