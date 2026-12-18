@@ -80,4 +80,4 @@ jobs:
     with:
       project: kyosu
       build-targets: kyosu-test
-      image: ghcr.io/jfalcou/compilers:v11
+      image: ghcr.io/jfalcou/compilers:doc-v1
