@@ -5236,7 +5236,7 @@
   </compound>
   <compound kind="page">
     <name>licence</name>
-    <title>Licence</title>
+    <title>License</title>
     <filename>licence.html</filename>
     <docanchor file="licence.html" title="/__w/kyosu/kyosu/doc/licence.md">md__2____w_2kyosu_2kyosu_2doc_2licence</docanchor>
   </compound>
