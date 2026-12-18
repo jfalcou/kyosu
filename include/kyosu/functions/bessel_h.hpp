@@ -92,8 +92,8 @@ namespace kyosu
   //!      elements are left unchanged. A span of \f$m + 1\f$ elements receives every order.
   //!    * The `cylindrical` and `kind_1` options give the result of the call without option.
   //!    * A real `z` is computed as the complex \f$z + 0i\f$, and the result is complex.
-  //!    * For an element of dimension 4 or more, the result is the [extension](@ref math_background) of the complex
-  //!      function.
+  //!    * For an element of dimension 4 or more, \f$J\f$ and \f$Y\f$ are the [extensions](@ref math_background) of
+  //!      the complex functions, and \f$i\f$ is the unit `kyosu::i`, applied on the left.
   //!
   //!  @groupheader{External references}
   //!   *  [Wolfram MathWorld: Hankel Function](https://mathworld.wolfram.com/HankelFunction.html)
@@ -138,7 +138,14 @@ namespace kyosu::_
         else return _::cb_hr<Kind>(n, z);
       }
     }
-    else return _::cayley_extend_rev(kyosu::bessel_h[o], n, z);
+    else
+    {
+      auto oj = o.drop(kind_1, kind_2);
+      auto jz = kyosu::bessel_j[oj](n, z);
+      auto iy = kyosu::muli(kyosu::bessel_y[oj](n, z));
+      if constexpr (O::contains(kind_2)) return jz - iy;
+      else return jz + iy;
+    }
   }
 
   template<typename N, typename Z, typename HS, eve::callable_options O>
