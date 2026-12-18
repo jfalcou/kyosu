@@ -64,7 +64,7 @@ namespace kyosu::_
     size_t an = eve::abs(int(v));
     auto doit = [an, v, &z, &cis](auto is) {
       //DLMF 10.27.6 with conjugation for arg(z) > 0
-      if (v > 0)
+      if (v >= 0)
       {
         auto argzpos = eve::is_gtz(kyosu::arg(z));
         z = if_else(argzpos, conj(z), z);

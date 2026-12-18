@@ -142,3 +142,13 @@ TTS_CASE_TPL("Check kyosu::cyl_bessel_jn over real", kyosu::scalar_real_types)
     }
   }
 };
+
+TTS_CASE_TPL("Check kyosu::bessel_j over integral order with an empty span", kyosu::scalar_real_types)
+<typename T>(tts::type<T>)
+{
+  using c_t = kyosu::complex_t<T>;
+  auto z = kyosu::complex(T(1.5), T(0.5));
+  std::span<c_t> js{};
+  TTS_RELATIVE_EQUAL(kyosu::bessel_j(3, z, js), kyosu::bessel_j(3, z), tts::prec<T>());
+  TTS_RELATIVE_EQUAL(kyosu::bessel_j(-3, z, js), kyosu::bessel_j(-3, z), tts::prec<T>());
+};

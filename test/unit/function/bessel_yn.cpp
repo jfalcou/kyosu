@@ -191,3 +191,17 @@ TTS_CASE_TPL("Check kyosu::cyl_bessel_yn over real", kyosu::scalar_real_types)
     }
   }
 };
+
+TTS_CASE_TPL("Check kyosu::bessel_y over integral order with a span longer than the order", kyosu::scalar_real_types)
+<typename T>(tts::type<T>)
+{
+  using c_t = kyosu::complex_t<T>;
+  auto z = kyosu::complex(T(1.5), T(0.5));
+  auto sentinel = kyosu::complex(T(999), T(999));
+  std::array<c_t, 8> ys;
+  ys.fill(sentinel);
+  auto y2 = kyosu::bessel_y(2, z, std::span(ys));
+  TTS_RELATIVE_EQUAL(y2, kyosu::bessel_y(2, z), tts::prec<T>());
+  for (int p = 0; p <= 2; ++p) TTS_RELATIVE_EQUAL(ys[p], kyosu::bessel_y(p, z), tts::prec<T>());
+  for (int p = 3; p < 8; ++p) TTS_EQUAL(ys[p], sentinel);
+};
