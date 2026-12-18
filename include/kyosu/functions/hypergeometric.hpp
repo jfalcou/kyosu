@@ -58,7 +58,7 @@ namespace kyosu
 
   //======================================================================================================================
   //! @defgroup kyosu_hypergeometric kyosu::hypergeometric
-  //! @ingroup kyosu_agnostic
+  //! @ingroup kyosu_complex
   //! @brief Computes the hypergeometric function \f${}_pF_q(a_1, \dots, a_p; b_1,\dots, b_p; z)\f$ for \f$ 0 \le p,  q \le 2\f$.
   //! @{
   //!   @var hypergeometric
