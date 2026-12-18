@@ -367,3 +367,18 @@ TTS_CASE_TPL("Check kyosu::bessel_jr over real negative order", kyosu::scalar_re
     }
   }
 };
+
+TTS_CASE_TPL("Check kyosu::bessel_j[spherical] over real order with a span longer than the order",
+             kyosu::scalar_real_types)
+<typename T>(tts::type<T>)
+{
+  using c_t = kyosu::complex_t<T>;
+  auto z = kyosu::complex(T(1.5), T(0.5));
+  auto sentinel = kyosu::complex(T(999), T(999));
+  std::array<c_t, 4> js;
+  js.fill(sentinel);
+  TTS_RELATIVE_EQUAL(kyosu::bessel_j[eve::spherical](T(2.3), z, std::span(js)),
+                     kyosu::bessel_j[eve::spherical](T(2.3), z), tts::prec<T>());
+  for (int p = 0; p < 3; ++p) TTS_RELATIVE_EQUAL(js[p], kyosu::bessel_j[eve::spherical](T(0.3) + p, z), tts::prec<T>());
+  TTS_EQUAL(js[3], sentinel);
+};

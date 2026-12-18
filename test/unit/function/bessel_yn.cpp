@@ -205,3 +205,13 @@ TTS_CASE_TPL("Check kyosu::bessel_y over integral order with a span longer than 
   for (int p = 0; p <= 2; ++p) TTS_RELATIVE_EQUAL(ys[p], kyosu::bessel_y(p, z), tts::prec<T>());
   for (int p = 3; p < 8; ++p) TTS_EQUAL(ys[p], sentinel);
 };
+
+TTS_CASE_TPL("Check kyosu::bessel_y over negative integral order with a span", kyosu::scalar_real_types)
+<typename T>(tts::type<T>)
+{
+  using c_t = kyosu::complex_t<T>;
+  auto z = kyosu::complex(T(1.5), T(0.5));
+  std::array<c_t, 4> ys;
+  TTS_RELATIVE_EQUAL(kyosu::bessel_y(-3, z, std::span(ys)), kyosu::bessel_y(-3, z), tts::prec<T>());
+  for (int p = 0; p < 4; ++p) TTS_RELATIVE_EQUAL(ys[p], kyosu::bessel_y(-p, z), tts::prec<T>());
+};

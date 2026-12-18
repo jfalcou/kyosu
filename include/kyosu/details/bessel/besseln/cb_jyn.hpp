@@ -531,7 +531,7 @@ namespace kyosu::_
 
       if (nn < 0) //retablish sign for odd indices and negative order
       {
-        for (int ii = 3; ii <= int(n); ii += 2)
+        for (int ii = 1; ii <= int(n); ii += 2)
         {
           cjv[ii] *= -1;
           cyv[ii] *= -1;
@@ -557,7 +557,10 @@ namespace kyosu::_
     }
     else // js is not sufficiently allocated
     {
-      cb_jn(size(js) - 1, z, js);
+      auto m = N(size(js) - 1);
+      if constexpr (std::is_signed_v<N>)
+        if (n < 0) m = -m;
+      cb_jn(m, z, js);
       return _::cb_jn(n, z);
     }
   }

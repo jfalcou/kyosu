@@ -92,8 +92,8 @@ namespace kyosu::_
     };
     std::size_t an = eve::abs(n);
     auto jn = cb_jn(an, muli(z), ris);
-    auto nn = eve::min(size(ris), an);
-    for (int i = 1; i < int(nn); ++i) ris[i] *= miton(i);
-    return jn * miton(n);
+    auto nn = eve::min(size(ris), an + 1);
+    for (int ii = 1; ii < int(nn); ++ii) ris[ii] *= miton(ii);
+    return jn * miton(an);
   }
 }
