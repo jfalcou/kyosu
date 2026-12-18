@@ -41,18 +41,18 @@ include(${CMAKE_CURRENT_LIST_DIR}/CPM.cmake)
 ## wanted only under an option is declared here and fetched after the options, in CMakeLists.txt. EVE stays
 ## unconditional: the exported target links eve::eve, so it is needed by an install without tests.
 ##======================================================================================================================
-CPMAddPackage(NAME COPACABANA GITHUB_REPOSITORY jfalcou/copacabana GIT_TAG e31f959a3c84f5c18c47b7dea3a342a60bb4fa9a)
+CPMAddPackage(NAME COPACABANA GITHUB_REPOSITORY jfalcou/copacabana GIT_TAG 3e327595d3ab57218ac786f7fe53317da0a4f33d)
 
 CPMDeclarePackage(
   TTS
   NAME TTS
   GITHUB_REPOSITORY jfalcou/tts
-  GIT_TAG 220f25111b1f9e97884d9a8bf951d9b9e33511c2
+  GIT_TAG 645752df6fd28004b91e47bd621a307571155498
   SYSTEM YES
   OPTIONS "TTS_BUILD_TEST OFF" "TTS_BUILD_DOCUMENTATION OFF" "TTS_QUIET ON")
 CPMAddPackage(
   NAME EVE
   GITHUB_REPOSITORY jfalcou/eve
-  GIT_TAG be1e8b693bfc4e4cc5a235060b1f354f771878ca
+  GIT_TAG b92d37a752c3358d7671deb00d0309b8d0d82dee
   SYSTEM YES
   OPTIONS "EVE_BUILD_TEST OFF" "EVE_BUILD_BENCHMARKS OFF" "EVE_BUILD_DOCUMENTATION OFF")
