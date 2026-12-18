@@ -17,14 +17,14 @@ namespace kyosu
                                                        Options,
                                                        raw_option,
                                                        pedantic_option,
+                                                       real_only_option,
                                                        eve::spherical_option,
                                                        eve::cylindrical_option>
   {
     template<eve::scalar_value N, concepts::cayley_dickson_like Z>
-    KYOSU_ABI constexpr Z operator()(N const& n, Z const& z) const noexcept
+    KYOSU_ABI constexpr complexify_if_t<Options, Z> operator()(N const& n, Z const& z) const noexcept
     {
-      if constexpr (concepts::real<Z>) return KYOSU_CALL(n, complex(z));
-      else return KYOSU_CALL(n, z);
+      return KYOSU_CALL(n, z);
     }
 
     template<eve::scalar_value N, concepts::complex_like Z, std::size_t S>
@@ -63,6 +63,8 @@ namespace kyosu
   //!     constexpr auto bessel_y[spherical](N n, T z) noexcept;                         // 3
   //!     template<eve::scalar_value N, kyosu::concepts::complex_like T, std::size_t S>
   //!     constexpr auto bessel_y[spherical](N n, T z, std::span<T, S> ys) noexcept;     // 4
+  //!     template<eve::scalar_value N, kyosu::concepts::real T>
+  //!     constexpr auto bessel_y[real_only](N n, T z) noexcept;                         // 5
   //!   }
   //!   @endcode
   //!
@@ -79,6 +81,8 @@ namespace kyosu
   //!     2. \f$Y_n(z)\f$, and the values of \f$Y\f$ in `ys`.
   //!     3. \f$y_n(z) = \sqrt{\pi/(2z)}\,Y_{n+1/2}(z)\f$, the spherical Bessel function of the second kind.
   //!     4. \f$y_n(z)\f$, and the values of \f$y\f$ in `ys`.
+  //!     5. \f$Y_n(z)\f$ as `eve::bessel_y` computes it, NaN where the value is complex, and
+  //!        \f$y_n(z)\f$ with `spherical`.
   //!
   //!  @note
   //!    * The orders of the span are \f$s\,f, s\,(f+1), \dots, s\,(f+m) = n\f$, with \f$m = \lfloor |n| \rfloor\f$,
@@ -86,6 +90,7 @@ namespace kyosu
   //!      \f$s\,(f+p)\f$ for \f$p\f$ up to the lesser of \f$m\f$ and the size of the span minus one, and the other
   //!      elements are left unchanged. A span of \f$m + 1\f$ elements receives every order.
   //!    * The `cylindrical` option gives the result of the call without option.
+  //!    * A real `z` is computed as the complex \f$z + 0i\f$, and the result is complex.
   //!    * For an element of dimension 4 or more, the result is the [extension](@ref math_background) of the complex
   //!      function.
   //!
@@ -107,9 +112,15 @@ namespace kyosu
 namespace kyosu::_
 {
   template<typename N, typename Z, eve::callable_options O>
-  constexpr auto bessel_y_(KYOSU_DELAY(), O const&, N n, Z z) noexcept
+  constexpr auto bessel_y_(KYOSU_DELAY(), O const& o, N n, Z z) noexcept
   {
-    if constexpr (concepts::complex<Z>)
+    if constexpr (concepts::real<Z>)
+    {
+      if constexpr (!O::contains(real_only)) return kyosu::bessel_y[o](n, complex(z));
+      else if constexpr (O::contains(eve::spherical)) return eve::bessel_y[eve::spherical](Z(n), z);
+      else return eve::bessel_y(Z(n), z);
+    }
+    else if constexpr (concepts::complex<Z>)
     {
       if constexpr (eve::integral_scalar_value<N>)
       {
@@ -136,7 +147,7 @@ namespace kyosu::_
         }
       }
     }
-    else return _::cayley_extend_rev(kyosu::bessel_y, n, z);
+    else return _::cayley_extend_rev(kyosu::bessel_y[o], n, z);
   }
 
   template<typename N, typename Z, typename YS, eve::callable_options O>

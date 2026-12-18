@@ -378,3 +378,29 @@ TTS_CASE_TPL("Check kyosu::bessel_i over the real order zero with a span", kyosu
   TTS_RELATIVE_EQUAL(kyosu::bessel_i(T(0), z, std::span(is)), kyosu::bessel_i(T(0), z), tts::prec<T>());
   TTS_RELATIVE_EQUAL(is[0], kyosu::bessel_i(T(0), z), tts::prec<T>());
 };
+
+TTS_CASE_TPL("Check kyosu::bessel_i over a real argument", kyosu::real_types)
+<typename T>(tts::type<T>)
+{
+  using e_t = eve::element_type_t<T>;
+  auto x = T(-2.5);
+  auto c = kyosu::complex(x);
+  TTS_EXPR_IS(kyosu::bessel_i(e_t(1.5), x), kyosu::complex_t<T>);
+  TTS_IEEE_EQUAL(kyosu::bessel_i(e_t(1.5), x), kyosu::bessel_i(e_t(1.5), c));
+  TTS_IEEE_EQUAL(kyosu::bessel_i(2, x), kyosu::bessel_i(2, c));
+  TTS_IEEE_EQUAL(kyosu::bessel_i[eve::spherical](e_t(1.5), x), kyosu::bessel_i[eve::spherical](e_t(1.5), c));
+  TTS_IEEE_EQUAL(kyosu::bessel_i[eve::spherical][kyosu::kind_2](e_t(1.5), x),
+                 kyosu::bessel_i[eve::spherical][kyosu::kind_2](e_t(1.5), c));
+};
+
+TTS_CASE_TPL("Check kyosu::bessel_i[real_only]", tts::types<float, double, eve::wide<float>, eve::wide<double>>)
+<typename T>(tts::type<T>)
+{
+  using e_t = eve::element_type_t<T>;
+  auto y = T(1.75);
+  TTS_IEEE_EQUAL(kyosu::bessel_i[kyosu::real_only](e_t(1.5), y), eve::bessel_i(T(1.5), y));
+  TTS_IEEE_EQUAL(kyosu::bessel_i[kyosu::real_only](2, y), eve::bessel_i(T(2), y));
+  TTS_IEEE_EQUAL(kyosu::bessel_i[kyosu::real_only][eve::spherical](e_t(1.5), y),
+                 eve::bessel_i[eve::spherical](T(1.5), y));
+  TTS_EXPECT_NOT_COMPILES(y, { kyosu::bessel_i[kyosu::real_only][kyosu::kind_2](1.5, y); });
+};

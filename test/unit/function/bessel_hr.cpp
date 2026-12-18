@@ -368,3 +368,16 @@ TTS_CASE_TPL("Check kyosu::bessel_hr over real positive order second kind", kyos
     }
   }
 };
+
+TTS_CASE_TPL("Check kyosu::bessel_h over a real argument", kyosu::real_types)
+<typename T>(tts::type<T>)
+{
+  using e_t = eve::element_type_t<T>;
+  auto x = T(-2.5);
+  auto c = kyosu::complex(x);
+  TTS_EXPR_IS(kyosu::bessel_h(e_t(1.5), x), kyosu::complex_t<T>);
+  TTS_IEEE_EQUAL(kyosu::bessel_h(e_t(1.5), x), kyosu::bessel_h(e_t(1.5), c));
+  TTS_IEEE_EQUAL(kyosu::bessel_h(2, x), kyosu::bessel_h(2, c));
+  TTS_IEEE_EQUAL(kyosu::bessel_h[eve::spherical](e_t(1.5), x), kyosu::bessel_h[eve::spherical](e_t(1.5), c));
+  TTS_IEEE_EQUAL(kyosu::bessel_h[kyosu::kind_2](e_t(1.5), x), kyosu::bessel_h[kyosu::kind_2](e_t(1.5), c));
+};
