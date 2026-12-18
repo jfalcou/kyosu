@@ -23,7 +23,7 @@ namespace kyosu
   //====================================================================================================================
 
   /// Adds the real value `other` to `self` and returns the new value of `self`.
-  constexpr auto& operator+=(concepts::cayley_dickson auto& self, concepts::real auto other) noexcept
+  KYOSU_ABI constexpr auto& operator+=(concepts::cayley_dickson auto& self, concepts::real auto other) noexcept
   requires(requires { get<0>(self) += other; })
   {
     get<0>(self) += other;
@@ -33,14 +33,14 @@ namespace kyosu
   /// Adds the Cayley-dickson value `other` to `self` and returns the new value of `self`.
   template<concepts::cayley_dickson Self, concepts::cayley_dickson Other>
   requires(dimension_v<Other> <= dimension_v<Self>)
-  constexpr auto& operator+=(Self& self, Other const& other) noexcept
+  KYOSU_ABI constexpr auto& operator+=(Self& self, Other const& other) noexcept
   {
     kumi::for_each_index([&]<typename I>(I, auto const& o) { get<I::value>(self) += o; }, other);
     return self;
   }
 
   /// Substracts the real value `other` from `self` and returns the new value of `self`.
-  constexpr auto& operator-=(concepts::cayley_dickson auto& self, concepts::real auto other) noexcept
+  KYOSU_ABI constexpr auto& operator-=(concepts::cayley_dickson auto& self, concepts::real auto other) noexcept
   requires(requires { get<0>(self) -= other; })
   {
     get<0>(self) -= other;
@@ -50,14 +50,14 @@ namespace kyosu
   /// Substracts the Cayley-dickson value `other` from `self` and returns the new value of `self`.
   template<concepts::cayley_dickson Self, concepts::cayley_dickson Other>
   requires(dimension_v<Other> <= dimension_v<Self>)
-  constexpr auto& operator-=(Self& self, Other const& other) noexcept
+  KYOSU_ABI constexpr auto& operator-=(Self& self, Other const& other) noexcept
   {
     kumi::for_each_index([&]<typename I>(I, auto const& o) { get<I::value>(self) -= o; }, other);
     return self;
   }
 
   /// Multiplies `self` by the  real value `other`  and returns the new value of `self`.
-  constexpr auto& operator*=(concepts::cayley_dickson auto& self, concepts::real auto other) noexcept
+  KYOSU_ABI constexpr auto& operator*=(concepts::cayley_dickson auto& self, concepts::real auto other) noexcept
   requires(requires { get<0>(self) *= other; })
   {
     kumi::for_each([&](auto& s) { s *= other; }, self);
@@ -67,7 +67,7 @@ namespace kyosu
   /// Multiplies `self` by the Cayley-dickson value `other`  and returns the new value of `self`.
   template<concepts::cayley_dickson Self, concepts::cayley_dickson Other>
   requires(dimension_v<Other> <= dimension_v<Self>)
-  constexpr Self& operator*=(Self& self, Other const& other) noexcept
+  KYOSU_ABI constexpr Self& operator*=(Self& self, Other const& other) noexcept
   {
     if constexpr (dimension_v<Self> == 2)
     {
@@ -105,7 +105,7 @@ namespace kyosu
   }
 
   /// Divides `self` by the  real value `other` and returns the new value of `self`.
-  constexpr auto& operator/=(concepts::cayley_dickson auto& self, concepts::real auto other) noexcept
+  KYOSU_ABI constexpr auto& operator/=(concepts::cayley_dickson auto& self, concepts::real auto other) noexcept
   requires(requires { get<0>(self) /= other; })
   {
     kumi::for_each([&](auto& s) { s /= other; }, self);
@@ -115,7 +115,7 @@ namespace kyosu
   /// Divides  `self` by the Cayley-dickson value `other`  and returns the new value of `self`.
   template<concepts::cayley_dickson Self, concepts::cayley_dickson Other>
   requires(dimension_v<Other> <= dimension_v<Self>)
-  constexpr Self& operator/=(Self& self, Other const& other) noexcept
+  KYOSU_ABI constexpr Self& operator/=(Self& self, Other const& other) noexcept
   {
     auto r1 = (self * if_else(is_infinite(other), eve::zero, conj(other) / sqr_abs(other)));
     auto eqzother = is_eqz(other);
@@ -146,7 +146,7 @@ namespace kyosu
   requires(dimension_v<Other> > dimension_v<Self>)
   constexpr auto& operator+=(Self&, Other const&) noexcept = delete;
 
-  constexpr auto& operator+=(concepts::cayley_dickson auto& self, concepts::real auto v) noexcept
+  KYOSU_ABI constexpr auto& operator+=(concepts::cayley_dickson auto& self, concepts::real auto v) noexcept
   requires(!requires { get<0>(self) += v; })
   = delete;
 
@@ -154,7 +154,7 @@ namespace kyosu
   requires(dimension_v<Other> > dimension_v<Self>)
   constexpr auto& operator-=(Self&, Other const&) noexcept = delete;
 
-  constexpr auto& operator-=(concepts::cayley_dickson auto& self, concepts::real auto v) noexcept
+  KYOSU_ABI constexpr auto& operator-=(concepts::cayley_dickson auto& self, concepts::real auto v) noexcept
   requires(!requires { get<0>(self) -= v; })
   = delete;
 
@@ -162,7 +162,7 @@ namespace kyosu
   requires(dimension_v<Other> > dimension_v<Self>)
   constexpr auto& operator*=(Self&, Other const&) noexcept = delete;
 
-  constexpr auto& operator*=(concepts::cayley_dickson auto& self, concepts::real auto v) noexcept
+  KYOSU_ABI constexpr auto& operator*=(concepts::cayley_dickson auto& self, concepts::real auto v) noexcept
   requires(!requires { get<0>(self) *= v; })
   = delete;
 
@@ -170,7 +170,7 @@ namespace kyosu
   requires(dimension_v<Other> > dimension_v<Self>)
   constexpr auto& operator/=(Self&, Other const&) noexcept = delete;
 
-  constexpr auto& operator/=(concepts::cayley_dickson auto& self, concepts::real auto v) noexcept
+  KYOSU_ABI constexpr auto& operator/=(concepts::cayley_dickson auto& self, concepts::real auto v) noexcept
   requires(!requires { get<0>(self) /= v; })
   = delete;
 #endif
