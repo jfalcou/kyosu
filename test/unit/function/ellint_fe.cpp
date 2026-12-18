@@ -60,3 +60,29 @@ TTS_CASE_TPL("Check ellint_fe over complex", kyosu::scalar_real_types)
     TTS_RELATIVE_EQUAL(e, kyosu::complex(ree[i], ime[i]), pr);
   }
 };
+
+TTS_CASE_TPL("Check ellint_fe[eccentric] and ellint_fe[modular]", kyosu::scalar_real_types)
+<typename T>(tts::type<T>)
+{
+  auto pr = tts::prec<T>(1.0e-4, 1.0e-10);
+  auto modulus = T(0.6);
+  auto alpha = eve::asin(modulus);
+  auto z = kyosu::complex(T(0.5), T(0.2));
+  auto x = T(0.5);
+
+  auto [fz, ez] = kyosu::ellint_fe(z, modulus);
+  auto [fze, eze] = kyosu::ellint_fe[kyosu::eccentric](z, modulus * modulus);
+  auto [fzm, ezm] = kyosu::ellint_fe[kyosu::modular](z, alpha);
+  TTS_RELATIVE_EQUAL(fze, fz, pr);
+  TTS_RELATIVE_EQUAL(eze, ez, pr);
+  TTS_RELATIVE_EQUAL(fzm, fz, pr);
+  TTS_RELATIVE_EQUAL(ezm, ez, pr);
+
+  auto [fx, ex] = kyosu::ellint_fe(x, modulus);
+  auto [fxe, exe] = kyosu::ellint_fe[kyosu::eccentric](x, modulus * modulus);
+  auto [fxm, exm] = kyosu::ellint_fe[kyosu::modular](x, alpha);
+  TTS_RELATIVE_EQUAL(fxe, fx, pr);
+  TTS_RELATIVE_EQUAL(exe, ex, pr);
+  TTS_RELATIVE_EQUAL(fxm, fx, pr);
+  TTS_RELATIVE_EQUAL(exm, ex, pr);
+};

@@ -36,10 +36,12 @@ namespace kyosu
 
   //======================================================================================================================
   //! @defgroup kyosu_am kyosu::am
-  //! @ingroup kyosu_agnostic
+  //! @ingroup kyosu_complex
   //! @brief Computes Jacobi's Amplitude function.
   //! @{
   //!   @var  am
+  //!
+  //!   @groupheader{Header file}
   //!
   //!   @code
   //!   #include <kyosu/functions.hpp>
@@ -50,41 +52,40 @@ namespace kyosu
   //!   @code
   //!   namespace kyosu
   //!   {
-  //!      // Regular Call
-  //!      template <complex_like Z, floating_value U> constexpr auto am(Z z, U m)               noexcept; //1
-  //!
-  //!      // Semantic Modifiers
-  //!      template <complex_like Z, floating_value U> constexpr auto am[modular](Z z, U alpha)  noexcept; //1
-  //!      template <complex_like Z, floating_value U> constexpr auto am[eccentric](Z z, U k)    noexcept; //1
-  //!      constexpr auto am[threshold = tol](/*any previous overload*/)                         noexcept; //1
+  //!     template<kyosu::concepts::complex_like Z, kyosu::concepts::real U>
+  //!     constexpr auto am(Z z, U modulus) noexcept;                              // 1
+  //!     template<kyosu::concepts::complex_like Z, kyosu::concepts::real U>
+  //!     constexpr auto am[eccentric](Z z, U m) noexcept;                         // 2
+  //!     template<kyosu::concepts::complex_like Z, kyosu::concepts::real U>
+  //!     constexpr auto am[modular](Z z, U alpha) noexcept;                       // 3
+  //!     constexpr auto am[threshold = tol](/*any of the above overloads*/) noexcept; // 4
   //!   }
   //!   @endcode
   //!
   //!   **Parameters**
   //!
-  //!     * `u`: argument.
-  //!     * `m`: amplitude parameter (\f$0\le m\le 1\f$).
-  //!     * `alpha `: modular angle in radian.
-  //!     * `k`: elliptic modulus (eccentricity) .
-  //!     * `tol`: accuracy tolerance (by defaut [epsilon](@ref eve::epsilon)).
-  //!     * `c`: [Conditional expression](@ref eve::conditional_expr) masking the operation.
-  //!     * `l`: [Logical value](@ref eve::logical_value) masking the operation.
+  //!     * `z`: argument, real or complex.
+  //!     * `modulus`: elliptic modulus \f$k\f$, with \f$|k| \le 1\f$.
+  //!     * `m`: parameter \f$m = k^2\f$.
+  //!     * `alpha`: modular angle \f$\alpha\f$ in radians, with \f$k = \sin\alpha\f$.
+  //!     * `tol`: absolute tolerance of the arithmetic-geometric mean iteration, by default the
+  //!       [epsilon](@ref eve::epsilon) of the largest second argument.
   //!
   //!   **Return value**
   //!
-  //!      1. return the jacobian amplitude function. Take care that the meaning of the second parameters
-  //!         depends on the option used (see note below).
+  //!     1. The Jacobi amplitude \f$\mathrm{am}(z, k) = \int_0^z \mathrm{dn}(t, k)\,\mathrm{d}t\f$, integrated along the
+  //!        segment from 0 to \f$z\f$, as a complex value. For a real \f$z\f$ between \f$-K(k)\f$ and \f$K(k)\f$, it is
+  //!        the \f$\phi\f$ such that \f$F(\phi, k) = z\f$.
+  //!     2. The same amplitude for \f$k = \sqrt{m}\f$.
+  //!     3. The same amplitude for \f$k = \sin\alpha\f$.
+  //!     4. The amplitude computed to the tolerance `tol`.
   //!
-  //! @note
-  //!   * \f$\alpha\f$ is named the modular angle given in radian (modular option).
-  //!   * \f$ k = \sin\alpha \f$ is named the elliptic modulus or eccentricity (eccentric option).
-  //!   * \f$ m = k^2 = \sin^2\alpha\f$ is named the parameter (no option).Currentlty it must belong to \f$[0 1]\f$.
-  //!      Each of the above three quantities is completely determined by any of the others (given that they are
-  //!      non-negative). Thus, they can be used interchangeably up to roundings errors by giving the right option.
-  //!   * curently the function is only defined for complex like values of the first parameter.
+  //!  @note
+  //!    * The modulus, the parameter, and the modular angle are taken in absolute value.
+  //!    * For \f$|k| > 1\f$, the result is NaN.
+  //!    * The plain call takes the modulus, as [eve::am](@ref eve::am) does.
   //!
   //!  @groupheader{External references}
-  //!   *  [C++ standard reference: am](https://en.cppreference.com/w/cpp/numeric/special_functions/am)
   //!   *  [DLMF: Jacobi Amplitude](https://dlmf.nist.gov/22.16)
   //!   *  [Wolfram MathWorld: Jacobi Amplitude](https://mathworld.wolfram.com/JacobiAmplitude.html)
   //!   *  [Wikipedia: Jacobi elliptic functions](https://en.wikipedia.org/wiki/Jacobi_elliptic_functions)
