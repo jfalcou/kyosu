@@ -10,6 +10,9 @@
 
 namespace kyosu::_
 {
+  template<typename N, typename Z>
+  using bessel_order_t = eve::_::conditional_t<std::integral<N>, eve::underlying_type_t<Z>, N>;
+
   //===-------------------------------------------------------------------------------------------
   // R use lentz
   //===-------------------------------------------------------------------------------------------
