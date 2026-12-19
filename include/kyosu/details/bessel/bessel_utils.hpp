@@ -10,6 +10,12 @@
 
 namespace kyosu::_
 {
+  template<typename N, typename Z>
+  using bessel_order_t = eve::_::conditional_t<std::integral<N>, eve::underlying_type_t<Z>, N>;
+
+  template<typename Options, typename N, typename Z>
+  using bessel_result_t = complexify_if_t<Options, as_cayley_dickson_like_t<bessel_order_t<N, Z>, Z>>;
+
   //===-------------------------------------------------------------------------------------------
   // R use lentz
   //===-------------------------------------------------------------------------------------------

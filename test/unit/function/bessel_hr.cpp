@@ -368,3 +368,36 @@ TTS_CASE_TPL("Check kyosu::bessel_hr over real positive order second kind", kyos
     }
   }
 };
+
+TTS_CASE_TPL("Check kyosu::bessel_h over a real argument", kyosu::real_types)
+<typename T>(tts::type<T>)
+{
+  using e_t = eve::element_type_t<T>;
+  auto x = T(-2.5);
+  auto c = kyosu::complex(x);
+  TTS_EXPR_IS(kyosu::bessel_h(e_t(1.5), x), kyosu::complex_t<T>);
+  TTS_IEEE_EQUAL(kyosu::bessel_h(e_t(1.5), x), kyosu::bessel_h(e_t(1.5), c));
+  TTS_IEEE_EQUAL(kyosu::bessel_h(2, x), kyosu::bessel_h(2, c));
+  TTS_IEEE_EQUAL(kyosu::bessel_h[eve::spherical](e_t(1.5), x), kyosu::bessel_h[eve::spherical](e_t(1.5), c));
+  TTS_IEEE_EQUAL(kyosu::bessel_h[kyosu::kind_2](e_t(1.5), x), kyosu::bessel_h[kyosu::kind_2](e_t(1.5), c));
+};
+
+TTS_CASE_TPL("Check kyosu::bessel_h over a quaternion", kyosu::real_types)
+<typename T>(tts::type<T>)
+{
+  using e_t = eve::element_type_t<T>;
+  auto c = kyosu::complex(T(1), T(-2));
+  auto q = kyosu::quaternion(T(1), T(-2), T(0), T(0));
+  auto r = kyosu::quaternion(T(1), T(0), T(-2), T(0.5));
+  auto h1 = kyosu::bessel_h(e_t(1.5), c);
+  auto h2 = kyosu::bessel_h[kyosu::kind_2](2, c);
+  TTS_RELATIVE_EQUAL(kyosu::bessel_h(e_t(1.5), q), kyosu::quaternion(kyosu::real(h1), kyosu::imag(h1), T(0), T(0)),
+                     tts::prec<T>());
+  TTS_RELATIVE_EQUAL(kyosu::bessel_h[kyosu::kind_2](2, q),
+                     kyosu::quaternion(kyosu::real(h2), kyosu::imag(h2), T(0), T(0)), tts::prec<T>());
+  TTS_RELATIVE_EQUAL(kyosu::bessel_h(2, r), kyosu::bessel_j(2, r) + kyosu::muli(kyosu::bessel_y(2, r)), tts::prec<T>());
+  TTS_RELATIVE_EQUAL(kyosu::bessel_h[eve::spherical](e_t(1.5), r),
+                     kyosu::bessel_j[eve::spherical](e_t(1.5), r) +
+                       kyosu::muli(kyosu::bessel_y[eve::spherical](e_t(1.5), r)),
+                     tts::prec<T>());
+};

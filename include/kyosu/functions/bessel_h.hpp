@@ -22,7 +22,8 @@ namespace kyosu
                                                        kind_2_option>
   {
     template<eve::scalar_value N, concepts::cayley_dickson_like Z>
-    KYOSU_ABI constexpr as_cayley_dickson_like_t<N, Z> operator()(N const& n, Z const& z) const noexcept
+    KYOSU_ABI constexpr complexify_t<as_cayley_dickson_like_t<_::bessel_order_t<N, Z>, Z>> operator()(
+      N const& n, Z const& z) const noexcept
     {
       return KYOSU_CALL(n, z);
     }
@@ -90,8 +91,9 @@ namespace kyosu
   //!      \f$s\,(f+p)\f$ for \f$p\f$ up to the lesser of \f$m\f$ and the size of the span minus one, and the other
   //!      elements are left unchanged. A span of \f$m + 1\f$ elements receives every order.
   //!    * The `cylindrical` and `kind_1` options give the result of the call without option.
-  //!    * For an element of dimension 4 or more, the result is the [extension](@ref math_background) of the complex
-  //!      function.
+  //!    * A real `z` is computed as the complex \f$z + 0i\f$, and the result is complex.
+  //!    * For an element of dimension 4 or more, \f$J\f$ and \f$Y\f$ are the [extensions](@ref math_background) of
+  //!      the complex functions, and \f$i\f$ is the unit `kyosu::i`, applied on the left.
   //!
   //!  @groupheader{External references}
   //!   *  [Wolfram MathWorld: Hankel Function](https://mathworld.wolfram.com/HankelFunction.html)
@@ -111,10 +113,11 @@ namespace kyosu
 namespace kyosu::_
 {
   template<typename N, typename Z, eve::callable_options O>
-  constexpr auto bessel_h_(KYOSU_DELAY(), O const&, N n, Z z) noexcept
+  constexpr auto bessel_h_(KYOSU_DELAY(), O const& o, N n, Z z) noexcept
   {
     constexpr int Kind = O::contains(kind_2) ? 2 : 1;
-    if constexpr (concepts::complex<Z>)
+    if constexpr (concepts::real<Z>) return kyosu::bessel_h[o](n, complex(z));
+    else if constexpr (concepts::complex<Z>)
     {
       if constexpr (eve::integral_scalar_value<N>)
       {
@@ -135,7 +138,14 @@ namespace kyosu::_
         else return _::cb_hr<Kind>(n, z);
       }
     }
-    else return _::cayley_extend_rev(kyosu::bessel_h, n, z);
+    else
+    {
+      auto oj = o.drop(kind_1, kind_2);
+      auto jz = kyosu::bessel_j[oj](n, z);
+      auto iy = kyosu::muli(kyosu::bessel_y[oj](n, z));
+      if constexpr (O::contains(kind_2)) return jz - iy;
+      else return jz + iy;
+    }
   }
 
   template<typename N, typename Z, typename HS, eve::callable_options O>
