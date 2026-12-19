@@ -24,8 +24,7 @@ namespace kyosu
                                                        kind_2_option>
   {
     template<eve::scalar_value N, concepts::cayley_dickson_like Z>
-    KYOSU_ABI constexpr complexify_if_t<Options, as_cayley_dickson_like_t<_::bessel_order_t<N, Z>, Z>> operator()(
-      N const& n, Z const& z) const noexcept
+    KYOSU_ABI constexpr _::bessel_result_t<Options, N, Z> operator()(N const& n, Z const& z) const noexcept
     requires(!(Options::contains(real_only) && Options::contains(kind_2)))
     {
       return KYOSU_CALL(n, z);
