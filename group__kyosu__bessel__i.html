@@ -183,8 +183,10 @@ Variables</h2></td></tr>
 <div class="line">  <span class="keyword">template</span>&lt;eve::scalar_value N, kyosu::concepts::complex_like T, std::<span class="keywordtype">size_t</span> S&gt;</div>
 <div class="line">  <span class="keyword">constexpr</span> <span class="keyword">auto</span> <a class="code hl_variable" href="#gade570e8c539c4f9b1dd3f9ecc39eb40d">bessel_i</a>[spherical](N n, T z, std::span&lt;T, S&gt; is) <span class="keyword">noexcept</span>;     <span class="comment">// 4</span></div>
 <div class="line">  <span class="keyword">constexpr</span> <span class="keyword">auto</span> <a class="code hl_variable" href="#gade570e8c539c4f9b1dd3f9ecc39eb40d">bessel_i</a>[kind_2](<span class="comment">/*any of the above overloads*/</span>) <span class="keyword">noexcept</span>;      <span class="comment">// 5</span></div>
+<div class="line">  <span class="keyword">template</span>&lt;eve::scalar_value N, kyosu::concepts::real T&gt;</div>
+<div class="line">  <span class="keyword">constexpr</span> <span class="keyword">auto</span> <a class="code hl_variable" href="#gade570e8c539c4f9b1dd3f9ecc39eb40d">bessel_i</a>[real_only](N n, T z) <span class="keyword">noexcept</span>;                         <span class="comment">// 6</span></div>
 <div class="line">}</div>
-<div class="ttc" id="agroup__kyosu__bessel__i_html_gade570e8c539c4f9b1dd3f9ecc39eb40d"><div class="ttname"><a href="#gade570e8c539c4f9b1dd3f9ecc39eb40d">kyosu::bessel_i</a></div><div class="ttdeci">constexpr auto bessel_i</div><div class="ttdef"><b>Definition</b> bessel_i.hpp:108</div></div>
+<div class="ttc" id="agroup__kyosu__bessel__i_html_gade570e8c539c4f9b1dd3f9ecc39eb40d"><div class="ttname"><a href="#gade570e8c539c4f9b1dd3f9ecc39eb40d">kyosu::bessel_i</a></div><div class="ttdeci">constexpr auto bessel_i</div><div class="ttdef"><b>Definition</b> bessel_i.hpp:115</div></div>
 <div class="ttc" id="anamespacekyosu_html"><div class="ttname"><a href="namespacekyosu.html">kyosu</a></div><div class="ttdoc">Main KYOSU namespace.</div><div class="ttdef"><b>Definition</b> cinf.hpp:13</div></div>
 </div><!-- fragment --><p><b>Parameters</b></p>
 <ul>
@@ -199,10 +201,12 @@ Variables</h2></td></tr>
 <li>\(i^{(1)}_n(z) = \sqrt{\pi/(2z)}\,I_{n+1/2}(z)\), a modified spherical Bessel function.</li>
 <li>\(i^{(1)}_n(z)\), and the values of \(i^{(1)}\) in <span class="tt">is</span>.</li>
 <li>With <span class="tt">spherical</span>, the modified spherical Bessel function \(i^{(2)}_n(z) = \sqrt{\pi/(2z)}\,I_{-n-1/2}(z)\) in place of \(i^{(1)}_n(z)\).</li>
+<li>\(I_n(z)\) as <span class="tt"><a class="elRef" href="https://jfalcou.github.io/eve/group__eve__functions.html#ga7452ee5fe3560182c6f4bf00ae2932bb">eve::bessel_i</a></span> computes it, NaN where the value is complex, and \(i^{(1)}_n(z)\) with <span class="tt">spherical</span>. A call with <span class="tt">kind_2</span> does not compile.</li>
 </ol>
 <dl class="section note"><dt>Note</dt><dd><ul>
 <li>The orders of the span are \(s\,f, s\,(f+1), \dots, s\,(f+m) = n\), with \(m = \lfloor |n| \rfloor\), \(f = |n| - m\), and \(s\) the sign of \(n\). Element \(p\) of the span receives the order \(s\,(f+p)\) for \(p\) up to the lesser of \(m\) and the size of the span minus one, and the other elements are left unchanged. A span of \(m + 1\) elements receives every order.</li>
 <li>The <span class="tt">cylindrical</span> and <span class="tt">kind_1</span> options give the result of the call without option, and <span class="tt">kind_2</span> changes the spherical functions alone.</li>
+<li>A real <span class="tt">z</span> is computed as the complex \(z + 0i\), and the result is complex.</li>
 <li>For an element of dimension 4 or more, the result is the <a class="el" href="math_background.html" title="Mathematics of Cayley-Dickson Algebras">extension</a> of the complex function.</li>
 </ul>
 </dd></dl>
