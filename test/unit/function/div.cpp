@@ -59,3 +59,16 @@ TTS_CASE_WITH("Check kyosu::div over quaternion",
   TTS_RELATIVE_EQUAL(kyosu::div(q0, q1, r0), (q0 / (q1 * r0)), 1e-7);
   TTS_RELATIVE_EQUAL(kyosu::div(kumi::tuple{q0, q1, r0}), (q0 / (q1 * r0)), 1e-7);
 };
+
+TTS_CASE_TPL("Check kyosu::div by zero", kyosu::real_types)
+<typename T>(tts::type<T>)
+{
+  auto c0 = kyosu::complex(T(1), T(-2));
+  auto c1 = kyosu::complex(T(0));
+  auto q0 = kyosu::quaternion(T(1), T(-2), T(3), T(0));
+  auto q1 = kyosu::quaternion(T(0));
+  TTS_IEEE_EQUAL(kyosu::div(c0, c1), (c0 / c1));
+  TTS_IEEE_EQUAL(kyosu::div(T(3), c1), (T(3) / c1));
+  TTS_IEEE_EQUAL(kyosu::div(c0, c1, T(2)), (c0 / (c1 * T(2))));
+  TTS_IEEE_EQUAL(kyosu::div(q0, q1), (q0 / q1));
+};
