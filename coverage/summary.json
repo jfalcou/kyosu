@@ -1,7 +1,7 @@
 {
-    "branch_covered": 2145,
+    "branch_covered": 2147,
     "branch_percent": 65.0,
-    "branch_total": 3302,
+    "branch_total": 3304,
     "files": [
         {
             "branch_covered": 2,
@@ -1084,16 +1084,16 @@
             "line_total": 11
         },
         {
-            "branch_covered": 0,
-            "branch_percent": null,
-            "branch_total": 0,
+            "branch_covered": 2,
+            "branch_percent": 100.0,
+            "branch_total": 2,
             "filename": "include/kyosu/functions/div.hpp",
-            "function_covered": 290,
+            "function_covered": 292,
             "function_percent": 100.0,
-            "function_total": 290,
-            "line_covered": 14,
+            "function_total": 292,
+            "line_covered": 16,
             "line_percent": 100.0,
-            "line_total": 14
+            "line_total": 16
         },
         {
             "branch_covered": 2,
@@ -1617,8 +1617,8 @@
             "branch_total": 113,
             "filename": "include/kyosu/functions/if_else.hpp",
             "function_covered": 656,
-            "function_percent": 86.5,
-            "function_total": 758,
+            "function_percent": 84.9,
+            "function_total": 773,
             "line_covered": 15,
             "line_percent": 100.0,
             "line_total": 15
@@ -2228,9 +2228,9 @@
             "branch_percent": null,
             "branch_total": 0,
             "filename": "include/kyosu/functions/mul.hpp",
-            "function_covered": 558,
+            "function_covered": 591,
             "function_percent": 100.0,
-            "function_total": 558,
+            "function_total": 591,
             "line_covered": 29,
             "line_percent": 100.0,
             "line_total": 29
@@ -2337,8 +2337,8 @@
             "branch_total": 0,
             "filename": "include/kyosu/functions/parts.hpp",
             "function_covered": 288,
-            "function_percent": 98.6,
-            "function_total": 292,
+            "function_percent": 98.3,
+            "function_total": 293,
             "line_covered": 6,
             "line_percent": 100.0,
             "line_total": 6
@@ -3020,20 +3020,20 @@
             "branch_percent": 100.0,
             "branch_total": 1,
             "filename": "include/kyosu/types/tuple.hpp",
-            "function_covered": 1153,
+            "function_covered": 1174,
             "function_percent": 100.0,
-            "function_total": 1153,
+            "function_total": 1174,
             "line_covered": 4,
             "line_percent": 100.0,
             "line_total": 4
         }
     ],
-    "function_covered": 26013,
-    "function_percent": 98.1,
-    "function_total": 26522,
+    "function_covered": 26069,
+    "function_percent": 98.0,
+    "function_total": 26594,
     "gcovr/summary_format_version": "0.6",
-    "line_covered": 4862,
+    "line_covered": 4864,
     "line_percent": 94.6,
-    "line_total": 5138,
+    "line_total": 5140,
     "root": "../../.."
 }
