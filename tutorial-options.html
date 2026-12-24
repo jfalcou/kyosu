@@ -1,3 +1,7 @@
+<!--
+  SPDX-FileCopyrightText: Copacabana Project Contributors
+  SPDX-License-Identifier: BSL-1.0
+-->
 <!-- HTML header for doxygen 1.16.1-->
 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en-US">
@@ -6,9 +10,12 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.16.1"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
+<!--
+  SPDX-FileCopyrightText: KYOSU Project Contributors
+  SPDX-License-Identifier: BSL-1.0
+-->
 <meta name="description" content="SIMD-aware complex numbers, quaternions and octonions over the Cayley-Dickson algebras" />
 <link rel="canonical" href="https://jfalcou.github.io/kyosu/" />
-<link rel="icon" type="image/svg+xml" href="/logo.svg" />
 <meta property="og:title" content="KYOSU - Complex Without Complexes" />
 <meta property="og:description" content="Kyosu gives complex numbers, quaternions and octonions one unified treatment of the Cayley-Dickson algebras over the reals, where a real is a float, a double, or a SIMD register." />
 <meta property="og:type" content="website" />
@@ -21,6 +28,7 @@
 <meta name="twitter:description" content="Kyosu gives complex numbers, quaternions and octonions one unified treatment of the Cayley-Dickson algebras over the reals, where a real is a float, a double, or a SIMD register." />
 <meta name="twitter:image" content="https://jfalcou.github.io/kyosu/card.png" />
 <title>kyosu: Options</title>
+<link rel="icon" href="logo.svg" type="image/x-icon" />
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -29,12 +37,14 @@
 <script type="text/javascript" src="doxygen-awesome-fragment-copy-button.js"></script>
 <script type="text/javascript" src="doxygen-awesome-paragraph-link.js"></script>
 <script type="text/javascript" src="doxygen-awesome-tabs.js"></script>
+<script type="text/javascript" src="doxygen-awesome-darkmode-toggle.js"></script>
 <script type="text/javascript" src="highlight.min.js"></script>
 <script type="text/javascript" src="cmake.min.js"></script>
 <script type="text/javascript" src="copacabana.js"></script>
 <script type="text/javascript">
   DoxygenAwesomeParagraphLink.init()
   DoxygenAwesomeTabs.init()
+  DoxygenAwesomeDarkModeToggle.init()
   DoxygenAwesomeFragmentCopyButton.init()
   SendToGodbolt.init(GODBOLT_LIBRARIES, GODBOLT_COMPILER, GODBOLT_OPTIONS)
   Copacabana.hideImplementationDefined()
@@ -47,13 +57,15 @@
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
-<script type="text/x-mathjax-config">
-MathJax.Hub.Config({
-  extensions: ["tex2jax.js"],
-  jax: ["input/TeX","output/HTML-CSS"],
-});
+<script type="text/javascript">
+window.MathJax = {
+  options: {
+    ignoreHtmlClass: 'tex2jax_ignore',
+    processHtmlClass: 'tex2jax_process'
+  }
+};
 </script>
-<script type="text/javascript" async="async" src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.1/MathJax.js"></script>
+<script type="text/javascript" id="MathJax-script" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"></script>
 <link href="doxygen.css" rel="stylesheet" type="text/css" />
 <link href="doxygen-awesome.css" rel="stylesheet" type="text/css"/>
 <link href="doxygen-awesome-sidebar-only.css" rel="stylesheet" type="text/css"/>
@@ -61,10 +73,15 @@ MathJax.Hub.Config({
 <link href="color.css" rel="stylesheet" type="text/css"/>
 </head>
 <body>
+<!--
+  SPDX-FileCopyrightText: Copacabana Project Contributors
+  SPDX-License-Identifier: BSL-1.0
+-->
 <a href="https://github.com/jfalcou/kyosu" class="github-corner" title="View source on GitHub" target="_blank">
-    <svg viewBox="0 0 250 250" width="40" height="40" style="position: absolute; top: 0; border: 0; right: 0; z-index: 99;" aria-hidden="true">
-    <path d="M0,0 L115,115 L130,115 L142,142 L250,250 L250,0 Z"></path><path d="M128.3,109.0 C113.8,99.7 119.0,89.6 119.0,89.6 C122.0,82.7 120.5,78.6 120.5,78.6 C119.2,72.0 123.4,76.3 123.4,76.3 C127.3,80.9 125.5,87.3 125.5,87.3 C122.9,97.6 130.6,101.9 134.4,103.2" fill="currentColor" style="transform-origin: 130px 106px;" class="octo-arm"></path><path d="M115.0,115.0 C114.9,115.1 118.7,116.5 119.8,115.4 L133.7,101.6 C136.9,99.2 139.9,98.4 142.2,98.6 C133.8,88.0 127.5,74.4 143.8,58.0 C148.5,53.4 154.0,51.2 159.7,51.0 C160.3,49.4 163.2,43.6 171.4,40.1 C171.4,40.1 176.1,42.5 178.8,56.2 C183.1,58.6 187.2,61.8 190.9,65.4 C194.5,69.0 197.7,73.2 200.1,77.6 C213.8,80.2 216.3,84.9 216.3,84.9 C212.7,93.1 206.9,96.0 205.4,96.6 C205.1,102.4 203.0,107.8 198.3,112.5 C181.9,128.9 168.3,122.5 157.7,114.1 C157.9,116.9 156.7,120.9 152.7,124.9 L141.0,136.5 C139.8,137.7 141.6,141.9 141.8,141.8 Z" fill="currentColor" class="octo-body"></path></svg></a>
-<style>.github-corner:hover .octo-arm{animation:octocat-wave 560ms ease-in-out}@keyframes octocat-wave{0%,100%{transform:rotate(0)}20%,60%{transform:rotate(-25deg)}40%,80%{transform:rotate(10deg)}}@media (max-width:500px){.github-corner:hover .octo-arm{animation:none}.github-corner .octo-arm{animation:octocat-wave 560ms ease-in-out}}</style>
+    <svg viewBox="0 0 72 72" width="40" height="40" style="position: absolute; top: 0; right: 0; z-index: 99;" aria-hidden="true">
+        <path d="M0 0H72V72Z"></path>
+        <text transform="translate(48 24) rotate(45)" fill="currentColor" font-size="15" font-weight="bold" text-anchor="middle" dominant-baseline="central">GitHub</text>
+    </svg></a>
 <div id="top"><!-- do not remove this div, it is closed by doxygen! -->
 <div id="titlearea">
 <table cellspacing="0" cellpadding="0">
@@ -74,7 +91,6 @@ MathJax.Hub.Config({
   <td id="projectalign">
    <div id="projectname">kyosu<span id="projectnumber">&#160;v0.1.0</span>
    </div>
-   <div id="projectbrief">Complex Without Complexes</div>
   </td>
  </tr>
  </tbody>
@@ -138,109 +154,105 @@ $(function(){initNavTree('tutorial-options.html','',''); });
   <div class="headertitle"><div class="title">Options </div></div>
 </div><!--header-->
 <div class="contents">
-<div class="textblock"><p>Some functions have several behaviors:</p>
+<div class="textblock"><p><a class="anchor" id="md__2____w_2kyosu_2kyosu_2doc_2tutorial_206-options"></a></p>
+<p>Some functions have several behaviors:</p>
 <ul>
-<li><span class="tt"><a class="el" href="group__kyosu__sqrt.html#ga2281638c0373dd457ae6394e159a0010">kyosu::sqrt</a></span> may return \(i\) or NaN on \(-1\),</li>
-<li><span class="tt"><a class="el" href="group__kyosu__to__euler.html#gae7eecc3a7b0016fa20207efb5cd4b12a">kyosu::to_euler</a></span> may return its angles in radians or in multiples of \(\pi\),</li>
-<li><span class="tt"><a class="el" href="group__kyosu__log.html#gabc0fe7e42be704597604cc8dec55f4ae">kyosu::log</a></span> may evaluate with full accuracy, or by a faster and less precise formula,</li>
-<li><span class="tt"><a class="el" href="group__kyosu__rotate__vec.html#gafc749b146c3a5d756fc81c80e9b77d74">kyosu::rotate_vec</a></span> normalizes its quaternion, or may take it as already normalized.</li>
+<li><span class="tt"><a class="el" href="group__kyosu__sqrt.html#gad49c5502cf9017f4d0bef533bb8f515c">kyosu::sqrt</a></span> may return \(i\) or NaN on \(-1\),</li>
+<li><span class="tt"><a class="el" href="group__kyosu__to__euler.html#gac3bf5cd85facb2e5c81467800449f250">kyosu::to_euler</a></span> may return its angles in radians or in multiples of \(\pi\),</li>
+<li><span class="tt"><a class="el" href="group__kyosu__log.html#ga8fc79cddaf2800cdfe9092121697bc84">kyosu::log</a></span> may evaluate with full accuracy, or by a faster and less precise formula,</li>
+<li><span class="tt"><a class="el" href="group__kyosu__rotate__vec.html#gaf8108d28c6cb860e02c13e82070f7386">kyosu::rotate_vec</a></span> normalizes its quaternion by default, and the normalization is redundant for a unit quaternion.</li>
 </ul>
-<p>A function of its own for each behavior would multiply the names of the API, so <b>KYOSU</b> reuses the <a href="https://jfalcou.github.io/eve/design_rationale.html#rationale-decorator">option</a> mechanism of EVE:</p>
+<p>A separate function for each behavior would multiply the API names, so <b>KYOSU</b> reuses the EVE <a href="https://jfalcou.github.io/eve/design_rationale.html#rationale-decorator">option</a> mechanism:</p>
 <div class="fragment"><div class="line"><span class="preprocessor">#include &lt;iostream&gt;</span></div>
 <div class="line"><span class="preprocessor">#include &lt;kyosu/kyosu.hpp&gt;</span></div>
 <div class="line"> </div>
 <div class="line"><span class="keywordtype">int</span> main()</div>
 <div class="line">{</div>
 <div class="line">  <span class="comment">// The option in square brackets, then the arguments.</span></div>
-<div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;sqrt[real_only](-1.0) = &quot;</span> &lt;&lt; <a class="code hl_variable" href="group__kyosu__sqrt.html#ga2281638c0373dd457ae6394e159a0010">kyosu::sqrt</a>[kyosu::real_only](-1.0) &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
+<div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;sqrt[real_only](-1.0) = &quot;</span> &lt;&lt; <a class="code hl_variable" href="group__kyosu__sqrt.html#gad49c5502cf9017f4d0bef533bb8f515c">kyosu::sqrt</a>[kyosu::real_only](-1.0)</div>
+<div class="line">            &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
 <div class="line">}</div>
-<div class="ttc" id="agroup__kyosu__sqrt_html_ga2281638c0373dd457ae6394e159a0010"><div class="ttname"><a href="group__kyosu__sqrt.html#ga2281638c0373dd457ae6394e159a0010">kyosu::sqrt</a></div><div class="ttdeci">constexpr auto sqrt</div><div class="ttdef"><b>Definition</b> sqrt.hpp:105</div></div>
-</div><!-- fragment --><p>An option, which modifies the semantics of a function, is passed in square brackets after its name. <span class="tt"><a class="el" href="group__kyosu__sqrt.html#ga2281638c0373dd457ae6394e159a0010">kyosu::sqrt</a>[kyosu::real_only]</span> is a new <a href="https://en.cppreference.com/w/cpp/named_req/Callable">callable</a>, which is then applied to the arguments.</p>
-<p>Options compose, as in <span class="tt"><a class="el" href="group__kyosu__to__euler.html#gae7eecc3a7b0016fa20207efb5cd4b12a">kyosu::to_euler</a>[kyosu::extrinsic][kyosu::radpi]</span>.</p>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md50"></a>
+</div><!-- fragment --><p>An option modifies the semantics of a function, and is passed in square brackets after the function name. <span class="tt"><a class="el" href="group__kyosu__sqrt.html#gad49c5502cf9017f4d0bef533bb8f515c">kyosu::sqrt</a>[kyosu::real_only]</span> is a new <a href="https://en.cppreference.com/w/cpp/named_req/Callable">callable</a>, which is then applied to the arguments. Options compose, as in <span class="tt"><a class="el" href="group__kyosu__to__euler.html#gac3bf5cd85facb2e5c81467800449f250">kyosu::to_euler</a>[kyosu::extrinsic][kyosu::radpi]</span>.</p>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md74"></a>
 raw</h1>
 <p>By default a function is accurate over its whole domain and handles the edges of that domain. <span class="tt">kyosu::raw</span> selects the fastest formula instead, with two effects:</p>
 <ul>
 <li>less accuracy on ordinary input,</li>
 <li>no handling of the edges.</li>
 </ul>
-<p>Below, <span class="tt"><a class="el" href="group__kyosu__log.html#gabc0fe7e42be704597604cc8dec55f4ae">kyosu::log</a></span> and <span class="tt"><a class="el" href="group__kyosu__log.html#gabc0fe7e42be704597604cc8dec55f4ae">kyosu::log</a>[kyosu::raw]</span> are applied to an ordinary value and to the origin:</p>
+<p>Below, <span class="tt"><a class="el" href="group__kyosu__log.html#ga8fc79cddaf2800cdfe9092121697bc84">kyosu::log</a></span> and <span class="tt"><a class="el" href="group__kyosu__log.html#ga8fc79cddaf2800cdfe9092121697bc84">kyosu::log</a>[kyosu::raw]</span> are applied to an ordinary value and to the origin:</p>
 <div class="fragment"><div class="line"><span class="preprocessor">#include &lt;iostream&gt;</span></div>
 <div class="line"><span class="preprocessor">#include &lt;kyosu/kyosu.hpp&gt;</span></div>
 <div class="line"> </div>
 <div class="line"><span class="keywordtype">int</span> main()</div>
 <div class="line">{</div>
-<div class="line">  <span class="keyword">using </span>c_t = <a class="code hl_typedef" href="group__kyosu__complex__t.html#ga10a5d4f4bdbbbc385c544fb41c7d628e">kyosu::complex_t&lt;double&gt;</a>;</div>
+<div class="line">  <span class="keyword">using </span>c_t = <a class="code hl_typedef" href="group__kyosu__complex__t.html#gaaf28d9e820c913900721fd76f1294ba0">kyosu::complex_t&lt;double&gt;</a>;</div>
 <div class="line"> </div>
 <div class="line">  <span class="comment">// An ordinary value, inside the domain.</span></div>
 <div class="line">  <span class="keyword">auto</span> z = c_t(3., 4.);</div>
-<div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;log(z)            = &quot;</span> &lt;&lt; <a class="code hl_variable" href="group__kyosu__log.html#gabc0fe7e42be704597604cc8dec55f4ae">kyosu::log</a>(z)             &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
-<div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;log[raw](z)       = &quot;</span> &lt;&lt; <a class="code hl_variable" href="group__kyosu__log.html#gabc0fe7e42be704597604cc8dec55f4ae">kyosu::log</a>[kyosu::raw](z) &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
+<div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;log(z)            = &quot;</span> &lt;&lt; <a class="code hl_variable" href="group__kyosu__log.html#ga8fc79cddaf2800cdfe9092121697bc84">kyosu::log</a>(z) &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
+<div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;log[raw](z)       = &quot;</span> &lt;&lt; <a class="code hl_variable" href="group__kyosu__log.html#ga8fc79cddaf2800cdfe9092121697bc84">kyosu::log</a>[kyosu::raw](z) &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
 <div class="line"> </div>
 <div class="line">  <span class="comment">// At the origin, the default returns -inf + 0i, and raw a NaN imaginary part.</span></div>
 <div class="line">  <span class="keyword">auto</span> o = c_t(0., 0.);</div>
-<div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;log(0)            = &quot;</span> &lt;&lt; <a class="code hl_variable" href="group__kyosu__log.html#gabc0fe7e42be704597604cc8dec55f4ae">kyosu::log</a>(o)             &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
-<div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;log[raw](0)       = &quot;</span> &lt;&lt; <a class="code hl_variable" href="group__kyosu__log.html#gabc0fe7e42be704597604cc8dec55f4ae">kyosu::log</a>[kyosu::raw](o) &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
+<div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;log(0)            = &quot;</span> &lt;&lt; <a class="code hl_variable" href="group__kyosu__log.html#ga8fc79cddaf2800cdfe9092121697bc84">kyosu::log</a>(o) &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
+<div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;log[raw](0)       = &quot;</span> &lt;&lt; <a class="code hl_variable" href="group__kyosu__log.html#ga8fc79cddaf2800cdfe9092121697bc84">kyosu::log</a>[kyosu::raw](o) &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
 <div class="line">}</div>
-<div class="ttc" id="agroup__kyosu__complex__t_html_ga10a5d4f4bdbbbc385c544fb41c7d628e"><div class="ttname"><a href="group__kyosu__complex__t.html#ga10a5d4f4bdbbbc385c544fb41c7d628e">kyosu::complex_t</a></div><div class="ttdeci">as_cayley_dickson_n_t&lt; 2, T &gt; complex_t</div><div class="ttdef"><b>Definition</b> complex.hpp:24</div></div>
-<div class="ttc" id="agroup__kyosu__log_html_gabc0fe7e42be704597604cc8dec55f4ae"><div class="ttname"><a href="group__kyosu__log.html#gabc0fe7e42be704597604cc8dec55f4ae">kyosu::log</a></div><div class="ttdeci">constexpr auto log</div><div class="ttdef"><b>Definition</b> log.hpp:102</div></div>
 </div><!-- fragment --><p>With the option, the imaginary part loses accuracy on \(3 + 4i\), and turns into a NaN at the origin.</p>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md51"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md75"></a>
 radpi</h1>
-<p>By default, angles are in radians. In radians, \(\pi/2\) is an <a href="https://en.wikipedia.org/wiki/Proof_that_%CF%80_is_irrational">irrational</a> number. No floating point number represents it exactly, so <span class="tt">pi/2</span> already carries a rounding error. <span class="tt">kyosu::radpi</span> reads and returns angles as multiples of \(\pi\) instead, with two effects:</p>
+<p>By default, angles are in radians. A right angle is then \(\pi/2\), which is <a href="https://en.wikipedia.org/wiki/Proof_that_%CF%80_is_irrational">irrational</a>. No floating-point number represents it exactly, so <span class="tt">pi/2</span> already has a rounding error. With <span class="tt">kyosu::radpi</span>, a function takes and returns angles as multiples of \(\pi\), with two effects:</p>
 <ul>
 <li><span class="tt">0.5</span> stands for \(\pi/2\) exactly,</li>
-<li>the result carries no rounding error of \(\pi\).</li>
+<li>the result has no rounding error of \(\pi\).</li>
 </ul>
-<p>Below, <span class="tt"><a class="el" href="group__kyosu__sin.html#ga02b482e44325ab868b423995a9cf9df2">kyosu::sin</a></span> is applied to a half turn and to a million half turns, in radians and with the option:</p>
+<p>Below, <span class="tt"><a class="el" href="group__kyosu__sin.html#gae6f10735fe05df483422831ce585b328">kyosu::sin</a></span> is applied to a half turn and to a million half turns, in radians and with the option:</p>
 <div class="fragment"><div class="line"><span class="preprocessor">#include &lt;iostream&gt;</span></div>
 <div class="line"><span class="preprocessor">#include &lt;kyosu/kyosu.hpp&gt;</span></div>
 <div class="line"> </div>
 <div class="line"><span class="keywordtype">int</span> main()</div>
 <div class="line">{</div>
-<div class="line">  <span class="keyword">auto</span> pi = <a class="code hl_variableRef" href="https://jfalcou.github.io/eve/group__eve__math__constants.html#gad32687fc782ada2bb223abb7722ac694">eve::pi</a>(<a class="code hl_structRef" href="https://jfalcou.github.io/eve/structeve_1_1as.html">eve::as&lt;double&gt;</a>());</div>
-<div class="line">  <span class="keyword">auto</span> z  = <a class="code hl_typedef" href="group__kyosu__complex__t.html#ga10a5d4f4bdbbbc385c544fb41c7d628e">kyosu::complex_t&lt;double&gt;</a>(1., 0.);</div>
+<div class="line">  <span class="keyword">auto</span> <a class="code hl_variableRef" href="https://jfalcou.github.io/eve/group__eve__math__constants.html#gad32687fc782ada2bb223abb7722ac694">pi</a> = <a class="code hl_variableRef" href="https://jfalcou.github.io/eve/group__eve__math__constants.html#gad32687fc782ada2bb223abb7722ac694">eve::pi</a>(<a class="code hl_structRef" href="https://jfalcou.github.io/eve/structeve_1_1as.html">eve::as&lt;double&gt;</a>());</div>
+<div class="line">  <span class="keyword">auto</span> z = <a class="code hl_typedef" href="group__kyosu__complex__t.html#gaaf28d9e820c913900721fd76f1294ba0">kyosu::complex_t&lt;double&gt;</a>(1., 0.);</div>
 <div class="line"> </div>
 <div class="line">  <span class="comment">// A half turn, where the sine is zero.</span></div>
-<div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;sin(pi * z)          = &quot;</span> &lt;&lt; <a class="code hl_variable" href="group__kyosu__sin.html#ga02b482e44325ab868b423995a9cf9df2">kyosu::sin</a>(pi * z)                &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
-<div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;sin[radpi](z)        = &quot;</span> &lt;&lt; <a class="code hl_variable" href="group__kyosu__sin.html#ga02b482e44325ab868b423995a9cf9df2">kyosu::sin</a>[kyosu::radpi](z)       &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
+<div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;sin(pi * z)          = &quot;</span> &lt;&lt; <a class="code hl_variable" href="group__kyosu__sin.html#gae6f10735fe05df483422831ce585b328">kyosu::sin</a>(pi * z) &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
+<div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;sin[radpi](z)        = &quot;</span> &lt;&lt; <a class="code hl_variable" href="group__kyosu__sin.html#gae6f10735fe05df483422831ce585b328">kyosu::sin</a>[kyosu::radpi](z) &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
 <div class="line"> </div>
 <div class="line">  <span class="comment">// A million half turns: the rounding error of pi grows with the angle.</span></div>
-<div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;sin(1e6 * pi * z)    = &quot;</span> &lt;&lt; <a class="code hl_variable" href="group__kyosu__sin.html#ga02b482e44325ab868b423995a9cf9df2">kyosu::sin</a>(1e6 * pi * z)          &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
-<div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;sin[radpi](1e6 * z)  = &quot;</span> &lt;&lt; <a class="code hl_variable" href="group__kyosu__sin.html#ga02b482e44325ab868b423995a9cf9df2">kyosu::sin</a>[kyosu::radpi](1e6 * z) &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
+<div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;sin(1e6 * pi * z)    = &quot;</span> &lt;&lt; <a class="code hl_variable" href="group__kyosu__sin.html#gae6f10735fe05df483422831ce585b328">kyosu::sin</a>(1e6 * pi * z) &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
+<div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;sin[radpi](1e6 * z)  = &quot;</span> &lt;&lt; <a class="code hl_variable" href="group__kyosu__sin.html#gae6f10735fe05df483422831ce585b328">kyosu::sin</a>[kyosu::radpi](1e6 * z)</div>
+<div class="line">            &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
 <div class="line">}</div>
-<div class="ttc" id="agroup__eve__math__constants_html_gad32687fc782ada2bb223abb7722ac694"><div class="ttname"><a href="https://jfalcou.github.io/eve/group__eve__math__constants.html#gad32687fc782ada2bb223abb7722ac694">eve::pi</a></div><div class="ttdeci">constexpr auto pi</div></div>
-<div class="ttc" id="agroup__kyosu__sin_html_ga02b482e44325ab868b423995a9cf9df2"><div class="ttname"><a href="group__kyosu__sin.html#ga02b482e44325ab868b423995a9cf9df2">kyosu::sin</a></div><div class="ttdeci">constexpr auto sin</div><div class="ttdef"><b>Definition</b> sin.hpp:75</div></div>
-<div class="ttc" id="astructeve_1_1as_html"><div class="ttname"><a href="https://jfalcou.github.io/eve/structeve_1_1as.html">eve::as</a></div></div>
-</div><!-- fragment --><p>The sine of both angles is zero. In radians, the result is the rounding error of \(\pi\) carried through the sine, and it grows with the angle.</p>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md52"></a>
+</div><!-- fragment --><p>The sine of both angles is zero. In radians, the result is the rounding error of the angle propagated through the sine, and it grows with the angle.</p>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md76"></a>
 real_only</h1>
 <p>By default, a real argument outside the real domain of a function gives a complex result. <span class="tt">kyosu::real_only</span> selects the real function instead, with two effects:</p>
 <ul>
 <li>the result is a real,</li>
 <li>an argument outside the real domain gives NaN.</li>
 </ul>
-<p>Below, <span class="tt"><a class="el" href="group__kyosu__acosh.html#ga010d55184f68d5a6276939926b22c689">kyosu::acosh</a></span> and <span class="tt"><a class="el" href="group__kyosu__asin.html#ga1b0ab1f5f9386bcfe84bc3356ad103e1">kyosu::asin</a></span> are applied to arguments outside their real domains, with and without the option:</p>
+<p>Below, <span class="tt"><a class="el" href="group__kyosu__acosh.html#ga28173f379b8bee54a47506d2f44a716b">kyosu::acosh</a></span> and <span class="tt"><a class="el" href="group__kyosu__asin.html#gaeaa5be6587b017856ef8b81d02c20d8b">kyosu::asin</a></span> are applied to arguments outside their real domains, with and without the option:</p>
 <div class="fragment"><div class="line"><span class="preprocessor">#include &lt;iostream&gt;</span></div>
 <div class="line"><span class="preprocessor">#include &lt;kyosu/kyosu.hpp&gt;</span></div>
 <div class="line"> </div>
 <div class="line"><span class="keywordtype">int</span> main()</div>
 <div class="line">{</div>
-<div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;acosh(0.5)             = &quot;</span> &lt;&lt; <a class="code hl_variable" href="group__kyosu__acosh.html#ga010d55184f68d5a6276939926b22c689">kyosu::acosh</a>(0.5)                      &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
-<div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;acosh[real_only](0.5)  = &quot;</span> &lt;&lt; <a class="code hl_variable" href="group__kyosu__acosh.html#ga010d55184f68d5a6276939926b22c689">kyosu::acosh</a>[kyosu::real_only](0.5)    &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
-<div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;asin(2.0)              = &quot;</span> &lt;&lt; <a class="code hl_variable" href="group__kyosu__asin.html#ga1b0ab1f5f9386bcfe84bc3356ad103e1">kyosu::asin</a>(2.0)                       &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
-<div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;asin[real_only](2.0)   = &quot;</span> &lt;&lt; <a class="code hl_variable" href="group__kyosu__asin.html#ga1b0ab1f5f9386bcfe84bc3356ad103e1">kyosu::asin</a>[kyosu::real_only](2.0)     &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
+<div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;acosh(0.5)             = &quot;</span> &lt;&lt; <a class="code hl_variable" href="group__kyosu__acosh.html#ga28173f379b8bee54a47506d2f44a716b">kyosu::acosh</a>(0.5) &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
+<div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;acosh[real_only](0.5)  = &quot;</span> &lt;&lt; <a class="code hl_variable" href="group__kyosu__acosh.html#ga28173f379b8bee54a47506d2f44a716b">kyosu::acosh</a>[kyosu::real_only](0.5)</div>
+<div class="line">            &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
+<div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;asin(2.0)              = &quot;</span> &lt;&lt; <a class="code hl_variable" href="group__kyosu__asin.html#gaeaa5be6587b017856ef8b81d02c20d8b">kyosu::asin</a>(2.0) &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
+<div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;asin[real_only](2.0)   = &quot;</span> &lt;&lt; <a class="code hl_variable" href="group__kyosu__asin.html#gaeaa5be6587b017856ef8b81d02c20d8b">kyosu::asin</a>[kyosu::real_only](2.0)</div>
+<div class="line">            &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
 <div class="line">}</div>
-<div class="ttc" id="agroup__kyosu__acosh_html_ga010d55184f68d5a6276939926b22c689"><div class="ttname"><a href="group__kyosu__acosh.html#ga010d55184f68d5a6276939926b22c689">kyosu::acosh</a></div><div class="ttdeci">constexpr auto acosh</div><div class="ttdef"><b>Definition</b> acosh.hpp:103</div></div>
-<div class="ttc" id="agroup__kyosu__asin_html_ga1b0ab1f5f9386bcfe84bc3356ad103e1"><div class="ttname"><a href="group__kyosu__asin.html#ga1b0ab1f5f9386bcfe84bc3356ad103e1">kyosu::asin</a></div><div class="ttdeci">constexpr auto asin</div><div class="ttdef"><b>Definition</b> asin.hpp:92</div></div>
-</div><!-- fragment --><h1 class="doxsection"><a class="anchor" id="autotoc_md53"></a>
+</div><!-- fragment --><h1 class="doxsection"><a class="anchor" id="autotoc_md77"></a>
 assume_unitary</h1>
-<p>By default, <span class="tt"><a class="el" href="group__kyosu__from__angle__axis.html#ga2e2e427d078f717745ed2821f6cd06f2">kyosu::from_angle_axis</a></span> and <span class="tt"><a class="el" href="group__kyosu__rotate__vec.html#gafc749b146c3a5d756fc81c80e9b77d74">kyosu::rotate_vec</a></span> normalize their argument, since a rotation is a unit quaternion. <span class="tt">kyosu::assume_unitary</span> skips that normalization on an argument known to be of unit length, with two effects:</p>
+<p>By default, <span class="tt"><a class="el" href="group__kyosu__from__angle__axis.html#gab8cb5c0fe95380eb8a9a34206b4171f4">kyosu::from_angle_axis</a></span> and <span class="tt"><a class="el" href="group__kyosu__rotate__vec.html#gaf8108d28c6cb860e02c13e82070f7386">kyosu::rotate_vec</a></span> normalize their argument, since a unit quaternion represents a rotation. <span class="tt">kyosu::assume_unitary</span> skips that normalization on an argument known to be of unit length, with two effects:</p>
 <ul>
-<li><span class="tt"><a class="el" href="group__kyosu__from__angle__axis.html#ga2e2e427d078f717745ed2821f6cd06f2">kyosu::from_angle_axis</a></span> uses its axis as given,</li>
-<li><span class="tt"><a class="el" href="group__kyosu__rotate__vec.html#gafc749b146c3a5d756fc81c80e9b77d74">kyosu::rotate_vec</a></span> uses its quaternion as given.</li>
+<li><span class="tt"><a class="el" href="group__kyosu__from__angle__axis.html#gab8cb5c0fe95380eb8a9a34206b4171f4">kyosu::from_angle_axis</a></span> uses its axis as given,</li>
+<li><span class="tt"><a class="el" href="group__kyosu__rotate__vec.html#gaf8108d28c6cb860e02c13e82070f7386">kyosu::rotate_vec</a></span> does not divide by the squared modulus of its quaternion.</li>
 </ul>
-<p>Below, <span class="tt"><a class="el" href="group__kyosu__rotate__vec.html#gafc749b146c3a5d756fc81c80e9b77d74">kyosu::rotate_vec</a></span> is applied to a unit quaternion, with and without the option:</p>
+<p>On a unit quaternion, <span class="tt"><a class="el" href="group__kyosu__rotate__vec.html#gaf8108d28c6cb860e02c13e82070f7386">kyosu::rotate_vec</a></span> returns the same vector with and without the option:</p>
 <div class="fragment"><div class="line"><span class="preprocessor">#include &lt;array&gt;</span></div>
 <div class="line"><span class="preprocessor">#include &lt;iostream&gt;</span></div>
 <div class="line"><span class="preprocessor">#include &lt;kyosu/kyosu.hpp&gt;</span></div>
@@ -248,24 +260,22 @@ assume_unitary</h1>
 <div class="line"> </div>
 <div class="line"><span class="keywordtype">int</span> main()</div>
 <div class="line">{</div>
-<div class="line">  <span class="keyword">auto</span> pi = <a class="code hl_variableRef" href="https://jfalcou.github.io/eve/group__eve__math__constants.html#gad32687fc782ada2bb223abb7722ac694">eve::pi</a>(<a class="code hl_structRef" href="https://jfalcou.github.io/eve/structeve_1_1as.html">eve::as&lt;double&gt;</a>());</div>
+<div class="line">  <span class="keyword">auto</span> <a class="code hl_variableRef" href="https://jfalcou.github.io/eve/group__eve__math__constants.html#gad32687fc782ada2bb223abb7722ac694">pi</a> = <a class="code hl_variableRef" href="https://jfalcou.github.io/eve/group__eve__math__constants.html#gad32687fc782ada2bb223abb7722ac694">eve::pi</a>(<a class="code hl_structRef" href="https://jfalcou.github.io/eve/structeve_1_1as.html">eve::as&lt;double&gt;</a>());</div>
 <div class="line">  std::array&lt;double, 3&gt; axis{0., 0., 1.};</div>
 <div class="line">  std::array&lt;double, 3&gt; v{1., 0., 0.};</div>
 <div class="line"> </div>
-<div class="line">  <span class="keyword">auto</span> q = <a class="code hl_variable" href="group__kyosu__from__angle__axis.html#ga2e2e427d078f717745ed2821f6cd06f2">kyosu::from_angle_axis</a>(pi/2, std::span(axis));   <span class="comment">// already unitary</span></div>
-<div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;abs(q) = &quot;</span> &lt;&lt; <a class="code hl_variable" href="group__kyosu__abs.html#gac70344c81b5cf55a5257cf54c6e6cb18">kyosu::abs</a>(q) &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
+<div class="line">  <span class="keyword">auto</span> q = <a class="code hl_variable" href="group__kyosu__from__angle__axis.html#gab8cb5c0fe95380eb8a9a34206b4171f4">kyosu::from_angle_axis</a>(pi / 2, std::span(axis)); <span class="comment">// already unitary</span></div>
+<div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;abs(q) = &quot;</span> &lt;&lt; <a class="code hl_variable" href="group__kyosu__abs.html#ga07f36f89f90af71fe90878cf006bcec1">kyosu::abs</a>(q) &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
 <div class="line"> </div>
-<div class="line">  <span class="keyword">auto</span> a = <a class="code hl_variable" href="group__kyosu__rotate__vec.html#gafc749b146c3a5d756fc81c80e9b77d74">kyosu::rotate_vec</a>(q, std::span(v));</div>
-<div class="line">  <span class="keyword">auto</span> b = <a class="code hl_variable" href="group__kyosu__rotate__vec.html#gafc749b146c3a5d756fc81c80e9b77d74">kyosu::rotate_vec</a>[kyosu::assume_unitary](q, std::span(v));</div>
+<div class="line">  <span class="keyword">auto</span> a = <a class="code hl_variable" href="group__kyosu__rotate__vec.html#gaf8108d28c6cb860e02c13e82070f7386">kyosu::rotate_vec</a>(q, std::span(v));</div>
+<div class="line">  <span class="keyword">auto</span> b = <a class="code hl_variable" href="group__kyosu__rotate__vec.html#gaf8108d28c6cb860e02c13e82070f7386">kyosu::rotate_vec</a>[kyosu::assume_unitary](q, std::span(v));</div>
 <div class="line"> </div>
-<div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;rotate_vec                  = (&quot;</span> &lt;&lt; a[0] &lt;&lt; <span class="stringliteral">&quot;, &quot;</span> &lt;&lt; a[1] &lt;&lt; <span class="stringliteral">&quot;, &quot;</span> &lt;&lt; a[2] &lt;&lt; <span class="stringliteral">&quot;)\n&quot;</span>;</div>
-<div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;rotate_vec[assume_unitary]  = (&quot;</span> &lt;&lt; b[0] &lt;&lt; <span class="stringliteral">&quot;, &quot;</span> &lt;&lt; b[1] &lt;&lt; <span class="stringliteral">&quot;, &quot;</span> &lt;&lt; b[2] &lt;&lt; <span class="stringliteral">&quot;)\n&quot;</span>;</div>
+<div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;rotate_vec                  = (&quot;</span> &lt;&lt; a[0] &lt;&lt; <span class="stringliteral">&quot;, &quot;</span> &lt;&lt; a[1] &lt;&lt; <span class="stringliteral">&quot;, &quot;</span></div>
+<div class="line">            &lt;&lt; a[2] &lt;&lt; <span class="stringliteral">&quot;)\n&quot;</span>;</div>
+<div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;rotate_vec[assume_unitary]  = (&quot;</span> &lt;&lt; b[0] &lt;&lt; <span class="stringliteral">&quot;, &quot;</span> &lt;&lt; b[1] &lt;&lt; <span class="stringliteral">&quot;, &quot;</span></div>
+<div class="line">            &lt;&lt; b[2] &lt;&lt; <span class="stringliteral">&quot;)\n&quot;</span>;</div>
 <div class="line">}</div>
-<div class="ttc" id="agroup__kyosu__abs_html_gac70344c81b5cf55a5257cf54c6e6cb18"><div class="ttname"><a href="group__kyosu__abs.html#gac70344c81b5cf55a5257cf54c6e6cb18">kyosu::abs</a></div><div class="ttdeci">constexpr auto abs</div><div class="ttdef"><b>Definition</b> abs.hpp:71</div></div>
-<div class="ttc" id="agroup__kyosu__from__angle__axis_html_ga2e2e427d078f717745ed2821f6cd06f2"><div class="ttname"><a href="group__kyosu__from__angle__axis.html#ga2e2e427d078f717745ed2821f6cd06f2">kyosu::from_angle_axis</a></div><div class="ttdeci">constexpr auto from_angle_axis</div><div class="ttdef"><b>Definition</b> from_angle_axis.hpp:78</div></div>
-<div class="ttc" id="agroup__kyosu__rotate__vec_html_gafc749b146c3a5d756fc81c80e9b77d74"><div class="ttname"><a href="group__kyosu__rotate__vec.html#gafc749b146c3a5d756fc81c80e9b77d74">kyosu::rotate_vec</a></div><div class="ttdeci">constexpr auto rotate_vec</div><div class="ttdef"><b>Definition</b> rotate_vec.hpp:81</div></div>
-</div><!-- fragment --><p>On a unit quaternion, the two calls agree.</p>
-<dl class="section warning"><dt>Warning</dt><dd>The option is not checked: on an argument that is not of unit length, the result is wrong.</dd></dl>
+</div><!-- fragment --><dl class="section warning"><dt>Warning</dt><dd>The unit length of the argument is not checked: on an argument of another length, the result is wrong.</dd></dl>
 <div class="section_buttons"></div><div class="section_buttons"><table class="markdownTable">
 <tr class="markdownTableHead">
 <th class="markdownTableHeadLeft">Previous  </th></tr>
@@ -276,6 +286,10 @@ assume_unitary</h1>
 </div><!-- PageDoc -->
 </div><!-- doc-content -->
 </div><!-- container -->
+<!--
+  SPDX-FileCopyrightText: Copacabana Project Contributors
+  SPDX-License-Identifier: BSL-1.0
+-->
 <!-- HTML footer for doxygen 1.8.20-->
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->

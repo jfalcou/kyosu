@@ -1,3 +1,19 @@
 var searchData=
 [
+  ['lambda_0',['lambda',['../group__kyosu__lambda.html',1,'']]],
+  ['lbeta_2',['lbeta',['../group__kyosu__lbeta.html',1,'']]],
+  ['ldiv_3',['ldiv',['../group__kyosu__ldiv.html',1,'']]],
+  ['legendre_4',['legendre',['../group__kyosu__legendre.html',1,'']]],
+  ['lerp_5',['lerp',['../group__kyosu__lerp.html',1,'']]],
+  ['linfnorm_6',['linfnorm',['../group__kyosu__linfnorm.html',1,'']]],
+  ['log_7',['log',['../group__kyosu__log.html',1,'']]],
+  ['log10_8',['log10',['../group__kyosu__log10.html',1,'']]],
+  ['log1p_9',['log1p',['../group__kyosu__log1p.html',1,'']]],
+  ['log2_10',['log2',['../group__kyosu__log2.html',1,'']]],
+  ['log_5fabs_11',['log_abs',['../group__kyosu__log__abs.html',1,'']]],
+  ['log_5fabs_5fgamma_12',['log_abs_gamma',['../group__kyosu__log__abs__gamma.html',1,'']]],
+  ['log_5fgamma_13',['log_gamma',['../group__kyosu__log__gamma.html',1,'']]],
+  ['lpart_17',['lpart',['../group__kyosu__lpart.html',1,'']]],
+  ['lpnorm_18',['lpnorm',['../group__kyosu__lpnorm.html',1,'']]],
+  ['lrising_5ffactorial_19',['lrising_factorial',['../group__kyosu__lrising__factorial.html',1,'']]]
 ];

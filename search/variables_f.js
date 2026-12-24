@@ -1,9 +1,9 @@
 var searchData=
 [
-  ['pow_16',['pow',['../group__kyosu__pow.html#ga7dbdb37a871fee43869ef23d10d6123f',1,'kyosu::pow']]],
-  ['pow1p_17',['pow1p',['../group__kyosu__pow1p.html#ga216a8b0ad2c118df71788014b7587f8c',1,'kyosu::pow1p']]],
-  ['pow_5fabs_18',['pow_abs',['../group__kyosu__pow__abs.html#ga58e709793c8f3b413516867b44f3010b',1,'kyosu::pow_abs']]],
-  ['powm1_19',['powm1',['../group__kyosu__powm1.html#gab8e3f77af87791f809ac6cb9e95b38f9',1,'kyosu::powm1']]],
-  ['proj_24',['proj',['../group__kyosu__proj.html#gada630e85053aac1a1b0b53e89e5369f2',1,'kyosu']]],
-  ['pure_25',['pure',['../group__kyosu__pure.html#gab1c81e9ddeb944ba56779a613452909b',1,'kyosu']]]
+  ['pow_16',['pow',['../group__kyosu__pow.html#ga97d3defb194c1305f7c300b894db74cf',1,'kyosu::pow']]],
+  ['pow1p_17',['pow1p',['../group__kyosu__pow1p.html#gac98efadbc741693aaa2c357a0e3dbfc3',1,'kyosu::pow1p']]],
+  ['pow_5fabs_18',['pow_abs',['../group__kyosu__pow__abs.html#gaf87572d94b095251a683e18a085cc73d',1,'kyosu::pow_abs']]],
+  ['powm1_19',['powm1',['../group__kyosu__powm1.html#ga759ec43c97d3e73d64a52c82a83668e8',1,'kyosu::powm1']]],
+  ['proj_24',['proj',['../group__kyosu__proj.html#gab57572932f646557e7abb1913779b1e9',1,'kyosu']]],
+  ['pure_25',['pure',['../group__kyosu__pure.html#ga37bba2f84782689e47a7a96e91942d1d',1,'kyosu']]]
 ];

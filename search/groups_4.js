@@ -1,3 +1,21 @@
 var searchData=
 [
+  ['ellint_5ffe_0',['ellint_fe',['../group__kyosu__ellint__fe.html',1,'']]],
+  ['ellint_5frc_1',['ellint_rc',['../group__kyosu__ellint__rc.html',1,'']]],
+  ['ellint_5frd_2',['ellint_rd',['../group__kyosu__ellint__rd.html',1,'']]],
+  ['ellint_5frf_3',['ellint_rf',['../group__kyosu__ellint__rf.html',1,'']]],
+  ['ellint_5frg_4',['ellint_rg',['../group__kyosu__ellint__rg.html',1,'']]],
+  ['ellint_5frj_5',['ellint_rj',['../group__kyosu__ellint__rj.html',1,'']]],
+  ['erf_7',['erf',['../group__kyosu__erf.html',1,'']]],
+  ['erfcx_8',['erfcx',['../group__kyosu__erfcx.html',1,'']]],
+  ['erfi_9',['erfi',['../group__kyosu__erfi.html',1,'']]],
+  ['eta_10',['eta',['../group__kyosu__eta.html',1,'']]],
+  ['exp_14',['exp',['../group__kyosu__exp.html',1,'']]],
+  ['exp10_15',['exp10',['../group__kyosu__exp10.html',1,'']]],
+  ['exp2_16',['exp2',['../group__kyosu__exp2.html',1,'']]],
+  ['exp_5fi_17',['exp_i',['../group__kyosu__exp__i.html',1,'']]],
+  ['exp_5fint_18',['exp_int',['../group__kyosu__exp__int.html',1,'']]],
+  ['expm1_21',['expm1',['../group__kyosu__expm1.html',1,'']]],
+  ['expmx2_22',['expmx2',['../group__kyosu__expmx2.html',1,'']]],
+  ['expx2_25',['expx2',['../group__kyosu__expx2.html',1,'']]],
 ];

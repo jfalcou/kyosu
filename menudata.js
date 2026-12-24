@@ -34,17 +34,15 @@ var menudata={children:[
 {text:"General topics",url:"tutorial-rotation.html",children:[
 {text:"Rotations",url:"tutorial-rotation.html"},
 {text:"Options",url:"tutorial-options.html"}]}]},
-{text:"Reference Documentation",url:"group__kyosu__types.html",children:[
-{text:"Types",url:"group__kyosu__types.html"},
-{text:"Constants",url:"group__kyosu__constants.html"},
-{text:"Functions",url:"group__kyosu__functions.html",children:[
-{text:"Algebra-agnostic",url:"group__kyosu__agnostic.html"},
-{text:"Complex-specific",url:"group__kyosu__complex.html"},
-{text:"Quaternion-specific",url:"group__kyosu__quaternion.html"}]},
-{text:"Traits",url:"group__kyosu__traits.html"},
-{text:"Concept List",url:"concepts.html"}]},
-{text:"Informations",url:"math_background.html",children:[
+{text:"Reference API",url:"group__kyosu__types.html",children:[
+{text:"User Documentation",url:"topics.html"},
+{text:"Concepts",url:"concepts.html"}]},
+{text:"Developer Documentation",url:"testing.html",children:[
+{text:"Testing KYOSU",url:"testing.html"},
+{text:"Contributing",url:"contributing.html"}]},
+{text:"Rationale",url:"math_background.html",children:[
 {text:"Mathematical Background",url:"math_background.html"},
-{text:"Bibliography",url:"biblio.html"},
+{text:"Bibliography",url:"bibliography.html"}]},
+{text:"Informations",url:"changelog.html",children:[
 {text:"Changelog",url:"changelog.html"},
-{text:"Licence",url:"licence.html"}]}]}
+{text:"License",url:"license.html"}]}]}

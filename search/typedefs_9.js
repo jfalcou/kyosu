@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['octonion_5ft_0',['octonion_t',['../group__kyosu__octonion__t.html#ga403b1334a805ef696b3ab5640d550cff',1,'kyosu']]]
+  ['octonion_5ft_0',['octonion_t',['../group__kyosu__octonion__t.html#ga32a99f9b0d87ec2fc2060f0ef906f63c',1,'kyosu']]]
 ];

@@ -1,0 +1,312 @@
+<!--
+  SPDX-FileCopyrightText: Copacabana Project Contributors
+  SPDX-License-Identifier: BSL-1.0
+-->
+<!-- HTML header for doxygen 1.16.1-->
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en-US">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.16.1"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<!--
+  SPDX-FileCopyrightText: KYOSU Project Contributors
+  SPDX-License-Identifier: BSL-1.0
+-->
+<meta name="description" content="SIMD-aware complex numbers, quaternions and octonions over the Cayley-Dickson algebras" />
+<link rel="canonical" href="https://jfalcou.github.io/kyosu/" />
+<meta property="og:title" content="KYOSU - Complex Without Complexes" />
+<meta property="og:description" content="Kyosu gives complex numbers, quaternions and octonions one unified treatment of the Cayley-Dickson algebras over the reals, where a real is a float, a double, or a SIMD register." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://jfalcou.github.io/kyosu/" />
+<meta property="og:image" content="https://jfalcou.github.io/kyosu/card.png" />
+<meta property="og:site_name" content="KYOSU Documentation" />
+<meta property="og:locale" content="en_US" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="KYOSU - Complex Without Complexes" />
+<meta name="twitter:description" content="Kyosu gives complex numbers, quaternions and octonions one unified treatment of the Cayley-Dickson algebras over the reals, where a real is a float, a double, or a SIMD register." />
+<meta name="twitter:image" content="https://jfalcou.github.io/kyosu/card.png" />
+<title>kyosu: Testing KYOSU</title>
+<link rel="icon" href="logo.svg" type="image/x-icon" />
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="godbolt-config.js"></script>
+<script type="text/javascript" src="godbolt.js"></script>
+<script type="text/javascript" src="doxygen-awesome-fragment-copy-button.js"></script>
+<script type="text/javascript" src="doxygen-awesome-paragraph-link.js"></script>
+<script type="text/javascript" src="doxygen-awesome-tabs.js"></script>
+<script type="text/javascript" src="doxygen-awesome-darkmode-toggle.js"></script>
+<script type="text/javascript" src="highlight.min.js"></script>
+<script type="text/javascript" src="cmake.min.js"></script>
+<script type="text/javascript" src="copacabana.js"></script>
+<script type="text/javascript">
+  DoxygenAwesomeParagraphLink.init()
+  DoxygenAwesomeTabs.init()
+  DoxygenAwesomeDarkModeToggle.init()
+  DoxygenAwesomeFragmentCopyButton.init()
+  SendToGodbolt.init(GODBOLT_LIBRARIES, GODBOLT_COMPILER, GODBOLT_OPTIONS)
+  Copacabana.hideImplementationDefined()
+  Copacabana.highlight()
+</script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="text/javascript">
+window.MathJax = {
+  options: {
+    ignoreHtmlClass: 'tex2jax_ignore',
+    processHtmlClass: 'tex2jax_process'
+  }
+};
+</script>
+<script type="text/javascript" id="MathJax-script" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+<link href="doxygen-awesome.css" rel="stylesheet" type="text/css"/>
+<link href="doxygen-awesome-sidebar-only.css" rel="stylesheet" type="text/css"/>
+<link href="custom.css" rel="stylesheet" type="text/css"/>
+<link href="color.css" rel="stylesheet" type="text/css"/>
+</head>
+<body>
+<!--
+  SPDX-FileCopyrightText: Copacabana Project Contributors
+  SPDX-License-Identifier: BSL-1.0
+-->
+<a href="https://github.com/jfalcou/kyosu" class="github-corner" title="View source on GitHub" target="_blank">
+    <svg viewBox="0 0 72 72" width="40" height="40" style="position: absolute; top: 0; right: 0; z-index: 99;" aria-hidden="true">
+        <path d="M0 0H72V72Z"></path>
+        <text transform="translate(48 24) rotate(45)" fill="currentColor" font-size="15" font-weight="bold" text-anchor="middle" dominant-baseline="central">GitHub</text>
+    </svg></a>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectlogo"><a href="index.html"><img alt="Logo" src="logo.svg"/></a></td>
+  <td id="projectalign">
+   <div id="projectname">kyosu<span id="projectnumber">&#160;v0.1.0</span>
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Generated by Doxygen 1.16.1 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Search',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('testing.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Loading...</div>
+<div class="SRStatus" id="Searching">Searching...</div>
+<div class="SRStatus" id="NoMatches">No Matches</div>
+</div>
+</div>
+</div>
+</div>
+
+<div><div class="header">
+  <div class="headertitle"><div class="title">Testing KYOSU </div></div>
+</div><!--header-->
+<div class="contents">
+<div class="textblock"><p><a class="anchor" id="md__2____w_2kyosu_2kyosu_2doc_2testing"></a></p>
+<h1 class="doxsection"><a class="anchor" id="testing-run"></a>
+Running the tests</h1>
+<p>The tests build and run from the root of a <a class="el" href="setup.html#setup-git-clone" title="Git clone">repository clone</a>:</p>
+<div data-language="bash"></div><div class="fragment"><div class="line">cmake -S . -B build -G Ninja -DKYOSU_BUILD_TEST=ON -DCMAKE_CXX_FLAGS=&quot;-O0 -DEVE_NO_FORCEINLINE&quot;</div>
+<div class="line">cmake --build build --target unit.complex.acos.exe</div>
+<div class="line">ctest --test-dir build -R unit.complex.acos.exe</div>
+</div><!-- fragment --><p>The macro <span class="tt">EVE_NO_FORCEINLINE</span> turns off the forced inlining of the EVE functions, which would take most of the test compile time. The tests pass without this inlining.</p>
+<p>The tests are outside the default target, so <span class="tt">cmake --build build</span> alone builds none of them. Each source file has its own target, named after its path, and each directory has a target that builds every test below it:</p>
+<table class="markdownTable">
+<tr class="markdownTableHead">
+<th class="markdownTableHeadNone">Target  </th><th class="markdownTableHeadNone">Content  </th></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><span class="tt">kyosu-test</span>  </td><td class="markdownTableBodyNone">the unit tests and the documentation examples  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone"><span class="tt">unit.exe</span>  </td><td class="markdownTableBodyNone">the unit tests  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><span class="tt">unit.complex.exe</span>  </td><td class="markdownTableBodyNone">the unit tests on complex numbers  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone"><span class="tt">unit.quaternion.exe</span>  </td><td class="markdownTableBodyNone">the unit tests on quaternions  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><span class="tt">unit.function.exe</span>  </td><td class="markdownTableBodyNone">the unit tests of the functions on any algebra  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone"><span class="tt">unit.infra.exe</span>  </td><td class="markdownTableBodyNone">the unit tests of the types, the constants, and the traits  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><span class="tt">doc.exe</span>  </td><td class="markdownTableBodyNone">the documentation examples  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone"><span class="tt">doc.sqrt.exe</span>  </td><td class="markdownTableBodyNone">the example of one function, <span class="tt"><a class="el" href="group__kyosu__sqrt.html#gad49c5502cf9017f4d0bef533bb8f515c">kyosu::sqrt</a></span>  </td></tr>
+</table>
+<p>The targets <span class="tt">kyosu-test</span> and <span class="tt">unit.exe</span> take a long time to build. After a change to one function, only its test target has to be built.</p>
+<p>The test programs, the examples included, are written to <span class="tt">build/unit</span>. The command <span class="tt">ctest -R</span> runs the tests whose name matches a regular expression.</p>
+<h1 class="doxsection"><a class="anchor" id="testing-presets"></a>
+Presets</h1>
+<p>The presets in <span class="tt">CMakePresets.json</span> are the CI configurations. Each uses the Ninja generator and a build tree under <span class="tt">build/</span>, with <span class="tt">Debug</span> as the default configuration:</p>
+<table class="markdownTable">
+<tr class="markdownTableHead">
+<th class="markdownTableHeadNone">Preset  </th><th class="markdownTableHeadNone">Configuration  </th></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><span class="tt">gcc</span>, <span class="tt">clang</span>  </td><td class="markdownTableBodyNone">the compiler alone  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone"><span class="tt">gcc-avx2</span>, <span class="tt">clang-avx2</span>  </td><td class="markdownTableBodyNone">the compiler with AVX2 enabled  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><span class="tt">gcc-no-pch</span>  </td><td class="markdownTableBodyNone">the tests without the precompiled header, so that a missing include is an error  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone"><span class="tt">gcc-sanitize</span>, <span class="tt">clang-sanitize</span>  </td><td class="markdownTableBodyNone">AddressSanitizer and UndefinedBehaviorSanitizer  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><span class="tt">gcc-coverage</span>, <span class="tt">clang-coverage</span>  </td><td class="markdownTableBodyNone">the coverage instrumentation  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone"><span class="tt">clang-compile-cost</span>  </td><td class="markdownTableBodyNone">the compile cost of each test  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><span class="tt">gcc-bench</span>, <span class="tt">clang-bench</span>  </td><td class="markdownTableBodyNone">the benchmarks  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone"><span class="tt">gcc-demos</span>, <span class="tt">clang-demos</span>  </td><td class="markdownTableBodyNone">the interactive demos  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><span class="tt">clang-macos</span>, <span class="tt">clang-macos-libc++</span>  </td><td class="markdownTableBodyNone">macOS, with the default standard library and with libc++  </td></tr>
+</table>
+<div data-language="bash"></div><div class="fragment"><div class="line">cmake --preset gcc</div>
+<div class="line">cmake --build build/gcc --target unit.complex.acos.exe</div>
+<div class="line">ctest --preset gcc -R unit.complex.acos.exe</div>
+</div><!-- fragment --><p>Every build preset builds the target <span class="tt">kyosu-test</span>, except the demo presets, which build <span class="tt">kyosu-demos</span>. The Linux presets call <span class="tt">g++</span> and <span class="tt">clang++</span>. The CI runs them in its <a href="https://github.com/jfalcou/compilers">compilers image</a>.</p>
+<h1 class="doxsection"><a class="anchor" id="testing-options"></a>
+CMake options</h1>
+<p>The build takes these CMake options:</p>
+<table class="markdownTable">
+<tr class="markdownTableHead">
+<th class="markdownTableHeadNone">Option  </th><th class="markdownTableHeadNone">Default  </th><th class="markdownTableHeadNone">Effect  </th></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><span class="tt">KYOSU_BUILD_TEST</span>  </td><td class="markdownTableBodyNone"><span class="tt">ON</span> in the top-level project, <span class="tt">OFF</span> in a subproject  </td><td class="markdownTableBodyNone">adds the tests and the benchmarks  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone"><span class="tt">KYOSU_USE_PCH</span>  </td><td class="markdownTableBodyNone"><span class="tt">ON</span>  </td><td class="markdownTableBodyNone">builds the tests with a precompiled header  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><span class="tt">KYOSU_BUILD_DOCUMENTATION</span>  </td><td class="markdownTableBodyNone"><span class="tt">OFF</span>  </td><td class="markdownTableBodyNone">adds the target <span class="tt">kyosu-doxygen</span>  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone"><span class="tt">KYOSU_ENABLE_SANITIZERS</span>  </td><td class="markdownTableBodyNone"><span class="tt">OFF</span>  </td><td class="markdownTableBodyNone">builds the tests with ASan and UBSan  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><span class="tt">KYOSU_ENABLE_COVERAGE</span>  </td><td class="markdownTableBodyNone"><span class="tt">OFF</span>  </td><td class="markdownTableBodyNone">adds the target <span class="tt">kyosu-coverage-report</span>  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone"><span class="tt">KYOSU_COMPILE_COST</span>  </td><td class="markdownTableBodyNone"><span class="tt">OFF</span>  </td><td class="markdownTableBodyNone">measures the peak memory and the CPU time that each test takes to compile  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><span class="tt">KYOSU_BUILD_DEMOS</span>  </td><td class="markdownTableBodyNone"><span class="tt">OFF</span>  </td><td class="markdownTableBodyNone">adds the target <span class="tt">kyosu-demos</span>  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone"><span class="tt">KYOSU_EXTERNAL_DEPENDENCIES</span>  </td><td class="markdownTableBodyNone"><span class="tt">OFF</span>  </td><td class="markdownTableBodyNone">uses the installed dependencies, and <b>COPACABANA</b> from <span class="tt">COPACABANA_SOURCE_DIR</span>, without fetching them  </td></tr>
+</table>
+<p>Options are passed on the configure line, as in <span class="tt">cmake -S . -B build-sanitize -G Ninja -DKYOSU_ENABLE_SANITIZERS=ON</span>.</p>
+<h1 class="doxsection"><a class="anchor" id="testing-documentation"></a>
+Documentation</h1>
+<p>The target <span class="tt">kyosu-doxygen</span> writes the documentation in <span class="tt">build/doc</span>:</p>
+<div data-language="bash"></div><div class="fragment"><div class="line">cmake -S . -B build -G Ninja -DKYOSU_BUILD_TEST=OFF -DKYOSU_BUILD_DOCUMENTATION=ON</div>
+<div class="line">cmake --build build --target kyosu-doxygen</div>
+</div><!-- fragment --><p>The configure step downloads the EVE tag file, which gives the <span class="tt"><a class="elRef" href="https://jfalcou.github.io/eve/namespaceeve.html">eve</a>::</span> references their links. Without a network, these references are plain text, and a warning reports it.</p>
+<h1 class="doxsection"><a class="anchor" id="testing-layout"></a>
+Test layout</h1>
+<p>The <span class="tt">test</span> directory has four kinds of sources:</p>
+<ul>
+<li><span class="tt">test/unit</span>: each source file is a <a href="https://jfalcou.github.io/tts/">TTS</a> program, compiled to the test <span class="tt">unit.&lt;directory&gt;.&lt;file&gt;.exe</span>.</li>
+<li><span class="tt">test/doc</span>: each source file is a documentation example, compiled to the test <span class="tt">doc.&lt;file&gt;.exe</span>.</li>
+<li><span class="tt">test/benchmarks</span>: each source file is a benchmark, which the target <span class="tt">kyosu-bench</span> builds.</li>
+<li><span class="tt">test/integration</span>: the projects that the integration workflow builds. Each gets <b>KYOSU</b> in one of three ways: by CPM, by FetchContent, or as an installed package.</li>
+</ul>
+<p>A source file added to <span class="tt">test/unit</span>, <span class="tt">test/doc</span>, or <span class="tt">test/benchmarks</span> becomes a target at the next build, which collects the <span class="tt">.cpp</span> files of these directories again. A unit test source file begins with the license banner, as <span class="tt">test/unit/infra/version.cpp</span> does:</p>
+<div class="fragment"><div class="line"><span class="comment">//======================================================================================================================</span></div>
+<div class="line"><span class="comment">/*</span></div>
+<div class="line"><span class="comment">  SPDX-FileCopyrightText: KYOSU Project Contributors</span></div>
+<div class="line"><span class="comment">  SPDX-License-Identifier: BSL-1.0</span></div>
+<div class="line"><span class="comment">*/</span></div>
+<div class="line"><span class="comment">//======================================================================================================================</span></div>
+<div class="line"><span class="preprocessor">#include &lt;kyosu/kyosu.hpp&gt;</span></div>
+<div class="line"><span class="preprocessor">#include &lt;test.hpp&gt;</span></div>
+<div class="line"><span class="preprocessor">#include &lt;string_view&gt;</span></div>
+<div class="line"> </div>
+<div class="line">TTS_CASE(<span class="stringliteral">&quot;kyosu::version_type compares the major numbers, then the minor numbers&quot;</span>)</div>
+<div class="line">{</div>
+<div class="line">  TTS_CONSTEXPR_EXPECT((<a class="code hl_struct" href="structkyosu_1_1version__type.html">kyosu::version_type</a>{2, 9} &lt; <a class="code hl_struct" href="structkyosu_1_1version__type.html">kyosu::version_type</a>{3, 0}));</div>
+<div class="line">  TTS_CONSTEXPR_EXPECT((<a class="code hl_struct" href="structkyosu_1_1version__type.html">kyosu::version_type</a>{3, 0} &lt; <a class="code hl_struct" href="structkyosu_1_1version__type.html">kyosu::version_type</a>{3, 1}));</div>
+<div class="line">  TTS_CONSTEXPR_EXPECT((<a class="code hl_struct" href="structkyosu_1_1version__type.html">kyosu::version_type</a>{3, 1} &gt; <a class="code hl_struct" href="structkyosu_1_1version__type.html">kyosu::version_type</a>{3, 0}));</div>
+<div class="line">  TTS_CONSTEXPR_EXPECT((<a class="code hl_struct" href="structkyosu_1_1version__type.html">kyosu::version_type</a>{3, 0} == <a class="code hl_struct" href="structkyosu_1_1version__type.html">kyosu::version_type</a>{3, 0}));</div>
+<div class="line">  TTS_CONSTEXPR_EXPECT((<a class="code hl_struct" href="structkyosu_1_1version__type.html">kyosu::version_type</a>{3, 0} != <a class="code hl_struct" href="structkyosu_1_1version__type.html">kyosu::version_type</a>{3, 1}));</div>
+<div class="line">  TTS_CONSTEXPR_EXPECT((<a class="code hl_struct" href="structkyosu_1_1version__type.html">kyosu::version_type</a>{3, 0} &lt;= <a class="code hl_struct" href="structkyosu_1_1version__type.html">kyosu::version_type</a>{3, 0}));</div>
+<div class="line">  TTS_CONSTEXPR_EXPECT((<a class="code hl_struct" href="structkyosu_1_1version__type.html">kyosu::version_type</a>{3, 0} &gt;= <a class="code hl_struct" href="structkyosu_1_1version__type.html">kyosu::version_type</a>{3, 0}));</div>
+<div class="line">  TTS_CONSTEXPR_EXPECT_NOT((<a class="code hl_struct" href="structkyosu_1_1version__type.html">kyosu::version_type</a>{3, 0} &lt; <a class="code hl_struct" href="structkyosu_1_1version__type.html">kyosu::version_type</a>{2, 9}));</div>
+<div class="line">  TTS_CONSTEXPR_EXPECT_NOT((<a class="code hl_struct" href="structkyosu_1_1version__type.html">kyosu::version_type</a>{3, 0} &gt;= <a class="code hl_struct" href="structkyosu_1_1version__type.html">kyosu::version_type</a>{3, 1}));</div>
+<div class="line">};</div>
+<div class="line"> </div>
+<div class="line">TTS_CASE(<span class="stringliteral">&quot;kyosu::version equals 0.1&quot;</span>)</div>
+<div class="line">{</div>
+<div class="line">  TTS_CONSTEXPR_EXPECT((<a class="code hl_variable" href="group__kyosu__version.html#ga388fa63f6639fe9a92973535f548a719">kyosu::version</a> == <a class="code hl_struct" href="structkyosu_1_1version__type.html">kyosu::version_type</a>{0, 1}));</div>
+<div class="line">};</div>
+<div class="line"> </div>
+<div class="line">TTS_CASE(<span class="stringliteral">&quot;kyosu::codename is empty before the first release&quot;</span>)</div>
+<div class="line">{</div>
+<div class="line">  TTS_CONSTEXPR_EXPECT((std::string_view(<a class="code hl_variable" href="group__kyosu__codename.html#gaa289ee8afda44499a68bcedc1310cf48">kyosu::codename</a>) == <span class="stringliteral">&quot;&quot;</span>));</div>
+<div class="line">};</div>
+<div class="ttc" id="agroup__kyosu__codename_html_gaa289ee8afda44499a68bcedc1310cf48"><div class="ttname"><a href="group__kyosu__codename.html#gaa289ee8afda44499a68bcedc1310cf48">kyosu::codename</a></div><div class="ttdeci">constexpr char const  * codename</div><div class="ttdef"><b>Definition</b> version.hpp:45</div></div>
+<div class="ttc" id="agroup__kyosu__version_html_ga388fa63f6639fe9a92973535f548a719"><div class="ttname"><a href="group__kyosu__version.html#ga388fa63f6639fe9a92973535f548a719">kyosu::version</a></div><div class="ttdeci">constexpr version_type version</div><div class="ttdef"><b>Definition</b> version.hpp:41</div></div>
+<div class="ttc" id="astructkyosu_1_1version__type_html"><div class="ttname"><a href="structkyosu_1_1version__type.html">kyosu::version_type</a></div><div class="ttdoc">Library version number.</div><div class="ttdef"><b>Definition</b> version.hpp:28</div></div>
+</div><!-- fragment --> </div></div><!-- contents -->
+</div><!-- PageDoc -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!--
+  SPDX-FileCopyrightText: Copacabana Project Contributors
+  SPDX-License-Identifier: BSL-1.0
+-->
+<!-- HTML footer for doxygen 1.8.20-->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+  </ul>
+</div>
+</div> <!-- DOXYSTRAP RELATED -->
+</div> <!-- DOXYSTRAP RELATED -->
+</div> <!-- DOXYSTRAP RELATED -->
+</div> <!-- DOXYSTRAP RELATED -->
+</div> <!-- DOXYSTRAP RELATED -->
+</body>
+</html>

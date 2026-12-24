@@ -25,7 +25,7 @@
 var NAVTREE =
 [
   [ "kyosu", "index.html", [
-    [ "SIMD-Aware Cayley-Dickson Algebras", "index.html", "index" ],
+    [ "Introduction", "index.html", "index" ],
     [ "Getting Started", "setup.html", [
       [ "Installation", "setup.html", null ],
       [ "Number types", "tutorial-complex.html", [
@@ -39,29 +39,30 @@ var NAVTREE =
         [ "Options", "tutorial-options.html", null ]
       ] ]
     ] ],
-    [ "Reference Documentation", "group__kyosu__types.html", [
-      [ "Types", "group__kyosu__types.html", null ],
-      [ "Constants", "group__kyosu__constants.html", null ],
-      [ "Functions", "group__kyosu__functions.html", [
-        [ "Algebra-agnostic", "group__kyosu__agnostic.html", null ],
-        [ "Complex-specific", "group__kyosu__complex.html", null ],
-        [ "Quaternion-specific", "group__kyosu__quaternion.html", null ]
-      ] ],
-      [ "Traits", "group__kyosu__traits.html", null ],
-      [ "Concept List", "concepts.html", "concepts" ]
+    [ "Reference API", "group__kyosu__types.html", [
+      [ "User Documentation", "topics.html", "topics" ],
+      [ "Concepts", "concepts.html", "concepts" ]
     ] ],
-    [ "Informations", "math_background.html", [
+    [ "Developer Documentation", "testing.html", [
+      [ "Testing KYOSU", "testing.html", null ],
+      [ "Contributing", "contributing.html", null ]
+    ] ],
+    [ "Rationale", "math_background.html", [
       [ "Mathematical Background", "math_background.html", null ],
-      [ "Bibliography", "biblio.html", null ],
+      [ "Bibliography", "bibliography.html", null ]
+    ] ],
+    [ "Informations", "changelog.html", [
       [ "Changelog", "changelog.html", null ],
-      [ "Licence", "licence.html", null ]
+      [ "License", "license.html", null ]
     ] ]
   ] ]
 ];
 
 var NAVTREEINDEX =
 [
-"biblio.html"
+"bibliography.html",
+"group__kyosu__is__not__equal.html",
+"structkyosu_1_1cayley__dickson.html#a9d07b77689324f9020a2318a8ae3d2c1"
 ];
 
 var SYNCONMSG = 'click to disable panel synchronization';

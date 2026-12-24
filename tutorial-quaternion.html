@@ -1,3 +1,7 @@
+<!--
+  SPDX-FileCopyrightText: Copacabana Project Contributors
+  SPDX-License-Identifier: BSL-1.0
+-->
 <!-- HTML header for doxygen 1.16.1-->
 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en-US">
@@ -6,9 +10,12 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.16.1"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
+<!--
+  SPDX-FileCopyrightText: KYOSU Project Contributors
+  SPDX-License-Identifier: BSL-1.0
+-->
 <meta name="description" content="SIMD-aware complex numbers, quaternions and octonions over the Cayley-Dickson algebras" />
 <link rel="canonical" href="https://jfalcou.github.io/kyosu/" />
-<link rel="icon" type="image/svg+xml" href="/logo.svg" />
 <meta property="og:title" content="KYOSU - Complex Without Complexes" />
 <meta property="og:description" content="Kyosu gives complex numbers, quaternions and octonions one unified treatment of the Cayley-Dickson algebras over the reals, where a real is a float, a double, or a SIMD register." />
 <meta property="og:type" content="website" />
@@ -21,6 +28,7 @@
 <meta name="twitter:description" content="Kyosu gives complex numbers, quaternions and octonions one unified treatment of the Cayley-Dickson algebras over the reals, where a real is a float, a double, or a SIMD register." />
 <meta name="twitter:image" content="https://jfalcou.github.io/kyosu/card.png" />
 <title>kyosu: Quaternions</title>
+<link rel="icon" href="logo.svg" type="image/x-icon" />
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -29,12 +37,14 @@
 <script type="text/javascript" src="doxygen-awesome-fragment-copy-button.js"></script>
 <script type="text/javascript" src="doxygen-awesome-paragraph-link.js"></script>
 <script type="text/javascript" src="doxygen-awesome-tabs.js"></script>
+<script type="text/javascript" src="doxygen-awesome-darkmode-toggle.js"></script>
 <script type="text/javascript" src="highlight.min.js"></script>
 <script type="text/javascript" src="cmake.min.js"></script>
 <script type="text/javascript" src="copacabana.js"></script>
 <script type="text/javascript">
   DoxygenAwesomeParagraphLink.init()
   DoxygenAwesomeTabs.init()
+  DoxygenAwesomeDarkModeToggle.init()
   DoxygenAwesomeFragmentCopyButton.init()
   SendToGodbolt.init(GODBOLT_LIBRARIES, GODBOLT_COMPILER, GODBOLT_OPTIONS)
   Copacabana.hideImplementationDefined()
@@ -47,13 +57,15 @@
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
-<script type="text/x-mathjax-config">
-MathJax.Hub.Config({
-  extensions: ["tex2jax.js"],
-  jax: ["input/TeX","output/HTML-CSS"],
-});
+<script type="text/javascript">
+window.MathJax = {
+  options: {
+    ignoreHtmlClass: 'tex2jax_ignore',
+    processHtmlClass: 'tex2jax_process'
+  }
+};
 </script>
-<script type="text/javascript" async="async" src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.1/MathJax.js"></script>
+<script type="text/javascript" id="MathJax-script" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"></script>
 <link href="doxygen.css" rel="stylesheet" type="text/css" />
 <link href="doxygen-awesome.css" rel="stylesheet" type="text/css"/>
 <link href="doxygen-awesome-sidebar-only.css" rel="stylesheet" type="text/css"/>
@@ -61,10 +73,15 @@ MathJax.Hub.Config({
 <link href="color.css" rel="stylesheet" type="text/css"/>
 </head>
 <body>
+<!--
+  SPDX-FileCopyrightText: Copacabana Project Contributors
+  SPDX-License-Identifier: BSL-1.0
+-->
 <a href="https://github.com/jfalcou/kyosu" class="github-corner" title="View source on GitHub" target="_blank">
-    <svg viewBox="0 0 250 250" width="40" height="40" style="position: absolute; top: 0; border: 0; right: 0; z-index: 99;" aria-hidden="true">
-    <path d="M0,0 L115,115 L130,115 L142,142 L250,250 L250,0 Z"></path><path d="M128.3,109.0 C113.8,99.7 119.0,89.6 119.0,89.6 C122.0,82.7 120.5,78.6 120.5,78.6 C119.2,72.0 123.4,76.3 123.4,76.3 C127.3,80.9 125.5,87.3 125.5,87.3 C122.9,97.6 130.6,101.9 134.4,103.2" fill="currentColor" style="transform-origin: 130px 106px;" class="octo-arm"></path><path d="M115.0,115.0 C114.9,115.1 118.7,116.5 119.8,115.4 L133.7,101.6 C136.9,99.2 139.9,98.4 142.2,98.6 C133.8,88.0 127.5,74.4 143.8,58.0 C148.5,53.4 154.0,51.2 159.7,51.0 C160.3,49.4 163.2,43.6 171.4,40.1 C171.4,40.1 176.1,42.5 178.8,56.2 C183.1,58.6 187.2,61.8 190.9,65.4 C194.5,69.0 197.7,73.2 200.1,77.6 C213.8,80.2 216.3,84.9 216.3,84.9 C212.7,93.1 206.9,96.0 205.4,96.6 C205.1,102.4 203.0,107.8 198.3,112.5 C181.9,128.9 168.3,122.5 157.7,114.1 C157.9,116.9 156.7,120.9 152.7,124.9 L141.0,136.5 C139.8,137.7 141.6,141.9 141.8,141.8 Z" fill="currentColor" class="octo-body"></path></svg></a>
-<style>.github-corner:hover .octo-arm{animation:octocat-wave 560ms ease-in-out}@keyframes octocat-wave{0%,100%{transform:rotate(0)}20%,60%{transform:rotate(-25deg)}40%,80%{transform:rotate(10deg)}}@media (max-width:500px){.github-corner:hover .octo-arm{animation:none}.github-corner .octo-arm{animation:octocat-wave 560ms ease-in-out}}</style>
+    <svg viewBox="0 0 72 72" width="40" height="40" style="position: absolute; top: 0; right: 0; z-index: 99;" aria-hidden="true">
+        <path d="M0 0H72V72Z"></path>
+        <text transform="translate(48 24) rotate(45)" fill="currentColor" font-size="15" font-weight="bold" text-anchor="middle" dominant-baseline="central">GitHub</text>
+    </svg></a>
 <div id="top"><!-- do not remove this div, it is closed by doxygen! -->
 <div id="titlearea">
 <table cellspacing="0" cellpadding="0">
@@ -74,7 +91,6 @@ MathJax.Hub.Config({
   <td id="projectalign">
    <div id="projectname">kyosu<span id="projectnumber">&#160;v0.1.0</span>
    </div>
-   <div id="projectbrief">Complex Without Complexes</div>
   </td>
  </tr>
  </tbody>
@@ -138,8 +154,9 @@ $(function(){initNavTree('tutorial-quaternion.html','',''); });
   <div class="headertitle"><div class="title">Quaternions </div></div>
 </div><!--header-->
 <div class="contents">
-<div class="textblock"><p>A quaternion is a number with four real components, written \(a + bi + cj + dk\) on the basis \(1, i, j, k\), whose product extends the complex product with \(i^2 = j^2 = k^2 = ijk = -1\). In the <a class="el" href="math_background.html" title="Mathematics of Cayley-Dickson Algebras">Cayley-Dickson construction</a> it is a pair of complex numbers. <b>KYOSU</b> represents it by <span class="tt"><a class="el" href="group__kyosu__quaternion__t.html#ga43659263f005aec8e7e223b889004a22">kyosu::quaternion_t</a>&lt;T&gt;</span>.</p>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md36"></a>
+<div class="textblock"><p><a class="anchor" id="md__2____w_2kyosu_2kyosu_2doc_2tutorial_203-quaternion"></a></p>
+<p>A quaternion is a number with four real components, and the quaternion product extends the complex product. A quaternion is written \(a + bi + cj + dk\) in the basis \(1, i, j, k\), with \(i^2 = j^2 = k^2 = ijk = -1\). In the <a class="el" href="math_background.html" title="Mathematics of Cayley-Dickson Algebras">Cayley-Dickson construction</a> it is a pair of complex numbers. <b>KYOSU</b> represents it by <span class="tt"><a class="el" href="group__kyosu__quaternion__t.html#gac5346b943b4a79d5ee50b67c34c2f0ec">kyosu::quaternion_t</a>&lt;T&gt;</span>.</p>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md59"></a>
 Construction and functions</h1>
 <p>A quaternion is built from its four components:</p>
 <div class="fragment"><div class="line"><span class="preprocessor">#include &lt;iostream&gt;</span></div>
@@ -147,25 +164,21 @@ Construction and functions</h1>
 <div class="line"> </div>
 <div class="line"><span class="keywordtype">int</span> main()</div>
 <div class="line">{</div>
-<div class="line">  <span class="keyword">auto</span> q = <a class="code hl_typedef" href="group__kyosu__quaternion__t.html#ga43659263f005aec8e7e223b889004a22">kyosu::quaternion_t&lt;double&gt;</a>(1., 2., 3., 4.);</div>
+<div class="line">  <span class="keyword">auto</span> q = <a class="code hl_typedef" href="group__kyosu__quaternion__t.html#gac5346b943b4a79d5ee50b67c34c2f0ec">kyosu::quaternion_t&lt;double&gt;</a>(1., 2., 3., 4.);</div>
 <div class="line"> </div>
-<div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;q          = &quot;</span> &lt;&lt; q                  &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
-<div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;abs(q)     = &quot;</span> &lt;&lt; <a class="code hl_variable" href="group__kyosu__abs.html#gac70344c81b5cf55a5257cf54c6e6cb18">kyosu::abs</a>(q)      &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
-<div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;conj(q)    = &quot;</span> &lt;&lt; <a class="code hl_variable" href="group__kyosu__conj.html#ga7e324b44c677cab7cf646a1cb87e9405">kyosu::conj</a>(q)     &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
-<div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;rec(q)     = &quot;</span> &lt;&lt; <a class="code hl_variable" href="group__kyosu__rec.html#ga8eac9efc63807af3af63afdc1df00785">kyosu::rec</a>(q)      &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
-<div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;pure(q)    = &quot;</span> &lt;&lt; <a class="code hl_variable" href="group__kyosu__pure.html#gab1c81e9ddeb944ba56779a613452909b">kyosu::pure</a>(q)     &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
-<div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;log(q)     = &quot;</span> &lt;&lt; <a class="code hl_variable" href="group__kyosu__log.html#gabc0fe7e42be704597604cc8dec55f4ae">kyosu::log</a>(q)      &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
-<div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;sqrt(q)    = &quot;</span> &lt;&lt; <a class="code hl_variable" href="group__kyosu__sqrt.html#ga2281638c0373dd457ae6394e159a0010">kyosu::sqrt</a>(q)     &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
+<div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;q          = &quot;</span> &lt;&lt; q &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
+<div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;abs(q)     = &quot;</span> &lt;&lt; <a class="code hl_variable" href="group__kyosu__abs.html#ga07f36f89f90af71fe90878cf006bcec1">kyosu::abs</a>(q) &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
+<div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;conj(q)    = &quot;</span> &lt;&lt; <a class="code hl_variable" href="group__kyosu__conj.html#ga200523d00c004ea4c44a62f24642f115">kyosu::conj</a>(q) &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
+<div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;rec(q)     = &quot;</span> &lt;&lt; <a class="code hl_variable" href="group__kyosu__rec.html#ga7b1d6a9049864b2c2377eb2e1b447b25">kyosu::rec</a>(q) &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
+<div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;pure(q)    = &quot;</span> &lt;&lt; <a class="code hl_variable" href="group__kyosu__pure.html#ga37bba2f84782689e47a7a96e91942d1d">kyosu::pure</a>(q) &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
+<div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;log(q)     = &quot;</span> &lt;&lt; <a class="code hl_variable" href="group__kyosu__log.html#ga8fc79cddaf2800cdfe9092121697bc84">kyosu::log</a>(q) &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
+<div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;sqrt(q)    = &quot;</span> &lt;&lt; <a class="code hl_variable" href="group__kyosu__sqrt.html#gad49c5502cf9017f4d0bef533bb8f515c">kyosu::sqrt</a>(q) &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
 <div class="line">}</div>
-<div class="ttc" id="agroup__kyosu__abs_html_gac70344c81b5cf55a5257cf54c6e6cb18"><div class="ttname"><a href="group__kyosu__abs.html#gac70344c81b5cf55a5257cf54c6e6cb18">kyosu::abs</a></div><div class="ttdeci">constexpr auto abs</div><div class="ttdef"><b>Definition</b> abs.hpp:71</div></div>
-<div class="ttc" id="agroup__kyosu__conj_html_ga7e324b44c677cab7cf646a1cb87e9405"><div class="ttname"><a href="group__kyosu__conj.html#ga7e324b44c677cab7cf646a1cb87e9405">kyosu::conj</a></div><div class="ttdeci">constexpr auto conj</div><div class="ttdef"><b>Definition</b> conj.hpp:66</div></div>
-<div class="ttc" id="agroup__kyosu__log_html_gabc0fe7e42be704597604cc8dec55f4ae"><div class="ttname"><a href="group__kyosu__log.html#gabc0fe7e42be704597604cc8dec55f4ae">kyosu::log</a></div><div class="ttdeci">constexpr auto log</div><div class="ttdef"><b>Definition</b> log.hpp:102</div></div>
-<div class="ttc" id="agroup__kyosu__pure_html_gab1c81e9ddeb944ba56779a613452909b"><div class="ttname"><a href="group__kyosu__pure.html#gab1c81e9ddeb944ba56779a613452909b">kyosu::pure</a></div><div class="ttdeci">constexpr auto pure</div><div class="ttdef"><b>Definition</b> pure.hpp:59</div></div>
-<div class="ttc" id="agroup__kyosu__quaternion__t_html_ga43659263f005aec8e7e223b889004a22"><div class="ttname"><a href="group__kyosu__quaternion__t.html#ga43659263f005aec8e7e223b889004a22">kyosu::quaternion_t</a></div><div class="ttdeci">as_cayley_dickson_n_t&lt; 4, T &gt; quaternion_t</div><div class="ttdef"><b>Definition</b> quaternion.hpp:24</div></div>
-<div class="ttc" id="agroup__kyosu__rec_html_ga8eac9efc63807af3af63afdc1df00785"><div class="ttname"><a href="group__kyosu__rec.html#ga8eac9efc63807af3af63afdc1df00785">kyosu::rec</a></div><div class="ttdeci">constexpr auto rec</div><div class="ttdef"><b>Definition</b> rec.hpp:76</div></div>
-<div class="ttc" id="agroup__kyosu__sqrt_html_ga2281638c0373dd457ae6394e159a0010"><div class="ttname"><a href="group__kyosu__sqrt.html#ga2281638c0373dd457ae6394e159a0010">kyosu::sqrt</a></div><div class="ttdeci">constexpr auto sqrt</div><div class="ttdef"><b>Definition</b> sqrt.hpp:105</div></div>
-</div><!-- fragment --><p><a class="el" href="group__kyosu__rec.html#ga8eac9efc63807af3af63afdc1df00785">kyosu::rec</a> returns the inverse, the conjugate divided by the squared modulus. The arithmetic, the equality, the componentwise predicates, and the functions of the complex numbers also apply to a quaternion, with the same API.</p>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md37"></a>
+</div><!-- fragment --><p><a class="el" href="group__kyosu__rec.html#ga7b1d6a9049864b2c2377eb2e1b447b25">kyosu::rec</a> returns the inverse, the conjugate divided by the squared modulus. Arithmetic, equality, and the componentwise predicates also apply to quaternions. Most functions on complex numbers also accept a quaternion, under the same name.</p>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md60"></a>
+Constants</h1>
+<p>A constant is called with the type of its value, wrapped as <span class="tt">as&lt;T&gt;()</span>: <span class="tt"><a class="el" href="group__kyosu__i.html#ga482046ef266667314bd166633d342ae1">kyosu::i</a>(<a class="elRef" href="https://jfalcou.github.io/eve/structeve_1_1as.html">kyosu::as</a>&lt;q_t&gt;())</span> is \(i\) as a <span class="tt">q_t</span>, and <span class="tt"><a class="elRef" href="https://jfalcou.github.io/eve/group__eve__math__constants.html#gad32687fc782ada2bb223abb7722ac694">eve::pi</a>(<a class="elRef" href="https://jfalcou.github.io/eve/structeve_1_1as.html">eve::as</a>&lt;double&gt;())</span> is \(\pi\) as a <span class="tt">double</span>. <span class="tt"><a class="elRef" href="https://jfalcou.github.io/eve/structeve_1_1as.html">eve::as</a>(0.0)</span> deduces the same type from a value.</p>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md61"></a>
 Noncommutativity</h1>
 <p>The product depends on the <a href="https://en.wikipedia.org/wiki/Quaternion#Multiplication_of_basis_elements">order of its operands</a>: \(ij = k\) while \(ji = -k\).</p>
 <div class="fragment"><div class="line"><span class="preprocessor">#include &lt;iostream&gt;</span></div>
@@ -173,62 +186,57 @@ Noncommutativity</h1>
 <div class="line"> </div>
 <div class="line"><span class="keywordtype">int</span> main()</div>
 <div class="line">{</div>
-<div class="line">  <span class="keyword">using </span>q_t = <a class="code hl_typedef" href="group__kyosu__quaternion__t.html#ga43659263f005aec8e7e223b889004a22">kyosu::quaternion_t&lt;double&gt;</a>;</div>
+<div class="line">  <span class="keyword">using </span>q_t = <a class="code hl_typedef" href="group__kyosu__quaternion__t.html#gac5346b943b4a79d5ee50b67c34c2f0ec">kyosu::quaternion_t&lt;double&gt;</a>;</div>
 <div class="line"> </div>
-<div class="line">  <span class="keyword">auto</span> i = <a class="code hl_variable" href="group__kyosu__i.html#gaa17b17c2202168c33700e95ccce7322d">kyosu::i</a>(<a class="code hl_structRef" href="https://jfalcou.github.io/eve/structeve_1_1as.html">kyosu::as&lt;q_t&gt;</a>());</div>
-<div class="line">  <span class="keyword">auto</span> j = <a class="code hl_variable" href="group__kyosu__j.html#gad984a2daa62e2ee33ee4577d87cb0533">kyosu::j</a>(<a class="code hl_structRef" href="https://jfalcou.github.io/eve/structeve_1_1as.html">kyosu::as&lt;q_t&gt;</a>());</div>
+<div class="line">  <span class="keyword">auto</span> <a class="code hl_variable" href="group__kyosu__i.html#ga482046ef266667314bd166633d342ae1">i</a> = <a class="code hl_variable" href="group__kyosu__i.html#ga482046ef266667314bd166633d342ae1">kyosu::i</a>(<a class="code hl_structRef" href="https://jfalcou.github.io/eve/structeve_1_1as.html">kyosu::as&lt;q_t&gt;</a>());</div>
+<div class="line">  <span class="keyword">auto</span> <a class="code hl_variable" href="group__kyosu__j.html#gad033e91d77e6d275e6aa9b966be51d84">j</a> = <a class="code hl_variable" href="group__kyosu__j.html#gad033e91d77e6d275e6aa9b966be51d84">kyosu::j</a>(<a class="code hl_structRef" href="https://jfalcou.github.io/eve/structeve_1_1as.html">kyosu::as&lt;q_t&gt;</a>());</div>
 <div class="line"> </div>
-<div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;i * j = &quot;</span> &lt;&lt; i * j &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
-<div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;j * i = &quot;</span> &lt;&lt; j * i &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
+<div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;i * j = &quot;</span> &lt;&lt; <a class="code hl_variable" href="group__kyosu__i.html#ga482046ef266667314bd166633d342ae1">i</a> * <a class="code hl_variable" href="group__kyosu__j.html#gad033e91d77e6d275e6aa9b966be51d84">j</a> &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
+<div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;j * i = &quot;</span> &lt;&lt; <a class="code hl_variable" href="group__kyosu__j.html#gad033e91d77e6d275e6aa9b966be51d84">j</a> * <a class="code hl_variable" href="group__kyosu__i.html#ga482046ef266667314bd166633d342ae1">i</a> &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
 <div class="line"> </div>
 <div class="line">  <span class="keyword">auto</span> a = q_t(1., 2., 3., 4.);</div>
 <div class="line">  <span class="keyword">auto</span> b = q_t(0., 1., 0., 1.);</div>
 <div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;a * b = &quot;</span> &lt;&lt; a * b &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
 <div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;b * a = &quot;</span> &lt;&lt; b * a &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
 <div class="line">}</div>
-<div class="ttc" id="agroup__kyosu__i_html_gaa17b17c2202168c33700e95ccce7322d"><div class="ttname"><a href="group__kyosu__i.html#gaa17b17c2202168c33700e95ccce7322d">kyosu::i</a></div><div class="ttdeci">constexpr auto i</div><div class="ttdef"><b>Definition</b> i.hpp:67</div></div>
-<div class="ttc" id="agroup__kyosu__j_html_gad984a2daa62e2ee33ee4577d87cb0533"><div class="ttname"><a href="group__kyosu__j.html#gad984a2daa62e2ee33ee4577d87cb0533">kyosu::j</a></div><div class="ttdeci">constexpr auto j</div><div class="ttdef"><b>Definition</b> j.hpp:73</div></div>
-<div class="ttc" id="astructeve_1_1as_html"><div class="ttname"><a href="https://jfalcou.github.io/eve/structeve_1_1as.html">eve::as</a></div></div>
-</div><!-- fragment --><p>The products \(ab\) and \(ba\) have the same real part and different pure parts.</p>
-<p>A constant is called with the type of its value, wrapped as <span class="tt">as&lt;T&gt;()</span>: <span class="tt"><a class="el" href="group__kyosu__i.html#gaa17b17c2202168c33700e95ccce7322d">kyosu::i</a>(<a class="elRef" href="https://jfalcou.github.io/eve/structeve_1_1as.html">kyosu::as</a>&lt;q_t&gt;())</span> is \(i\) as a <span class="tt">q_t</span>, and <span class="tt"><a class="elRef" href="https://jfalcou.github.io/eve/group__eve__math__constants.html#gad32687fc782ada2bb223abb7722ac694">eve::pi</a>(<a class="elRef" href="https://jfalcou.github.io/eve/structeve_1_1as.html">eve::as</a>&lt;double&gt;())</span> is \(\pi\) as a <span class="tt">double</span>. <span class="tt"><a class="elRef" href="https://jfalcou.github.io/eve/structeve_1_1as.html">eve::as</a>(0.0)</span> deduces the same type from a value.</p>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md38"></a>
+</div><!-- fragment --><p>The products \(ab\) and \(ba\) have the same real part, while their pure parts differ in general.</p>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md62"></a>
 Divisions</h1>
-<p>Since the product does not commute, \(ab^{-1}\) and \(b^{-1}a\) differ, and both divisions exist:</p>
+<p>Since the product does not commute, \(ab^{-1}\) and \(b^{-1}a\) differ in general, and both divisions exist:</p>
 <ul>
 <li><span class="tt">a / b</span> is \(ab^{-1}\), the solution of \(xb = a\),</li>
-<li><span class="tt"><a class="el" href="group__kyosu__ldiv.html#ga4842daf39053c0a08fa68cd1850558e1">kyosu::ldiv(b, a)</a></span> is \(b^{-1}a\), the solution of \(bx = a\).</li>
+<li><span class="tt"><a class="el" href="group__kyosu__ldiv.html#ga613b33d441ed8fff9463faca2726b24b">kyosu::ldiv(b, a)</a></span> is \(b^{-1}a\), the solution of \(bx = a\).</li>
 </ul>
 <div class="fragment"><div class="line"><span class="preprocessor">#include &lt;iostream&gt;</span></div>
 <div class="line"><span class="preprocessor">#include &lt;kyosu/kyosu.hpp&gt;</span></div>
 <div class="line"> </div>
 <div class="line"><span class="keywordtype">int</span> main()</div>
 <div class="line">{</div>
-<div class="line">  <span class="keyword">using </span>q_t = <a class="code hl_typedef" href="group__kyosu__quaternion__t.html#ga43659263f005aec8e7e223b889004a22">kyosu::quaternion_t&lt;double&gt;</a>;</div>
+<div class="line">  <span class="keyword">using </span>q_t = <a class="code hl_typedef" href="group__kyosu__quaternion__t.html#gac5346b943b4a79d5ee50b67c34c2f0ec">kyosu::quaternion_t&lt;double&gt;</a>;</div>
 <div class="line">  <span class="keyword">auto</span> a = q_t(1., 2., 3., 4.);</div>
 <div class="line">  <span class="keyword">auto</span> b = q_t(0., 1., 0., 1.);</div>
 <div class="line"> </div>
-<div class="line">  <span class="keyword">auto</span> right = a / b;              <span class="comment">// solves x * b == a</span></div>
-<div class="line">  <span class="keyword">auto</span> left  = <a class="code hl_variable" href="group__kyosu__ldiv.html#ga4842daf39053c0a08fa68cd1850558e1">kyosu::ldiv</a>(b, a);  <span class="comment">// solves b * x == a</span></div>
+<div class="line">  <span class="keyword">auto</span> <a class="code hl_variableRef" href="https://jfalcou.github.io/eve/group__eve__core__decorators.html#gab5e572fda344a8c912d08dd9331165be">right</a> = a / b;            <span class="comment">// solves x * b == a</span></div>
+<div class="line">  <span class="keyword">auto</span> <a class="code hl_variableRef" href="https://jfalcou.github.io/eve/group__eve__core__decorators.html#gaeb2797ca4b0926a5ae0e0e962693223c">left</a> = <a class="code hl_variable" href="group__kyosu__ldiv.html#ga613b33d441ed8fff9463faca2726b24b">kyosu::ldiv</a>(b, a); <span class="comment">// solves b * x == a</span></div>
 <div class="line"> </div>
-<div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;a / b       = &quot;</span> &lt;&lt; right &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
-<div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;ldiv(b, a)  = &quot;</span> &lt;&lt; left  &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
+<div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;a / b       = &quot;</span> &lt;&lt; <a class="code hl_variableRef" href="https://jfalcou.github.io/eve/group__eve__core__decorators.html#gab5e572fda344a8c912d08dd9331165be">right</a> &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
+<div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;ldiv(b, a)  = &quot;</span> &lt;&lt; <a class="code hl_variableRef" href="https://jfalcou.github.io/eve/group__eve__core__decorators.html#gaeb2797ca4b0926a5ae0e0e962693223c">left</a> &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
 <div class="line"> </div>
 <div class="line">  <span class="comment">// Each solves its own equation.</span></div>
-<div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;right * b   = &quot;</span> &lt;&lt; right * b &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
-<div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;b * left    = &quot;</span> &lt;&lt; b * left  &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
+<div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;right * b   = &quot;</span> &lt;&lt; <a class="code hl_variableRef" href="https://jfalcou.github.io/eve/group__eve__core__decorators.html#gab5e572fda344a8c912d08dd9331165be">right</a> * b &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
+<div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;b * left    = &quot;</span> &lt;&lt; b * <a class="code hl_variableRef" href="https://jfalcou.github.io/eve/group__eve__core__decorators.html#gaeb2797ca4b0926a5ae0e0e962693223c">left</a> &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
 <div class="line">}</div>
-<div class="ttc" id="agroup__kyosu__ldiv_html_ga4842daf39053c0a08fa68cd1850558e1"><div class="ttname"><a href="group__kyosu__ldiv.html#ga4842daf39053c0a08fa68cd1850558e1">kyosu::ldiv</a></div><div class="ttdeci">constexpr auto ldiv</div><div class="ttdef"><b>Definition</b> ldiv.hpp:93</div></div>
-</div><!-- fragment --><p>The two quotients differ, and each, multiplied by \(b\) on the side of its equation, gives back \(a\).</p>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md39"></a>
+</div><!-- fragment --><p>The two quotients differ. The product <span class="tt">(a / b) * b</span> gives back \(a\), which is also the value of <span class="tt">b * <a class="el" href="group__kyosu__ldiv.html#ga613b33d441ed8fff9463faca2726b24b">kyosu::ldiv(b, a)</a></span>.</p>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md63"></a>
 Mixed operands</h1>
-<p>A complex number is a quaternion whose last two components are zero, and a real is a quaternion whose three imaginary parts are zero. An expression mixing dimensions returns the larger one, with the missing components at zero:</p>
+<p>A complex number is a quaternion whose last two components are zero, while a real is a quaternion whose three imaginary parts are zero. The result of an operation on operands of different dimensions has the largest dimension. The components that the smaller operand lacks are taken as zero:</p>
 <div class="fragment"><div class="line"><span class="preprocessor">#include &lt;iostream&gt;</span></div>
 <div class="line"><span class="preprocessor">#include &lt;kyosu/kyosu.hpp&gt;</span></div>
 <div class="line"> </div>
 <div class="line"><span class="keywordtype">int</span> main()</div>
 <div class="line">{</div>
-<div class="line">  <span class="keyword">auto</span> c = <a class="code hl_typedef" href="group__kyosu__complex__t.html#ga10a5d4f4bdbbbc385c544fb41c7d628e">kyosu::complex_t&lt;double&gt;</a>(1., 2.);</div>
-<div class="line">  <span class="keyword">auto</span> q = <a class="code hl_typedef" href="group__kyosu__quaternion__t.html#ga43659263f005aec8e7e223b889004a22">kyosu::quaternion_t&lt;double&gt;</a>(1., 2., 3., 4.);</div>
+<div class="line">  <span class="keyword">auto</span> c = <a class="code hl_typedef" href="group__kyosu__complex__t.html#gaaf28d9e820c913900721fd76f1294ba0">kyosu::complex_t&lt;double&gt;</a>(1., 2.);</div>
+<div class="line">  <span class="keyword">auto</span> q = <a class="code hl_typedef" href="group__kyosu__quaternion__t.html#gac5346b943b4a79d5ee50b67c34c2f0ec">kyosu::quaternion_t&lt;double&gt;</a>(1., 2., 3., 4.);</div>
 <div class="line"> </div>
 <div class="line">  <span class="comment">// A complex number is a quaternion whose last two components are zero.</span></div>
 <div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;c + q = &quot;</span> &lt;&lt; c + q &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
@@ -237,7 +245,6 @@ Mixed operands</h1>
 <div class="line">  <span class="comment">// A real mixes the same way.</span></div>
 <div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;2. * q = &quot;</span> &lt;&lt; 2. * q &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
 <div class="line">}</div>
-<div class="ttc" id="agroup__kyosu__complex__t_html_ga10a5d4f4bdbbbc385c544fb41c7d628e"><div class="ttname"><a href="group__kyosu__complex__t.html#ga10a5d4f4bdbbbc385c544fb41c7d628e">kyosu::complex_t</a></div><div class="ttdeci">as_cayley_dickson_n_t&lt; 2, T &gt; complex_t</div><div class="ttdef"><b>Definition</b> complex.hpp:24</div></div>
 </div><!-- fragment --><p>The sum and the product of a complex number and a quaternion are quaternions, and so is the product of a real and a quaternion.</p>
 <div class="section_buttons"></div><div class="section_buttons"><table class="markdownTable">
 <tr class="markdownTableHead">
@@ -249,6 +256,10 @@ Mixed operands</h1>
 </div><!-- PageDoc -->
 </div><!-- doc-content -->
 </div><!-- container -->
+<!--
+  SPDX-FileCopyrightText: Copacabana Project Contributors
+  SPDX-License-Identifier: BSL-1.0
+-->
 <!-- HTML footer for doxygen 1.8.20-->
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->

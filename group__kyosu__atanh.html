@@ -1,3 +1,7 @@
+<!--
+  SPDX-FileCopyrightText: Copacabana Project Contributors
+  SPDX-License-Identifier: BSL-1.0
+-->
 <!-- HTML header for doxygen 1.16.1-->
 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en-US">
@@ -6,9 +10,12 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.16.1"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
+<!--
+  SPDX-FileCopyrightText: KYOSU Project Contributors
+  SPDX-License-Identifier: BSL-1.0
+-->
 <meta name="description" content="SIMD-aware complex numbers, quaternions and octonions over the Cayley-Dickson algebras" />
 <link rel="canonical" href="https://jfalcou.github.io/kyosu/" />
-<link rel="icon" type="image/svg+xml" href="/logo.svg" />
 <meta property="og:title" content="KYOSU - Complex Without Complexes" />
 <meta property="og:description" content="Kyosu gives complex numbers, quaternions and octonions one unified treatment of the Cayley-Dickson algebras over the reals, where a real is a float, a double, or a SIMD register." />
 <meta property="og:type" content="website" />
@@ -20,7 +27,8 @@
 <meta name="twitter:title" content="KYOSU - Complex Without Complexes" />
 <meta name="twitter:description" content="Kyosu gives complex numbers, quaternions and octonions one unified treatment of the Cayley-Dickson algebras over the reals, where a real is a float, a double, or a SIMD register." />
 <meta name="twitter:image" content="https://jfalcou.github.io/kyosu/card.png" />
-<title>kyosu: kyosu::atanh</title>
+<title>kyosu: atanh</title>
+<link rel="icon" href="logo.svg" type="image/x-icon" />
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -29,12 +37,14 @@
 <script type="text/javascript" src="doxygen-awesome-fragment-copy-button.js"></script>
 <script type="text/javascript" src="doxygen-awesome-paragraph-link.js"></script>
 <script type="text/javascript" src="doxygen-awesome-tabs.js"></script>
+<script type="text/javascript" src="doxygen-awesome-darkmode-toggle.js"></script>
 <script type="text/javascript" src="highlight.min.js"></script>
 <script type="text/javascript" src="cmake.min.js"></script>
 <script type="text/javascript" src="copacabana.js"></script>
 <script type="text/javascript">
   DoxygenAwesomeParagraphLink.init()
   DoxygenAwesomeTabs.init()
+  DoxygenAwesomeDarkModeToggle.init()
   DoxygenAwesomeFragmentCopyButton.init()
   SendToGodbolt.init(GODBOLT_LIBRARIES, GODBOLT_COMPILER, GODBOLT_OPTIONS)
   Copacabana.hideImplementationDefined()
@@ -47,13 +57,15 @@
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
-<script type="text/x-mathjax-config">
-MathJax.Hub.Config({
-  extensions: ["tex2jax.js"],
-  jax: ["input/TeX","output/HTML-CSS"],
-});
+<script type="text/javascript">
+window.MathJax = {
+  options: {
+    ignoreHtmlClass: 'tex2jax_ignore',
+    processHtmlClass: 'tex2jax_process'
+  }
+};
 </script>
-<script type="text/javascript" async="async" src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.1/MathJax.js"></script>
+<script type="text/javascript" id="MathJax-script" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"></script>
 <link href="doxygen.css" rel="stylesheet" type="text/css" />
 <link href="doxygen-awesome.css" rel="stylesheet" type="text/css"/>
 <link href="doxygen-awesome-sidebar-only.css" rel="stylesheet" type="text/css"/>
@@ -61,10 +73,15 @@ MathJax.Hub.Config({
 <link href="color.css" rel="stylesheet" type="text/css"/>
 </head>
 <body>
+<!--
+  SPDX-FileCopyrightText: Copacabana Project Contributors
+  SPDX-License-Identifier: BSL-1.0
+-->
 <a href="https://github.com/jfalcou/kyosu" class="github-corner" title="View source on GitHub" target="_blank">
-    <svg viewBox="0 0 250 250" width="40" height="40" style="position: absolute; top: 0; border: 0; right: 0; z-index: 99;" aria-hidden="true">
-    <path d="M0,0 L115,115 L130,115 L142,142 L250,250 L250,0 Z"></path><path d="M128.3,109.0 C113.8,99.7 119.0,89.6 119.0,89.6 C122.0,82.7 120.5,78.6 120.5,78.6 C119.2,72.0 123.4,76.3 123.4,76.3 C127.3,80.9 125.5,87.3 125.5,87.3 C122.9,97.6 130.6,101.9 134.4,103.2" fill="currentColor" style="transform-origin: 130px 106px;" class="octo-arm"></path><path d="M115.0,115.0 C114.9,115.1 118.7,116.5 119.8,115.4 L133.7,101.6 C136.9,99.2 139.9,98.4 142.2,98.6 C133.8,88.0 127.5,74.4 143.8,58.0 C148.5,53.4 154.0,51.2 159.7,51.0 C160.3,49.4 163.2,43.6 171.4,40.1 C171.4,40.1 176.1,42.5 178.8,56.2 C183.1,58.6 187.2,61.8 190.9,65.4 C194.5,69.0 197.7,73.2 200.1,77.6 C213.8,80.2 216.3,84.9 216.3,84.9 C212.7,93.1 206.9,96.0 205.4,96.6 C205.1,102.4 203.0,107.8 198.3,112.5 C181.9,128.9 168.3,122.5 157.7,114.1 C157.9,116.9 156.7,120.9 152.7,124.9 L141.0,136.5 C139.8,137.7 141.6,141.9 141.8,141.8 Z" fill="currentColor" class="octo-body"></path></svg></a>
-<style>.github-corner:hover .octo-arm{animation:octocat-wave 560ms ease-in-out}@keyframes octocat-wave{0%,100%{transform:rotate(0)}20%,60%{transform:rotate(-25deg)}40%,80%{transform:rotate(10deg)}}@media (max-width:500px){.github-corner:hover .octo-arm{animation:none}.github-corner .octo-arm{animation:octocat-wave 560ms ease-in-out}}</style>
+    <svg viewBox="0 0 72 72" width="40" height="40" style="position: absolute; top: 0; right: 0; z-index: 99;" aria-hidden="true">
+        <path d="M0 0H72V72Z"></path>
+        <text transform="translate(48 24) rotate(45)" fill="currentColor" font-size="15" font-weight="bold" text-anchor="middle" dominant-baseline="central">GitHub</text>
+    </svg></a>
 <div id="top"><!-- do not remove this div, it is closed by doxygen! -->
 <div id="titlearea">
 <table cellspacing="0" cellpadding="0">
@@ -74,7 +91,6 @@ MathJax.Hub.Config({
   <td id="projectalign">
    <div id="projectname">kyosu<span id="projectnumber">&#160;v0.1.0</span>
    </div>
-   <div id="projectbrief">Complex Without Complexes</div>
   </td>
  </tr>
  </tbody>
@@ -137,7 +153,7 @@ $(function(){initNavTree('group__kyosu__atanh.html','',''); });
 <div class="header">
   <div class="summary">
 <a href="#var-members">Variables</a>  </div>
-  <div class="headertitle"><div class="title">kyosu::atanh <div class="ingroups"><a class="el" href="group__kyosu__functions.html">Cayley-Dickson Functions</a> &raquo; <a class="el" href="group__kyosu__agnostic.html">Algebra-agnostic functions</a></div></div></div>
+  <div class="headertitle"><div class="title">atanh <div class="ingroups"><a class="el" href="group__kyosu__functions.html">Functions</a> &raquo; <a class="el" href="group__kyosu__agnostic.html">Algebra-Agnostic Functions</a></div></div></div>
 </div><!--header-->
 <div class="contents">
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
@@ -145,11 +161,11 @@ $(function(){initNavTree('group__kyosu__atanh.html','',''); });
 </div><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
 Variables</h2></td></tr>
-<tr class="memitem:gad32eb35a5b7923acacd701fd74ae6834" id="r_gad32eb35a5b7923acacd701fd74ae6834"><td class="memItemLeft">constexpr auto&#160;</td><td class="memItemRight"><a class="el" href="#gad32eb35a5b7923acacd701fd74ae6834">kyosu::atanh</a> = <a class="elRef" href="https://jfalcou.github.io/eve/group__eve__extensions.html#ga406269d77123b31f9bc18b38b78c8e25">eve::functor</a>&lt;atanh_t&gt;</td></tr>
+<tr class="memitem:gae4897a312f2d83fa70cad7c76845f304" id="r_gae4897a312f2d83fa70cad7c76845f304"><td class="memItemLeft">constexpr auto&#160;</td><td class="memItemRight"><a class="el" href="#gae4897a312f2d83fa70cad7c76845f304">atanh</a> = <a class="elRef" href="https://jfalcou.github.io/eve/group__eve__extensions.html#ga406269d77123b31f9bc18b38b78c8e25">eve::functor</a>&lt;atanh_t&gt;</td></tr>
 </table>
 <a name="doc-var-members" id="doc-var-members"></a><h2 id="header-doc-var-members" class="groupheader">Variable Documentation</h2>
-<a id="gad32eb35a5b7923acacd701fd74ae6834" name="gad32eb35a5b7923acacd701fd74ae6834"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gad32eb35a5b7923acacd701fd74ae6834">&#9670;&#160;</a></span>atanh</h2>
+<a id="gae4897a312f2d83fa70cad7c76845f304" name="gae4897a312f2d83fa70cad7c76845f304"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gae4897a312f2d83fa70cad7c76845f304">&#9670;&#160;</a></span>atanh</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -158,7 +174,7 @@ Variables</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">auto kyosu::atanh = <a class="elRef" href="https://jfalcou.github.io/eve/group__eve__extensions.html#ga406269d77123b31f9bc18b38b78c8e25">eve::functor</a>&lt;atanh_t&gt;</td>
+          <td class="memname">auto atanh = <a class="elRef" href="https://jfalcou.github.io/eve/group__eve__extensions.html#ga406269d77123b31f9bc18b38b78c8e25">eve::functor</a>&lt;atanh_t&gt;</td>
         </tr>
       </table>
   </td>
@@ -167,34 +183,32 @@ Variables</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-
-<p><code>#include &lt;kyosu/functions/atanh.hpp&gt;</code></p>
 <h2 class="groupheader">Header file </h2>
 <div class="fragment"><div class="line"><span class="preprocessor">#include &lt;kyosu/functions.hpp&gt;</span></div>
 </div><!-- fragment --><h2 class="groupheader">Callable Signatures </h2>
 <div class="fragment"><div class="line"><span class="keyword">namespace </span><a class="code hl_namespace" href="namespacekyosu.html">kyosu</a></div>
 <div class="line">{</div>
 <div class="line">  <span class="comment">// Regular Calls</span></div>
-<div class="line">   <span class="keyword">constexpr</span> <span class="keyword">auto</span> <a class="code hl_variable" href="#gad32eb35a5b7923acacd701fd74ae6834">atanh</a>(                    z)                 <span class="keyword">noexcept</span>; <span class="comment">// 1</span></div>
-<div class="line">   <span class="keyword">constexpr</span> <span class="keyword">auto</span> <a class="code hl_variable" href="#gad32eb35a5b7923acacd701fd74ae6834">atanh</a>(cayley_dickson_like z, <a class="code hl_conceptRef" href="https://jfalcou.github.io/eve/concepteve_1_1value.html">eve::value</a> <a class="code hl_variable" href="group__kyosu__k.html#gabb75241dcb99709608d07d0a94af3813">k</a>)   <span class="keyword">noexcept</span>; <span class="comment">// 2</span></div>
+<div class="line">   <span class="keyword">constexpr</span> <span class="keyword">auto</span> <a class="code hl_variable" href="#gae4897a312f2d83fa70cad7c76845f304">atanh</a>(                    z)                 <span class="keyword">noexcept</span>; <span class="comment">// 1</span></div>
+<div class="line">   <span class="keyword">constexpr</span> <span class="keyword">auto</span> <a class="code hl_variable" href="#gae4897a312f2d83fa70cad7c76845f304">atanh</a>(cayley_dickson_like z, <a class="code hl_conceptRef" href="https://jfalcou.github.io/eve/concepteve_1_1value.html">eve::value</a> <a class="code hl_variable" href="group__kyosu__k.html#ga03ca094899a9aa4cc1046316965932dc">k</a>)   <span class="keyword">noexcept</span>; <span class="comment">// 2</span></div>
 <div class="line"> </div>
 <div class="line">  <span class="comment">// Semantic Modifier</span></div>
-<div class="line">  <span class="keyword">constexpr</span> Z <a class="code hl_variable" href="#gad32eb35a5b7923acacd701fd74ae6834">atanh</a>[real_only](Real z)                          <span class="keyword">noexcept</span>; <span class="comment">// 1</span></div>
+<div class="line">  <span class="keyword">constexpr</span> Z <a class="code hl_variable" href="#gae4897a312f2d83fa70cad7c76845f304">atanh</a>[real_only](Real z)                          <span class="keyword">noexcept</span>; <span class="comment">// 1</span></div>
 <div class="line"> </div>
 <div class="line">}</div>
 <div class="ttc" id="aconcepteve_1_1value_html"><div class="ttname"><a href="https://jfalcou.github.io/eve/concepteve_1_1value.html">eve::value</a></div></div>
-<div class="ttc" id="agroup__kyosu__atanh_html_gad32eb35a5b7923acacd701fd74ae6834"><div class="ttname"><a href="#gad32eb35a5b7923acacd701fd74ae6834">kyosu::atanh</a></div><div class="ttdeci">constexpr auto atanh</div><div class="ttdef"><b>Definition</b> atanh.hpp:101</div></div>
-<div class="ttc" id="agroup__kyosu__k_html_gabb75241dcb99709608d07d0a94af3813"><div class="ttname"><a href="group__kyosu__k.html#gabb75241dcb99709608d07d0a94af3813">kyosu::k</a></div><div class="ttdeci">constexpr auto k</div><div class="ttdef"><b>Definition</b> k.hpp:72</div></div>
-<div class="ttc" id="anamespacekyosu_html"><div class="ttname"><a href="namespacekyosu.html">kyosu</a></div><div class="ttdoc">Main KYOSU namespace.</div><div class="ttdef"><b>Definition</b> cinf.hpp:13</div></div>
+<div class="ttc" id="agroup__kyosu__atanh_html_gae4897a312f2d83fa70cad7c76845f304"><div class="ttname"><a href="#gae4897a312f2d83fa70cad7c76845f304">kyosu::atanh</a></div><div class="ttdeci">constexpr auto atanh</div><div class="ttdef"><b>Definition</b> atanh.hpp:100</div></div>
+<div class="ttc" id="agroup__kyosu__k_html_ga03ca094899a9aa4cc1046316965932dc"><div class="ttname"><a href="group__kyosu__k.html#ga03ca094899a9aa4cc1046316965932dc">kyosu::k</a></div><div class="ttdeci">constexpr auto k</div><div class="ttdef"><b>Definition</b> k.hpp:71</div></div>
+<div class="ttc" id="anamespacekyosu_html"><div class="ttname"><a href="namespacekyosu.html">kyosu</a></div><div class="ttdoc">Main KYOSU namespace.</div><div class="ttdef"><b>Definition</b> cinf.hpp:12</div></div>
 </div><!-- fragment --><p><b>Parameters</b></p>
 <ul>
 <li><span class="tt">z</span>: Value to process.</li>
 </ul>
 <p><b>Return value</b></p>
 <ol type="1">
-<li>a real input z is treated as if <span class="tt"><a class="el" href="group__kyosu__to__complex.html#gad34d6e0109b4b00e61a647cac6197786">complex(z)</a></span> was entered, unless the option <span class="tt">real_only</span> is used in which case the parameter must be a floating_value and the result will the same as a call to <span class="tt"><a class="elRef" href="https://jfalcou.github.io/eve/group__eve__math__invhyper.html#ga38b26408c813ee8b8705f2f520c760d6">eve::atanh</a></span>, In any case returns the complex inverse hyperbolic tangent of z, in the range of a half-strip mathematically unbounded along the real axis and in the interval \(i\times[-\pi/2, \pi/2]\) along the imaginary axis.<ul>
-<li>for every z: <span class="tt"><a class="el" href="#gad32eb35a5b7923acacd701fd74ae6834">atanh(conj(z))</a> == <a class="el" href="group__kyosu__conj.html#ga7e324b44c677cab7cf646a1cb87e9405">conj(atanh(z))</a></span></li>
-<li>for every z: <span class="tt"><a class="el" href="#gad32eb35a5b7923acacd701fd74ae6834">atanh</a>(-z) == -<a class="el" href="#gad32eb35a5b7923acacd701fd74ae6834">atanh(z)</a></span></li>
+<li>a real input z is treated as if <span class="tt"><a class="el" href="group__kyosu__to__complex.html#ga539fc9d0401c174a2ebeaa2a65d7e4fe">complex(z)</a></span> was entered, unless the option <span class="tt">real_only</span> is used in which case the parameter must be a floating_value and the result will the same as a call to <span class="tt"><a class="elRef" href="https://jfalcou.github.io/eve/group__eve__math__invhyper.html#ga38b26408c813ee8b8705f2f520c760d6">eve::atanh</a></span>, In any case returns the complex inverse hyperbolic tangent of z, in the range of a half-strip mathematically unbounded along the real axis and in the interval \(i\times[-\pi/2, \pi/2]\) along the imaginary axis.<ul>
+<li>for every z: <span class="tt"><a class="el" href="#gae4897a312f2d83fa70cad7c76845f304">atanh(conj(z))</a> == <a class="el" href="group__kyosu__conj.html#ga200523d00c004ea4c44a62f24642f115">conj(atanh(z))</a></span></li>
+<li>for every z: <span class="tt"><a class="el" href="#gae4897a312f2d83fa70cad7c76845f304">atanh</a>(-z) == -<a class="el" href="#gae4897a312f2d83fa70cad7c76845f304">atanh(z)</a></span></li>
 <li>If z is \(+0\), the result is \(+0\)</li>
 <li>If z is \(NaN\), the result is \(NaN\)</li>
 <li>If z is \(+1\), the result is \(+\infty\)</li>
@@ -208,7 +222,7 @@ Variables</h2></td></tr>
 <li>If z is \(NaN+i NaN\), the result is \(NaN+i NaN\) Returns \((\log(1+z)-\log(1-z))/2\).</li>
 </ul>
 </li>
-<li>Returns the kth branch of <span class="tt"><a class="el" href="#gad32eb35a5b7923acacd701fd74ae6834">atanh</a></span>. If k is not a flint it is truncated before use.</li>
+<li>Returns the kth branch of <span class="tt"><a class="el" href="#gae4897a312f2d83fa70cad7c76845f304">atanh</a></span>. If k is not a flint it is truncated before use.</li>
 </ol>
 <h2 class="groupheader">External references </h2>
 <ul>
@@ -229,25 +243,28 @@ Variables</h2></td></tr>
 <div class="line">  wide_ft ref1 = {3.0f, 2.0f, 1.0f, 0.5f};</div>
 <div class="line">  wide_ft imf1 = {2.0f, -1.0, -5.0, 0.0};</div>
 <div class="line">  wide_ft ref2 = {0.0, 1.0, 2.0, 3.0};</div>
-<div class="line">  <span class="keyword">auto</span> zc = <a class="code hl_typedef" href="group__kyosu__complex__t.html#ga10a5d4f4bdbbbc385c544fb41c7d628e">kyosu::complex_t&lt;wide_ft&gt;</a>(ref1, imf1);</div>
+<div class="line">  <span class="keyword">auto</span> zc = <a class="code hl_typedef" href="group__kyosu__complex__t.html#gaaf28d9e820c913900721fd76f1294ba0">kyosu::complex_t&lt;wide_ft&gt;</a>(ref1, imf1);</div>
 <div class="line"> </div>
 <div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;---- simd&quot;</span> &lt;&lt; std::endl</div>
 <div class="line">            &lt;&lt; <span class="stringliteral">&quot;&lt;- zc                     = &quot;</span> &lt;&lt; zc &lt;&lt; std::endl</div>
 <div class="line">            &lt;&lt; <span class="stringliteral">&quot;&lt;- ref2                   = &quot;</span> &lt;&lt; ref2 &lt;&lt; std::endl</div>
-<div class="line">            &lt;&lt; <span class="stringliteral">&quot;-&gt; atanh(zc)              = &quot;</span> &lt;&lt; <a class="code hl_variable" href="#gad32eb35a5b7923acacd701fd74ae6834">kyosu::atanh</a>(zc) &lt;&lt; std::endl</div>
-<div class="line">            &lt;&lt; <span class="stringliteral">&quot;-&gt; atanh(ref2)            = &quot;</span> &lt;&lt; <a class="code hl_variable" href="#gad32eb35a5b7923acacd701fd74ae6834">kyosu::atanh</a>(ref2) &lt;&lt; std::endl</div>
-<div class="line">            &lt;&lt; <span class="stringliteral">&quot;-&gt; atanh[real_only](ref2) = &quot;</span> &lt;&lt; <a class="code hl_variable" href="#gad32eb35a5b7923acacd701fd74ae6834">kyosu::atanh</a>[kyosu::real_only](ref2) &lt;&lt; std::endl;</div>
+<div class="line">            &lt;&lt; <span class="stringliteral">&quot;-&gt; atanh(zc)              = &quot;</span> &lt;&lt; <a class="code hl_variable" href="#gae4897a312f2d83fa70cad7c76845f304">kyosu::atanh</a>(zc) &lt;&lt; std::endl</div>
+<div class="line">            &lt;&lt; <span class="stringliteral">&quot;-&gt; atanh(ref2)            = &quot;</span> &lt;&lt; <a class="code hl_variable" href="#gae4897a312f2d83fa70cad7c76845f304">kyosu::atanh</a>(ref2) &lt;&lt; std::endl</div>
+<div class="line">            &lt;&lt; <span class="stringliteral">&quot;-&gt; atanh[real_only](ref2) = &quot;</span> &lt;&lt; <a class="code hl_variable" href="#gae4897a312f2d83fa70cad7c76845f304">kyosu::atanh</a>[kyosu::real_only](ref2)</div>
+<div class="line">            &lt;&lt; std::endl;</div>
 <div class="line"> </div>
 <div class="line">  <span class="keywordflow">return</span> 0;</div>
 <div class="line">}</div>
-<div class="ttc" id="agroup__kyosu__complex__t_html_ga10a5d4f4bdbbbc385c544fb41c7d628e"><div class="ttname"><a href="group__kyosu__complex__t.html#ga10a5d4f4bdbbbc385c544fb41c7d628e">kyosu::complex_t</a></div><div class="ttdeci">as_cayley_dickson_n_t&lt; 2, T &gt; complex_t</div><div class="ttdef"><b>Definition</b> complex.hpp:24</div></div>
-<div class="ttc" id="astructeve_1_1wide_html"><div class="ttname"><a href="https://jfalcou.github.io/eve/structeve_1_1wide.html">eve::wide</a></div></div>
 </div><!-- fragment --> 
 </div>
 </div>
 </div><!-- contents -->
 </div><!-- doc-content -->
 </div><!-- container -->
+<!--
+  SPDX-FileCopyrightText: Copacabana Project Contributors
+  SPDX-License-Identifier: BSL-1.0
+-->
 <!-- HTML footer for doxygen 1.8.20-->
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->

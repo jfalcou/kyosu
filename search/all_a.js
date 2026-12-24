@@ -1,7 +1,8 @@
 var searchData=
 [
-  ['gd_4',['gd',['../group__kyosu__gd.html#gad3eacdb5f403d7a4f3a4fcc412f57b0e',1,'kyosu::gd']]],
-  ['gegenbauer_5',['gegenbauer',['../group__kyosu__gegenbauer.html#gafacfbe5287142d18a3e08d15f9867b2e',1,'kyosu::gegenbauer']]],
-  ['generic_20code_8',['Generic code',['../tutorial-simd.html#autotoc_md35',1,'']]],
-  ['git_20clone_17',['With a git clone',['../setup.html#autotoc_md77',1,'']]],
+  ['gd_4',['gd',['../group__kyosu__gd.html#gaedc165504fbf2330d3127e471373a81e',1,'kyosu::gd'],['../group__kyosu__gd.html',1,'gd']]],
+  ['gegenbauer_5',['gegenbauer',['../group__kyosu__gegenbauer.html#gaf7e6853598191ced29c40fd0ce2358c6',1,'kyosu::gegenbauer'],['../group__kyosu__gegenbauer.html',1,'gegenbauer']]],
+  ['generative_20ai_6',['Generative AI',['../contributing.html#autotoc_md26',1,'']]],
+  ['generic_20code_9',['Generic code',['../tutorial-simd.html#autotoc_md58',1,'']]],
+  ['git_20clone_18',['Git clone',['../setup.html#setup-git-clone',1,'']]],
 ];

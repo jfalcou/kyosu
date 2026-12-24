@@ -1,3 +1,7 @@
+<!--
+  SPDX-FileCopyrightText: Copacabana Project Contributors
+  SPDX-License-Identifier: BSL-1.0
+-->
 <!-- HTML header for doxygen 1.16.1-->
 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en-US">
@@ -6,9 +10,12 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.16.1"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
+<!--
+  SPDX-FileCopyrightText: KYOSU Project Contributors
+  SPDX-License-Identifier: BSL-1.0
+-->
 <meta name="description" content="SIMD-aware complex numbers, quaternions and octonions over the Cayley-Dickson algebras" />
 <link rel="canonical" href="https://jfalcou.github.io/kyosu/" />
-<link rel="icon" type="image/svg+xml" href="/logo.svg" />
 <meta property="og:title" content="KYOSU - Complex Without Complexes" />
 <meta property="og:description" content="Kyosu gives complex numbers, quaternions and octonions one unified treatment of the Cayley-Dickson algebras over the reals, where a real is a float, a double, or a SIMD register." />
 <meta property="og:type" content="website" />
@@ -21,6 +28,7 @@
 <meta name="twitter:description" content="Kyosu gives complex numbers, quaternions and octonions one unified treatment of the Cayley-Dickson algebras over the reals, where a real is a float, a double, or a SIMD register." />
 <meta name="twitter:image" content="https://jfalcou.github.io/kyosu/card.png" />
 <title>kyosu: SIMD support</title>
+<link rel="icon" href="logo.svg" type="image/x-icon" />
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -29,12 +37,14 @@
 <script type="text/javascript" src="doxygen-awesome-fragment-copy-button.js"></script>
 <script type="text/javascript" src="doxygen-awesome-paragraph-link.js"></script>
 <script type="text/javascript" src="doxygen-awesome-tabs.js"></script>
+<script type="text/javascript" src="doxygen-awesome-darkmode-toggle.js"></script>
 <script type="text/javascript" src="highlight.min.js"></script>
 <script type="text/javascript" src="cmake.min.js"></script>
 <script type="text/javascript" src="copacabana.js"></script>
 <script type="text/javascript">
   DoxygenAwesomeParagraphLink.init()
   DoxygenAwesomeTabs.init()
+  DoxygenAwesomeDarkModeToggle.init()
   DoxygenAwesomeFragmentCopyButton.init()
   SendToGodbolt.init(GODBOLT_LIBRARIES, GODBOLT_COMPILER, GODBOLT_OPTIONS)
   Copacabana.hideImplementationDefined()
@@ -47,13 +57,15 @@
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
-<script type="text/x-mathjax-config">
-MathJax.Hub.Config({
-  extensions: ["tex2jax.js"],
-  jax: ["input/TeX","output/HTML-CSS"],
-});
+<script type="text/javascript">
+window.MathJax = {
+  options: {
+    ignoreHtmlClass: 'tex2jax_ignore',
+    processHtmlClass: 'tex2jax_process'
+  }
+};
 </script>
-<script type="text/javascript" async="async" src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.1/MathJax.js"></script>
+<script type="text/javascript" id="MathJax-script" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"></script>
 <link href="doxygen.css" rel="stylesheet" type="text/css" />
 <link href="doxygen-awesome.css" rel="stylesheet" type="text/css"/>
 <link href="doxygen-awesome-sidebar-only.css" rel="stylesheet" type="text/css"/>
@@ -61,10 +73,15 @@ MathJax.Hub.Config({
 <link href="color.css" rel="stylesheet" type="text/css"/>
 </head>
 <body>
+<!--
+  SPDX-FileCopyrightText: Copacabana Project Contributors
+  SPDX-License-Identifier: BSL-1.0
+-->
 <a href="https://github.com/jfalcou/kyosu" class="github-corner" title="View source on GitHub" target="_blank">
-    <svg viewBox="0 0 250 250" width="40" height="40" style="position: absolute; top: 0; border: 0; right: 0; z-index: 99;" aria-hidden="true">
-    <path d="M0,0 L115,115 L130,115 L142,142 L250,250 L250,0 Z"></path><path d="M128.3,109.0 C113.8,99.7 119.0,89.6 119.0,89.6 C122.0,82.7 120.5,78.6 120.5,78.6 C119.2,72.0 123.4,76.3 123.4,76.3 C127.3,80.9 125.5,87.3 125.5,87.3 C122.9,97.6 130.6,101.9 134.4,103.2" fill="currentColor" style="transform-origin: 130px 106px;" class="octo-arm"></path><path d="M115.0,115.0 C114.9,115.1 118.7,116.5 119.8,115.4 L133.7,101.6 C136.9,99.2 139.9,98.4 142.2,98.6 C133.8,88.0 127.5,74.4 143.8,58.0 C148.5,53.4 154.0,51.2 159.7,51.0 C160.3,49.4 163.2,43.6 171.4,40.1 C171.4,40.1 176.1,42.5 178.8,56.2 C183.1,58.6 187.2,61.8 190.9,65.4 C194.5,69.0 197.7,73.2 200.1,77.6 C213.8,80.2 216.3,84.9 216.3,84.9 C212.7,93.1 206.9,96.0 205.4,96.6 C205.1,102.4 203.0,107.8 198.3,112.5 C181.9,128.9 168.3,122.5 157.7,114.1 C157.9,116.9 156.7,120.9 152.7,124.9 L141.0,136.5 C139.8,137.7 141.6,141.9 141.8,141.8 Z" fill="currentColor" class="octo-body"></path></svg></a>
-<style>.github-corner:hover .octo-arm{animation:octocat-wave 560ms ease-in-out}@keyframes octocat-wave{0%,100%{transform:rotate(0)}20%,60%{transform:rotate(-25deg)}40%,80%{transform:rotate(10deg)}}@media (max-width:500px){.github-corner:hover .octo-arm{animation:none}.github-corner .octo-arm{animation:octocat-wave 560ms ease-in-out}}</style>
+    <svg viewBox="0 0 72 72" width="40" height="40" style="position: absolute; top: 0; right: 0; z-index: 99;" aria-hidden="true">
+        <path d="M0 0H72V72Z"></path>
+        <text transform="translate(48 24) rotate(45)" fill="currentColor" font-size="15" font-weight="bold" text-anchor="middle" dominant-baseline="central">GitHub</text>
+    </svg></a>
 <div id="top"><!-- do not remove this div, it is closed by doxygen! -->
 <div id="titlearea">
 <table cellspacing="0" cellpadding="0">
@@ -74,7 +91,6 @@ MathJax.Hub.Config({
   <td id="projectalign">
    <div id="projectname">kyosu<span id="projectnumber">&#160;v0.1.0</span>
    </div>
-   <div id="projectbrief">Complex Without Complexes</div>
   </td>
  </tr>
  </tbody>
@@ -138,80 +154,76 @@ $(function(){initNavTree('tutorial-simd.html','',''); });
   <div class="headertitle"><div class="title">SIMD support </div></div>
 </div><!--header-->
 <div class="contents">
-<div class="textblock"><p><b>KYOSU</b> is built on <a href="https://github.com/jfalcou/eve">EVE</a>, and every function accepts an <span class="tt"><a class="elRef" href="https://jfalcou.github.io/eve/structeve_1_1wide.html">eve::wide</a></span> where it accepts a scalar. An <span class="tt"><a class="elRef" href="https://jfalcou.github.io/eve/structeve_1_1wide.html">eve::wide</a>&lt;T&gt;</span> is a SIMD register of <span class="tt">T</span>, whose operators apply to every lane as they apply to a scalar. <span class="tt">kyosu/kyosu.hpp</span> also includes EVE, so <span class="tt"><a class="elRef" href="https://jfalcou.github.io/eve/structeve_1_1wide.html">eve::wide</a></span> and the constants of EVE need no header of their own.</p>
-<dl class="section note"><dt>Note</dt><dd>The <a href="https://jfalcou.github.io/eve/">EVE documentation</a> and its <a href="https://jfalcou.github.io/eve/intro-01.html">tutorials</a> cover SIMD programming: the registers, the masks, the algorithms, and the architectures.</dd></dl>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md33"></a>
+<div class="textblock"><p><a class="anchor" id="md__2____w_2kyosu_2kyosu_2doc_2tutorial_202-simd"></a></p>
+<p><b>KYOSU</b> is built on <a href="https://github.com/jfalcou/eve">EVE</a>, and every function accepts an <span class="tt"><a class="elRef" href="https://jfalcou.github.io/eve/structeve_1_1wide.html">eve::wide</a></span> where it accepts a scalar. An <span class="tt"><a class="elRef" href="https://jfalcou.github.io/eve/structeve_1_1wide.html">eve::wide</a>&lt;T&gt;</span> is a SIMD register of <span class="tt">T</span>, whose operators apply to every lane as they apply to a scalar. <span class="tt">kyosu/kyosu.hpp</span> also includes EVE, so <span class="tt"><a class="elRef" href="https://jfalcou.github.io/eve/structeve_1_1wide.html">eve::wide</a></span> and the EVE constants need no header of their own.</p>
+<dl class="section note"><dt>Note</dt><dd>SIMD registers, masks, algorithms, and architectures are described in the <a href="https://jfalcou.github.io/eve/">EVE documentation</a> and in its <a href="https://jfalcou.github.io/eve/intro-01.html">tutorials</a>.</dd></dl>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md56"></a>
 Registers of reals</h1>
-<p><span class="tt"><a class="elRef" href="https://jfalcou.github.io/eve/structeve_1_1wide.html">eve::wide</a>&lt;double&gt;</span> holds as many <span class="tt">double</span> as a register of the target machine:</p>
+<p><span class="tt"><a class="elRef" href="https://jfalcou.github.io/eve/structeve_1_1wide.html">eve::wide</a>&lt;double&gt;</span> contains as many <span class="tt">double</span> values as a register of the target machine:</p>
 <ul>
 <li>two on x86-64 with SSE2,</li>
 <li>four with AVX,</li>
 <li>eight with AVX-512.</li>
 </ul>
-<p>This width is the default, selected at compile time for the target, and a second argument names another one: <span class="tt"><a class="elRef" href="https://jfalcou.github.io/eve/structeve_1_1wide.html">eve::wide</a>&lt;double, 4&gt;</span> holds four <span class="tt">double</span>.</p>
-<p>A register is built from a function of two arguments, the lane index and the width, called once per lane. Below, a <a href="https://en.cppreference.com/w/cpp/language/lambda">lambda</a> puts \(-1 + k\) in lane \(k\) and leaves the width unused:</p>
+<p>This default width is selected at compile time for the target. A second argument names another width: <span class="tt"><a class="elRef" href="https://jfalcou.github.io/eve/structeve_1_1wide.html">eve::wide</a>&lt;double, 4&gt;</span> is a register of four <span class="tt">double</span> values.</p>
+<p>A register is built from a function, called once per lane with the lane index and the width. Below, a <a href="https://en.cppreference.com/w/cpp/language/lambda">lambda</a> returns \(-1 + k\) for lane \(k\) and ignores the width:</p>
 <div class="fragment"><div class="line"><span class="preprocessor">#include &lt;iostream&gt;</span></div>
 <div class="line"><span class="preprocessor">#include &lt;kyosu/kyosu.hpp&gt;</span></div>
 <div class="line"> </div>
 <div class="line"><span class="keywordtype">int</span> main()</div>
 <div class="line">{</div>
 <div class="line">  <span class="comment">// lane i holds -1 + i, whatever the width</span></div>
-<div class="line">  <a class="code hl_structRef" href="https://jfalcou.github.io/eve/structeve_1_1wide.html">eve::wide&lt;double&gt;</a> x = [](<span class="keyword">auto</span> i, <span class="keyword">auto</span>) { <span class="keywordflow">return</span> -1.0 + i; };</div>
+<div class="line">  <a class="code hl_structRef" href="https://jfalcou.github.io/eve/structeve_1_1wide.html">eve::wide&lt;double&gt;</a> x = [](<span class="keyword">auto</span> <a class="code hl_variable" href="group__kyosu__i.html#ga482046ef266667314bd166633d342ae1">i</a>, <span class="keyword">auto</span>) { <span class="keywordflow">return</span> -1.0 + <a class="code hl_variable" href="group__kyosu__i.html#ga482046ef266667314bd166633d342ae1">i</a>; };</div>
 <div class="line"> </div>
-<div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;width               = &quot;</span> &lt;&lt; <a class="code hl_functionRef" href="https://jfalcou.github.io/eve/structeve_1_1wide.html#a4c5abb1c30d231b46212e2f7d61855a0">eve::wide&lt;double&gt;::size</a>() &lt;&lt; <span class="stringliteral">&quot; values at a time\n&quot;</span>;</div>
-<div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;x                   = &quot;</span> &lt;&lt; x     &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
+<div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;width               = &quot;</span> &lt;&lt; <a class="code hl_functionRef" href="https://jfalcou.github.io/eve/structeve_1_1wide.html#a4c5abb1c30d231b46212e2f7d61855a0">eve::wide&lt;double&gt;::size</a>()</div>
+<div class="line">            &lt;&lt; <span class="stringliteral">&quot; values at a time\n&quot;</span>;</div>
+<div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;x                   = &quot;</span> &lt;&lt; x &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
 <div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;x * x               = &quot;</span> &lt;&lt; x * x &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
 <div class="line"> </div>
 <div class="line">  <span class="comment">// The square root of a negative lane is complex, and NaN with real_only.</span></div>
-<div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;sqrt(x)             = &quot;</span> &lt;&lt; <a class="code hl_variable" href="group__kyosu__sqrt.html#ga2281638c0373dd457ae6394e159a0010">kyosu::sqrt</a>(x)                  &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
-<div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;sqrt[real_only](x)  = &quot;</span> &lt;&lt; <a class="code hl_variable" href="group__kyosu__sqrt.html#ga2281638c0373dd457ae6394e159a0010">kyosu::sqrt</a>[kyosu::real_only](x) &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
+<div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;sqrt(x)             = &quot;</span> &lt;&lt; <a class="code hl_variable" href="group__kyosu__sqrt.html#gad49c5502cf9017f4d0bef533bb8f515c">kyosu::sqrt</a>(x) &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
+<div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;sqrt[real_only](x)  = &quot;</span> &lt;&lt; <a class="code hl_variable" href="group__kyosu__sqrt.html#gad49c5502cf9017f4d0bef533bb8f515c">kyosu::sqrt</a>[kyosu::real_only](x) &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
 <div class="line">}</div>
-<div class="ttc" id="agroup__kyosu__sqrt_html_ga2281638c0373dd457ae6394e159a0010"><div class="ttname"><a href="group__kyosu__sqrt.html#ga2281638c0373dd457ae6394e159a0010">kyosu::sqrt</a></div><div class="ttdeci">constexpr auto sqrt</div><div class="ttdef"><b>Definition</b> sqrt.hpp:105</div></div>
-<div class="ttc" id="astructeve_1_1wide_html"><div class="ttname"><a href="https://jfalcou.github.io/eve/structeve_1_1wide.html">eve::wide</a></div></div>
-<div class="ttc" id="astructeve_1_1wide_html_a4c5abb1c30d231b46212e2f7d61855a0"><div class="ttname"><a href="https://jfalcou.github.io/eve/structeve_1_1wide.html#a4c5abb1c30d231b46212e2f7d61855a0">eve::wide::size</a></div><div class="ttdeci">static constexpr width_type size() noexcept</div></div>
-</div><!-- fragment --><p><span class="tt"><a class="elRef" href="https://jfalcou.github.io/eve/structeve_1_1wide.html">eve::wide</a>&lt;double&gt;::size()</span> is the number of <span class="tt">double</span> in the register. The square root of a register of reals is a register of complex numbers, since a lane may be negative. With <span class="tt">kyosu::real_only</span>, the result is a register of reals.</p>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md34"></a>
+</div><!-- fragment --><p><span class="tt"><a class="elRef" href="https://jfalcou.github.io/eve/structeve_1_1wide.html">eve::wide</a>&lt;double&gt;::size()</span> is the number of lanes in the register.</p>
+<p>The square root of a register of reals is a register of complex numbers, since a lane may be negative. With <span class="tt">kyosu::real_only</span>, the result is a register of reals.</p>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md57"></a>
 Registers of complex numbers</h1>
-<p><span class="tt"><a class="elRef" href="https://jfalcou.github.io/eve/structeve_1_1wide.html">eve::wide</a>&lt;<a class="el" href="group__kyosu__complex__t.html#ga10a5d4f4bdbbbc385c544fb41c7d628e">kyosu::complex_t</a>&lt;double&gt;&gt;</span> is a register of complex numbers. <span class="tt"><a class="el" href="group__kyosu__to__complex.html#gad34d6e0109b4b00e61a647cac6197786">kyosu::complex</a></span> builds it from two registers of reals, and the functions are applied to all its lanes. The source differs from the scalar case only by the type of the components.</p>
-<p><span class="tt">auto z = <a class="el" href="group__kyosu__to__complex.html#gad34d6e0109b4b00e61a647cac6197786">kyosu::complex(re, im)</a>;</span> builds the same register while deducing its type from the components, and is the preferred form. Below, the type of <span class="tt">z</span> is written out:</p>
+<p><span class="tt"><a class="elRef" href="https://jfalcou.github.io/eve/structeve_1_1wide.html">eve::wide</a>&lt;<a class="el" href="group__kyosu__complex__t.html#gaaf28d9e820c913900721fd76f1294ba0">kyosu::complex_t</a>&lt;double&gt;&gt;</span> is a register of complex numbers. <span class="tt"><a class="el" href="group__kyosu__to__complex.html#ga539fc9d0401c174a2ebeaa2a65d7e4fe">kyosu::complex</a></span> builds it from two registers of reals, and the functions are applied to all its lanes. The scalar source and the SIMD source differ only in the component type. The preferred form is <span class="tt">auto z = <a class="el" href="group__kyosu__to__complex.html#ga539fc9d0401c174a2ebeaa2a65d7e4fe">kyosu::complex(re, im)</a>;</span>, which deduces the register type from the components. Below, the type of <span class="tt">z</span> is written out:</p>
 <div class="fragment"><div class="line"><span class="preprocessor">#include &lt;iostream&gt;</span></div>
 <div class="line"><span class="preprocessor">#include &lt;kyosu/kyosu.hpp&gt;</span></div>
 <div class="line"> </div>
 <div class="line"><span class="keywordtype">int</span> main()</div>
 <div class="line">{</div>
-<div class="line">  <a class="code hl_structRef" href="https://jfalcou.github.io/eve/structeve_1_1wide.html">eve::wide&lt;double&gt;</a> re = [](<span class="keyword">auto</span> i, <span class="keyword">auto</span>) { <span class="keywordflow">return</span> 1.0 + i; };</div>
-<div class="line">  <a class="code hl_structRef" href="https://jfalcou.github.io/eve/structeve_1_1wide.html">eve::wide&lt;double&gt;</a> im = [](<span class="keyword">auto</span> i, <span class="keyword">auto</span>) { <span class="keywordflow">return</span> 0.5 * i; };</div>
+<div class="line">  <a class="code hl_structRef" href="https://jfalcou.github.io/eve/structeve_1_1wide.html">eve::wide&lt;double&gt;</a> re = [](<span class="keyword">auto</span> <a class="code hl_variable" href="group__kyosu__i.html#ga482046ef266667314bd166633d342ae1">i</a>, <span class="keyword">auto</span>) { <span class="keywordflow">return</span> 1.0 + <a class="code hl_variable" href="group__kyosu__i.html#ga482046ef266667314bd166633d342ae1">i</a>; };</div>
+<div class="line">  <a class="code hl_structRef" href="https://jfalcou.github.io/eve/structeve_1_1wide.html">eve::wide&lt;double&gt;</a> im = [](<span class="keyword">auto</span> <a class="code hl_variable" href="group__kyosu__i.html#ga482046ef266667314bd166633d342ae1">i</a>, <span class="keyword">auto</span>) { <span class="keywordflow">return</span> 0.5 * <a class="code hl_variable" href="group__kyosu__i.html#ga482046ef266667314bd166633d342ae1">i</a>; };</div>
 <div class="line"> </div>
-<div class="line">  <a class="code hl_structRef" href="https://jfalcou.github.io/eve/structeve_1_1wide.html">eve::wide&lt;kyosu::complex_t&lt;double&gt;</a>&gt; z = <a class="code hl_variable" href="group__kyosu__to__complex.html#gad34d6e0109b4b00e61a647cac6197786">kyosu::complex</a>(re, im);</div>
+<div class="line">  <a class="code hl_structRef" href="https://jfalcou.github.io/eve/structeve_1_1wide.html">eve::wide&lt;kyosu::complex_t&lt;double&gt;</a>&gt; z = <a class="code hl_variable" href="group__kyosu__to__complex.html#ga539fc9d0401c174a2ebeaa2a65d7e4fe">kyosu::complex</a>(re, im);</div>
 <div class="line"> </div>
-<div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;z      = &quot;</span> &lt;&lt; z             &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
-<div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;abs(z) = &quot;</span> &lt;&lt; <a class="code hl_variable" href="group__kyosu__abs.html#gac70344c81b5cf55a5257cf54c6e6cb18">kyosu::abs</a>(z) &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
-<div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;exp(z) = &quot;</span> &lt;&lt; <a class="code hl_variable" href="group__kyosu__exp.html#ga43bd0f5793b846caaf808a7f998734c0">kyosu::exp</a>(z) &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
+<div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;z      = &quot;</span> &lt;&lt; z &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
+<div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;abs(z) = &quot;</span> &lt;&lt; <a class="code hl_variable" href="group__kyosu__abs.html#ga07f36f89f90af71fe90878cf006bcec1">kyosu::abs</a>(z) &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
+<div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;exp(z) = &quot;</span> &lt;&lt; <a class="code hl_variable" href="group__kyosu__exp.html#ga830794a99df589e464957c59461dbb5a">kyosu::exp</a>(z) &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
 <div class="line">}</div>
-<div class="ttc" id="agroup__kyosu__abs_html_gac70344c81b5cf55a5257cf54c6e6cb18"><div class="ttname"><a href="group__kyosu__abs.html#gac70344c81b5cf55a5257cf54c6e6cb18">kyosu::abs</a></div><div class="ttdeci">constexpr auto abs</div><div class="ttdef"><b>Definition</b> abs.hpp:71</div></div>
-<div class="ttc" id="agroup__kyosu__exp_html_ga43bd0f5793b846caaf808a7f998734c0"><div class="ttname"><a href="group__kyosu__exp.html#ga43bd0f5793b846caaf808a7f998734c0">kyosu::exp</a></div><div class="ttdeci">constexpr auto exp</div><div class="ttdef"><b>Definition</b> exp.hpp:88</div></div>
-<div class="ttc" id="agroup__kyosu__to__complex_html_gad34d6e0109b4b00e61a647cac6197786"><div class="ttname"><a href="group__kyosu__to__complex.html#gad34d6e0109b4b00e61a647cac6197786">kyosu::complex</a></div><div class="ttdeci">constexpr auto complex</div><div class="ttdef"><b>Definition</b> to_complex.hpp:70</div></div>
-</div><!-- fragment --><h1 class="doxsection"><a class="anchor" id="autotoc_md35"></a>
+</div><!-- fragment --><h1 class="doxsection"><a class="anchor" id="autotoc_md58"></a>
 Generic code</h1>
 <p>A <a href="https://en.cppreference.com/w/cpp/language/function_template">function template</a> accepts scalars and registers with the same body:</p>
 <div class="fragment"><div class="line"><span class="preprocessor">#include &lt;iostream&gt;</span></div>
 <div class="line"><span class="preprocessor">#include &lt;kyosu/kyosu.hpp&gt;</span></div>
 <div class="line"> </div>
 <div class="line"><span class="comment">// One body for a scalar and for a register.</span></div>
-<div class="line"><span class="keyword">auto</span> energy(<span class="keyword">auto</span> z) { <span class="keywordflow">return</span> <a class="code hl_variable" href="group__kyosu__sqr__abs.html#ga3ec084980c244c7393b5c039d69c4aa5">kyosu::sqr_abs</a>(z) + <a class="code hl_variable" href="group__kyosu__real.html#ga4121e4e64916c81e31b622b9b45c93fb">kyosu::real</a>(<a class="code hl_variable" href="group__kyosu__exp.html#ga43bd0f5793b846caaf808a7f998734c0">kyosu::exp</a>(z)); }</div>
+<div class="line"><span class="keyword">auto</span> energy(<span class="keyword">auto</span> z)</div>
+<div class="line">{</div>
+<div class="line">  <span class="keywordflow">return</span> <a class="code hl_variable" href="group__kyosu__sqr__abs.html#gac0936ed43c024c7e732c341b16c3464e">kyosu::sqr_abs</a>(z) + <a class="code hl_variable" href="group__kyosu__real.html#gae03accbd73aa297f793fd07a1dba6f4b">kyosu::real</a>(<a class="code hl_variable" href="group__kyosu__exp.html#ga830794a99df589e464957c59461dbb5a">kyosu::exp</a>(z));</div>
+<div class="line">}</div>
 <div class="line"> </div>
 <div class="line"><span class="keywordtype">int</span> main()</div>
 <div class="line">{</div>
-<div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;scalar : &quot;</span> &lt;&lt; energy(<a class="code hl_typedef" href="group__kyosu__complex__t.html#ga10a5d4f4bdbbbc385c544fb41c7d628e">kyosu::complex_t&lt;double&gt;</a>(1., 2.)) &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
+<div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;scalar : &quot;</span> &lt;&lt; energy(<a class="code hl_typedef" href="group__kyosu__complex__t.html#gaaf28d9e820c913900721fd76f1294ba0">kyosu::complex_t&lt;double&gt;</a>(1., 2.)) &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
 <div class="line"> </div>
-<div class="line">  <a class="code hl_structRef" href="https://jfalcou.github.io/eve/structeve_1_1wide.html">eve::wide&lt;double&gt;</a> re = [](<span class="keyword">auto</span> i, <span class="keyword">auto</span>) { <span class="keywordflow">return</span> 1.0 + i; };</div>
+<div class="line">  <a class="code hl_structRef" href="https://jfalcou.github.io/eve/structeve_1_1wide.html">eve::wide&lt;double&gt;</a> re = [](<span class="keyword">auto</span> <a class="code hl_variable" href="group__kyosu__i.html#ga482046ef266667314bd166633d342ae1">i</a>, <span class="keyword">auto</span>) { <span class="keywordflow">return</span> 1.0 + <a class="code hl_variable" href="group__kyosu__i.html#ga482046ef266667314bd166633d342ae1">i</a>; };</div>
 <div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;re                     &quot;</span> &lt;&lt; re &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
-<div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;kyosu::complex(re, re) &quot;</span> &lt;&lt; <a class="code hl_variable" href="group__kyosu__to__complex.html#gad34d6e0109b4b00e61a647cac6197786">kyosu::complex</a>(re, re) &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
-<div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;wide energy            &quot;</span> &lt;&lt; energy(<a class="code hl_variable" href="group__kyosu__to__complex.html#gad34d6e0109b4b00e61a647cac6197786">kyosu::complex</a>(re, re)) &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
+<div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;kyosu::complex(re, re) &quot;</span> &lt;&lt; <a class="code hl_variable" href="group__kyosu__to__complex.html#ga539fc9d0401c174a2ebeaa2a65d7e4fe">kyosu::complex</a>(re, re) &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
+<div class="line">  std::cout &lt;&lt; <span class="stringliteral">&quot;wide energy            &quot;</span> &lt;&lt; energy(<a class="code hl_variable" href="group__kyosu__to__complex.html#ga539fc9d0401c174a2ebeaa2a65d7e4fe">kyosu::complex</a>(re, re)) &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
 <div class="line">}</div>
-<div class="ttc" id="agroup__kyosu__complex__t_html_ga10a5d4f4bdbbbc385c544fb41c7d628e"><div class="ttname"><a href="group__kyosu__complex__t.html#ga10a5d4f4bdbbbc385c544fb41c7d628e">kyosu::complex_t</a></div><div class="ttdeci">as_cayley_dickson_n_t&lt; 2, T &gt; complex_t</div><div class="ttdef"><b>Definition</b> complex.hpp:24</div></div>
-<div class="ttc" id="agroup__kyosu__real_html_ga4121e4e64916c81e31b622b9b45c93fb"><div class="ttname"><a href="group__kyosu__real.html#ga4121e4e64916c81e31b622b9b45c93fb">kyosu::real</a></div><div class="ttdeci">constexpr auto real</div><div class="ttdef"><b>Definition</b> parts.hpp:71</div></div>
-<div class="ttc" id="agroup__kyosu__sqr__abs_html_ga3ec084980c244c7393b5c039d69c4aa5"><div class="ttname"><a href="group__kyosu__sqr__abs.html#ga3ec084980c244c7393b5c039d69c4aa5">kyosu::sqr_abs</a></div><div class="ttdeci">constexpr auto sqr_abs</div><div class="ttdef"><b>Definition</b> sqr_abs.hpp:61</div></div>
 </div><!-- fragment --><p><span class="tt">energy</span> returns a <span class="tt">double</span> when given a complex number, and an <span class="tt"><a class="elRef" href="https://jfalcou.github.io/eve/structeve_1_1wide.html">eve::wide</a>&lt;double&gt;</span> when given a register of complex numbers. The template is instantiated once for each argument type, and no code is written per width.</p>
 <div class="section_buttons"></div><div class="section_buttons"><table class="markdownTable">
 <tr class="markdownTableHead">
@@ -223,6 +235,10 @@ Generic code</h1>
 </div><!-- PageDoc -->
 </div><!-- doc-content -->
 </div><!-- container -->
+<!--
+  SPDX-FileCopyrightText: Copacabana Project Contributors
+  SPDX-License-Identifier: BSL-1.0
+-->
 <!-- HTML footer for doxygen 1.8.20-->
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->

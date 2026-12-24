@@ -1,3 +1,7 @@
+<!--
+  SPDX-FileCopyrightText: Copacabana Project Contributors
+  SPDX-License-Identifier: BSL-1.0
+-->
 <!-- HTML header for doxygen 1.16.1-->
 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en-US">
@@ -6,9 +10,12 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.16.1"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
+<!--
+  SPDX-FileCopyrightText: KYOSU Project Contributors
+  SPDX-License-Identifier: BSL-1.0
+-->
 <meta name="description" content="SIMD-aware complex numbers, quaternions and octonions over the Cayley-Dickson algebras" />
 <link rel="canonical" href="https://jfalcou.github.io/kyosu/" />
-<link rel="icon" type="image/svg+xml" href="/logo.svg" />
 <meta property="og:title" content="KYOSU - Complex Without Complexes" />
 <meta property="og:description" content="Kyosu gives complex numbers, quaternions and octonions one unified treatment of the Cayley-Dickson algebras over the reals, where a real is a float, a double, or a SIMD register." />
 <meta property="og:type" content="website" />
@@ -21,6 +28,7 @@
 <meta name="twitter:description" content="Kyosu gives complex numbers, quaternions and octonions one unified treatment of the Cayley-Dickson algebras over the reals, where a real is a float, a double, or a SIMD register." />
 <meta name="twitter:image" content="https://jfalcou.github.io/kyosu/card.png" />
 <title>kyosu: Mathematics of Cayley-Dickson Algebras</title>
+<link rel="icon" href="logo.svg" type="image/x-icon" />
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -29,12 +37,14 @@
 <script type="text/javascript" src="doxygen-awesome-fragment-copy-button.js"></script>
 <script type="text/javascript" src="doxygen-awesome-paragraph-link.js"></script>
 <script type="text/javascript" src="doxygen-awesome-tabs.js"></script>
+<script type="text/javascript" src="doxygen-awesome-darkmode-toggle.js"></script>
 <script type="text/javascript" src="highlight.min.js"></script>
 <script type="text/javascript" src="cmake.min.js"></script>
 <script type="text/javascript" src="copacabana.js"></script>
 <script type="text/javascript">
   DoxygenAwesomeParagraphLink.init()
   DoxygenAwesomeTabs.init()
+  DoxygenAwesomeDarkModeToggle.init()
   DoxygenAwesomeFragmentCopyButton.init()
   SendToGodbolt.init(GODBOLT_LIBRARIES, GODBOLT_COMPILER, GODBOLT_OPTIONS)
   Copacabana.hideImplementationDefined()
@@ -47,13 +57,15 @@
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
-<script type="text/x-mathjax-config">
-MathJax.Hub.Config({
-  extensions: ["tex2jax.js"],
-  jax: ["input/TeX","output/HTML-CSS"],
-});
+<script type="text/javascript">
+window.MathJax = {
+  options: {
+    ignoreHtmlClass: 'tex2jax_ignore',
+    processHtmlClass: 'tex2jax_process'
+  }
+};
 </script>
-<script type="text/javascript" async="async" src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.1/MathJax.js"></script>
+<script type="text/javascript" id="MathJax-script" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"></script>
 <link href="doxygen.css" rel="stylesheet" type="text/css" />
 <link href="doxygen-awesome.css" rel="stylesheet" type="text/css"/>
 <link href="doxygen-awesome-sidebar-only.css" rel="stylesheet" type="text/css"/>
@@ -61,10 +73,15 @@ MathJax.Hub.Config({
 <link href="color.css" rel="stylesheet" type="text/css"/>
 </head>
 <body>
+<!--
+  SPDX-FileCopyrightText: Copacabana Project Contributors
+  SPDX-License-Identifier: BSL-1.0
+-->
 <a href="https://github.com/jfalcou/kyosu" class="github-corner" title="View source on GitHub" target="_blank">
-    <svg viewBox="0 0 250 250" width="40" height="40" style="position: absolute; top: 0; border: 0; right: 0; z-index: 99;" aria-hidden="true">
-    <path d="M0,0 L115,115 L130,115 L142,142 L250,250 L250,0 Z"></path><path d="M128.3,109.0 C113.8,99.7 119.0,89.6 119.0,89.6 C122.0,82.7 120.5,78.6 120.5,78.6 C119.2,72.0 123.4,76.3 123.4,76.3 C127.3,80.9 125.5,87.3 125.5,87.3 C122.9,97.6 130.6,101.9 134.4,103.2" fill="currentColor" style="transform-origin: 130px 106px;" class="octo-arm"></path><path d="M115.0,115.0 C114.9,115.1 118.7,116.5 119.8,115.4 L133.7,101.6 C136.9,99.2 139.9,98.4 142.2,98.6 C133.8,88.0 127.5,74.4 143.8,58.0 C148.5,53.4 154.0,51.2 159.7,51.0 C160.3,49.4 163.2,43.6 171.4,40.1 C171.4,40.1 176.1,42.5 178.8,56.2 C183.1,58.6 187.2,61.8 190.9,65.4 C194.5,69.0 197.7,73.2 200.1,77.6 C213.8,80.2 216.3,84.9 216.3,84.9 C212.7,93.1 206.9,96.0 205.4,96.6 C205.1,102.4 203.0,107.8 198.3,112.5 C181.9,128.9 168.3,122.5 157.7,114.1 C157.9,116.9 156.7,120.9 152.7,124.9 L141.0,136.5 C139.8,137.7 141.6,141.9 141.8,141.8 Z" fill="currentColor" class="octo-body"></path></svg></a>
-<style>.github-corner:hover .octo-arm{animation:octocat-wave 560ms ease-in-out}@keyframes octocat-wave{0%,100%{transform:rotate(0)}20%,60%{transform:rotate(-25deg)}40%,80%{transform:rotate(10deg)}}@media (max-width:500px){.github-corner:hover .octo-arm{animation:none}.github-corner .octo-arm{animation:octocat-wave 560ms ease-in-out}}</style>
+    <svg viewBox="0 0 72 72" width="40" height="40" style="position: absolute; top: 0; right: 0; z-index: 99;" aria-hidden="true">
+        <path d="M0 0H72V72Z"></path>
+        <text transform="translate(48 24) rotate(45)" fill="currentColor" font-size="15" font-weight="bold" text-anchor="middle" dominant-baseline="central">GitHub</text>
+    </svg></a>
 <div id="top"><!-- do not remove this div, it is closed by doxygen! -->
 <div id="titlearea">
 <table cellspacing="0" cellpadding="0">
@@ -74,7 +91,6 @@ MathJax.Hub.Config({
   <td id="projectalign">
    <div id="projectname">kyosu<span id="projectnumber">&#160;v0.1.0</span>
    </div>
-   <div id="projectbrief">Complex Without Complexes</div>
   </td>
  </tr>
  </tbody>
@@ -139,9 +155,9 @@ $(function(){initNavTree('math_background.html','',''); });
 </div><!--header-->
 <div class="contents">
 <div class="textblock"><p><a class="anchor" id="md__2____w_2kyosu_2kyosu_2doc_2math"></a></p>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md61"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md38"></a>
 Construction</h1>
-<p><a class="el" href="biblio.html" title="Bibliography">Hamilton (1837)</a> defined the complex numbers without \(\sqrt{-1}\), as the ordered pairs of reals with the product \((a, b)(c, d) = (ac - bd, ad + bc)\). The same formula applied to pairs of complex numbers gives a commutative algebra, and not the quaternions. Hamilton found the quaternions in 1843, and Graves (1843) and Cayley (1845) the octonions. The doubling that produces the quaternions from the complex numbers, and the octonions from the quaternions, involves a conjugation, and is due to <a class="el" href="biblio.html" title="Bibliography">Dickson (1919)</a>.</p>
+<p><a class="el" href="bibliography.html#bibliography-hamilton" title="bibliography-hamilton">Hamilton (1837)</a> defined the complex numbers without \(\sqrt{-1}\), as the ordered pairs of reals with the product \((a, b)(c, d) = (ac - bd, ad + bc)\). The same formula applied to pairs of complex numbers gives a commutative algebra, and not the quaternions. Hamilton found the quaternions in 1843, and Graves (1843) and Cayley (1845) the octonions. The doubling that produces the quaternions from the complex numbers, and the octonions from the quaternions, involves a conjugation, and is due to <a class="el" href="bibliography.html#bibliography-dickson" title="bibliography-dickson">Dickson (1919)</a>.</p>
 <p>Let \(A\) be a real algebra with a unit and an involution \(x \mapsto \overline{x}\), a linear map with \(\overline{\overline{x}} = x\) and \(\overline{xy} = \overline{y}\,\overline{x}\). The <em>Cayley-Dickson double</em> of \(A\) is the algebra \(A \times A\) with the product and the involution</p>
 <p class="formulaDsp">
 \[ (a, b)\,(c, d) = \left(ac - \overline{d}b,\: da + b\overline{c}\right),
@@ -153,17 +169,17 @@ Construction</h1>
 <li>one function computes the product in every dimension,</li>
 <li>one scheme extends a real analytic function to every algebra of the sequence.</li>
 </ul>
-<p><a class="el" href="group__kyosu__sqrt.html#ga2281638c0373dd457ae6394e159a0010">kyosu::sqrt</a> is therefore one function, whether its argument is a <span class="tt">double</span>, a complex number, a quaternion, or an element of dimension 32.</p>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md62"></a>
+<p><a class="el" href="group__kyosu__sqrt.html#gad49c5502cf9017f4d0bef533bb8f515c">kyosu::sqrt</a> is therefore one function, whether its argument is a <span class="tt">double</span>, a complex number, a quaternion, or an element of dimension 32.</p>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md39"></a>
 Notation</h1>
-<h2 class="doxsection"><a class="anchor" id="autotoc_md63"></a>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md40"></a>
 Elements</h2>
 <p>Let \(\mathbb{K}\) be the Cayley-Dickson algebra of dimension \(N\). Its standard basis \(e_0, \ldots, e_{N-1}\) follows the doubling: for \(k &lt; N/2\), \(e_k\) is the pair \((e_k, 0)\) and \(e_{N/2+k}\) the pair \((0, e_k)\), built on the basis of the algebra of dimension \(N/2\). Then \(e_0 = 1\) and \(e_i^2 = -1\) for \(i &gt; 0\). An element of \(\mathbb{K}\) is written</p>
 <p class="formulaDsp">
 \[ z = z_0 + \sum_{i=1}^{N-1} z_i\,e_i. \]
 </p>
 <p>The components \(z_i\) are IEEE <span class="tt">float</span> or <span class="tt">double</span> values, or, through EVE, SIMD registers of them.</p>
-<h2 class="doxsection"><a class="anchor" id="autotoc_md64"></a>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md41"></a>
 Labels of the basis</h2>
 <p>A value prints each component followed by the label of its basis element:</p>
 <table class="markdownTable">
@@ -179,35 +195,36 @@ Labels of the basis</h2>
 <td class="markdownTableBodyCenter">16 and more  </td><td class="markdownTableBodyNone">the index: \(z_0\) for the real part, then \(z_1, \ldots, z_{N-1}\)  </td></tr>
 </table>
 <p>In dimension 8, \(l = e_4\), and each of the last three labels is the product it names: \(e_5 = il\), \(e_6 = jl\), and \(e_7 = kl\).</p>
-<h2 class="doxsection"><a class="anchor" id="autotoc_md65"></a>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md42"></a>
 Quantities</h2>
 <table class="markdownTable">
 <tr class="markdownTableHead">
 <th class="markdownTableHeadNone">Quantity  </th><th class="markdownTableHeadNone">Definition  </th><th class="markdownTableHeadNone">Function  </th></tr>
 <tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">real part  </td><td class="markdownTableBodyNone">\(z_0\)  </td><td class="markdownTableBodyNone"><a class="el" href="group__kyosu__real.html#ga4121e4e64916c81e31b622b9b45c93fb">kyosu::real</a>  </td></tr>
+<td class="markdownTableBodyNone">real part  </td><td class="markdownTableBodyNone">\(z_0\)  </td><td class="markdownTableBodyNone"><a class="el" href="group__kyosu__real.html#gae03accbd73aa297f793fd07a1dba6f4b">kyosu::real</a>  </td></tr>
 <tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">pure part  </td><td class="markdownTableBodyNone">\(\underline{z} = \sum_{i=1}^{N-1} z_i\,e_i\)  </td><td class="markdownTableBodyNone"><a class="el" href="group__kyosu__pure.html#gab1c81e9ddeb944ba56779a613452909b">kyosu::pure</a>  </td></tr>
+<td class="markdownTableBodyNone">pure part  </td><td class="markdownTableBodyNone">\(\underline{z} = \sum_{i=1}^{N-1} z_i\,e_i\)  </td><td class="markdownTableBodyNone"><a class="el" href="group__kyosu__pure.html#ga37bba2f84782689e47a7a96e91942d1d">kyosu::pure</a>  </td></tr>
 <tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">modulus, or norm  </td><td class="markdownTableBodyNone">\(\vert z\vert = \sqrt{\sum_{i=0}^{N-1} z_i^2}\)  </td><td class="markdownTableBodyNone"><a class="el" href="group__kyosu__abs.html#gac70344c81b5cf55a5257cf54c6e6cb18">kyosu::abs</a>  </td></tr>
+<td class="markdownTableBodyNone">modulus, or norm  </td><td class="markdownTableBodyNone">\(\vert z\vert = \sqrt{\sum_{i=0}^{N-1} z_i^2}\)  </td><td class="markdownTableBodyNone"><a class="el" href="group__kyosu__abs.html#ga07f36f89f90af71fe90878cf006bcec1">kyosu::abs</a>  </td></tr>
 <tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">conjugate  </td><td class="markdownTableBodyNone">\(\overline{z} = z_0 - \underline{z}\)  </td><td class="markdownTableBodyNone"><a class="el" href="group__kyosu__conj.html#ga7e324b44c677cab7cf646a1cb87e9405">kyosu::conj</a>  </td></tr>
+<td class="markdownTableBodyNone">conjugate  </td><td class="markdownTableBodyNone">\(\overline{z} = z_0 - \underline{z}\)  </td><td class="markdownTableBodyNone"><a class="el" href="group__kyosu__conj.html#ga200523d00c004ea4c44a62f24642f115">kyosu::conj</a>  </td></tr>
 <tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">inverse  </td><td class="markdownTableBodyNone">\(z^{-1} = \overline{z}/\vert z\vert^2\), for \(z \neq 0\)  </td><td class="markdownTableBodyNone"><a class="el" href="group__kyosu__rec.html#ga8eac9efc63807af3af63afdc1df00785">kyosu::rec</a>  </td></tr>
+<td class="markdownTableBodyNone">inverse  </td><td class="markdownTableBodyNone">\(z^{-1} = \overline{z}/\vert z\vert^2\), for \(z \neq 0\)  </td><td class="markdownTableBodyNone"><a class="el" href="group__kyosu__rec.html#ga7b1d6a9049864b2c2377eb2e1b447b25">kyosu::rec</a>  </td></tr>
 <tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">direction  </td><td class="markdownTableBodyNone">\(I_z = \mathrm{sign}(z_1)\,\underline{z}/\vert\underline{z}\vert\), and \(\mathrm{sign}(z_1)\,i\) for \(\underline{z} = 0\)  </td><td class="markdownTableBodyNone">third element of <a class="el" href="group__kyosu__to__polar.html#ga142fe18a19d74983fd0b09aeeb18ed8b">kyosu::to_polar</a>, from dimension 4  </td></tr>
+<td class="markdownTableBodyNone">direction  </td><td class="markdownTableBodyNone">\(I_z = \mathrm{sign}(z_1)\,\underline{z}/\vert\underline{z}\vert\), and \(\mathrm{sign}(z_1)\,i\) for \(\underline{z} = 0\)  </td><td class="markdownTableBodyNone">third element of <a class="el" href="group__kyosu__to__polar.html#ga0ce74d80eea4d61e7928b3d261f1267d">kyosu::to_polar</a>, from dimension 4  </td></tr>
 <tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">argument  </td><td class="markdownTableBodyNone">\(\theta = \mathrm{sign}(z_1)\arccos(z_0/\vert z\vert)\), in \([-\pi, \pi]\)  </td><td class="markdownTableBodyNone"><a class="el" href="group__kyosu__arg.html#gae6b016425d0a624d4391512f4afb64fc">kyosu::arg</a>  </td></tr>
+<td class="markdownTableBodyNone">argument  </td><td class="markdownTableBodyNone">\(\theta = \mathrm{sign}(z_1)\arccos(z_0/\vert z\vert)\), in \([-\pi, \pi]\)  </td><td class="markdownTableBodyNone"><a class="el" href="group__kyosu__arg.html#gab05878b38b425a1a8342164d674bd505">kyosu::arg</a>  </td></tr>
 </table>
 <p>The sign of \(z_1\) is \(+1\) for \(z_1 = +0\) and \(-1\) for \(z_1 = -0\), so the direction is defined for every \(z\), and the argument for every \(z \neq 0\). A real \(z\) has the direction \(i\) or \(-i\).</p>
 <p>With \(e^{\theta I_z}\) defined as \(\cos\theta + I_z\sin\theta\), every element has the polar form</p>
 <p class="formulaDsp">
 \[ z = |z|\,e^{\theta I_z} = |z|\,(\cos\theta + I_z\sin\theta), \]
 </p>
-<p>since \(I_z^2 = -1\). <a class="el" href="group__kyosu__to__polar.html#ga142fe18a19d74983fd0b09aeeb18ed8b">kyosu::to_polar</a> returns \(|z|\), \(\theta\), and \(I_z\) as a <span class="tt">kumi::tuple</span>, and <a class="el" href="group__kyosu__from__polar.html#gaf64b08ee90565c95c04b029767cba95e">kyosu::from_polar</a> builds \(z\) back from them.</p>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md66"></a>
+<p>since \(I_z^2 = -1\). <a class="el" href="group__kyosu__to__polar.html#ga0ce74d80eea4d61e7928b3d261f1267d">kyosu::to_polar</a> returns \(|z|\), \(\theta\), and \(I_z\) as a <span class="tt">kumi::tuple</span>, and <a class="el" href="group__kyosu__from__polar.html#ga7a3ec649c93e9fcba6dfdceedaef725c">kyosu::from_polar</a> builds \(z\) back from them.</p>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md43"></a>
 Properties lost by the doubling</h1>
-<p>A division algebra is an algebra where \(xb = a\) and \(bx = a\) have exactly one solution for every \(a\) and every nonzero \(b\). The doublings up to dimension 16 lose structural properties in a fixed order. By <a class="el" href="biblio.html" title="Bibliography">Frobenius (1878)</a>, the only finite-dimensional associative division algebras over \(\mathbb{R}\) are \(\mathbb{R}\), \(\mathbb{C}\), and \(\mathbb{H}\), up to isomorphism. By <a class="el" href="biblio.html" title="Bibliography">Hurwitz (1898)</a>, the only normed division algebras with a unit over \(\mathbb{R}\) are these three and \(\mathbb{O}\), up to isomorphism, a normed algebra having a positive definite quadratic form \(N\) with \(N(xy) = N(x)N(y)\). By <a class="el" href="biblio.html" title="Bibliography">Bott and Milnor (1958)</a> and <a class="el" href="biblio.html" title="Bibliography">Kervaire (1958)</a>, a finite-dimensional division algebra over \(\mathbb{R}\), associative or not, has dimension 1, 2, 4, or 8.</p>
+<p>A division algebra is an algebra where \(xb = a\) and \(bx = a\) have exactly one solution for every \(a\) and every nonzero \(b\). By <a class="el" href="bibliography.html#bibliography-frobenius" title="bibliography-frobenius">Frobenius (1878)</a>, the only finite-dimensional associative division algebras over \(\mathbb{R}\) are \(\mathbb{R}\), \(\mathbb{C}\), and \(\mathbb{H}\), up to isomorphism. By <a class="el" href="bibliography.html#bibliography-hurwitz" title="bibliography-hurwitz">Hurwitz (1898)</a>, the only normed division algebras with a unit over \(\mathbb{R}\) are these three and \(\mathbb{O}\), up to isomorphism, a normed algebra having a positive definite quadratic form \(N\) with \(N(xy) = N(x)N(y)\). By <a class="el" href="bibliography.html#bibliography-bott" title="bibliography-bott">Bott and Milnor (1958)</a> and <a class="el" href="bibliography.html#bibliography-kervaire" title="bibliography-kervaire">Kervaire (1958)</a>, a finite-dimensional division algebra over \(\mathbb{R}\), associative or not, has dimension 1, 2, 4, or 8.</p>
+<p>The doublings up to dimension 16 lose structural properties in a fixed order:</p>
 <table class="markdownTable">
 <tr class="markdownTableHead">
 <th class="markdownTableHeadCenter">Dimension  </th><th class="markdownTableHeadNone">Algebra  </th><th class="markdownTableHeadNone">Properties lost  </th><th class="markdownTableHeadNone">Structure retained  </th></tr>
@@ -224,22 +241,22 @@ Properties lost by the doubling</h1>
 <tr class="markdownTableRowEven">
 <td class="markdownTableBodyCenter">\(2^n,\ n&gt;4\)  </td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone"></td><td class="markdownTableBodyNone">flexible power-associative algebra  </td></tr>
 </table>
-<h2 class="doxsection"><a class="anchor" id="autotoc_md67"></a>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md44"></a>
 Dimension 2: order</h2>
 <p>No total order on \(\mathbb{C}\) is compatible with its field operations: with such an order, \(i &gt; 0\) would give \(i^2 = -1 &gt; 0\), and \(i &lt; 0\) would give \((-i)^2 = -1 &gt; 0\). <b>KYOSU</b> therefore defines the equality and the componentwise predicates on its values, and no relational operator.</p>
 <p>A real analytic function evaluated at a real argument may also leave the reals: \(\sqrt{-1}\) is the element \(i\). A real argument outside the real domain of a function gives a complex result by default, and the option kyosu::real_only selects the real function, which returns NaN.</p>
-<h2 class="doxsection"><a class="anchor" id="autotoc_md68"></a>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md45"></a>
 Dimension 4: commutativity</h2>
 <p>In \(\mathbb{H}\), \(ij = k\) and \(ji = -k\). The equations \(xb = a\) and \(bx = a\) then have distinct solutions in general, \(ab^{-1}\) and \(b^{-1}a\), and each defines a division.</p>
-<h2 class="doxsection"><a class="anchor" id="autotoc_md69"></a>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md46"></a>
 Dimension 8: associativity</h2>
 <p>In \(\mathbb{O}\), the products \((ab)c\) and \(a(bc)\) differ in general. On the standard basis,</p>
 <p class="formulaDsp">
 \[ (e_1e_2)e_4 = e_7, \qquad e_1(e_2e_4) = -e_7. \]
 </p>
-<p>The associator \([a,b,c] = (ab)c - a(bc)\), computed by <a class="el" href="group__kyosu__associator.html#gac1477076e48284b3ea6b0304e24188c1">kyosu::associator</a>, measures the difference. It is \(2e_7\) on the triple above, and zero on any three quaternions.</p>
+<p>The associator \([a,b,c] = (ab)c - a(bc)\), computed by <a class="el" href="group__kyosu__associator.html#gaaec1fc39d2fd6926af4e5ac7d449e4a4">kyosu::associator</a>, measures the difference. It is \(2e_7\) on the triple above, and zero on any three quaternions.</p>
 <p>The octonions are <em>alternative</em>: the associator is an alternating function of its three arguments. By Artin's theorem, the subalgebra generated by any two elements is then associative.</p>
-<h2 class="doxsection"><a class="anchor" id="autotoc_md70"></a>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md47"></a>
 Dimension 16: alternativity, division, and the norm</h2>
 <p>The sedenions have zero divisors, nonzero elements \(x\) with \(xy = 0\) for some nonzero \(y\). On the standard basis,</p>
 <p class="formulaDsp">
@@ -251,26 +268,26 @@ Dimension 16: alternativity, division, and the norm</h2>
 <li>when \(b\) is a zero divisor, each equation has either no solution or infinitely many.</li>
 </ul>
 <p>Every algebra of the sequence is <em>power-associative</em>: the subalgebra generated by one element is associative, so \(z^mz^n = z^{m+n}\) holds in every dimension. Every algebra of the sequence is also <em>flexible</em>, \((ab)a = a(ba)\).</p>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md71"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md48"></a>
 Expression in the API</h1>
 <table class="markdownTable">
 <tr class="markdownTableHead">
 <th class="markdownTableHeadNone">Mathematical fact  </th><th class="markdownTableHeadNone">API  </th></tr>
 <tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">No order compatible with the operations beyond \(\mathbb{R}\)  </td><td class="markdownTableBodyNone">No relational operator. <a class="el" href="group__kyosu__is__equal.html#ga2d35f43723bf977e2924344dfe248938">kyosu::is_equal</a> and the componentwise predicates.  </td></tr>
+<td class="markdownTableBodyNone">No order compatible with the operations beyond \(\mathbb{R}\)  </td><td class="markdownTableBodyNone">No relational operator. <a class="el" href="group__kyosu__is__equal.html#ga3a1d201948b699da474ea92b80a493ae">kyosu::is_equal</a> and the componentwise predicates.  </td></tr>
 <tr class="markdownTableRowEven">
 <td class="markdownTableBodyNone">Real domains not preserved  </td><td class="markdownTableBodyNone">A complex result by default. <span class="tt">f[kyosu::real_only]</span> calls the EVE function, which returns NaN.  </td></tr>
 <tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">Two divisions  </td><td class="markdownTableBodyNone"><span class="tt">a / b</span> is \(ab^{-1}\) and <span class="tt"><a class="el" href="group__kyosu__ldiv.html#ga4842daf39053c0a08fa68cd1850558e1">kyosu::ldiv(b, a)</a></span> is \(b^{-1}a\). Up to the octonions, they solve \(xb = a\) and \(bx = a\).  </td></tr>
+<td class="markdownTableBodyNone">Two divisions  </td><td class="markdownTableBodyNone"><span class="tt">a / b</span> is \(ab^{-1}\) and <span class="tt"><a class="el" href="group__kyosu__ldiv.html#ga613b33d441ed8fff9463faca2726b24b">kyosu::ldiv(b, a)</a></span> is \(b^{-1}a\). Up to the octonions, they solve \(xb = a\) and \(bx = a\).  </td></tr>
 <tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">Nonzero associator  </td><td class="markdownTableBodyNone">An expression is evaluated with its parentheses as written. <a class="el" href="group__kyosu__associator.html#gac1477076e48284b3ea6b0304e24188c1">kyosu::associator</a> returns \([a,b,c]\).  </td></tr>
+<td class="markdownTableBodyNone">Nonzero associator  </td><td class="markdownTableBodyNone">An expression is evaluated with its parentheses as written. <a class="el" href="group__kyosu__associator.html#gaaec1fc39d2fd6926af4e5ac7d449e4a4">kyosu::associator</a> returns \([a,b,c]\).  </td></tr>
 <tr class="markdownTableRowOdd">
 <td class="markdownTableBodyNone">Each algebra embedded in the next  </td><td class="markdownTableBodyNone">An operation on mixed dimensions returns the larger one, the missing components being zero.  </td></tr>
 </table>
 <p>The sum of a complex number and a quaternion, for instance, is a quaternion, and no conversion appears in the source.</p>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md72"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md49"></a>
 Extension of real analytic functions</h1>
-<p>A real analytic function is a function from an open subset of \(\mathbb{R}\) to \(\mathbb{R}\) that is the sum of a convergent power series in a neighborhood of each point. It extends to a holomorphic function \(f\) on a neighborhood of its domain in \(\mathbb{C}\), symmetric about the real axis, with \(f(\overline{w}) = \overline{f(w)}\). A function with a branch cut, such as <a class="el" href="group__kyosu__log.html#gabc0fe7e42be704597604cc8dec55f4ae">kyosu::log</a> or <a class="el" href="group__kyosu__sqrt.html#ga2281638c0373dd457ae6394e159a0010">kyosu::sqrt</a>, takes the principal branch, holomorphic on \(\mathbb{C} \setminus (-\infty, 0]\).</p>
+<p>A real analytic function is a function from an open subset of \(\mathbb{R}\) to \(\mathbb{R}\) that is the sum of a convergent power series in a neighborhood of each point. It extends to a holomorphic function \(f\) on a neighborhood of its domain in \(\mathbb{C}\), symmetric about the real axis, with \(f(\overline{w}) = \overline{f(w)}\). A function with a branch cut, such as <a class="el" href="group__kyosu__log.html#ga8fc79cddaf2800cdfe9092121697bc84">kyosu::log</a> or <a class="el" href="group__kyosu__sqrt.html#gad49c5502cf9017f4d0bef533bb8f515c">kyosu::sqrt</a>, takes the principal branch, holomorphic on \(\mathbb{C} \setminus (-\infty, 0]\).</p>
 <p>Every element \(c \in \mathbb{K}\) satisfies</p>
 <p class="formulaDsp">
 \[ c^2 - 2c_0\,c + |c|^2 = 0, \]
@@ -280,12 +297,16 @@ Extension of real analytic functions</h1>
 <li>evaluate \(v = f\!\left(c_0 + i\,|\underline{c}|\right)\) in \(\mathbb{C}\),</li>
 <li>return \(\Re(v) + u_c\,\Im(v)\).</li>
 </ol>
-<p>The direction \(-u_c\) sends \(c_0 - i|\underline{c}|\) to \(c\), and since \(f(\overline{w}) = \overline{f(w)}\), it gives the same result. For <a class="el" href="group__kyosu__log.html#gabc0fe7e42be704597604cc8dec55f4ae">kyosu::log</a>, the scheme gives \(\log c = \ln|c| + u_c\arccos(c_0/|c|)\), an angle in \([0, \pi]\) along \(u_c\), where <a class="el" href="group__kyosu__arg.html#gae6b016425d0a624d4391512f4afb64fc">kyosu::arg</a> carries the sign of \(c_1\). When \(\underline{c} = 0\), \(c\) is real, and the scheme applies where \(f(c_0)\) is real.</p>
-<p>The functions that are not real analytic, such as <a class="el" href="group__kyosu__abs.html#gac70344c81b5cf55a5257cf54c6e6cb18">kyosu::abs</a>, <a class="el" href="group__kyosu__arg.html#gae6b016425d0a624d4391512f4afb64fc">kyosu::arg</a>, and <a class="el" href="group__kyosu__conj.html#ga7e324b44c677cab7cf646a1cb87e9405">kyosu::conj</a>, are outside this scheme and have a definition of their own. </p>
+<p>The direction \(-u_c\) sends \(c_0 - i|\underline{c}|\) to \(c\), and since \(f(\overline{w}) = \overline{f(w)}\), it gives the same result. For <a class="el" href="group__kyosu__log.html#ga8fc79cddaf2800cdfe9092121697bc84">kyosu::log</a>, the scheme gives \(\log c = \ln|c| + u_c\arccos(c_0/|c|)\), an angle in \([0, \pi]\) along \(u_c\), where <a class="el" href="group__kyosu__arg.html#gab05878b38b425a1a8342164d674bd505">kyosu::arg</a> carries the sign of \(c_1\). When \(\underline{c} = 0\), \(c\) is real, and the scheme applies where \(f(c_0)\) is real.</p>
+<p>The functions that are not real analytic, such as <a class="el" href="group__kyosu__abs.html#ga07f36f89f90af71fe90878cf006bcec1">kyosu::abs</a>, <a class="el" href="group__kyosu__arg.html#gab05878b38b425a1a8342164d674bd505">kyosu::arg</a>, and <a class="el" href="group__kyosu__conj.html#ga200523d00c004ea4c44a62f24642f115">kyosu::conj</a>, are outside this scheme and have a definition of their own. </p>
 </div></div><!-- contents -->
 </div><!-- PageDoc -->
 </div><!-- doc-content -->
 </div><!-- container -->
+<!--
+  SPDX-FileCopyrightText: Copacabana Project Contributors
+  SPDX-License-Identifier: BSL-1.0
+-->
 <!-- HTML footer for doxygen 1.8.20-->
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->

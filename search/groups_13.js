@@ -1,3 +1,23 @@
 var searchData=
 [
+  ['tan_0',['tan',['../group__kyosu__tan.html',1,'']]],
+  ['tanh_1',['tanh',['../group__kyosu__tanh.html',1,'']]],
+  ['tchebytchev_2',['tchebytchev',['../group__kyosu__tchebytchev.html',1,'']]],
+  ['tgamma_3',['tgamma',['../group__kyosu__tgamma.html',1,'']]],
+  ['tgamma_5finv_4',['tgamma_inv',['../group__kyosu__tgamma__inv.html',1,'']]],
+  ['to_5fangle_5faxis_5',['to_angle_axis',['../group__kyosu__to__angle__axis.html',1,'']]],
+  ['to_5fcomplex_6',['to_complex',['../group__kyosu__to__complex.html',1,'']]],
+  ['to_5fcylindrical_7',['to_cylindrical',['../group__kyosu__to__cylindrical.html',1,'']]],
+  ['to_5fcylindrospherical_8',['to_cylindrospherical',['../group__kyosu__to__cylindrospherical.html',1,'']]],
+  ['to_5feuler_9',['to_euler',['../group__kyosu__to__euler.html',1,'']]],
+  ['to_5fmultipolar_10',['to_multipolar',['../group__kyosu__to__multipolar.html',1,'']]],
+  ['to_5fpolar_11',['to_polar',['../group__kyosu__to__polar.html',1,'']]],
+  ['to_5fquaternion_12',['to_quaternion',['../group__kyosu__to__quaternion.html',1,'']]],
+  ['to_5frotation_5fmatrix_13',['to_rotation_matrix',['../group__kyosu__to__rotation__matrix.html',1,'']]],
+  ['to_5fsemipolar_14',['to_semipolar',['../group__kyosu__to__semipolar.html',1,'']]],
+  ['to_5fspherical_15',['to_spherical',['../group__kyosu__to__spherical.html',1,'']]],
+  ['traits_16',['Traits',['../group__kyosu__traits.html',1,'Traits']]],
+  ['tricomi_18',['tricomi',['../group__kyosu__tricomi.html',1,'']]],
+  ['trunc_21',['trunc',['../group__kyosu__trunc.html',1,'']]],
+  ['types_23',['Types',['../group__kyosu__types.html',1,'']]],
 ];

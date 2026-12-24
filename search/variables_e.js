@@ -1,5 +1,5 @@
 var searchData=
 [
-  ['omega_1',['omega',['../group__kyosu__omega.html#gaf07c2f937a97dc2ef47bd760183dca54',1,'kyosu::omega']]],
-  ['oneminus_3',['oneminus',['../group__kyosu__oneminus.html#gab3954d5d5676a222f8a1299d1e81ef40',1,'kyosu::oneminus']]],
+  ['omega_1',['omega',['../group__kyosu__omega.html#ga42eda66321c7e6f914da57632d2c7171',1,'kyosu::omega']]],
+  ['oneminus_3',['oneminus',['../group__kyosu__oneminus.html#ga3eb1e03fa104020e08af0522f8466a49',1,'kyosu::oneminus']]],
 ];

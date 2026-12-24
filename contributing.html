@@ -1,0 +1,237 @@
+<!--
+  SPDX-FileCopyrightText: Copacabana Project Contributors
+  SPDX-License-Identifier: BSL-1.0
+-->
+<!-- HTML header for doxygen 1.16.1-->
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en-US">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.16.1"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<!--
+  SPDX-FileCopyrightText: KYOSU Project Contributors
+  SPDX-License-Identifier: BSL-1.0
+-->
+<meta name="description" content="SIMD-aware complex numbers, quaternions and octonions over the Cayley-Dickson algebras" />
+<link rel="canonical" href="https://jfalcou.github.io/kyosu/" />
+<meta property="og:title" content="KYOSU - Complex Without Complexes" />
+<meta property="og:description" content="Kyosu gives complex numbers, quaternions and octonions one unified treatment of the Cayley-Dickson algebras over the reals, where a real is a float, a double, or a SIMD register." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://jfalcou.github.io/kyosu/" />
+<meta property="og:image" content="https://jfalcou.github.io/kyosu/card.png" />
+<meta property="og:site_name" content="KYOSU Documentation" />
+<meta property="og:locale" content="en_US" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="KYOSU - Complex Without Complexes" />
+<meta name="twitter:description" content="Kyosu gives complex numbers, quaternions and octonions one unified treatment of the Cayley-Dickson algebras over the reals, where a real is a float, a double, or a SIMD register." />
+<meta name="twitter:image" content="https://jfalcou.github.io/kyosu/card.png" />
+<title>kyosu: Contributing</title>
+<link rel="icon" href="logo.svg" type="image/x-icon" />
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="godbolt-config.js"></script>
+<script type="text/javascript" src="godbolt.js"></script>
+<script type="text/javascript" src="doxygen-awesome-fragment-copy-button.js"></script>
+<script type="text/javascript" src="doxygen-awesome-paragraph-link.js"></script>
+<script type="text/javascript" src="doxygen-awesome-tabs.js"></script>
+<script type="text/javascript" src="doxygen-awesome-darkmode-toggle.js"></script>
+<script type="text/javascript" src="highlight.min.js"></script>
+<script type="text/javascript" src="cmake.min.js"></script>
+<script type="text/javascript" src="copacabana.js"></script>
+<script type="text/javascript">
+  DoxygenAwesomeParagraphLink.init()
+  DoxygenAwesomeTabs.init()
+  DoxygenAwesomeDarkModeToggle.init()
+  DoxygenAwesomeFragmentCopyButton.init()
+  SendToGodbolt.init(GODBOLT_LIBRARIES, GODBOLT_COMPILER, GODBOLT_OPTIONS)
+  Copacabana.hideImplementationDefined()
+  Copacabana.highlight()
+</script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="text/javascript">
+window.MathJax = {
+  options: {
+    ignoreHtmlClass: 'tex2jax_ignore',
+    processHtmlClass: 'tex2jax_process'
+  }
+};
+</script>
+<script type="text/javascript" id="MathJax-script" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+<link href="doxygen-awesome.css" rel="stylesheet" type="text/css"/>
+<link href="doxygen-awesome-sidebar-only.css" rel="stylesheet" type="text/css"/>
+<link href="custom.css" rel="stylesheet" type="text/css"/>
+<link href="color.css" rel="stylesheet" type="text/css"/>
+</head>
+<body>
+<!--
+  SPDX-FileCopyrightText: Copacabana Project Contributors
+  SPDX-License-Identifier: BSL-1.0
+-->
+<a href="https://github.com/jfalcou/kyosu" class="github-corner" title="View source on GitHub" target="_blank">
+    <svg viewBox="0 0 72 72" width="40" height="40" style="position: absolute; top: 0; right: 0; z-index: 99;" aria-hidden="true">
+        <path d="M0 0H72V72Z"></path>
+        <text transform="translate(48 24) rotate(45)" fill="currentColor" font-size="15" font-weight="bold" text-anchor="middle" dominant-baseline="central">GitHub</text>
+    </svg></a>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectlogo"><a href="index.html"><img alt="Logo" src="logo.svg"/></a></td>
+  <td id="projectalign">
+   <div id="projectname">kyosu<span id="projectnumber">&#160;v0.1.0</span>
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Generated by Doxygen 1.16.1 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Search',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('contributing.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Loading...</div>
+<div class="SRStatus" id="Searching">Searching...</div>
+<div class="SRStatus" id="NoMatches">No Matches</div>
+</div>
+</div>
+</div>
+</div>
+
+<div><div class="header">
+  <div class="headertitle"><div class="title">Contributing </div></div>
+</div><!--header-->
+<div class="contents">
+<div class="textblock"><p><a class="anchor" id="md__2____w_2kyosu_2kyosu_2doc_2contributing"></a></p>
+<p>The project takes these contributions:</p>
+<ul>
+<li>bug reports.</li>
+<li>documentation fixes.</li>
+<li>overloads missing on one algebra.</li>
+<li>new functions.</li>
+</ul>
+<p>A contribution is licensed under the <a href="https://github.com/jfalcou/kyosu/blob/main/LICENSE.md">Boost Software License 1.0</a>, like the rest of the project.</p>
+<p>Everyone taking part follows the <a href="https://github.com/jfalcou/kyosu/blob/main/CODE_OF_CONDUCT.md">Code of Conduct</a>.</p>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md24"></a>
+Issues</h1>
+<p>Bug reports and feature requests are filed with the <a href="https://github.com/jfalcou/kyosu/issues/new/choose">issue templates</a>. A bug report gives the element type, the algebra, and the input values, or a Compiler Explorer link that reproduces the defect.</p>
+<p>Questions, and designs to discuss before their patch is written, go to <a href="https://discord.com/channels/692734675726237696/692735300522344468">Discord</a>.</p>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md25"></a>
+Pull requests</h1>
+<p>A pull request comes from a branch on a fork, and targets <span class="tt">main</span>. It contains:</p>
+<ul>
+<li>the change, in the style of the files it edits.</li>
+<li>a test that fails without the change, in the test file of the entity it changes, or in a new file beside that one.</li>
+<li>the documentation of every entity it changes, with the <span class="tt">kyosu-doxygen</span> target building without a warning.</li>
+<li>an entry under Upcoming version in <a href="https://github.com/jfalcou/kyosu/blob/main/doc/changelog.md">doc/changelog.md</a>, if the change affects a project using the library.</li>
+</ul>
+<p>The CI builds a pull request on compilers and platforms its author may not have, and the description names the ones the author tested.</p>
+<p>A change to CMake, the CI workflows, or the presets has no unit test. Its description says what changes for someone building the project, and whether an existing build directory keeps working.</p>
+<p>A contributor who takes an <a href="https://github.com/jfalcou/kyosu/issues">open issue</a> says so on the issue.</p>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md26"></a>
+Generative AI</h1>
+<p>A patch can be written with a language model. Its author has read every line of it, can explain it, and has checked that it solves the problem of the issue rather than matching its wording. Reviewers close a pull request its author cannot explain.</p>
+<p>An account that opens pull requests in bulk is blocked from the repository.</p>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md27"></a>
+Courses and hackathons</h1>
+<p>A pull request opened for the quota of a course, a hackathon, or a seasonal event is welcome when it solves an issue. A batch of whitespace fixes, typo fixes, or reformatted headers is closed.</p>
+<p>The <a href="https://github.com/jfalcou/kyosu/labels/good%20first%20issue">good first issue</a> label lists open issues sized for a newcomer. Asked on <a href="https://discord.com/channels/692734675726237696/692735300522344468">Discord</a>, the maintainers suggest an issue that fits the time available.</p>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md28"></a>
+Building and testing</h1>
+<div class="fragment"><div class="line">cmake --preset gcc</div>
+<div class="line">cmake --build build/gcc --target unit.function.exp.exe</div>
+<div class="line">ctest --preset gcc -R unit.function.exp.exe</div>
+</div><!-- fragment --><p><span class="tt">ctest -R</span> runs the tests whose name matches its regular expression.</p>
+<p>Each test file is a target of its own, and CMake globs the test directories, so a new <span class="tt">.cpp</span> needs no CMake edit. The build of KYOSU builds EVE, so a change builds its own target rather than the whole suite.</p>
+<p><span class="tt">cmake --list-presets</span> lists the configure presets, one per compiler and configuration.</p>
+<p>A contributor builds the whole suite and the documentation before a push:</p>
+<div class="fragment"><div class="line">cmake --build --preset gcc</div>
+<div class="line">ctest --preset gcc --output-on-failure</div>
+<div class="line">cmake --preset gcc -DKYOSU_BUILD_DOCUMENTATION=ON</div>
+<div class="line">cmake --build build/gcc --target kyosu-doxygen</div>
+</div><!-- fragment --><p>In a clone of the repository with <span class="tt">pre-commit</span> installed, the <span class="tt">kyosu-setup-hooks</span> target sets up the hooks that format the code at each commit:</p>
+<div class="fragment"><div class="line">cmake --build build/gcc --target kyosu-setup-hooks</div>
+</div><!-- fragment --><p>The CI <span class="tt">Meta Checks</span> job runs the same hooks.</p>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md29"></a>
+Commits and pull requests</h1>
+<ul>
+<li>Everything committed is in English, Doxygen comments included.</li>
+<li>A commit title is one short imperative line. A change that is not obvious has a body of a few sentences that explains it, and an obvious change has none.</li>
+<li>A branch name is <span class="tt">issue-&lt;n&gt;/&lt;short-description&gt;</span> for a tracked issue, or a short explicit name.</li>
+<li>The commit title and the pull request title of a change that closes a tracked issue read <span class="tt">Fix
+  #&lt;n&gt; - short description</span>.</li>
+<li>A pull request description is prose that explains why the change is made. It has no section headers and no checklist of the steps run.</li>
+</ul>
+</div></div><!-- contents -->
+</div><!-- PageDoc -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!--
+  SPDX-FileCopyrightText: Copacabana Project Contributors
+  SPDX-License-Identifier: BSL-1.0
+-->
+<!-- HTML footer for doxygen 1.8.20-->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+  </ul>
+</div>
+</div> <!-- DOXYSTRAP RELATED -->
+</div> <!-- DOXYSTRAP RELATED -->
+</div> <!-- DOXYSTRAP RELATED -->
+</div> <!-- DOXYSTRAP RELATED -->
+</div> <!-- DOXYSTRAP RELATED -->
+</body>
+</html>

@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['xi_0',['xi',['../group__kyosu__xi.html#gacb395fe97c9b0425cd25698db9dc2ef0',1,'kyosu']]]
+  ['xi_0',['xi',['../group__kyosu__xi.html#ga8898820ab8b59fb43b9770ff93467102',1,'kyosu::xi'],['../group__kyosu__xi.html',1,'xi']]]
 ];

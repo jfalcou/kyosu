@@ -1,0 +1,419 @@
+<!--
+  SPDX-FileCopyrightText: Copacabana Project Contributors
+  SPDX-License-Identifier: BSL-1.0
+-->
+<!-- HTML header for doxygen 1.16.1-->
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en-US">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.16.1"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<!--
+  SPDX-FileCopyrightText: KYOSU Project Contributors
+  SPDX-License-Identifier: BSL-1.0
+-->
+<meta name="description" content="SIMD-aware complex numbers, quaternions and octonions over the Cayley-Dickson algebras" />
+<link rel="canonical" href="https://jfalcou.github.io/kyosu/" />
+<meta property="og:title" content="KYOSU - Complex Without Complexes" />
+<meta property="og:description" content="Kyosu gives complex numbers, quaternions and octonions one unified treatment of the Cayley-Dickson algebras over the reals, where a real is a float, a double, or a SIMD register." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://jfalcou.github.io/kyosu/" />
+<meta property="og:image" content="https://jfalcou.github.io/kyosu/card.png" />
+<meta property="og:site_name" content="KYOSU Documentation" />
+<meta property="og:locale" content="en_US" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="KYOSU - Complex Without Complexes" />
+<meta name="twitter:description" content="Kyosu gives complex numbers, quaternions and octonions one unified treatment of the Cayley-Dickson algebras over the reals, where a real is a float, a double, or a SIMD register." />
+<meta name="twitter:image" content="https://jfalcou.github.io/kyosu/card.png" />
+<title>kyosu: User Documentation</title>
+<link rel="icon" href="logo.svg" type="image/x-icon" />
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="godbolt-config.js"></script>
+<script type="text/javascript" src="godbolt.js"></script>
+<script type="text/javascript" src="doxygen-awesome-fragment-copy-button.js"></script>
+<script type="text/javascript" src="doxygen-awesome-paragraph-link.js"></script>
+<script type="text/javascript" src="doxygen-awesome-tabs.js"></script>
+<script type="text/javascript" src="doxygen-awesome-darkmode-toggle.js"></script>
+<script type="text/javascript" src="highlight.min.js"></script>
+<script type="text/javascript" src="cmake.min.js"></script>
+<script type="text/javascript" src="copacabana.js"></script>
+<script type="text/javascript">
+  DoxygenAwesomeParagraphLink.init()
+  DoxygenAwesomeTabs.init()
+  DoxygenAwesomeDarkModeToggle.init()
+  DoxygenAwesomeFragmentCopyButton.init()
+  SendToGodbolt.init(GODBOLT_LIBRARIES, GODBOLT_COMPILER, GODBOLT_OPTIONS)
+  Copacabana.hideImplementationDefined()
+  Copacabana.highlight()
+</script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="text/javascript">
+window.MathJax = {
+  options: {
+    ignoreHtmlClass: 'tex2jax_ignore',
+    processHtmlClass: 'tex2jax_process'
+  }
+};
+</script>
+<script type="text/javascript" id="MathJax-script" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+<link href="doxygen-awesome.css" rel="stylesheet" type="text/css"/>
+<link href="doxygen-awesome-sidebar-only.css" rel="stylesheet" type="text/css"/>
+<link href="custom.css" rel="stylesheet" type="text/css"/>
+<link href="color.css" rel="stylesheet" type="text/css"/>
+</head>
+<body>
+<!--
+  SPDX-FileCopyrightText: Copacabana Project Contributors
+  SPDX-License-Identifier: BSL-1.0
+-->
+<a href="https://github.com/jfalcou/kyosu" class="github-corner" title="View source on GitHub" target="_blank">
+    <svg viewBox="0 0 72 72" width="40" height="40" style="position: absolute; top: 0; right: 0; z-index: 99;" aria-hidden="true">
+        <path d="M0 0H72V72Z"></path>
+        <text transform="translate(48 24) rotate(45)" fill="currentColor" font-size="15" font-weight="bold" text-anchor="middle" dominant-baseline="central">GitHub</text>
+    </svg></a>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectlogo"><a href="index.html"><img alt="Logo" src="logo.svg"/></a></td>
+  <td id="projectalign">
+   <div id="projectname">kyosu<span id="projectnumber">&#160;v0.1.0</span>
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Generated by Doxygen 1.16.1 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Search',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('topics.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Loading...</div>
+<div class="SRStatus" id="Searching">Searching...</div>
+<div class="SRStatus" id="NoMatches">No Matches</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">User Documentation</div></div>
+</div><!--header-->
+<div class="contents">
+<div class="textblock">Here is a list of all topics with brief descriptions:</div><div class="directory">
+<div class="levels">[detail level <span onclick="javascript:dynsection.toggleLevel(1);">1</span><span onclick="javascript:dynsection.toggleLevel(2);">2</span><span onclick="javascript:dynsection.toggleLevel(3);">3</span><span onclick="javascript:dynsection.toggleLevel(4);">4</span>]</div><table class="directory">
+<tr id="row_0_" class="even"><td class="entry"><span style="width:0px;display:inline-block;">&#160;</span><span id="arr_0_" class="arrow" onclick="dynsection.toggleFolder('0_')"><span class="arrowhead opened"></span></span><a class="el" href="group__kyosu__types.html" target="_self">Types</a></td><td class="desc">Types of the complex numbers, the quaternions, and the higher Cayley-Dickson algebras </td></tr>
+<tr id="row_0_0_" class="odd"><td class="entry"><span style="width:32px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__complex__t.html" target="_self">complex_t</a></td><td class="desc">Type alias for complex numbers </td></tr>
+<tr id="row_0_1_" class="even"><td class="entry"><span style="width:32px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__octonion__t.html" target="_self">octonion_t</a></td><td class="desc">Type alias for octonion numbers </td></tr>
+<tr id="row_0_2_" class="odd"><td class="entry"><span style="width:32px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__quaternion__t.html" target="_self">quaternion_t</a></td><td class="desc">Type alias for quaternion numbers </td></tr>
+<tr id="row_1_" class="even"><td class="entry"><span style="width:0px;display:inline-block;">&#160;</span><span id="arr_1_" class="arrow" onclick="dynsection.toggleFolder('1_')"><span class="arrowhead opened"></span></span><a class="el" href="group__kyosu__traits.html" target="_self">Traits</a></td><td class="desc">Type traits for the Cayley-Dickson types </td></tr>
+<tr id="row_1_0_" class="odd"><td class="entry"><span style="width:32px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__dimension__v.html" target="_self">dimension_v</a></td><td class="desc">Number of dimensions of the algebra containing a given type </td></tr>
+<tr id="row_1_1_" class="even"><td class="entry"><span style="width:32px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__as__real__type__t.html" target="_self">as_real_type_t</a></td><td class="desc">Real type associated to a Cayley-Dickson-like type </td></tr>
+<tr id="row_1_2_" class="odd"><td class="entry"><span style="width:32px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__as__cayley__dickson__n__t.html" target="_self">as_cayley_dickson_n_t</a></td><td class="desc">Cayley-Dickson type of a given dimension </td></tr>
+<tr id="row_1_3_" class="even"><td class="entry"><span style="width:32px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__as__cayley__dickson__t.html" target="_self">as_cayley_dickson_t</a></td><td class="desc">Cayley-Dickson type of the largest dimension among a series of types </td></tr>
+<tr id="row_2_" class="odd"><td class="entry"><span style="width:0px;display:inline-block;">&#160;</span><span id="arr_2_" class="arrow" onclick="dynsection.toggleFolder('2_')"><span class="arrowhead opened"></span></span><a class="el" href="group__kyosu__functions.html" target="_self">Functions</a></td><td class="desc">Functions on the Cayley-Dickson types and on their SIMD registers </td></tr>
+<tr id="row_2_0_" class="even"><td class="entry"><span style="width:16px;display:inline-block;">&#160;</span><span id="arr_2_0_" class="arrow" onclick="dynsection.toggleFolder('2_0_')"><span class="arrowhead closed"></span></span><a class="el" href="group__kyosu__agnostic.html" target="_self">Algebra-Agnostic Functions</a></td><td class="desc">Functions defined on every Cayley-Dickson type, whatever its dimension </td></tr>
+<tr id="row_2_0_0_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__abs.html" target="_self">abs</a></td><td class="desc">Computes the absolute value of the parameter </td></tr>
+<tr id="row_2_0_1_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__acos.html" target="_self">acos</a></td><td class="desc">Computes the arc cosine of the argument </td></tr>
+<tr id="row_2_0_2_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__acosh.html" target="_self">acosh</a></td><td class="desc">Computes the inverse hyperbolic cosine of the argument </td></tr>
+<tr id="row_2_0_3_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__acot.html" target="_self">acot</a></td><td class="desc">Computes the arc cotangent of the argument </td></tr>
+<tr id="row_2_0_4_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__acoth.html" target="_self">acoth</a></td><td class="desc">Computes the inverse hyperbolic cotangent of the argument </td></tr>
+<tr id="row_2_0_5_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__acsc.html" target="_self">acsc</a></td><td class="desc">Computes the arccosecant of the argument </td></tr>
+<tr id="row_2_0_6_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__acsch.html" target="_self">acsch</a></td><td class="desc">Computes the inverse hyperbolic cosecant of the argument </td></tr>
+<tr id="row_2_0_7_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__add.html" target="_self">add</a></td><td class="desc"><span class="tt">tuple_callable</span> computing the sum of its arguments </td></tr>
+<tr id="row_2_0_8_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__agd.html" target="_self">agd</a></td><td class="desc">Computes the principal branch inverse gudermanian of the argument </td></tr>
+<tr id="row_2_0_9_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__airy.html" target="_self">airy</a></td><td class="desc">Airy functions \(Ai\) and \(Bi\), computed together </td></tr>
+<tr id="row_2_0_10_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__airy__ai.html" target="_self">airy_ai</a></td><td class="desc">Airy function \(Ai\) </td></tr>
+<tr id="row_2_0_11_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__airy__bi.html" target="_self">airy_bi</a></td><td class="desc">Airy function \(Bi\) </td></tr>
+<tr id="row_2_0_12_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__arg.html" target="_self">arg</a></td><td class="desc">Argument </td></tr>
+<tr id="row_2_0_13_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__asec.html" target="_self">asec</a></td><td class="desc">Computes the arcsecant of the argument </td></tr>
+<tr id="row_2_0_14_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__asech.html" target="_self">asech</a></td><td class="desc">Computes the inverse hyperbolic secant of the argument </td></tr>
+<tr id="row_2_0_15_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__asin.html" target="_self">asin</a></td><td class="desc">Computes the arcsine of the argument </td></tr>
+<tr id="row_2_0_16_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__asinh.html" target="_self">asinh</a></td><td class="desc">Computes the inverse hyperbolic sine of the argument </td></tr>
+<tr id="row_2_0_17_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__associator.html" target="_self">associator</a></td><td class="desc">Computes the associator of the three parameters </td></tr>
+<tr id="row_2_0_18_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__atan.html" target="_self">atan</a></td><td class="desc">Computes the arctangent of the argument </td></tr>
+<tr id="row_2_0_19_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__atanh.html" target="_self">atanh</a></td><td class="desc">Computes the inverse hyperbolic tangent of the argument </td></tr>
+<tr id="row_2_0_20_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__average.html" target="_self">average</a></td><td class="desc">Computes the average of the parameters </td></tr>
+<tr id="row_2_0_21_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__bessel__h.html" target="_self">bessel_h</a></td><td class="desc">Cylindrical and spherical Hankel functions </td></tr>
+<tr id="row_2_0_22_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__bessel__i.html" target="_self">bessel_i</a></td><td class="desc">Cylindrical and spherical modified Bessel functions of the first kind </td></tr>
+<tr id="row_2_0_23_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__bessel__j.html" target="_self">bessel_j</a></td><td class="desc">Cylindrical and spherical Bessel functions of the first kind </td></tr>
+<tr id="row_2_0_24_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__bessel__k.html" target="_self">bessel_k</a></td><td class="desc">Cylindrical and spherical modified Bessel functions of the second kind </td></tr>
+<tr id="row_2_0_25_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__bessel__y.html" target="_self">bessel_y</a></td><td class="desc">Cylindrical and spherical Bessel functions of the second kind </td></tr>
+<tr id="row_2_0_26_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__beta.html" target="_self">beta</a></td><td class="desc">Computes the beta function: \(\displaystyle \mathbf{B}(x, y) = \frac{\Gamma(x)\Gamma(y)}{\Gamma(x+y)}\) for real, complex or general Cayley_dickson entries </td></tr>
+<tr id="row_2_0_27_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__cbrt.html" target="_self">cbrt</a></td><td class="desc">Computes the the kth cubic root of the argument </td></tr>
+<tr id="row_2_0_28_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__ceil.html" target="_self">ceil</a></td><td class="desc">Computes the ceil value </td></tr>
+<tr id="row_2_0_29_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__chi.html" target="_self">chi</a></td><td class="desc">Computes the value of the indicatrix of a set defined by a predicate at the argument </td></tr>
+<tr id="row_2_0_30_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__commutator.html" target="_self">commutator</a></td><td class="desc">Computes the commutator of the two parameters </td></tr>
+<tr id="row_2_0_31_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__conj.html" target="_self">conj</a></td><td class="desc">Computes the conjugate value </td></tr>
+<tr id="row_2_0_32_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__convert.html" target="_self">convert</a></td><td class="desc">Convert to a target type </td></tr>
+<tr id="row_2_0_33_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__cos.html" target="_self">cos</a></td><td class="desc">Computes the cosine of the argument </td></tr>
+<tr id="row_2_0_34_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__cosh.html" target="_self">cosh</a></td><td class="desc">Computes the hyperbolic cosine of the argument </td></tr>
+<tr id="row_2_0_35_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__cot.html" target="_self">cot</a></td><td class="desc">Computes the cotangent of the argument </td></tr>
+<tr id="row_2_0_36_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__coth.html" target="_self">coth</a></td><td class="desc">Computes the hyperbolic cotangent of the argument </td></tr>
+<tr id="row_2_0_37_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__csc.html" target="_self">csc</a></td><td class="desc">Computes the cosecant of the argument </td></tr>
+<tr id="row_2_0_38_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__csch.html" target="_self">csch</a></td><td class="desc">Computes the hyperbolic cosecant of the argument </td></tr>
+<tr id="row_2_0_39_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__dec.html" target="_self">dec</a></td><td class="desc">Decrements the argument by 1 </td></tr>
+<tr id="row_2_0_40_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__deta.html" target="_self">deta</a></td><td class="desc">Computes the Dirichlet sums \( \displaystyle \sum_{n = 0}^\infty \frac{(-1)^n}{(kn+1)^z}\) </td></tr>
+<tr id="row_2_0_41_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__digamma.html" target="_self">digamma</a></td><td class="desc">Computes the Digamma function i.e. the logarithmic derivative of the \(\Gamma\) function </td></tr>
+<tr id="row_2_0_42_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__dist.html" target="_self">dist</a></td><td class="desc">Computes the distance between the two parameters </td></tr>
+<tr id="row_2_0_43_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__div.html" target="_self">div</a></td><td class="desc"><span class="tt">tuple_callable</span> computing the division of its first argument with the product of the others </td></tr>
+<tr id="row_2_0_44_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__dot.html" target="_self">dot</a></td><td class="desc">Computes the elementwise dot product of two sequences of arguments, with the second sequence conjugated </td></tr>
+<tr id="row_2_0_45_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__ellint__rc.html" target="_self">ellint_rc</a></td><td class="desc">Computes the Carlson's elliptic integral  \(  \mathbf{R}_\mathbf{C}(x, y) =
+       \frac12 \int_{0}^{\infty} \scriptstyle(t+x)^{-1/2}(t+y)]^{-1}\;\mathrm{d}t\) </td></tr>
+<tr id="row_2_0_46_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__ellint__rd.html" target="_self">ellint_rd</a></td><td class="desc">Computes the Carlson's elliptic integral  \( \mathbf{R}_\mathbf{D}(x, y) = \frac32 \int_{0}^{\infty}
+       \scriptstyle[(t+x)(t+y)]^{-1/2}(t+z)^{-3/2}\;\mathrm{d}t\) </td></tr>
+<tr id="row_2_0_47_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__ellint__rf.html" target="_self">ellint_rf</a></td><td class="desc">Computes the Carlson's elliptic integral  \(  \mathbf{R}_\mathbf{F}(x, y) =
+       \frac32 \int_{0}^{\infty} \scriptstyle[(t+x)(t+y)(t+z)]^{-1/2}\scriptstyle\;\mathrm{d}t\) </td></tr>
+<tr id="row_2_0_48_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__ellint__rg.html" target="_self">ellint_rg</a></td><td class="desc">Computes the Carlson's elliptic integral    \( \mathbf{R}_\mathbf{G}(x, y) = \frac1{4\pi} \int_{0}^{2\pi}\int_{0}^{\pi}
+       \scriptstyle\sqrt{x\sin^2\theta\cos^2\phi
+       +y\sin^2\theta\sin^2\phi
+       +z\cos^2\theta} \scriptstyle\;\mathrm{d}\theta\;\mathrm{d}\phi\) </td></tr>
+<tr id="row_2_0_49_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__ellint__rj.html" target="_self">ellint_rj</a></td><td class="desc">Computes the Carlson's elliptic integral  \( \mathbf{R}_\mathbf{J}(x, y) = \frac32 \int_{0}^{\infty}
+       \scriptstyle(t+p)^{-1}[(t+x)(t+y)(t+z)]^{-1/2}\scriptstyle\;\mathrm{d}t\) </td></tr>
+<tr id="row_2_0_50_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__erf.html" target="_self">erf</a></td><td class="desc">Computes the error function:  \( \displaystyle
+       \mbox{erf}(x)=\frac{2}{\sqrt\pi}\int_0^{x} e^{-t^2}\mbox{d}t\) or its extension to complex and general cayley-dickson values </td></tr>
+<tr id="row_2_0_51_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__erfcx.html" target="_self">erfcx</a></td><td class="desc">Computes the normalized complementary error function \( \displaystyle \mbox{erfcx}(x) = e^{x^2} \mbox{erfc}(x)\) </td></tr>
+<tr id="row_2_0_52_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__erfi.html" target="_self">erfi</a></td><td class="desc">Callable object computing The imaginary error function \( \displaystyle \mathrm{erfi}(z) = -i\mathrm{erf}(iz)\) </td></tr>
+<tr id="row_2_0_53_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__eta.html" target="_self">eta</a></td><td class="desc">Computes the Dirichlet sum \( \displaystyle \sum_0^\infty \frac{(-1)^n}{(n+1)^z}\). Sometimes this function is for obvious reasons called the alternative \(\zeta\) function </td></tr>
+<tr id="row_2_0_54_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__exp.html" target="_self">exp</a></td><td class="desc">Computes the exponential of the argument </td></tr>
+<tr id="row_2_0_55_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__exp10.html" target="_self">exp10</a></td><td class="desc">Computes the base 10 exponential of the argument </td></tr>
+<tr id="row_2_0_56_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__exp2.html" target="_self">exp2</a></td><td class="desc">Computes the base 2 exponential of the argument </td></tr>
+<tr id="row_2_0_57_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__exp__i.html" target="_self">exp_i</a></td><td class="desc">Computes the exponential of i times the argument </td></tr>
+<tr id="row_2_0_58_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__exp__int.html" target="_self">exp_int</a></td><td class="desc"><span class="tt">elementwise_callable</span> object computing the exponential integral \( \mathbf{E}_n(x) = \displaystyle \int_1^\infty \frac{e^{-xt}}{t^n}\;\mbox{d}t\) </td></tr>
+<tr id="row_2_0_59_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__expm1.html" target="_self">expm1</a></td><td class="desc">Computes the exponential of the argument minus 1 </td></tr>
+<tr id="row_2_0_60_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__expmx2.html" target="_self">expmx2</a></td><td class="desc">Computes the exponential of the opposite of the squared argument </td></tr>
+<tr id="row_2_0_61_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__expx2.html" target="_self">expx2</a></td><td class="desc">Computes the exponential of the squared argument </td></tr>
+<tr id="row_2_0_62_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__faddeeva.html" target="_self">faddeeva</a></td><td class="desc">Callable object computing \(e^{-z^2}\mathrm{erfc}(-iz)\) the scaled complex complementary error function </td></tr>
+<tr id="row_2_0_63_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__fam.html" target="_self">fam</a></td><td class="desc">Computes fused add multiply </td></tr>
+<tr id="row_2_0_64_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__floor.html" target="_self">floor</a></td><td class="desc">Computes the floor value </td></tr>
+<tr id="row_2_0_65_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__fma.html" target="_self">fma</a></td><td class="desc">Computes fused multiply add </td></tr>
+<tr id="row_2_0_66_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__fms.html" target="_self">fms</a></td><td class="desc">Computes fused multiply add </td></tr>
+<tr id="row_2_0_67_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__fnma.html" target="_self">fnma</a></td><td class="desc">Computes fused negate multiply add </td></tr>
+<tr id="row_2_0_68_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__fnms.html" target="_self">fnms</a></td><td class="desc">Computes fused negate multiply sub </td></tr>
+<tr id="row_2_0_69_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__frac.html" target="_self">frac</a></td><td class="desc">Computes the frac value </td></tr>
+<tr id="row_2_0_70_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__from__angle__axis.html" target="_self">from_angle_axis</a></td><td class="desc">Callable object computing an an unitary quaternion from an angle value and a 3 dimensional axis vector </td></tr>
+<tr id="row_2_0_71_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__fsm.html" target="_self">fsm</a></td><td class="desc">Computes fused sub multiply </td></tr>
+<tr id="row_2_0_72_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__gd.html" target="_self">gd</a></td><td class="desc">Computes the gudermanian of the argument </td></tr>
+<tr id="row_2_0_73_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__gegenbauer.html" target="_self">gegenbauer</a></td><td class="desc">Computes the value of the Gegenbauer function of order \(n\) </td></tr>
+<tr id="row_2_0_74_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__harmmean.html" target="_self">harmmean</a></td><td class="desc">Computes the harmonic mean of the parameters </td></tr>
+<tr id="row_2_0_75_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__horner.html" target="_self">horner</a></td><td class="desc">Implement the horner scheme to evaluate polynomials </td></tr>
+<tr id="row_2_0_76_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__hypot.html" target="_self">hypot</a></td><td class="desc">Callable object computing the hypot operation </td></tr>
+<tr id="row_2_0_77_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__if__else.html" target="_self">if_else</a></td><td class="desc">Select a value between two arguments based on a logical mask </td></tr>
+<tr id="row_2_0_78_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__inc.html" target="_self">inc</a></td><td class="desc">Increments the argument </td></tr>
+<tr id="row_2_0_79_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__inject.html" target="_self">inject</a></td><td class="desc">Inject a real in the complex plane a nan producing a fnan </td></tr>
+<tr id="row_2_0_80_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__is__cinf.html" target="_self">is_cinf</a></td><td class="desc">Test if the parameter is a <span class="tt"><a class="el" href="group__kyosu__cinf.html#ga84618d4585d5aa831074b3c409632853">cinf</a></span> </td></tr>
+<tr id="row_2_0_81_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__is__denormal.html" target="_self">is_denormal</a></td><td class="desc">Test the parameter for denormality </td></tr>
+<tr id="row_2_0_82_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__is__equal.html" target="_self">is_equal</a></td><td class="desc">Retuen true if and only if the two parameters are equal </td></tr>
+<tr id="row_2_0_83_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__is__eqz.html" target="_self">is_eqz</a></td><td class="desc">Test the parameter for equality to zero </td></tr>
+<tr id="row_2_0_84_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__is__finite.html" target="_self">is_finite</a></td><td class="desc">Test the parameter is finite </td></tr>
+<tr id="row_2_0_85_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__is__flint.html" target="_self">is_flint</a></td><td class="desc">Test the parameter is a flint </td></tr>
+<tr id="row_2_0_86_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__is__fnan.html" target="_self">is_fnan</a></td><td class="desc">Test the parameter for fnan </td></tr>
+<tr id="row_2_0_87_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__is__imag.html" target="_self">is_imag</a></td><td class="desc">Test if the parameter real part is zero </td></tr>
+<tr id="row_2_0_88_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__is__infinite.html" target="_self">is_infinite</a></td><td class="desc">Test if the parameter is infinite </td></tr>
+<tr id="row_2_0_89_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__is__nan.html" target="_self">is_nan</a></td><td class="desc">Test the parameter for nan </td></tr>
+<tr id="row_2_0_90_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__is__nez.html" target="_self">is_nez</a></td><td class="desc">Test the parameter for non-equality to zero </td></tr>
+<tr id="row_2_0_91_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__is__not__cinf.html" target="_self">is_not_cinf</a></td><td class="desc">Test if the parameter is a not <span class="tt"><a class="el" href="group__kyosu__cinf.html#ga84618d4585d5aa831074b3c409632853">cinf</a></span> </td></tr>
+<tr id="row_2_0_92_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__is__not__denormal.html" target="_self">is_not_denormal</a></td><td class="desc">Test if the parameter is not denormal </td></tr>
+<tr id="row_2_0_93_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__is__not__equal.html" target="_self">is_not_equal</a></td><td class="desc">Return true if and only if the two parameters are not equal </td></tr>
+<tr id="row_2_0_94_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__is__not__finite.html" target="_self">is_not_finite</a></td><td class="desc">Test if the parameter is not finite </td></tr>
+<tr id="row_2_0_95_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__is__not__flint.html" target="_self">is_not_flint</a></td><td class="desc">Test the parameter is not a flint </td></tr>
+<tr id="row_2_0_96_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__is__not__fnan.html" target="_self">is_not_fnan</a></td><td class="desc">Test the parameter for not_fnan </td></tr>
+<tr id="row_2_0_97_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__is__not__infinite.html" target="_self">is_not_infinite</a></td><td class="desc">Test if the parameter is not infinite </td></tr>
+<tr id="row_2_0_98_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__is__not__nan.html" target="_self">is_not_nan</a></td><td class="desc">Test if the parameter is not a Nan </td></tr>
+<tr id="row_2_0_99_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__is__not__real.html" target="_self">is_not_real</a></td><td class="desc">Test if the parameter is not_real </td></tr>
+<tr id="row_2_0_100_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__is__pure.html" target="_self">is_pure</a></td><td class="desc">Test if the parameter is pure </td></tr>
+<tr id="row_2_0_101_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__is__real.html" target="_self">is_real</a></td><td class="desc">Test if the parameter is real </td></tr>
+<tr id="row_2_0_102_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__is__unitary.html" target="_self">is_unitary</a></td><td class="desc">{ </td></tr>
+<tr id="row_2_0_103_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__kolmmean.html" target="_self">kolmmean</a></td><td class="desc">Callable object computing the 'Kolmogorov-Nagumo-de Finetti' mean of the inputs: \( \mathbf{g}(\mathbf{average}\mathbf{f}(x_s)) \) </td></tr>
+<tr id="row_2_0_104_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__kronecker.html" target="_self">kronecker</a></td><td class="desc"><span class="tt">tuple_callable</span> computing the \(\delta\) (Kronecker symbol) of its arguments </td></tr>
+<tr id="row_2_0_105_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__kummer.html" target="_self">kummer</a></td><td class="desc">Computes the Kummer function (confluent hypergeometric function of the first kind) \(M\) (which is an other name for the hypergeometric function \({}_1F_1\)) and it regularized version \(\mathbf{M}\) </td></tr>
+<tr id="row_2_0_106_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__lambda.html" target="_self">lambda</a></td><td class="desc">Callable object computing The Dirichlet \( \displaystyle \lambda(z) = \sum_0^\infty \frac{1}{(2n+1)^z}\) </td></tr>
+<tr id="row_2_0_107_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__lbeta.html" target="_self">lbeta</a></td><td class="desc">Computes the principal branch of the natural logarithm of the <span class="tt"><a class="el" href="group__kyosu__beta.html#ga5eac6b483910231efda084816509335c">beta</a></span> function </td></tr>
+<tr id="row_2_0_108_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__ldiv.html" target="_self">ldiv</a></td><td class="desc">Computes the left division of the product of the arguments but the first </td></tr>
+<tr id="row_2_0_109_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__legendre.html" target="_self">legendre</a></td><td class="desc">Computes the value of the Legendre and associated Legendre functions of order <span class="tt">n</span> ( and <span class="tt">m</span>) at <span class="tt">x</span>: </td></tr>
+<tr id="row_2_0_110_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__lerp.html" target="_self">lerp</a></td><td class="desc">Computes the linear interpolation </td></tr>
+<tr id="row_2_0_111_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__linfnorm.html" target="_self">linfnorm</a></td><td class="desc">Callable object computing the linfnorm operation \( \max_{i = 0}^n |x_i| \) </td></tr>
+<tr id="row_2_0_112_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__log.html" target="_self">log</a></td><td class="desc">Computes the principal value of the natural logarithm of the argument </td></tr>
+<tr id="row_2_0_113_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__log10.html" target="_self">log10</a></td><td class="desc">Computes the base 10 logarithm of the argument </td></tr>
+<tr id="row_2_0_114_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__log1p.html" target="_self">log1p</a></td><td class="desc">Computes the natural logarithm of the argument plus 1 </td></tr>
+<tr id="row_2_0_115_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__log2.html" target="_self">log2</a></td><td class="desc">Computes the principal branch of the base 2 logarithm of the argument </td></tr>
+<tr id="row_2_0_116_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__log__abs.html" target="_self">log_abs</a></td><td class="desc">Computes the natural logarithm of the absolute value of the argument </td></tr>
+<tr id="row_2_0_117_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__log__abs__gamma.html" target="_self">log_abs_gamma</a></td><td class="desc">Computes the log of the modulus of the \(\Gamma\) function of the parameter </td></tr>
+<tr id="row_2_0_118_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__log__gamma.html" target="_self">log_gamma</a></td><td class="desc">Computes \(\log(\Gamma(z))\) </td></tr>
+<tr id="row_2_0_119_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__lpnorm.html" target="_self">lpnorm</a></td><td class="desc">Callable object computing the lpnorm operation \( \left(\sum_{i = 0}^n |x_i|^p\right)^{\frac1p} \) </td></tr>
+<tr id="row_2_0_120_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__lrising__factorial.html" target="_self">lrising_factorial</a></td><td class="desc">Computes the natural logarithm of the rising_factorial function </td></tr>
+<tr id="row_2_0_121_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__manhattan.html" target="_self">manhattan</a></td><td class="desc">Computes the sum of the absolute values of all terms of all the parameters </td></tr>
+<tr id="row_2_0_122_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__maxabs.html" target="_self">maxabs</a></td><td class="desc">Callable object computing the maxabs operation </td></tr>
+<tr id="row_2_0_123_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__maxmag.html" target="_self">maxmag</a></td><td class="desc">Callable object computing the maxmag operation </td></tr>
+<tr id="row_2_0_124_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__minabs.html" target="_self">minabs</a></td><td class="desc">Callable object computing the minabs operation </td></tr>
+<tr id="row_2_0_125_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__minmag.html" target="_self">minmag</a></td><td class="desc">Callable object computing the minmag operation </td></tr>
+<tr id="row_2_0_126_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__minus.html" target="_self">minus</a></td><td class="desc">Computes the opposite value </td></tr>
+<tr id="row_2_0_127_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__mul.html" target="_self">mul</a></td><td class="desc"><span class="tt">tuple_callable</span> computing the product of its arguments </td></tr>
+<tr id="row_2_0_128_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__muli.html" target="_self">muli</a></td><td class="desc">Computes the value of the parameter multiplied by i on the left or right side. For real, complex and quaternion the computation is an optimization over the call to * operator </td></tr>
+<tr id="row_2_0_129_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__mulmi.html" target="_self">mulmi</a></td><td class="desc">Computes the value of the parameter multiplied by -i on the left or right side. For real, complex and quaternion the computation is an optimization over the call to * operator </td></tr>
+<tr id="row_2_0_130_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__nearest.html" target="_self">nearest</a></td><td class="desc">Computes the nearest value </td></tr>
+<tr id="row_2_0_131_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__negmaxabs.html" target="_self">negmaxabs</a></td><td class="desc">Callable object computing the negmaxabs operation </td></tr>
+<tr id="row_2_0_132_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__negminabs.html" target="_self">negminabs</a></td><td class="desc">Callable object computing the negminabs operation </td></tr>
+<tr id="row_2_0_133_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__nthroot.html" target="_self">nthroot</a></td><td class="desc">Computes the the kth nth root of the argument </td></tr>
+<tr id="row_2_0_134_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__omega.html" target="_self">omega</a></td><td class="desc">Computes the Wright \(\omega\) the inverse function of \( x \rightarrow \log  x+x\) </td></tr>
+<tr id="row_2_0_135_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__oneminus.html" target="_self">oneminus</a></td><td class="desc">Computes the value one minus the argument </td></tr>
+<tr id="row_2_0_136_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__real.html" target="_self">real</a></td><td class="desc">Extracts the real part of a value </td></tr>
+<tr id="row_2_0_137_" class="odd" style="display:none;"><td class="entry"><span style="width:32px;display:inline-block;">&#160;</span><span id="arr_2_0_137_" class="arrow" onclick="dynsection.toggleFolder('2_0_137_')"><span class="arrowhead closed"></span></span><a class="el" href="group__kyosu__ipart.html" target="_self">ipart</a></td><td class="desc">Extracts the imaginary part of a value </td></tr>
+<tr id="row_2_0_137_0_" class="odd" style="display:none;"><td class="entry"><span style="width:64px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__imag.html" target="_self">imag</a></td><td class="desc">Alias of <a class="el" href="group__kyosu__ipart.html#gaa1ff59b54940199b62d4cdc437ed9c57">kyosu::ipart</a>, the imaginary part of a value </td></tr>
+<tr id="row_2_0_138_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__jpart.html" target="_self">jpart</a></td><td class="desc">Extracts the \(j\) part of a value </td></tr>
+<tr id="row_2_0_139_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__kpart.html" target="_self">kpart</a></td><td class="desc">Extracts the \(k\) part of a value </td></tr>
+<tr id="row_2_0_140_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__lpart.html" target="_self">lpart</a></td><td class="desc">Extracts the \(l\) part of a value </td></tr>
+<tr id="row_2_0_141_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__ilpart.html" target="_self">ilpart</a></td><td class="desc">Extracts the \(il\) part of a value </td></tr>
+<tr id="row_2_0_142_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__jlpart.html" target="_self">jlpart</a></td><td class="desc">Extracts the \(jl\) part of a value </td></tr>
+<tr id="row_2_0_143_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__klpart.html" target="_self">klpart</a></td><td class="desc">Extracts the \(kl\) part of a value </td></tr>
+<tr id="row_2_0_144_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__pow.html" target="_self">pow</a></td><td class="desc">Computes the pow operation \(x^y\) </td></tr>
+<tr id="row_2_0_145_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__pow1p.html" target="_self">pow1p</a></td><td class="desc">Computes the pow1p operation \((x+1)^y\) </td></tr>
+<tr id="row_2_0_146_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__pow__abs.html" target="_self">pow_abs</a></td><td class="desc">Computes the pow_abs operation \(|x|^y\) </td></tr>
+<tr id="row_2_0_147_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__powm1.html" target="_self">powm1</a></td><td class="desc">Computes the powm1 operation \(x^y-1\) </td></tr>
+<tr id="row_2_0_148_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__proj.html" target="_self">proj</a></td><td class="desc">Callable object computing <a class="el" href="group__kyosu__proj.html#gab57572932f646557e7abb1913779b1e9">proj(x)</a>, the projection of the <a class="el" href="structkyosu_1_1cayley__dickson.html" title="Cayley-Dickson algebra main abstraction It is built so that all operation over C, Q and other such al...">cayley_dickson</a> number z onto the (hyper) Riemann sphere </td></tr>
+<tr id="row_2_0_149_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__pure.html" target="_self">pure</a></td><td class="desc">Extracts the imaginary part of a value </td></tr>
+<tr id="row_2_0_150_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__radinpi.html" target="_self">radinpi</a></td><td class="desc">Computes the parameter divided by \(\pi\) </td></tr>
+<tr id="row_2_0_151_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__rec.html" target="_self">rec</a></td><td class="desc">Computes the inverse of the argument </td></tr>
+<tr id="row_2_0_152_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__reldist.html" target="_self">reldist</a></td><td class="desc">Computes the relative distance between the two parameters </td></tr>
+<tr id="row_2_0_153_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__reverse__horner.html" target="_self">reverse_horner</a></td><td class="desc">Implement the reverse_horner scheme to evaluate polynomials </td></tr>
+<tr id="row_2_0_154_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__rising__factorial.html" target="_self">rising_factorial</a></td><td class="desc">Computes the rising_factorial function: \(\displaystyle \frac{\Gamma(a+x)}{\Gamma(a)}\) </td></tr>
+<tr id="row_2_0_155_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__rsqrt.html" target="_self">rsqrt</a></td><td class="desc">Computes a inverse square root value </td></tr>
+<tr id="row_2_0_156_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__sec.html" target="_self">sec</a></td><td class="desc">Computes the secant of the argument </td></tr>
+<tr id="row_2_0_157_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__sech.html" target="_self">sech</a></td><td class="desc">Computes the hyperbolic secant of the argument </td></tr>
+<tr id="row_2_0_158_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__sign.html" target="_self">sign</a></td><td class="desc">Computes tne normalized value z/abs(z) if z is not zero else 0 </td></tr>
+<tr id="row_2_0_159_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__signnz.html" target="_self">signnz</a></td><td class="desc">Computes tne normalized value z/abs(z) if z is not zero else the sign of the real part as a <a class="el" href="structkyosu_1_1cayley__dickson.html" title="Cayley-Dickson algebra main abstraction It is built so that all operation over C, Q and other such al...">cayley_dickson</a> </td></tr>
+<tr id="row_2_0_160_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__sin.html" target="_self">sin</a></td><td class="desc">Computes the sine of the argument </td></tr>
+<tr id="row_2_0_161_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__sinc.html" target="_self">sinc</a></td><td class="desc">Computes the sine cardinal of the argument </td></tr>
+<tr id="row_2_0_162_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__sincos.html" target="_self">sincos</a></td><td class="desc">Computes simultaneously the sine and cosine of the argument </td></tr>
+<tr id="row_2_0_163_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__sinh.html" target="_self">sinh</a></td><td class="desc">Computes the hyperbolic sine of the argument </td></tr>
+<tr id="row_2_0_164_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__sinhc.html" target="_self">sinhc</a></td><td class="desc">Computes the hyperbolic sine cardinal of the argument </td></tr>
+<tr id="row_2_0_165_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__sinhcosh.html" target="_self">sinhcosh</a></td><td class="desc">Computes simultaneously the hyperbolic sine and cosine of the argument </td></tr>
+<tr id="row_2_0_166_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__slerp.html" target="_self">slerp</a></td><td class="desc">Computes the spherical interpolation between unitary quaternions </td></tr>
+<tr id="row_2_0_167_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__sqr.html" target="_self">sqr</a></td><td class="desc">Computes the square value </td></tr>
+<tr id="row_2_0_168_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__sqr__abs.html" target="_self">sqr_abs</a></td><td class="desc">Computes the squared sqr_absolute value of the parameter </td></tr>
+<tr id="row_2_0_169_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__sqrt.html" target="_self">sqrt</a></td><td class="desc">Computes a square root value </td></tr>
+<tr id="row_2_0_170_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__sub.html" target="_self">sub</a></td><td class="desc"><span class="tt">tuple_callable</span> computing the difference of its first argument with the sum of the others </td></tr>
+<tr id="row_2_0_171_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__tan.html" target="_self">tan</a></td><td class="desc">Computes the tangent of the argument </td></tr>
+<tr id="row_2_0_172_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__tanh.html" target="_self">tanh</a></td><td class="desc">Computes the hyperbolic tangent of the argument </td></tr>
+<tr id="row_2_0_173_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__tchebytchev.html" target="_self">tchebytchev</a></td><td class="desc">Computes the value of the Tchebytchev polynomial of order <span class="tt">n</span> at <span class="tt">x</span>: </td></tr>
+<tr id="row_2_0_174_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__tgamma.html" target="_self">tgamma</a></td><td class="desc">Computes \(\Gamma(z)\) the gamma function </td></tr>
+<tr id="row_2_0_175_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__tgamma__inv.html" target="_self">tgamma_inv</a></td><td class="desc">Computes \(\frac1{\Gamma(z)}\) </td></tr>
+<tr id="row_2_0_176_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__to__complex.html" target="_self">to_complex</a></td><td class="desc">Constructs a <a class="el" href="group__kyosu__complex__t.html#gaaf28d9e820c913900721fd76f1294ba0">kyosu::complex_t</a> instance </td></tr>
+<tr id="row_2_0_177_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__to__polar.html" target="_self">to_polar</a></td><td class="desc">Returns modulus and argument of the input </td></tr>
+<tr id="row_2_0_178_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__to__quaternion.html" target="_self">to_quaternion</a></td><td class="desc">Constructs a <a class="el" href="group__kyosu__quaternion__t.html#gac5346b943b4a79d5ee50b67c34c2f0ec">kyosu::quaternion_t</a> instance </td></tr>
+<tr id="row_2_0_179_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__trunc.html" target="_self">trunc</a></td><td class="desc">Computes the trunc value </td></tr>
+<tr id="row_2_0_180_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__xi.html" target="_self">xi</a></td><td class="desc">Computes the Riemann \( \displaystyle\xi(z) = \frac{1}{2}z(z-1)\pi^{-\frac{z}{2}}\Gamma(\frac{z}{2})\zeta(z)\). function or the Landau version \( \displaystyle\Xi(z) = \xi(\frac{1}{2} + i z)\) </td></tr>
+<tr id="row_2_0_181_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__zeta.html" target="_self">zeta</a></td><td class="desc">Computes the Riemann \( \displaystyle\zeta(z)=\sum_0^\infty \frac{1}{(n+1)^z}\) </td></tr>
+<tr id="row_2_1_" class="odd"><td class="entry"><span style="width:16px;display:inline-block;">&#160;</span><span id="arr_2_1_" class="arrow" onclick="dynsection.toggleFolder('2_1_')"><span class="arrowhead closed"></span></span><a class="el" href="group__kyosu__complex.html" target="_self">Complex-Specific Functions</a></td><td class="desc">Functions specific to the complex numbers </td></tr>
+<tr id="row_2_1_0_" class="even" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__am.html" target="_self">am</a></td><td class="desc">Computes Jacobi's Amplitude function </td></tr>
+<tr id="row_2_1_1_" class="even" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__ellint__fe.html" target="_self">ellint_fe</a></td><td class="desc">Computes the incomplete elliptic integrals of the first and of the second kind </td></tr>
+<tr id="row_2_1_2_" class="even" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__from__polar.html" target="_self">from_polar</a></td><td class="desc">Callable object computing a complex or a general Cayley-Dickson from a polar representation </td></tr>
+<tr id="row_2_1_3_" class="even" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__hypergeometric.html" target="_self">hypergeometric</a></td><td class="desc">Computes the hypergeometric function \({}_pF_q(a_1, \dots, a_p; b_1,\dots, b_p; z)\) for \( 0 \le p,  q \le 2\) </td></tr>
+<tr id="row_2_1_4_" class="even" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__jacobi__elliptic.html" target="_self">jacobi_elliptic</a></td><td class="desc">Computes the Jacobi elliptic functions sn, cn, and dn </td></tr>
+<tr id="row_2_1_5_" class="even" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__tricomi.html" target="_self">tricomi</a></td><td class="desc">Computes the tricomi function \(U\) also called confluent hypergeometric function of the second kind </td></tr>
+<tr id="row_2_2_" class="even"><td class="entry"><span style="width:16px;display:inline-block;">&#160;</span><span id="arr_2_2_" class="arrow" onclick="dynsection.toggleFolder('2_2_')"><span class="arrowhead closed"></span></span><a class="el" href="group__kyosu__quaternion.html" target="_self">Quaternion-Specific Functions</a></td><td class="desc">Rotations, and conversions between a quaternion and its parametrizations </td></tr>
+<tr id="row_2_2_0_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__align.html" target="_self">align</a></td><td class="desc">Callable object computing an unitary quaternion value representing a rotation that align v0 to v1 </td></tr>
+<tr id="row_2_2_1_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__from__cylindrical.html" target="_self">from_cylindrical</a></td><td class="desc">Callable object computing a quaternion from its cylindrical representation </td></tr>
+<tr id="row_2_2_2_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__from__cylindrospherical.html" target="_self">from_cylindrospherical</a></td><td class="desc">Callable object computing a quaternion from its cylindrospherical representation </td></tr>
+<tr id="row_2_2_3_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__from__euler.html" target="_self">from_euler</a></td><td class="desc">Callable object computing a quaternion from its euler representation </td></tr>
+<tr id="row_2_2_4_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__from__multipolar.html" target="_self">from_multipolar</a></td><td class="desc">Callable object computing a quaternion from its multipolar representation </td></tr>
+<tr id="row_2_2_5_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__from__rotation__matrix.html" target="_self">from_rotation_matrix</a></td><td class="desc">Callable object computing a quaternion from its rotation_matrix representation </td></tr>
+<tr id="row_2_2_6_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__from__semipolar.html" target="_self">from_semipolar</a></td><td class="desc">Callable object computing a quaternion from its semipolar representation </td></tr>
+<tr id="row_2_2_7_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__from__spherical.html" target="_self">from_spherical</a></td><td class="desc">Callable object computing a quaternion from its spherical representation </td></tr>
+<tr id="row_2_2_8_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__rot__angle.html" target="_self">rot_angle</a></td><td class="desc">Callable object computing the normalized angle of rotation defined by a quaternion </td></tr>
+<tr id="row_2_2_9_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__rot__axis.html" target="_self">rot_axis</a></td><td class="desc">Callable object computing the normalized axis of rotation defined by a quaternion </td></tr>
+<tr id="row_2_2_10_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__rotate__vec.html" target="_self">rotate_vec</a></td><td class="desc">Callable object rotating an \(\mathbb{R}^3\) vector using a quaternion </td></tr>
+<tr id="row_2_2_11_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__to__angle__axis.html" target="_self">to_angle_axis</a></td><td class="desc">Callable object computing the angle and axis coordinates from a quaternion </td></tr>
+<tr id="row_2_2_12_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__to__cylindrical.html" target="_self">to_cylindrical</a></td><td class="desc">Callable object computing the cylindrical coordinates to a quaternion </td></tr>
+<tr id="row_2_2_13_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__to__cylindrospherical.html" target="_self">to_cylindrospherical</a></td><td class="desc">Callable object computing the cylindrospherical coordinates from a quaternion </td></tr>
+<tr id="row_2_2_14_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__to__euler.html" target="_self">to_euler</a></td><td class="desc">Callable object computing euler angles from a quaternion </td></tr>
+<tr id="row_2_2_15_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__to__multipolar.html" target="_self">to_multipolar</a></td><td class="desc">Callable object computing the multipolar coordinates to a quaternion </td></tr>
+<tr id="row_2_2_16_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__to__rotation__matrix.html" target="_self">to_rotation_matrix</a></td><td class="desc">Callable object computing a quaternion from its to_rotation_matrix representation </td></tr>
+<tr id="row_2_2_17_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__to__semipolar.html" target="_self">to_semipolar</a></td><td class="desc">Callable object computing the semipolar coordinates from a quaternion </td></tr>
+<tr id="row_2_2_18_" class="odd" style="display:none;"><td class="entry"><span style="width:48px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__to__spherical.html" target="_self">to_spherical</a></td><td class="desc">Callable object computing the spherical coordinates from a quaternion </td></tr>
+<tr id="row_3_" class="odd"><td class="entry"><span style="width:0px;display:inline-block;">&#160;</span><span id="arr_3_" class="arrow" onclick="dynsection.toggleFolder('3_')"><span class="arrowhead opened"></span></span><a class="el" href="group__kyosu__constants.html" target="_self">Constants</a></td><td class="desc">Constants of the Cayley-Dickson algebras and of EVE </td></tr>
+<tr id="row_3_0_" class="even"><td class="entry"><span style="width:32px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__cinf.html" target="_self">cinf</a></td><td class="desc">Computes the complex-infinite defined as \(\textrm{NaN} + i\, \textrm{inf}\) in the chosen type </td></tr>
+<tr id="row_3_1_" class="odd"><td class="entry"><span style="width:32px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__fnan.html" target="_self">fnan</a></td><td class="desc">Computes the full nan constant such that all components of the chosen type are NaN </td></tr>
+<tr id="row_3_2_" class="even"><td class="entry"><span style="width:32px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__i.html" target="_self">i</a></td><td class="desc">Computes the complex number \(i\) in the chosen type </td></tr>
+<tr id="row_3_3_" class="odd"><td class="entry"><span style="width:32px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__j.html" target="_self">j</a></td><td class="desc">Computes the complex number j i.e. <a class="el" href="group__kyosu__to__quaternion.html#gabd8ce9f7b3d175563492104622121c65">quaternion(0, 0, 1, 0)</a> in the chosen type </td></tr>
+<tr id="row_3_4_" class="even"><td class="entry"><span style="width:32px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__k.html" target="_self">k</a></td><td class="desc">Computes the complex number k i.e. <a class="el" href="group__kyosu__to__quaternion.html#gabd8ce9f7b3d175563492104622121c65">quaternion(0, 0, 0, 1)</a> in the chosen type </td></tr>
+<tr id="row_3_5_" class="odd"><td class="entry"><span style="width:32px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__mi.html" target="_self">mi</a></td><td class="desc">Computes the complex number \(-i\) in the chosen type </td></tr>
+<tr id="row_4_" class="even"><td class="entry"><span style="width:0px;display:inline-block;">&#160;</span><span id="arr_4_" class="arrow" onclick="dynsection.toggleFolder('4_')"><span class="arrowhead opened"></span></span><a class="el" href="group__kyosu__configuration.html" target="_self">Configuration</a></td><td class="desc">Values that describe the library build </td></tr>
+<tr id="row_4_0_" class="odd"><td class="entry"><span style="width:32px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__version.html" target="_self">version</a></td><td class="desc">The library's major and minor version numbers </td></tr>
+<tr id="row_4_1_" class="even"><td class="entry"><span style="width:32px;display:inline-block;">&#160;</span><a class="el" href="group__kyosu__codename.html" target="_self">codename</a></td><td class="desc">The library release name </td></tr>
+</table>
+</div><!-- directory -->
+</div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!--
+  SPDX-FileCopyrightText: Copacabana Project Contributors
+  SPDX-License-Identifier: BSL-1.0
+-->
+<!-- HTML footer for doxygen 1.8.20-->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+  </ul>
+</div>
+</div> <!-- DOXYSTRAP RELATED -->
+</div> <!-- DOXYSTRAP RELATED -->
+</div> <!-- DOXYSTRAP RELATED -->
+</div> <!-- DOXYSTRAP RELATED -->
+</div> <!-- DOXYSTRAP RELATED -->
+</body>
+</html>

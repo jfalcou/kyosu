@@ -7,3 +7,17 @@ html {
   --page-foreground-color: hsl(232, 57%, 8%);
   --page-secondary-foreground-color: hsl(232, 57%, 28%);
 }
+
+@media (prefers-color-scheme: dark) {
+  html:not(.light-mode) {
+  --primary-dark-color: hsl(232, 57%, 80%);
+  --primary-color: hsl(232, 57%, 65%);
+  --primary-light-color: hsl(232, 57%, 45%);
+  }
+}
+
+html.dark-mode {
+  --primary-dark-color: hsl(232, 57%, 80%);
+  --primary-color: hsl(232, 57%, 65%);
+  --primary-light-color: hsl(232, 57%, 45%);
+}
