@@ -43,6 +43,7 @@ two-dimensional case, with the same vectorization as the other algebras.
   - `kyosu::real_only`: the real function, which returns NaN outside its domain in place of a complex result.
 - **Single include**: the header `<kyosu/kyosu.hpp>` declares the whole library, and the CMake target `kyosu::kyosu`
   sets the include path, the C++20 standard, and the EVE dependency.
+- **Version**: `kyosu::version` gives the major and minor version numbers, and `kyosu::codename` the release name.
 
 ## Example
 

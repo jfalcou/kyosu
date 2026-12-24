@@ -32,3 +32,14 @@
 //! The namespace `kyosu` also contains the [EVE](https://jfalcou.github.io/eve/) floating-point constants, such as
 //! `kyosu::pi`. For a Cayley-Dickson type, such a constant returns a
 //! value of this type whose real part is the EVE constant.
+
+//! @defgroup kyosu_configuration Configuration
+//! @brief Values that describe the library build
+
+//! @defgroup kyosu_version version
+//! @ingroup kyosu_configuration
+//! @brief The library's major and minor version numbers
+
+//! @defgroup kyosu_codename codename
+//! @ingroup kyosu_configuration
+//! @brief The library release name
