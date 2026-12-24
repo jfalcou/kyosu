@@ -21,7 +21,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_airy_bi kyosu::airy_bi
+  //! @defgroup kyosu_airy_bi airy_bi
   //! @ingroup kyosu_agnostic
   //! @brief Airy function \f$Bi\f$.
   //! @{
@@ -58,7 +58,7 @@ namespace kyosu
   //!   *  [DLMF: Airy and Related Functions](https://dlmf.nist.gov/9.2)
   //!
   //!  @groupheader{Example}
-  //!  @godbolt{doc/airy_bi.cpp}
+  //!  @godbolt{doc/airy_bi.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto airy_bi = eve::functor<airy_bi_t>;
   //======================================================================================================================

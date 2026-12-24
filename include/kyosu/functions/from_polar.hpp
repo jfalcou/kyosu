@@ -29,7 +29,7 @@ namespace kyosu
   };
 
   //================================================================================================
-  //! @defgroup kyosu_from_polar kyosu::from_polar
+  //! @defgroup kyosu_from_polar from_polar
   //! @ingroup kyosu_complex
   //! @brief Callable object computing a complex or a general Cayley-Dickson from a polar representation.
   //! @{
@@ -75,7 +75,7 @@ namespace kyosu
   //!
   //! #### Example
   //!
-  //! @godbolt{doc/from_polar.cpp}
+  //! @godbolt{doc/from_polar.cpp,snippet}
   //================================================================================================
   inline constexpr auto from_polar = eve::functor<from_polar_t>;
   //======================================================================================================================

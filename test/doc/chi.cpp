@@ -4,6 +4,7 @@
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
+//! [snippet]
 #include <eve/wide.hpp>
 #include <iostream>
 #include <kyosu/kyosu.hpp>
@@ -16,6 +17,9 @@ int main()
   auto belongs = [](auto v) { return kyosu::abs(v) > 8.0 || v == 2.0; };
 
   std::cout << " <- c                              = " << c << '\n';
-  std::cout << " -> chi(c, belongs)                = " << kyosu::chi(c, belongs) << '\n';
-  std::cout << " -> chi[real(c) > -2](c, belongs)  = " << kyosu::chi[kyosu::real(c) > -2](c, belongs) << '\n';
+  std::cout << " -> chi(c, belongs)                = " << kyosu::chi(c, belongs)
+            << '\n';
+  std::cout << " -> chi[real(c) > -2](c, belongs)  = "
+            << kyosu::chi[kyosu::real(c) > -2](c, belongs) << '\n';
 }
+//! [snippet]

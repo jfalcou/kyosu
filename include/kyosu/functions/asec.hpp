@@ -34,7 +34,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_asec kyosu::asec
+  //! @defgroup kyosu_asec asec
   //! @ingroup kyosu_agnostic
   //! @brief Computes the arcsecant of the argument.
   //! @{
@@ -81,7 +81,7 @@ namespace kyosu
   //!   *  [DLMF: Inverse trigonometric functions](https://dlmf.nist.gov/4.23)
   //!
   //!  @groupheader{Example}
-  //!  @godbolt{doc/asec.cpp}
+  //!  @godbolt{doc/asec.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto asec = eve::functor<asec_t>;
   //======================================================================================================================

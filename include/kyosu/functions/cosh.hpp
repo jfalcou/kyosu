@@ -23,7 +23,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_cosh kyosu::cosh
+  //! @defgroup kyosu_cosh cosh
   //! @ingroup kyosu_agnostic
   //! @brief Computes the hyperbolic cosine of the argument.
   //! @{
@@ -75,7 +75,7 @@ namespace kyosu
   //!   *  [Wikipedia: hyperbolic functions](https://en.wikipedia.org/wiki/Hyperbolic_functions)
   //!
   //!  @groupheader{Example}
-  //!  @godbolt{doc/cosh.cpp}
+  //!  @godbolt{doc/cosh.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto cosh = eve::functor<cosh_t>;
   //======================================================================================================================

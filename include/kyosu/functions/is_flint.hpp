@@ -23,7 +23,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_is_flint kyosu::is_flint
+  //! @defgroup kyosu_is_flint is_flint
   //! @ingroup kyosu_agnostic
   //! @brief test the parameter is a flint.
   //! @{
@@ -54,7 +54,7 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //!  @godbolt{doc/is_flint.cpp}
+  //!  @godbolt{doc/is_flint.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto is_flint = eve::functor<is_flint_t>;
   //======================================================================================================================

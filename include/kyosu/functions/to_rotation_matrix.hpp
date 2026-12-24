@@ -75,7 +75,7 @@ namespace kyosu
   };
 
   //================================================================================================
-  //! @defgroup kyosu_to_rotation_matrix kyosu::to_rotation_matrix
+  //! @defgroup kyosu_to_rotation_matrix to_rotation_matrix
   //! @ingroup kyosu_quaternion
   //! @brief Callable object computing a quaternion from its to_rotation_matrix representation.
   //! @{
@@ -117,7 +117,7 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //! @godbolt{doc/to_rotation_matrix.cpp}
+  //! @godbolt{doc/to_rotation_matrix.cpp,snippet}
   //================================================================================================
   inline constexpr auto to_rotation_matrix = eve::functor<to_rotation_matrix_t>;
   //================================================================================================

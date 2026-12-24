@@ -4,6 +4,7 @@
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
+//! [snippet]
 #include <eve/wide.hpp>
 #include <iostream>
 #include <kyosu/kyosu.hpp>
@@ -25,3 +26,4 @@ int main()
             << "-> xi(ref1)        = " << kyosu::xi(ref1) << std::endl;
   return 0;
 }
+//! [snippet]

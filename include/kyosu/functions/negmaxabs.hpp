@@ -25,7 +25,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_negmaxabs kyosu::negmaxabs
+  //! @defgroup kyosu_negmaxabs negmaxabs
   //! @ingroup kyosu_agnostic
   //! @brief Callable object computing the negmaxabs operation.
   //! @{
@@ -55,7 +55,7 @@ namespace kyosu
   //!     Returns elementwise  the negated maximum of the absolute values of the parameters.
   //!
   //!  @groupheader{Example}
-  //!  @godbolt{doc/negmaxabs.cpp}
+  //!  @godbolt{doc/negmaxabs.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto negmaxabs = eve::functor<negmaxabs_t>;
   //======================================================================================================================

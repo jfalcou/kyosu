@@ -31,7 +31,7 @@ namespace kyosu
   };
 
   //================================================================================================
-  //! @defgroup kyosu_from_spherical kyosu::from_spherical
+  //! @defgroup kyosu_from_spherical from_spherical
   //! @ingroup kyosu_quaternion
   //! @brief Callable object computing a quaternion from its spherical representation.
   //! @{
@@ -73,7 +73,7 @@ namespace kyosu
   //!
   //! #### Example
   //!
-  //! @godbolt{doc/from_spherical.cpp}
+  //! @godbolt{doc/from_spherical.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto from_spherical = eve::functor<from_spherical_t>;
   //======================================================================================================================

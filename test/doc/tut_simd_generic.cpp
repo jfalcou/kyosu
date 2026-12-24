@@ -4,6 +4,7 @@
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
+//! [snippet]
 #include <iostream>
 #include <kyosu/kyosu.hpp>
 
@@ -22,3 +23,4 @@ int main()
   std::cout << "kyosu::complex(re, re) " << kyosu::complex(re, re) << "\n";
   std::cout << "wide energy            " << energy(kyosu::complex(re, re)) << "\n";
 }
+//! [snippet]

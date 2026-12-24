@@ -4,6 +4,7 @@
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
+//! [snippet]
 #include <iostream>
 #include <kyosu/kyosu.hpp>
 
@@ -18,3 +19,4 @@ int main()
   std::cout << "is_pure(z)    : " << kyosu::is_pure(z) << "\n";
   std::cout << "is_finite(z)  : " << kyosu::is_finite(z) << "\n";
 }
+//! [snippet]

@@ -20,7 +20,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_frac kyosu::frac
+  //! @defgroup kyosu_frac frac
   //! @ingroup kyosu_agnostic
   //! @brief Computes the frac value.
   //! @{
@@ -52,7 +52,7 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //!  @godbolt{doc/frac.cpp}
+  //!  @godbolt{doc/frac.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto frac = eve::functor<frac_t>;
   //======================================================================================================================

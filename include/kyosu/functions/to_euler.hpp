@@ -124,7 +124,7 @@ namespace kyosu
   };
 
   //================================================================================================
-  //! @defgroup kyosu_to_euler kyosu::to_euler
+  //! @defgroup kyosu_to_euler to_euler
   //! @ingroup kyosu_quaternion
   //! @brief Callable object computing euler angles  from a quaternion.
   //! @{
@@ -194,7 +194,7 @@ namespace kyosu
   //!   *  [Wikipedia: Euler angles](https://en.wikipedia.org/wiki/Euler_angles)
   //!
   //!  @groupheader{Example}
-  //!  @godbolt{doc/to_euler.cpp}
+  //!  @godbolt{doc/to_euler.cpp,snippet}
   //================================================================================================
   inline constexpr auto to_euler = eve::functor<to_euler_t>;
   //================================================================================================

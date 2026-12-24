@@ -3,12 +3,12 @@ Mathematics of Cayley-Dickson Algebras  {#math_background}
 
 # Construction
 
-@ref biblio "Hamilton (1837)" defined the complex numbers without \f$\sqrt{-1}\f$, as the
+@ref bibliography-hamilton "Hamilton (1837)" defined the complex numbers without \f$\sqrt{-1}\f$, as the
 ordered pairs of reals with the product \f$(a, b)(c, d) = (ac - bd, ad + bc)\f$. The same formula
 applied to pairs of complex numbers gives a commutative algebra, and not the quaternions. Hamilton found the
 quaternions in 1843, and Graves (1843) and Cayley (1845) the octonions. The doubling that
 produces the quaternions from the complex numbers, and the octonions from the quaternions,
-involves a conjugation, and is due to @ref biblio "Dickson (1919)".
+involves a conjugation, and is due to @ref bibliography-dickson "Dickson (1919)".
 
 Let \f$A\f$ be a real algebra with a unit and an involution \f$x \mapsto \overline{x}\f$, a linear
 map with \f$\overline{\overline{x}} = x\f$ and \f$\overline{xy} = \overline{y}\,\overline{x}\f$. The
@@ -72,8 +72,8 @@ In dimension 8, \f$l = e_4\f$, and each of the last three labels is the product 
 | direction | \f$I_z = \mathrm{sign}(z_1)\,\underline{z}/\vert\underline{z}\vert\f$, and \f$\mathrm{sign}(z_1)\,i\f$ for \f$\underline{z} = 0\f$ | third element of kyosu::to_polar, from dimension 4 |
 | argument | \f$\theta = \mathrm{sign}(z_1)\arccos(z_0/\vert z\vert)\f$, in \f$[-\pi, \pi]\f$ | kyosu::arg |
 
-The sign of \f$z_1\f$ is \f$+1\f$ for \f$z_1 = +0\f$ and \f$-1\f$ for \f$z_1 = -0\f$, so the direction
-is defined for every \f$z\f$, and the argument for every \f$z \neq 0\f$. A real \f$z\f$ has the direction \f$i\f$ or \f$-i\f$.
+The sign of \f$z_1\f$ is \f$+1\f$ for \f$z_1 = +0\f$ and \f$-1\f$ for \f$z_1 = -0\f$, so the direction is defined for
+every \f$z\f$, and the argument for every \f$z \neq 0\f$. A real \f$z\f$ has the direction \f$i\f$ or \f$-i\f$.
 
 With \f$e^{\theta I_z}\f$ defined as \f$\cos\theta + I_z\sin\theta\f$, every element has the polar form
 
@@ -84,16 +84,16 @@ since \f$I_z^2 = -1\f$. kyosu::to_polar returns \f$|z|\f$, \f$\theta\f$, and \f$
 
 # Properties lost by the doubling
 
-A division algebra is an algebra where \f$xb = a\f$ and \f$bx = a\f$ have exactly one solution
-for every \f$a\f$ and every nonzero \f$b\f$. The doublings up to dimension 16 lose structural
-properties in a fixed order. By
-@ref biblio "Frobenius (1878)", the only finite-dimensional associative division algebras over
-\f$\mathbb{R}\f$ are \f$\mathbb{R}\f$, \f$\mathbb{C}\f$, and \f$\mathbb{H}\f$, up to isomorphism.
-By @ref biblio "Hurwitz (1898)", the only normed division algebras with a unit over
-\f$\mathbb{R}\f$ are these three and \f$\mathbb{O}\f$, up to isomorphism, a normed algebra
-having a positive definite quadratic form \f$N\f$ with \f$N(xy) = N(x)N(y)\f$. By @ref biblio "Bott and Milnor (1958)" and
-@ref biblio "Kervaire (1958)", a finite-dimensional division algebra over \f$\mathbb{R}\f$,
-associative or not, has dimension 1, 2, 4, or 8.
+A division algebra is an algebra where \f$xb = a\f$ and \f$bx = a\f$ have exactly one solution for every \f$a\f$ and
+every nonzero \f$b\f$. By @ref bibliography-frobenius "Frobenius (1878)", the only finite-dimensional associative
+division algebras over \f$\mathbb{R}\f$ are \f$\mathbb{R}\f$, \f$\mathbb{C}\f$, and \f$\mathbb{H}\f$, up to isomorphism.
+By @ref bibliography-hurwitz "Hurwitz (1898)", the only normed division algebras with a unit over \f$\mathbb{R}\f$ are
+these three and \f$\mathbb{O}\f$, up to isomorphism, a normed algebra having a positive definite quadratic form \f$N\f$
+with \f$N(xy) = N(x)N(y)\f$. By @ref bibliography-bott "Bott and Milnor (1958)" and
+@ref bibliography-kervaire "Kervaire (1958)", a finite-dimensional division algebra over \f$\mathbb{R}\f$, associative
+or not, has dimension 1, 2, 4, or 8.
+
+The doublings up to dimension 16 lose structural properties in a fixed order:
 
 | Dimension | Algebra | Properties lost | Structure retained |
 |:---------:|---------|-----------------|--------------------|

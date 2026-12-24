@@ -57,7 +57,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_pow_abs kyosu::pow_abs
+  //! @defgroup kyosu_pow_abs pow_abs
   //! @ingroup kyosu_agnostic
   //! @brief Computes the pow_abs operation \f$|x|^y\f$.
   //! @{
@@ -89,7 +89,7 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //!  @godbolt{doc/pow_abs.cpp}
+  //!  @godbolt{doc/pow_abs.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto pow_abs = eve::functor<pow_abs_t>;
   //======================================================================================================================

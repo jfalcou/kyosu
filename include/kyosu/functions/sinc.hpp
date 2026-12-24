@@ -21,7 +21,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_sinc kyosu::sinc
+  //! @defgroup kyosu_sinc sinc
   //! @ingroup kyosu_agnostic
   //! @brief Computes the sine cardinal of the argument.
   //! @{
@@ -56,7 +56,7 @@ namespace kyosu
   //!   *  [Wolfram MathWorld](https://mathworld.wolfram.com/SineCardinalFunction.html)
   //!
   //!  @groupheader{Example}
-  //!  @godbolt{doc/sinc.cpp}
+  //!  @godbolt{doc/sinc.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto sinc = eve::functor<sinc_t>;
   //======================================================================================================================

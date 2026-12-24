@@ -30,7 +30,7 @@ namespace kyosu
   };
 
   //====================================================================================================================
-  //! @defgroup kyosu_to_complex kyosu::to_complex
+  //! @defgroup kyosu_to_complex to_complex
   //! @ingroup kyosu_agnostic
   //! @brief Constructs a kyosu::complex_t instance
   //! @{
@@ -63,7 +63,7 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //!  @godbolt{doc/to_complex.cpp}
+  //!  @godbolt{doc/to_complex.cpp,snippet}
   //======================================================================================================================
 
   inline constexpr auto complex = eve::functor<make_complex_t>;

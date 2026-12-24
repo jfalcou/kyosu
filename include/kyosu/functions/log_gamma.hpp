@@ -35,7 +35,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_log_gamma kyosu::log_gamma
+  //! @defgroup kyosu_log_gamma log_gamma
   //! @ingroup kyosu_agnostic
   //! @brief Computes \f$\log(\Gamma(z))\f$.
   //! @{
@@ -78,7 +78,7 @@ namespace kyosu
   //!   *  [Wikipedia: Gamma function](https://en.wikipedia.org/wiki/Gamma_function)
   //!
   //!  @groupheader{Example}
-  //!  @godbolt{doc/log_gamma.cpp}
+  //!  @godbolt{doc/log_gamma.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto log_gamma = eve::functor<log_gamma_t>;
   //======================================================================================================================

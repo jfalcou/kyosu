@@ -26,7 +26,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_is_not_cinf kyosu::is_not_cinf
+  //! @defgroup kyosu_is_not_cinf is_not_cinf
   //! @ingroup kyosu_agnostic
   //! @brief test if the parameter is a not `cinf`.
   //! @{
@@ -63,7 +63,7 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //!  @godbolt{doc/is_not_cinf.cpp}
+  //!  @godbolt{doc/is_not_cinf.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto is_not_cinf = eve::functor<is_not_cinf_t>;
   //======================================================================================================================

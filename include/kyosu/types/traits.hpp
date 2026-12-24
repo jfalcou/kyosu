@@ -50,17 +50,12 @@ namespace kyosu::_
 namespace kyosu
 {
   //====================================================================================================================
-  //! @defgroup kyosu_traits Cayley-Dickson traits
-  //! @brief Type traits reporting on the algebra a type belongs to.
-  //====================================================================================================================
-
-  //====================================================================================================================
   //! @addtogroup kyosu_traits
   //! @{
   //====================================================================================================================
 
   //====================================================================================================================
-  //! @defgroup kyosu_dimension_v kyosu::dimension_v
+  //! @defgroup kyosu_dimension_v dimension_v
   //! @ingroup kyosu_traits
   //! @brief Number of dimensions of the algebra containing a given type.
   //! @{
@@ -100,7 +95,7 @@ namespace kyosu
   };
 
   //====================================================================================================================
-  //! @defgroup kyosu_as_real_type_t kyosu::as_real_type_t
+  //! @defgroup kyosu_as_real_type_t as_real_type_t
   //! @ingroup kyosu_traits
   //! @brief Real type associated to a Cayley-Dickson-like type.
   //! @{
@@ -160,7 +155,7 @@ namespace kyosu
 #endif
 
   //====================================================================================================================
-  //! @defgroup kyosu_as_cayley_dickson_n_t kyosu::as_cayley_dickson_n_t
+  //! @defgroup kyosu_as_cayley_dickson_n_t as_cayley_dickson_n_t
   //! @ingroup kyosu_traits
   //! @brief Cayley-Dickson type of a given dimension.
   //! @{
@@ -190,7 +185,7 @@ namespace kyosu
   }
 
   //====================================================================================================================
-  //! @defgroup kyosu_as_cayley_dickson_t kyosu::as_cayley_dickson_t
+  //! @defgroup kyosu_as_cayley_dickson_t as_cayley_dickson_t
   //! @ingroup kyosu_traits
   //! @brief Cayley-Dickson type of the largest dimension among a series of types.
   //! @{

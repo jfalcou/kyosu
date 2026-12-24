@@ -39,7 +39,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_lpnorm kyosu::lpnorm
+  //! @defgroup kyosu_lpnorm lpnorm
   //! @ingroup kyosu_agnostic
   //! @brief Callable object computing the lpnorm operation \f$ \left(\sum_{i = 0}^n |x_i|^p\right)^{\frac1p} \f$.
   //! @{
@@ -76,7 +76,7 @@ namespace kyosu
   //!   *  [Wikipedia: Error Function](https://en.wikipedia.org/wiki/Lp_space)
   //!
   //!  @groupheader{Example}
-  //!  @godbolt{doc/lpnorm.cpp}
+  //!  @godbolt{doc/lpnorm.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto lpnorm = eve::functor<lpnorm_t>;
   //======================================================================================================================

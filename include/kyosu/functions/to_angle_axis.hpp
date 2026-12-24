@@ -35,7 +35,7 @@ namespace kyosu
   };
 
   //================================================================================================
-  //! @defgroup kyosu_to_angle_axis kyosu::to_angle_axis
+  //! @defgroup kyosu_to_angle_axis to_angle_axis
   //! @ingroup kyosu_quaternion
   //! @brief Callable object computing the angle and axis coordinates from a quaternion.
   //! @{
@@ -70,7 +70,7 @@ namespace kyosu
   //!
   //! #### Example
   //!
-  //! @godbolt{doc/to_angle_axis.cpp}
+  //! @godbolt{doc/to_angle_axis.cpp,snippet}
   //================================================================================================
   inline constexpr auto to_angle_axis = eve::functor<to_angle_axis_t>;
   //================================================================================================

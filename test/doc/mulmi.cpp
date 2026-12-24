@@ -4,6 +4,7 @@
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
+//! [snippet]
 #include <eve/wide.hpp>
 #include <iostream>
 #include <kyosu/kyosu.hpp>
@@ -24,9 +25,12 @@ int main()
             << "-> mulmi(zc)                 = " << kyosu::mulmi(zc) << std::endl
             << "<- zq                        = " << zq << std::endl
             << "-> mulmi(zq)                 = " << kyosu::mulmi(zq) << std::endl
-            << "-> mulmi[eve::left](zq)      = " << kyosu::mulmi[eve::left](zq) << std::endl
-            << "-> mulmi[eve::right](zq)     = " << kyosu::mulmi[eve::right](zq) << std::endl;
+            << "-> mulmi[eve::left](zq)      = " << kyosu::mulmi[eve::left](zq)
+            << std::endl
+            << "-> mulmi[eve::right](zq)     = " << kyosu::mulmi[eve::right](zq)
+            << std::endl;
   ;
 
   return 0;
 }
+//! [snippet]

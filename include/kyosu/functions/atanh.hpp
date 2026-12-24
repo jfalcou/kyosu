@@ -33,7 +33,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_atanh kyosu::atanh
+  //! @defgroup kyosu_atanh atanh
   //! @ingroup kyosu_agnostic
   //! @brief Computes the inverse hyperbolic tangent of the argument.
   //! @{
@@ -95,7 +95,7 @@ namespace kyosu
   //!   *  [DLMF: Inverse hyperbolic functions](https://dlmf.nist.gov/4.37)
   //!
   //!  @groupheader{Example}
-  //!  @godbolt{doc/atanh.cpp}
+  //!  @godbolt{doc/atanh.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto atanh = eve::functor<atanh_t>;
   //======================================================================================================================

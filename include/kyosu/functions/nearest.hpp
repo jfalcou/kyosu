@@ -21,7 +21,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_nearest kyosu::nearest
+  //! @defgroup kyosu_nearest nearest
   //! @ingroup kyosu_agnostic
   //! @brief Computes the nearest value.
   //! @{
@@ -53,7 +53,7 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //!  @godbolt{doc/nearest.cpp}
+  //!  @godbolt{doc/nearest.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto nearest = eve::functor<nearest_t>;
   //======================================================================================================================

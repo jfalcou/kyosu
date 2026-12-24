@@ -39,7 +39,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_kronecker kyosu::kronecker
+  //! @defgroup kyosu_kronecker kronecker
   //! @ingroup kyosu_agnostic
   //! @brief `tuple_callable` computing the \f$\delta\f$ (Kronecker symbol) of its arguments.
   //! @{
@@ -74,7 +74,7 @@ namespace kyosu
   //!    2. Same but the arguments are in the tuple.
   //!
   //!  @groupheader{Example}
-  //!  @godbolt{doc/kronecker.cpp}
+  //!  @godbolt{doc/kronecker.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto kronecker = eve::functor<kronecker_t>;
   //======================================================================================================================

@@ -41,7 +41,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_pow1p kyosu::pow1p
+  //! @defgroup kyosu_pow1p pow1p
   //! @ingroup kyosu_agnostic
   //! @brief Computes the pow1p operation \f$(x+1)^y\f$.
   //! @{
@@ -73,7 +73,7 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //!  @godbolt{doc/pow1p.cpp}
+  //!  @godbolt{doc/pow1p.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto pow1p = eve::functor<pow1p_t>;
   //======================================================================================================================

@@ -4,6 +4,7 @@
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
+//! [snippet]
 #include <iostream>
 #include <kyosu/kyosu.hpp>
 
@@ -24,3 +25,4 @@ int main()
   auto [y, p, r] = kyosu::to_euler[kyosu::radpi](q, Z_, Y_, X_);
   std::cout << "to_euler[radpi]  = " << y << ", " << p << ", " << r << "\n";
 }
+//! [snippet]

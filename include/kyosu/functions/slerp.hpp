@@ -31,7 +31,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_slerp kyosu::slerp
+  //! @defgroup kyosu_slerp slerp
   //! @ingroup kyosu_agnostic
   //! @brief Computes the  spherical interpolation between unitary quaternions.
   //! @{
@@ -66,7 +66,7 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //!  @godbolt{doc/slerp.cpp}
+  //!  @godbolt{doc/slerp.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto slerp = eve::functor<slerp_t>;
   //======================================================================================================================

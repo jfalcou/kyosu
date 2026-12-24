@@ -4,6 +4,7 @@
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
+//! [snippet]
 #include <eve/wide.hpp>
 #include <iostream>
 #include <kyosu/kyosu.hpp>
@@ -30,7 +31,8 @@ int main()
   std::cout << am0 << "   conj->                     " << conj(am0) << "\n";
   auto wa = wc_t(a, b, a0, am0);
   std::cout << wa << " conj->                          " << conj(wa) << "\n";
-  std::cout << wa << " conj[kyosu::is_not_real] ->     " << conj[kyosu::is_not_real(wa)](wa) << "\n";
+  std::cout << wa << " conj[kyosu::is_not_real] ->     "
+            << conj[kyosu::is_not_real(wa)](wa) << "\n";
 
   std::cout << "Quaternion:  \n";
   std::cout << kyosu::quaternion_t<double>(1., 2., 3., 4.) << " conj -> "
@@ -38,3 +40,4 @@ int main()
 
   return 0;
 }
+//! [snippet]

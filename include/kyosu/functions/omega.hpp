@@ -25,7 +25,7 @@ namespace kyosu
     KYOSU_CALLABLE_OBJECT(omega_t, omega_);
   };
   //======================================================================================================================
-  //! @defgroup kyosu_omega kyosu::omega
+  //! @defgroup kyosu_omega omega
   //! @ingroup kyosu_agnostic
   //! @brief Computes the Wright \f$\omega\f$ the inverse function of \f$ x \rightarrow \log  x+x\f$
   //! @{
@@ -70,7 +70,7 @@ namespace kyosu
   //!   *  [Wikipedia: Wright omega function](https://en.wikipedia.org/wiki/Wright_omega_function)
   //!
   //!  @groupheader{Example}
-  //!  @godbolt{doc/omega.cpp}
+  //!  @godbolt{doc/omega.cpp,snippet}
   //================================================================================================
   inline constexpr auto omega = eve::functor<omega_t>;
   inline constexpr auto ω = eve::functor<omega_t>;

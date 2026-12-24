@@ -33,7 +33,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_k kyosu::k
+  //! @defgroup kyosu_k k
   //! @ingroup kyosu_constants
   //! @brief Computes the complex number k i.e. quaternion(0, 0, 0, 1) in the chosen type.
   //! @{
@@ -66,7 +66,7 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //!  @godbolt{doc/k.cpp}
+  //!  @godbolt{doc/k.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto k = eve::functor<k_t>;
   //======================================================================================================================

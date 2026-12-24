@@ -26,7 +26,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_is_not_equal kyosu::is_not_equal
+  //! @defgroup kyosu_is_not_equal is_not_equal
   //! @ingroup kyosu_agnostic
   //! @brief return true if and only if the two parameters are not equal.
   //! @{
@@ -62,7 +62,7 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //!  @godbolt{doc/is_not_equal.cpp}
+  //!  @godbolt{doc/is_not_equal.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto is_not_equal = eve::functor<is_not_equal_t>;
   //======================================================================================================================

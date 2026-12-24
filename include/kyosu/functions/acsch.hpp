@@ -32,7 +32,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_acsch kyosu::acsch
+  //! @defgroup kyosu_acsch acsch
   //! @ingroup kyosu_agnostic
   //! @brief Computes the inverse hyperbolic cosecant of the argument.
   //! @{
@@ -72,7 +72,7 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //!  @godbolt{doc/acsch.cpp}
+  //!  @godbolt{doc/acsch.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto acsch = eve::functor<acsch_t>;
   //======================================================================================================================

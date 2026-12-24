@@ -4,6 +4,7 @@
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
+//! [snippet]
 #include <eve/wide.hpp>
 #include <iostream>
 #include <kyosu/kyosu.hpp>
@@ -20,7 +21,8 @@ int main()
   std::cout << "quaternion(3.5f, 2.9f) -> " << quaternion(3.5f, -2.9f) << "\n";
 
   std::cout << "Quaternion:  ";
-  std::cout << "quaternion(1.0,  2.0, 3.0, 4.0) -> " << quaternion(1., 2., 3., 4.) << "\n";
+  std::cout << "quaternion(1.0,  2.0, 3.0, 4.0) -> " << quaternion(1., 2., 3., 4.)
+            << "\n";
   auto c0 = complex(1.0, 2.3);
   auto c1 = complex(-4.0, -1.5);
   std::cout << "c0 = " << c0 << "\n";
@@ -36,3 +38,4 @@ int main()
 
   return 0;
 }
+//! [snippet]

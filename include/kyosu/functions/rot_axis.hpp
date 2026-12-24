@@ -30,7 +30,7 @@ namespace kyosu
   };
 
   //================================================================================================
-  //! @defgroup kyosu_rot_axis kyosu::rot_axis
+  //! @defgroup kyosu_rot_axis rot_axis
   //! @ingroup kyosu_quaternion
   //! @brief Callable object computing the normalized axis of rotation defined by a quaternion.
   //! @{
@@ -65,7 +65,7 @@ namespace kyosu
   //!
   //! #### Example
   //!
-  //! @godbolt{doc/rot_axis.cpp}
+  //! @godbolt{doc/rot_axis.cpp,snippet}
   //================================================================================================
   inline constexpr auto rot_axis = eve::functor<rot_axis_t>;
   //================================================================================================

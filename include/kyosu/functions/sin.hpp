@@ -25,7 +25,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_sin kyosu::sin
+  //! @defgroup kyosu_sin sin
   //! @ingroup kyosu_agnostic
   //! @brief Computes the sine of the argument.
   //! @{
@@ -69,7 +69,7 @@ namespace kyosu
   //!   *  [Wikipedia: sinus](https://fr.wikipedia.org/wiki/sinus)
   //!
   //!  @groupheader{Example}
-  //!  @godbolt{doc/sin.cpp}
+  //!  @godbolt{doc/sin.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto sin = eve::functor<sin_t>;
   //======================================================================================================================

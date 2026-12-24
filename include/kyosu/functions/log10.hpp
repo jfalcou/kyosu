@@ -31,7 +31,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_log10 kyosu::log10
+  //! @defgroup kyosu_log10 log10
   //! @ingroup kyosu_agnostic
   //! @brief Computes the base 10 logarithm of the argument.
   //! @{
@@ -74,7 +74,7 @@ namespace kyosu
   //!   *  [Wikipedia: Logarithm](https://en.wikipedia.org/wiki/Logarithm)
   //!
   //!  @groupheader{Example}
-  //!  @godbolt{doc/log10.cpp}
+  //!  @godbolt{doc/log10.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto log10 = eve::functor<log10_t>;
   //======================================================================================================================

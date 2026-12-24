@@ -36,7 +36,7 @@ namespace kyosu
   };
 
   //================================================================================================
-  //! @defgroup kyosu_ellint_rd kyosu::ellint_rd
+  //! @defgroup kyosu_ellint_rd ellint_rd
   //! @ingroup kyosu_agnostic
   //! @brief Computes the Carlson's elliptic integral
   //!        \f$ \mathbf{R}_\mathbf{D}(x, y) = \frac32 \int_{0}^{\infty}
@@ -90,7 +90,7 @@ namespace kyosu
   //!   *  [Wolfram MathWorld: Elliptic Integral](https://mathworld.wolfram.com/CarlsonEllipticIntegrals.html)
   //!
   //!  @groupheader{Example}
-  //!  @godbolt{doc/ellint_rd.cpp}
+  //!  @godbolt{doc/ellint_rd.cpp,snippet}
   //================================================================================================
   inline constexpr auto ellint_rd = eve::functor<ellint_rd_t>;
   //================================================================================================

@@ -31,7 +31,7 @@ namespace kyosu
   };
 
   //====================================================================================================================
-  //! @defgroup kyosu_real kyosu::real
+  //! @defgroup kyosu_real real
   //! @ingroup kyosu_agnostic
   //! @brief Extracts the real part of a value.
   //! @{
@@ -65,14 +65,14 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //!  @godbolt{doc/real.cpp}
+  //!  @godbolt{doc/real.cpp,snippet}
   //====================================================================================================================
   inline constexpr auto real = extractor<0>{};
 
   //! @}
 
   //====================================================================================================================
-  //! @defgroup kyosu_ipart kyosu::ipart
+  //! @defgroup kyosu_ipart ipart
   //! @ingroup kyosu_agnostic
   //! @brief Extracts the imaginary part of a value.
   //! @{
@@ -106,12 +106,12 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //!  @godbolt{doc/ipart.cpp}
+  //!  @godbolt{doc/ipart.cpp,snippet}
   //====================================================================================================================
   inline constexpr auto ipart = extractor<1>{};
 
   //====================================================================================================================
-  //! @defgroup kyosu_imag kyosu::imag
+  //! @defgroup kyosu_imag imag
   //! @ingroup kyosu_agnostic
   //! @brief Alias of kyosu::ipart, the imaginary part of a value.
   //! @{
@@ -122,7 +122,7 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //!  @godbolt{doc/imag.cpp}
+  //!  @godbolt{doc/imag.cpp,snippet}
   //!
   //!   @see kyosu::ipart
   //====================================================================================================================
@@ -132,7 +132,7 @@ namespace kyosu
   //! @}
 
   //====================================================================================================================
-  //! @defgroup kyosu_jpart kyosu::jpart
+  //! @defgroup kyosu_jpart jpart
   //! @ingroup kyosu_agnostic
   //! @brief Extracts the \f$j\f$ part of a value.
   //! @{
@@ -167,14 +167,14 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //!  @godbolt{doc/jpart.cpp}
+  //!  @godbolt{doc/jpart.cpp,snippet}
   //====================================================================================================================
   inline constexpr auto jpart = extractor<2>{};
 
   //! @}
 
   //====================================================================================================================
-  //! @defgroup kyosu_kpart kyosu::kpart
+  //! @defgroup kyosu_kpart kpart
   //! @ingroup kyosu_agnostic
   //! @brief Extracts the \f$k\f$  part of a value.
   //! @{
@@ -209,14 +209,14 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //!  @godbolt{doc/kpart.cpp}
+  //!  @godbolt{doc/kpart.cpp,snippet}
   //====================================================================================================================
   inline constexpr auto kpart = extractor<3>{};
 
   //! @}
 
   //====================================================================================================================
-  //! @defgroup kyosu_lpart kyosu::lpart
+  //! @defgroup kyosu_lpart lpart
   //! @ingroup kyosu_agnostic
   //! @brief Extracts the \f$l\f$  part of a value.
   //! @{
@@ -252,14 +252,14 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //!  @godbolt{doc/lpart.cpp}
+  //!  @godbolt{doc/lpart.cpp,snippet}
   //====================================================================================================================
   inline constexpr auto lpart = extractor<4>{};
 
   //! @}
 
   //====================================================================================================================
-  //! @defgroup kyosu_ilpart kyosu::ilpart
+  //! @defgroup kyosu_ilpart ilpart
   //! @ingroup kyosu_agnostic
   //! @brief Extracts the \f$il\f$ part of a value.
   //! @{
@@ -296,7 +296,7 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //!  @godbolt{doc/ilpart.cpp}
+  //!  @godbolt{doc/ilpart.cpp,snippet}
   //====================================================================================================================
   inline constexpr auto ilpart = extractor<5>{};
 
@@ -307,7 +307,7 @@ namespace kyosu
   //! @}
 
   //====================================================================================================================
-  //! @defgroup kyosu_jlpart kyosu::jlpart
+  //! @defgroup kyosu_jlpart jlpart
   //! @ingroup kyosu_agnostic
   //! @brief Extracts the \f$jl\f$ part of a value.
   //! @{
@@ -344,7 +344,7 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //!  @godbolt{doc/jlpart.cpp}
+  //!  @godbolt{doc/jlpart.cpp,snippet}
   //====================================================================================================================
   inline constexpr auto jlpart = extractor<6>{};
 
@@ -355,7 +355,7 @@ namespace kyosu
   //! @}
 
   //====================================================================================================================
-  //! @defgroup kyosu_klpart kyosu::klpart
+  //! @defgroup kyosu_klpart klpart
   //! @ingroup kyosu_agnostic
   //! @brief Extracts the \f$kl\f$ part of a value.
   //! @{
@@ -392,7 +392,7 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //!  @godbolt{doc/klpart.cpp}
+  //!  @godbolt{doc/klpart.cpp,snippet}
   //====================================================================================================================
   inline constexpr auto klpart = extractor<7>{};
 

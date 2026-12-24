@@ -33,7 +33,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_if_else kyosu::if_else
+  //! @defgroup kyosu_if_else if_else
   //! @ingroup kyosu_agnostic
   //! @brief Select a value between two arguments based on a logical mask
   //! @{
@@ -65,7 +65,7 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //!  @godbolt{doc/if_else.cpp}
+  //!  @godbolt{doc/if_else.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto if_else = eve::functor<if_else_t>;
   //======================================================================================================================

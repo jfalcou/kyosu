@@ -39,7 +39,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_mul kyosu::mul
+  //! @defgroup kyosu_mul mul
   //! @ingroup kyosu_agnostic
   //! @brief `tuple_callable` computing the product of its arguments.
   //! @{
@@ -89,7 +89,7 @@ namespace kyosu
   //!     result can be NaN where Annex G gives an infinite result.
   //!
   //!  @groupheader{Example}
-  //!  @godbolt{doc/mul.cpp}
+  //!  @godbolt{doc/mul.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto mul = eve::functor<mul_t>;
   //======================================================================================================================

@@ -20,7 +20,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_inject kyosu::inject
+  //! @defgroup kyosu_inject inject
   //! @ingroup kyosu_agnostic
   //! @brief inject a real in the complex plane a nan producing a fnan.
   //! @{
@@ -52,7 +52,7 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //!  @godbolt{doc/inject.cpp}
+  //!  @godbolt{doc/inject.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto inject = eve::functor<inject_t>;
   //======================================================================================================================

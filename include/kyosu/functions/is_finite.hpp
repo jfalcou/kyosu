@@ -22,7 +22,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_is_finite kyosu::is_finite
+  //! @defgroup kyosu_is_finite is_finite
   //! @ingroup kyosu_agnostic
   //! @brief test the parameter is finite.
   //! @{
@@ -53,7 +53,7 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //!  @godbolt{doc/is_finite.cpp}
+  //!  @godbolt{doc/is_finite.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto is_finite = eve::functor<is_finite_t>;
   //======================================================================================================================

@@ -4,6 +4,7 @@
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
+//! [snippet]
 #include <iostream>
 #include <kyosu/kyosu.hpp>
 
@@ -16,3 +17,4 @@ int main()
   std::cout << "conj(o) = " << kyosu::conj(o) << "\n";
   std::cout << "exp(o)  = " << kyosu::exp(o) << "\n";
 }
+//! [snippet]

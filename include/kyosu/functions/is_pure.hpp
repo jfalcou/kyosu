@@ -22,7 +22,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_is_pure kyosu::is_pure
+  //! @defgroup kyosu_is_pure is_pure
   //! @ingroup kyosu_agnostic
   //! @brief test if the parameter is pure.
   //! @{
@@ -53,7 +53,7 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //!  @godbolt{doc/is_pure.cpp}
+  //!  @godbolt{doc/is_pure.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto is_pure = eve::functor<is_pure_t>;
   //======================================================================================================================

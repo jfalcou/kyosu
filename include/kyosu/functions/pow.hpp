@@ -50,7 +50,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_pow kyosu::pow
+  //! @defgroup kyosu_pow pow
   //! @ingroup kyosu_agnostic
   //! @brief Computes the pow operation \f$x^y\f$.
   //! @{
@@ -121,7 +121,7 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //!  @godbolt{doc/pow.cpp}
+  //!  @godbolt{doc/pow.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto pow = eve::functor<pow_t>;
   //======================================================================================================================

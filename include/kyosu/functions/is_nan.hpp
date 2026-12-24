@@ -21,7 +21,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_is_nan kyosu::is_nan
+  //! @defgroup kyosu_is_nan is_nan
   //! @ingroup kyosu_agnostic
   //! @brief test the parameter for nan
   //! @{
@@ -51,7 +51,7 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //!  @godbolt{doc/is_nan.cpp}
+  //!  @godbolt{doc/is_nan.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto is_nan = eve::functor<is_nan_t>;
   //======================================================================================================================

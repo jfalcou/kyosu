@@ -4,6 +4,7 @@
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
+//! [snippet]
 #include <eve/wide.hpp>
 #include <iomanip>
 #include <iostream>
@@ -17,7 +18,8 @@ int main()
 
   double f = 72.987654321;
   std::cout << "Real to complex of floats:      ";
-  std::cout << std::setprecision(10) << f << " -> " << convert(f, eve::as<complex_t<float>>()) << "\n";
+  std::cout << std::setprecision(10) << f << " -> "
+            << convert(f, eve::as<complex_t<float>>()) << "\n";
   std::cout << "Real to quaternion of double:   ";
   std::cout << f << " -> " << convert(f, eve::as<quaternion_t<double>>()) << "\n";
 
@@ -27,3 +29,4 @@ int main()
 
   return 0;
 }
+//! [snippet]

@@ -4,6 +4,7 @@
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
+//! [snippet]
 #include <iostream>
 #include <kyosu/kyosu.hpp>
 
@@ -21,3 +22,4 @@ int main()
   // A real value has no pure part at all.
   std::cout << "pure(2.) = " << kyosu::pure(2.) << "\n";
 }
+//! [snippet]

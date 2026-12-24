@@ -21,7 +21,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_conj kyosu::conj
+  //! @defgroup kyosu_conj conj
   //! @ingroup kyosu_agnostic
   //! @brief Computes the conjugate value.
   //! @{
@@ -59,7 +59,7 @@ namespace kyosu
   //!   *  [Wikipedia:complex conjugate](https://en.wikipedia.org/wiki/Complex_conjugate)
   //!
   //!  @groupheader{Example}
-  //!  @godbolt{doc/conj.cpp}
+  //!  @godbolt{doc/conj.cpp,snippet}
   //======================================================================================================================
 
   inline constexpr auto conj = eve::functor<conj_t>;

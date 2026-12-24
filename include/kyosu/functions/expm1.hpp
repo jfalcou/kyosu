@@ -22,7 +22,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_expm1 kyosu::expm1
+  //! @defgroup kyosu_expm1 expm1
   //! @ingroup kyosu_agnostic
   //! @brief Computes the exponential of the argument minus 1.
   //! @{
@@ -59,7 +59,7 @@ namespace kyosu
   //!   @note As it is a function devoted to better precision, it admits no `raw` option
   //!
   //!  @groupheader{Example}
-  //!  @godbolt{doc/expm1.cpp}
+  //!  @godbolt{doc/expm1.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto expm1 = eve::functor<expm1_t>;
   //======================================================================================================================

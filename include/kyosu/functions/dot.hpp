@@ -52,7 +52,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_dot kyosu::dot
+  //! @defgroup kyosu_dot dot
   //! @ingroup kyosu_agnostic
   //! @brief Computes the elementwise dot product of two sequences of arguments, with the second sequence conjugated.
   //! @{
@@ -99,7 +99,7 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //!  @godbolt{doc/dot.cpp}
+  //!  @godbolt{doc/dot.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto dot = eve::functor<dot_t>;
   //======================================================================================================================

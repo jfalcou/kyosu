@@ -24,7 +24,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_sinh kyosu::sinh
+  //! @defgroup kyosu_sinh sinh
   //! @ingroup kyosu_agnostic
   //! @brief Computes the hyperbolic sine of the argument.
   //! @{
@@ -74,7 +74,7 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //!  @godbolt{doc/sinh.cpp}
+  //!  @godbolt{doc/sinh.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto sinh = eve::functor<sinh_t>;
   //======================================================================================================================

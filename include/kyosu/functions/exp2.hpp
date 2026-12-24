@@ -24,7 +24,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_exp2 kyosu::exp2
+  //! @defgroup kyosu_exp2 exp2
   //! @ingroup kyosu_agnostic
   //! @brief Computes the base 2 exponential of the argument.
   //! @{
@@ -55,7 +55,7 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //!  @godbolt{doc/exp2.cpp}
+  //!  @godbolt{doc/exp2.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto exp2 = eve::functor<exp2_t>;
   //======================================================================================================================

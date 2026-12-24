@@ -4,6 +4,7 @@
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
+//! [snippet]
 #include <eve/wide.hpp>
 #include <iostream>
 #include <kyosu/kyosu.hpp>
@@ -21,7 +22,9 @@ int main()
             << "<- zc                = " << zc << std::endl
             << "-> asin(zc)          = " << kyosu::asin(zc) << std::endl
             << "-> asin(ref2)        = " << kyosu::asin(ref2) << std::endl
-            << "-> asin[radpi](ref2) = " << kyosu::asin[kyosu::radpi](ref2) << std::endl;
+            << "-> asin[radpi](ref2) = " << kyosu::asin[kyosu::radpi](ref2)
+            << std::endl;
 
   return 0;
 }
+//! [snippet]

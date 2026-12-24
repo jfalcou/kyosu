@@ -26,7 +26,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_sincos kyosu::sincos
+  //! @defgroup kyosu_sincos sincos
   //! @ingroup kyosu_agnostic
   //! @brief Computes simultaneously the sine and cosine of the argument.
   //! @{
@@ -60,7 +60,7 @@ namespace kyosu
   //!     Returns simultaneously  the zipped pair of the [sine](@ref kyosu_sin) and [cosine](@ref kyosu_cos) of the argument.
   //!
   //!  @groupheader{Example}
-  //!  @godbolt{doc/sincos.cpp}
+  //!  @godbolt{doc/sincos.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto sincos = eve::functor<sincos_t>;
   //======================================================================================================================

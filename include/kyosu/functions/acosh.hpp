@@ -35,7 +35,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_acosh kyosu::acosh
+  //! @defgroup kyosu_acosh acosh
   //! @ingroup kyosu_agnostic
   //! @brief Computes the inverse hyperbolic cosine of the argument.
   //! @{
@@ -97,7 +97,7 @@ namespace kyosu
   //!   *  [DLMF: Inverse Hyperbolic functions](https://dlmf.nist.gov/4.37)
   //!
   //!  @groupheader{Example}
-  //!  @godbolt{doc/acosh.cpp}
+  //!  @godbolt{doc/acosh.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto acosh = eve::functor<acosh_t>;
   //======================================================================================================================

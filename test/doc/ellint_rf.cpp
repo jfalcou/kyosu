@@ -4,7 +4,7 @@
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
-// revision 1
+//! [snippet]
 #include <kyosu/kyosu.hpp>
 #include <iostream>
 #include <kyosu/kyosu.hpp>
@@ -27,7 +27,11 @@ int main()
   std::cout << "<- q = " << q << "\n";
   std::cout << "<- r = " << r << "\n";
 
-  std::cout << "-> ellint_rf(p, q, r)                = " << kyosu::ellint_rf(p, q, r) << "\n";
-  std::cout << "-> ellint_rf[ignore_last(2)](p, q, r)= " << kyosu::ellint_rf[eve::ignore_last(2)](p, q, r) << "\n";
-  std::cout << "-> ellint_rf[q != 4.0](p, q, r)    = " << kyosu::ellint_rf[q != 4.0](p, q, r) << "\n";
+  std::cout << "-> ellint_rf(p, q, r)                = " << kyosu::ellint_rf(p, q, r)
+            << "\n";
+  std::cout << "-> ellint_rf[ignore_last(2)](p, q, r)= "
+            << kyosu::ellint_rf[eve::ignore_last(2)](p, q, r) << "\n";
+  std::cout << "-> ellint_rf[q != 4.0](p, q, r)    = "
+            << kyosu::ellint_rf[q != 4.0](p, q, r) << "\n";
 }
+//! [snippet]

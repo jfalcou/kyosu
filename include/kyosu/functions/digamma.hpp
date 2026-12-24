@@ -24,7 +24,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_digamma kyosu::digamma
+  //! @defgroup kyosu_digamma digamma
   //! @ingroup kyosu_agnostic
   //! @brief Computes the Digamma function i.e. the logarithmic derivative of the \f$\Gamma\f$ function
   //! @{
@@ -58,7 +58,7 @@ namespace kyosu
   //!   *  [Wikipedia: Digamma function](https://en.wikipedia.org/wiki/Digamma_function)
   //!
   //!  @groupheader{Example}
-  //!  @godbolt{doc/digamma.cpp}
+  //!  @godbolt{doc/digamma.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto digamma = eve::functor<digamma_t>;
   inline constexpr auto psi = eve::functor<digamma_t>;

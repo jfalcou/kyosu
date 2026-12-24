@@ -4,6 +4,7 @@
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
+//! [snippet]
 #include <iostream>
 #include <kyosu/kyosu.hpp>
 
@@ -21,3 +22,4 @@ int main()
   std::cout << "log(0)            = " << kyosu::log(o) << "\n";
   std::cout << "log[raw](0)       = " << kyosu::log[kyosu::raw](o) << "\n";
 }
+//! [snippet]

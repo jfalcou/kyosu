@@ -25,7 +25,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_log_abs_gamma kyosu::log_abs_gamma
+  //! @defgroup kyosu_log_abs_gamma log_abs_gamma
   //! @ingroup kyosu_agnostic
   //! @brief Computes the log of the modulus of the \f$\Gamma\f$ function of the parameter.
   //! @{
@@ -56,7 +56,7 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //!  @godbolt{doc/log_abs_gamma.cpp}
+  //!  @godbolt{doc/log_abs_gamma.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto log_abs_gamma = eve::functor<log_abs_gamma_t>;
   //======================================================================================================================

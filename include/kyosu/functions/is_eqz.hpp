@@ -22,7 +22,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_is_eqz kyosu::is_eqz
+  //! @defgroup kyosu_is_eqz is_eqz
   //! @ingroup kyosu_agnostic
   //! @brief test the parameter for equality to zero.
   //! @{
@@ -53,7 +53,7 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //!  @godbolt{doc/is_eqz.cpp}
+  //!  @godbolt{doc/is_eqz.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto is_eqz = eve::functor<is_eqz_t>;
   //======================================================================================================================

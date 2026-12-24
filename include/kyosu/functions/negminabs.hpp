@@ -24,7 +24,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_negminabs kyosu::negminabs
+  //! @defgroup kyosu_negminabs negminabs
   //! @ingroup kyosu_agnostic
   //! @brief Callable object computing the negminabs operation.
   //! @{
@@ -54,7 +54,7 @@ namespace kyosu
   //!     Returns elementwise  the negated minimum of the absolute values of the parameters.
   //!
   //!  @groupheader{Example}
-  //!  @godbolt{doc/negminabs.cpp}
+  //!  @godbolt{doc/negminabs.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto negminabs = eve::functor<negminabs_t>;
   //======================================================================================================================

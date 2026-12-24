@@ -25,7 +25,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_zeta kyosu::zeta
+  //! @defgroup kyosu_zeta zeta
   //! @ingroup kyosu_agnostic
   //! @brief Computes the Riemann \f$ \displaystyle\zeta(z)=\sum_0^\infty \frac{1}{(n+1)^z}\f$.
   //! @{
@@ -60,7 +60,7 @@ namespace kyosu
   //!   *  [Wikipedia: Dirichlet series](https://en.wikipedia.org/wiki/Dirichlet_series)
   //!
   //!  @groupheader{Example}
-  //!  @godbolt{doc/zeta.cpp}
+  //!  @godbolt{doc/zeta.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto zeta = eve::functor<zeta_t>;
   inline constexpr auto ζ = eve::functor<zeta_t>;

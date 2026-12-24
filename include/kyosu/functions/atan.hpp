@@ -33,7 +33,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_atan kyosu::atan
+  //! @defgroup kyosu_atan atan
   //! @ingroup kyosu_agnostic
   //! @brief Computes the arctangent of the argument.
   //! @{
@@ -87,7 +87,7 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //!  @godbolt{doc/atan.cpp}
+  //!  @godbolt{doc/atan.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto atan = eve::functor<atan_t>;
   //======================================================================================================================

@@ -4,7 +4,7 @@
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
-// revision 1
+//! [snippet]
 #include <eve/wide.hpp>
 #include <iostream>
 #include <kyosu/kyosu.hpp>
@@ -24,11 +24,17 @@ int main()
   std::cout << "-> legendre(n, x)                             = " << ln << '\n';
   std::cout << "-> legendre(n+1, x)                           = " << lnp1 << '\n';
   std::cout << "-> legendre(n+2, x)                           = " << lnp2 << '\n';
-  std::cout << "-> legendre[eve::successor](n+1, x, lnp1, ln) = " << kyosu::legendre(n + 1, x, lnp1, ln) << '\n';
-  std::cout << "-> legendre[eve::ignore_last(2)](n, xd)       = " << kyosu::legendre[eve::ignore_last(2)](n, xd)
-            << '\n';
-  std::cout << "-> legendre[n > 3](n, xd)                     = " << kyosu::legendre[n > 3](n, xd) << '\n';
-  std::cout << "-> legendre(3.0, xd)                          = " << kyosu::legendre(3.0, xd) << '\n';
-  std::cout << "-> legendre(n, 2.0)                           = " << kyosu::legendre(n, 2.0) << '\n';
-  std::cout << "-> legendre(n, x)                             = " << kyosu::legendre(n, x) << '\n';
+  std::cout << "-> legendre[eve::successor](n+1, x, lnp1, ln) = "
+            << kyosu::legendre(n + 1, x, lnp1, ln) << '\n';
+  std::cout << "-> legendre[eve::ignore_last(2)](n, xd)       = "
+            << kyosu::legendre[eve::ignore_last(2)](n, xd) << '\n';
+  std::cout << "-> legendre[n > 3](n, xd)                     = "
+            << kyosu::legendre[n > 3](n, xd) << '\n';
+  std::cout << "-> legendre(3.0, xd)                          = "
+            << kyosu::legendre(3.0, xd) << '\n';
+  std::cout << "-> legendre(n, 2.0)                           = "
+            << kyosu::legendre(n, 2.0) << '\n';
+  std::cout << "-> legendre(n, x)                             = "
+            << kyosu::legendre(n, x) << '\n';
 }
+//! [snippet]

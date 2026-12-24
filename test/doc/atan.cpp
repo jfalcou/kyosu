@@ -4,6 +4,7 @@
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
+//! [snippet]
 #include <eve/wide.hpp>
 #include <iostream>
 #include <kyosu/kyosu.hpp>
@@ -21,8 +22,11 @@ int main()
             << "<- zc                = " << zc << std::endl
             << "-> atan(zc)          = " << kyosu::atan(zc) << std::endl
             << "-> atan(ref2)        = " << kyosu::atan(ref2) << std::endl
-            << "-> atan[radpi](ref2) = " << kyosu::atan[kyosu::radpi](ref2) << std::endl
-            << "-> atan[radpi](ref2, 3) = " << kyosu::atan[kyosu::radpi](ref2, 3) << std::endl;
+            << "-> atan[radpi](ref2) = " << kyosu::atan[kyosu::radpi](ref2)
+            << std::endl
+            << "-> atan[radpi](ref2, 3) = " << kyosu::atan[kyosu::radpi](ref2, 3)
+            << std::endl;
 
   return 0;
 }
+//! [snippet]

@@ -27,7 +27,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_muli kyosu::muli
+  //! @defgroup kyosu_muli muli
   //! @ingroup kyosu_agnostic
   //! @brief Computes the value of the parameter multiplied by i on the left or right side.
   //!        For real, complex and quaternion the computation is an optimization over the call to * operator.
@@ -67,7 +67,7 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //!  @godbolt{doc/muli.cpp}
+  //!  @godbolt{doc/muli.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto muli = eve::functor<muli_t>;
   //======================================================================================================================

@@ -25,7 +25,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_erfi kyosu::erfi
+  //! @defgroup kyosu_erfi erfi
   //! @ingroup kyosu_agnostic
   //! @brief Callable object computing The imaginary error function \f$ \displaystyle \mathrm{erfi}(z) = -i\mathrm{erf}(iz)\f$
   //! @{
@@ -60,7 +60,7 @@ namespace kyosu
   //!   *  [Wikipedia: Error Function](https://en.wikipedia.org/wiki/Error_function)
   //!
   //!  @groupheader{Example}
-  //!  @godbolt{doc/erfi.cpp}
+  //!  @godbolt{doc/erfi.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto erfi = eve::functor<erfi_t>;
   //======================================================================================================================

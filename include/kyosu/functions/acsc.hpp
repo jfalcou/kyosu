@@ -33,7 +33,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_acsc kyosu::acsc
+  //! @defgroup kyosu_acsc acsc
   //! @ingroup kyosu_agnostic
   //! @brief Computes the arccosecant of the argument.
   //! @{
@@ -79,7 +79,7 @@ namespace kyosu
   //!   *  [DLMF: Inverse trigonometric functions](https://dlmf.nist.gov/4.23)
   //!
   //!  @groupheader{Example}
-  //!  @godbolt{doc/acsc.cpp}
+  //!  @godbolt{doc/acsc.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto acsc = eve::functor<acsc_t>;
   //======================================================================================================================

@@ -23,7 +23,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_lerp kyosu::lerp
+  //! @defgroup kyosu_lerp lerp
   //! @ingroup kyosu_agnostic
   //! @brief Computes the  linear interpolation.
   //! @{
@@ -61,7 +61,7 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //!  @godbolt{doc/lerp.cpp}
+  //!  @godbolt{doc/lerp.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto lerp = eve::functor<lerp_t>;
   //======================================================================================================================

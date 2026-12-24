@@ -6,16 +6,6 @@
 //======================================================================================================================
 #pragma once
 
-//======================================================================================================================
-//! @defgroup kyosu_constants Cayley-Dickson constants
-//!  @addtogroup kyosu_constants
-//! @{
-//! @brief
-//! We only describe here the proper cayley-dickson constants,
-//! but all floating **EVE** defined constants are redefined in 'kyosu::' namespace
-//! and can be used freely to provide Cayley-Dickson typed constants whose real part is the **EVE** one.
-//! @}
-//======================================================================================================================
 #include <kyosu/constants/i.hpp>
 #include <kyosu/constants/j.hpp>
 #include <kyosu/constants/k.hpp>

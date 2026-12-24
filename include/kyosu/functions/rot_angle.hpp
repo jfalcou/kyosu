@@ -27,7 +27,7 @@ namespace kyosu
   };
 
   //================================================================================================
-  //! @defgroup kyosu_rot_angle kyosu::rot_angle
+  //! @defgroup kyosu_rot_angle rot_angle
   //! @ingroup kyosu_quaternion
   //! @brief Callable object computing the normalized angle of rotation defined by a quaternion.
   //! @{
@@ -63,7 +63,7 @@ namespace kyosu
   //!
   //! #### Example
   //!
-  //! @godbolt{doc/rot_angle.cpp}
+  //! @godbolt{doc/rot_angle.cpp,snippet}
   //================================================================================================
   inline constexpr auto rot_angle = eve::functor<rot_angle_t>;
   //================================================================================================

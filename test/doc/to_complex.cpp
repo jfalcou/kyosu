@@ -4,6 +4,7 @@
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
+//! [snippet]
 #include <eve/wide.hpp>
 #include <iostream>
 #include <kyosu/kyosu.hpp>
@@ -28,3 +29,4 @@ int main()
   std::cout << "  complex(wr  , 9.5)  -> " << kyosu::complex(wr, 9.5) << "\n";
   std::cout << "  complex(-6.3,  wi)  -> " << kyosu::complex(-6.3, wi) << "\n";
 }
+//! [snippet]

@@ -30,7 +30,7 @@ namespace kyosu
   };
 
   //================================================================================================
-  //! @defgroup kyosu_from_semipolar kyosu::from_semipolar
+  //! @defgroup kyosu_from_semipolar from_semipolar
   //! @ingroup kyosu_quaternion
   //! @brief Callable object computing a quaternion from its semipolar representation.
   //! @{
@@ -67,7 +67,7 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //! @godbolt{doc/from_semipolar.cpp}
+  //! @godbolt{doc/from_semipolar.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto from_semipolar = eve::functor<from_semipolar_t>;
   //======================================================================================================================

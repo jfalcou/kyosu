@@ -6,10 +6,6 @@
 //======================================================================================================================
 #pragma once
 
-//======================================================================================================================
-//! @defgroup kyosu_types Types
-//! @brief Classes and structs defining the complex, quaternions and octonions types.
-//======================================================================================================================
 #include <kyosu/types/complex.hpp>
 #include <kyosu/types/quaternion.hpp>
 #include <kyosu/types/octonion.hpp>

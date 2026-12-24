@@ -11,7 +11,7 @@
 namespace kyosu
 {
   //====================================================================================================================
-  //! @defgroup kyosu_octonion_t kyosu::octonion_t
+  //! @defgroup kyosu_octonion_t octonion_t
   //! @ingroup kyosu_types
   //! @brief Type alias for octonion numbers.
   //! @{

@@ -30,7 +30,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_cinf kyosu::cinf
+  //! @defgroup kyosu_cinf cinf
   //! @ingroup kyosu_constants
   //! @brief Computes the complex-infinite defined as \f$\textrm{NaN} + i\, \textrm{inf}\f$ in the chosen type.
   //! @{
@@ -66,7 +66,7 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //!  @godbolt{doc/cinf.cpp}
+  //!  @godbolt{doc/cinf.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto cinf = eve::functor<cinf_t>;
   //======================================================================================================================

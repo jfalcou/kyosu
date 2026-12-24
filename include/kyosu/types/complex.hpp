@@ -12,7 +12,7 @@
 namespace kyosu
 {
   //====================================================================================================================
-  //! @defgroup kyosu_complex_t kyosu::complex_t
+  //! @defgroup kyosu_complex_t complex_t
   //! @ingroup kyosu_types
   //! @brief Type alias for complex numbers.
   //! @{

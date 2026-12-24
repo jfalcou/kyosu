@@ -31,7 +31,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_asin kyosu::asin
+  //! @defgroup kyosu_asin asin
   //! @ingroup kyosu_agnostic
   //! @brief Computes the arcsine of the argument.
   //! @{
@@ -86,7 +86,7 @@ namespace kyosu
   //!   *  [DLMF:Inverse trigonometric functions](https://dlmf.nist.gov/4.23)
   //!
   //!  @groupheader{Example}
-  //!  @godbolt{doc/asin.cpp}
+  //!  @godbolt{doc/asin.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto asin = eve::functor<asin_t>;
   //======================================================================================================================

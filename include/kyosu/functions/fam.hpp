@@ -25,7 +25,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_fam kyosu::fam
+  //! @defgroup kyosu_fam fam
   //! @ingroup kyosu_agnostic
   //! @brief Computes fused add multiply.
   //! @{
@@ -55,7 +55,7 @@ namespace kyosu
   //!    The call is semantically equivalent to `z0+z1*z2`.
   //!
   //!  @groupheader{Example}
-  //!  @godbolt{doc/fam.cpp}
+  //!  @godbolt{doc/fam.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto fam = eve::functor<fam_t>;
   //======================================================================================================================

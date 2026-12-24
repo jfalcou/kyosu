@@ -40,7 +40,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_sub kyosu::sub
+  //! @defgroup kyosu_sub sub
   //! @ingroup kyosu_agnostic
   //! @brief `tuple_callable` computing the difference of its first argument with the sum of the others.
   //! @{
@@ -87,7 +87,7 @@ namespace kyosu
   //!    to return the opposite value.
   //!
   //!  @groupheader{Example}
-  //!  @godbolt{doc/sub.cpp}
+  //!  @godbolt{doc/sub.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto sub = eve::functor<sub_t>;
   //======================================================================================================================

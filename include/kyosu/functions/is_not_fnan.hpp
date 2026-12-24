@@ -22,7 +22,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_is_not_fnan kyosu::is_not_fnan
+  //! @defgroup kyosu_is_not_fnan is_not_fnan
   //! @ingroup kyosu_agnostic
   //! @brief test the parameter for not_fnan
   //! @{
@@ -52,7 +52,7 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //!  @godbolt{doc/is_not_fnan.cpp}
+  //!  @godbolt{doc/is_not_fnan.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto is_not_fnan = eve::functor<is_not_fnan_t>;
   //======================================================================================================================

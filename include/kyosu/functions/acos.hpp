@@ -38,7 +38,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_acos kyosu::acos
+  //! @defgroup kyosu_acos acos
   //! @ingroup kyosu_agnostic
   //! @brief Computes the arc cosine of the argument.
   //! @{
@@ -105,7 +105,7 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //!  @godbolt{doc/acos.cpp}
+  //!  @godbolt{doc/acos.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto acos = eve::functor<acos_t>;
   //======================================================================================================================

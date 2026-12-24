@@ -27,7 +27,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_erf kyosu::erf
+  //! @defgroup kyosu_erf erf
   //! @ingroup kyosu_agnostic
   //! @brief Computes the error function: \f$ \displaystyle
   //!        \mbox{erf}(x)=\frac{2}{\sqrt\pi}\int_0^{x} e^{-t^2}\mbox{d}t\f$ or
@@ -65,7 +65,7 @@ namespace kyosu
   //!   *  [Wikipedia: Error Function](https://en.wikipedia.org/wiki/Error_function)
   //!
   //!  @groupheader{Example}
-  //!  @godbolt{doc/erf.cpp}
+  //!  @godbolt{doc/erf.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto erf = eve::functor<erf_t>;
   //======================================================================================================================

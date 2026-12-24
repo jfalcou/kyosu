@@ -3,85 +3,78 @@ Installation {#setup}
 
 # Prerequisites
 
-**KYOSU** is a header-only C++20 library with the following requirements:
+- C++ standard: C++20.
+- Compilers, in these versions or later:
+  - GCC 13
+  - Clang 16
+  - Apple Clang, on macOS 15
+- CMake 3.24 or later.
+- Ninja, which `-G Ninja` selects as the CMake generator.
+- [EVE](https://jfalcou.github.io/eve/), for the SIMD types and the real functions.
 
-| Compiler | Minimal version | Tested in CI          |
-| -------- | --------------- | --------------------- |
-| g++      | 13 or above     | 15                    |
-| clang++  | 16 or above     | 19, and Apple clang   |
-
-It depends on:
-
-  + [EVE](https://github.com/jfalcou/eve), at compile time, for the SIMD types and the real
-    functions.
-  + CMake 3.22 or above, for the tests and the documentation only.
-
-A consumer has no build step: the include directory of the library and the one of EVE are
-enough.
+The **KYOSU** headers include the EVE headers. When it is configured, the **KYOSU** CMake project fetches EVE and the
+[**COPACABANA**](https://github.com/jfalcou/copacabana) CMake functions. With the option
+[`KYOSU_EXTERNAL_DEPENDENCIES`](@ref testing-options), it takes them from the environment instead.
 
 # Installation
 
-The target to link is `kyosu::kyosu`, with `eve::eve` beside it.
+The CMake target to link is `kyosu::kyosu`, which sets the include path, enables C++20, and links `eve::eve`. The
+library is header-only, so a project that uses it has no build step for it.
 
-## With CPM
+## CPM {#setup-cpm}
+
+With [CPM.cmake](https://github.com/cpm-cmake/CPM.cmake) included in the project:
 
 ```cmake
-CPMAddPackage ( NAME kyosu
-                GIT_REPOSITORY "https://github.com/jfalcou/kyosu.git"
-                GIT_TAG main
-              )
-
-target_link_libraries(my_app PUBLIC kyosu::kyosu eve::eve)
+CPMAddPackage(NAME kyosu GIT_REPOSITORY "https://github.com/jfalcou/kyosu.git" GIT_TAG main)
+add_executable(my_app main.cpp)
+target_link_libraries(my_app PRIVATE kyosu::kyosu)
 ```
 
-## With FetchContent
+## FetchContent {#setup-fetchcontent}
+
+FetchContent declares the library and makes its target available:
 
 ```cmake
 include(FetchContent)
-
 FetchContent_Declare(kyosu GIT_REPOSITORY "https://github.com/jfalcou/kyosu.git" GIT_TAG main)
-FetchContent_Declare(eve   GIT_REPOSITORY "https://github.com/jfalcou/eve.git"   GIT_TAG main)
-
-set(EVE_BUILD_TEST          OFF CACHE BOOL "" FORCE)
-set(EVE_BUILD_BENCHMARKS    OFF CACHE BOOL "" FORCE)
-set(EVE_BUILD_DOCUMENTATION OFF CACHE BOOL "" FORCE)
-
 FetchContent_MakeAvailable(kyosu)
-FetchContent_MakeAvailable(eve)
-
-target_link_libraries(my_app PUBLIC kyosu::kyosu eve::eve)
+add_executable(my_app main.cpp)
+target_link_libraries(my_app PRIVATE kyosu::kyosu)
 ```
 
-## With a git clone
+## Git clone {#setup-git-clone}
+
+The library installs under a prefix the user chooses:
 
 ```bash
 git clone https://github.com/jfalcou/kyosu.git
-cmake -S kyosu -B build -DCMAKE_INSTALL_PREFIX=<prefix>
-cmake --install build
+cmake -S kyosu -B kyosu/build -G Ninja -DKYOSU_BUILD_TEST=OFF
+cmake --install kyosu/build --prefix <prefix>
 ```
 
-then
+The command installs EVE under the same prefix. A project configured with `-DCMAKE_PREFIX_PATH=<prefix>` finds both
+libraries with:
 
 ```cmake
 find_package(kyosu CONFIG REQUIRED)
-target_link_libraries(my_app PUBLIC kyosu::kyosu eve::eve)
+add_executable(my_app main.cpp)
+target_link_libraries(my_app PRIVATE kyosu::kyosu)
 ```
 
-# First program
+Without CMake, `<prefix>/include` goes on the compiler's include path.
 
-`kyosu/kyosu.hpp` declares every type and every function of the library. A program that
-includes it and links `kyosu::kyosu` as above compiles and runs:
+# First program {#setup-first}
 
-@godbolt{doc/quick_start.cpp}
+The header `<kyosu/kyosu.hpp>` declares every type and every function of the library. The program prints the modulus,
+the logarithm, and the square root of a few values:
 
-# Tutorials
+@godbolt{doc/quick_start.cpp,snippet}
 
-  + @ref tutorial-complex "Complex numbers"
-  + @ref tutorial-simd "SIMD support"
-  + @ref tutorial-quaternion "Quaternions"
-  + @ref tutorial-beyond "Octonions and higher algebras"
-  + @ref tutorial-rotation "Rotations"
-  + @ref tutorial-options "Options"
+<div class="section_buttons">
 
-The construction itself, and the theorems behind what the higher dimensions lose, are set out in
-@ref math_background.
+|                                           Next |
+|-----------------------------------------------:|
+| [Complex numbers](@ref tutorial-complex)       |
+
+</div>

@@ -4,6 +4,7 @@
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
+//! [snippet]
 #include <eve/wide.hpp>
 #include <iostream>
 #include <kyosu/kyosu.hpp>
@@ -19,8 +20,11 @@ int main()
 
   std::cout << "---- simd" << std::endl
             << "<- zc            = " << zc << std::endl
-            << "-> log_abs_gamma(zc)      = " << kyosu::log_abs_gamma(zc) << std::endl
-            << "-> log_abs_gamma(ref2)    = " << kyosu::log_abs_gamma(ref2) << std::endl;
+            << "-> log_abs_gamma(zc)      = " << kyosu::log_abs_gamma(zc)
+            << std::endl
+            << "-> log_abs_gamma(ref2)    = " << kyosu::log_abs_gamma(ref2)
+            << std::endl;
 
   return 0;
 }
+//! [snippet]

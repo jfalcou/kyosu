@@ -4,6 +4,7 @@
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
+//! [snippet]
 #include <eve/wide.hpp>
 #include <iomanip>
 #include <iostream>
@@ -22,3 +23,4 @@ int main()
   std::cout << "cn(z, k)         " << cn << std::endl;
   std::cout << "dn(z, k)         " << dn << std::endl;
 }
+//! [snippet]

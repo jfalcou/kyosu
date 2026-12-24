@@ -37,7 +37,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_sqrt kyosu::sqrt
+  //! @defgroup kyosu_sqrt sqrt
   //! @ingroup kyosu_agnostic
   //! @brief Computes a square root value.
   //! @{
@@ -99,7 +99,7 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //!  @godbolt{doc/sqrt.cpp}
+  //!  @godbolt{doc/sqrt.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto sqrt = eve::functor<sqrt_t>;
   //======================================================================================================================

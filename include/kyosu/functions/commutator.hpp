@@ -23,7 +23,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_commutator kyosu::commutator
+  //! @defgroup kyosu_commutator commutator
   //! @ingroup kyosu_agnostic
   //! @brief Computes the commutator of the two parameters.
   //! @{
@@ -60,7 +60,7 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //!  @godbolt{doc/commutator.cpp}
+  //!  @godbolt{doc/commutator.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto commutator = eve::functor<commutator_t>;
   //======================================================================================================================

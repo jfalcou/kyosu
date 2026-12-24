@@ -26,7 +26,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_exp kyosu::exp
+  //! @defgroup kyosu_exp exp
   //! @ingroup kyosu_agnostic
   //! @brief Computes the exponential of the argument.
   //! @{
@@ -82,7 +82,7 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //!  @godbolt{doc/exp.cpp}
+  //!  @godbolt{doc/exp.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto exp = eve::functor<exp_t>;
   inline constexpr auto exppi = exp[radpi];

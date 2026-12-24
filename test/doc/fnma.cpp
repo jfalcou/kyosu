@@ -4,6 +4,7 @@
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
+//! [snippet]
 #include <eve/wide.hpp>
 #include <iostream>
 #include <kyosu/kyosu.hpp>
@@ -28,7 +29,8 @@ int main()
   we_t we0(e0);
   we_t we1(e1);
   we_t we2(e2, e0);
-  std::cout << we0 << ", " << we1 << ", " << we2 << " -> " << fnma(we0, we1, we2) << "\n";
+  std::cout << we0 << ", " << we1 << ", " << we2 << " -> " << fnma(we0, we1, we2)
+            << "\n";
 
   std::cout << "Complex:     " << "\n";
   c_t c0(1, 5);
@@ -46,10 +48,15 @@ int main()
   std::cout << q0 << ", " << q0 << ", " << q2 << " -> " << fnma(q0, q0, q2) << "\n";
 
   std::cout << "Mixed:  " << "\n";
-  std::cout << c0 << ", " << q1 << ", " << e2 << " -> " << kyosu::fnma(c0, q1, e2) << std::endl;
-  std::cout << e0 << ", " << q1 << ", " << q2 << " -> " << kyosu::fnma(e0, q1, q2) << std::endl;
-  std::cout << c0 << ", " << wq1 << ", " << e2 << " -> " << kyosu::fnma(c0, we1, q2) << std::endl;
-  std::cout << we0 << ", " << q1 << ", " << e2 << " -> " << kyosu::fnma(we0, q1, e2) << std::endl;
+  std::cout << c0 << ", " << q1 << ", " << e2 << " -> " << kyosu::fnma(c0, q1, e2)
+            << std::endl;
+  std::cout << e0 << ", " << q1 << ", " << q2 << " -> " << kyosu::fnma(e0, q1, q2)
+            << std::endl;
+  std::cout << c0 << ", " << wq1 << ", " << e2 << " -> " << kyosu::fnma(c0, we1, q2)
+            << std::endl;
+  std::cout << we0 << ", " << q1 << ", " << e2 << " -> " << kyosu::fnma(we0, q1, e2)
+            << std::endl;
 
   return 0;
 }
+//! [snippet]

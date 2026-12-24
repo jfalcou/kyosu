@@ -31,7 +31,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_log2 kyosu::log2
+  //! @defgroup kyosu_log2 log2
   //! @ingroup kyosu_agnostic
   //! @brief Computes the principal branch of the base 2 logarithm of the argument.
   //! @{
@@ -73,7 +73,7 @@ namespace kyosu
   //!   *  [Wikipedia: Binary Logarithm](https://en.wikipedia.org/wiki/Binary_logarithm)
   //!
   //!  @groupheader{Example}
-  //!  @godbolt{doc/log2.cpp}
+  //!  @godbolt{doc/log2.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto log2 = eve::functor<log2_t>;
   //======================================================================================================================

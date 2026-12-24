@@ -34,7 +34,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_acot kyosu::acot
+  //! @defgroup kyosu_acot acot
   //! @ingroup kyosu_agnostic
   //! @brief Computes the arc cotangent of the argument.
   //! @{
@@ -83,7 +83,7 @@ namespace kyosu
   //!   *  [DLMF: Inverse trigonometric functions](https://dlmf.nist.gov/4.23)
   //!
   //!  @groupheader{Example}
-  //!  @godbolt{doc/acot.cpp}
+  //!  @godbolt{doc/acot.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto acot = eve::functor<acot_t>;
   //======================================================================================================================

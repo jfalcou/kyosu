@@ -35,7 +35,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_lbeta kyosu::lbeta
+  //! @defgroup kyosu_lbeta lbeta
   //! @ingroup kyosu_agnostic
   //! @brief Computes the principal branch of the natural logarithm of the `beta` function.
   //! @{
@@ -80,7 +80,7 @@ namespace kyosu
   //!   *  [Wolfram MathWorld: Beta Function](https://mathworld.wolfram.com/BetaFunction.html)
   //!
   //!  @groupheader{Example}
-  //!  @godbolt{doc/lbeta.cpp}
+  //!  @godbolt{doc/lbeta.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto lbeta = eve::functor<lbeta_t>;
   //======================================================================================================================

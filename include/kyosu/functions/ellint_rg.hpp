@@ -34,7 +34,7 @@ namespace kyosu
   };
 
   //================================================================================================
-  //! @defgroup kyosu_ellint_rg kyosu::ellint_rg
+  //! @defgroup kyosu_ellint_rg ellint_rg
   //! @ingroup kyosu_agnostic
   //! @brief Computes the Carlson's elliptic integral
   //!        \f$ \mathbf{R}_\mathbf{G}(x, y) = \frac1{4\pi} \int_{0}^{2\pi}\int_{0}^{\pi}
@@ -85,7 +85,7 @@ namespace kyosu
   //!
   //!
   //!  @groupheader{Example}
-  //!  @godbolt{doc/ellint_rg.cpp}
+  //!  @godbolt{doc/ellint_rg.cpp,snippet}
   //================================================================================================
   inline constexpr auto ellint_rg = eve::functor<ellint_rg_t>;
   //================================================================================================

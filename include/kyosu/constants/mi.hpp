@@ -31,7 +31,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_mi kyosu::mi
+  //! @defgroup kyosu_mi mi
   //! @ingroup kyosu_constants
   //! @brief Computes the complex number \f$-i\f$ in the chosen type.
   //! @{
@@ -63,7 +63,7 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //!  @godbolt{doc/mi.cpp}
+  //!  @godbolt{doc/mi.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto mi = eve::functor<mi_t>;
   //======================================================================================================================

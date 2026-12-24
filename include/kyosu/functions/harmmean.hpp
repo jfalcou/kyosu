@@ -40,7 +40,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_harmmean kyosu::harmmean
+  //! @defgroup kyosu_harmmean harmmean
   //! @ingroup kyosu_agnostic
   //! @brief Computes the harmonic mean of the parameters.
   //! @{
@@ -84,7 +84,7 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //!  @godbolt{doc/harmmean.cpp}
+  //!  @godbolt{doc/harmmean.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto harmmean = eve::functor<harmmean_t>;
   //======================================================================================================================

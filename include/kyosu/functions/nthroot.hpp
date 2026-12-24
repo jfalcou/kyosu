@@ -36,7 +36,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_nthroot kyosu::nthroot
+  //! @defgroup kyosu_nthroot nthroot
   //! @ingroup kyosu_agnostic
   //! @brief Computes the the kth nth root  of the argument.
   //! @{
@@ -79,7 +79,7 @@ namespace kyosu
   //!  @note if the first parameter is not real the option `real_only` has no effect.
   //!
   //!  @groupheader{Example}
-  //!  @godbolt{doc/nthroot.cpp}
+  //!  @godbolt{doc/nthroot.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto nthroot = eve::functor<nthroot_t>;
   //======================================================================================================================

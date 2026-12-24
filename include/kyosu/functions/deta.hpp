@@ -29,7 +29,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_deta kyosu::deta
+  //! @defgroup kyosu_deta deta
   //! @ingroup kyosu_agnostic
   //! @brief Computes the Dirichlet sums \f$ \displaystyle \sum_{n = 0}^\infty \frac{(-1)^n}{(kn+1)^z}\f$.
   //! @{
@@ -64,7 +64,7 @@ namespace kyosu
   //!   *  [Wikipedia: Dirichlet series](https://en.wikipedia.org/wiki/Dirichlet_series)
   //!
   //!  @groupheader{Example}
-  //!  @godbolt{doc/deta.cpp}
+  //!  @godbolt{doc/deta.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto deta = eve::functor<deta_t>;
   //======================================================================================================================

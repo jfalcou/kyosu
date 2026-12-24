@@ -4,6 +4,7 @@
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
+//! [snippet]
 #include <iostream>
 #include <kyosu/kyosu.hpp>
 
@@ -19,3 +20,4 @@ int main()
   std::cout << "tgamma(z)    = " << kyosu::tgamma(z) << "\n";
   std::cout << "legendre(3, z) = " << kyosu::legendre(3, z) << "\n";
 }
+//! [snippet]

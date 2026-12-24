@@ -20,7 +20,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_dec kyosu::dec
+  //! @defgroup kyosu_dec dec
   //! @ingroup kyosu_agnostic
   //! @brief decrements the argument by 1.
   //! @{
@@ -51,7 +51,7 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //!  @godbolt{doc/dec.cpp}
+  //!  @godbolt{doc/dec.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto dec = eve::functor<dec_t>;
   //======================================================================================================================

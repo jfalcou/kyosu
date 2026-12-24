@@ -36,7 +36,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_maxmag kyosu::maxmag
+  //! @defgroup kyosu_maxmag maxmag
   //! @ingroup kyosu_agnostic
   //! @brief Callable object computing the maxmag operation.
   //! @{
@@ -71,7 +71,7 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //!  @godbolt{doc/maxmag.cpp}
+  //!  @godbolt{doc/maxmag.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto maxmag = eve::functor<maxmag_t>;
   //======================================================================================================================

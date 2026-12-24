@@ -4,6 +4,7 @@
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
+//! [snippet]
 #include <iostream>
 #include <kyosu/kyosu.hpp>
 
@@ -29,3 +30,4 @@ int main()
   auto r = kyosu::quaternion_t<double>(3., 0., 1., 1.);
   std::cout << "on quaternions   = " << kyosu::associator(p, q, r) << "\n";
 }
+//! [snippet]

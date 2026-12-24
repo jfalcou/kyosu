@@ -21,7 +21,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_airy_ai kyosu::airy_ai
+  //! @defgroup kyosu_airy_ai airy_ai
   //! @ingroup kyosu_agnostic
   //! @brief Airy function \f$Ai\f$.
   //! @{
@@ -58,7 +58,7 @@ namespace kyosu
   //!   *  [DLMF: Airy and Related Functions](https://dlmf.nist.gov/9.2)
   //!
   //!  @groupheader{Example}
-  //!  @godbolt{doc/airy_ai.cpp}
+  //!  @godbolt{doc/airy_ai.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto airy_ai = eve::functor<airy_ai_t>;
   //======================================================================================================================

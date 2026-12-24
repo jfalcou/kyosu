@@ -27,7 +27,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_xi kyosu::xi
+  //! @defgroup kyosu_xi xi
   //! @ingroup kyosu_agnostic
   //! @brief Computes the Riemann \f$ \displaystyle\xi(z) = \frac{1}{2}z(z-1)\pi^{-\frac{z}{2}}\Gamma(\frac{z}{2})\zeta(z)\f$.
   //!        function or the Landau  version  \f$ \displaystyle\Xi(z) = \xi(\frac{1}{2} + i z)\f$.
@@ -69,7 +69,7 @@ namespace kyosu
   //!   *  [Wikipedia: Riemann xi function](https://en.wikipedia.org/wiki/Riemann_xi_function)
   //!
   //!  @groupheader{Example}
-  //!  @godbolt{doc/xi.cpp}
+  //!  @godbolt{doc/xi.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto xi = eve::functor<xi_t>;
   inline constexpr auto Ξ = xi[landau];

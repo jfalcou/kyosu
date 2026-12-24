@@ -4,6 +4,7 @@
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
+//! [snippet]
 #include <iostream>
 #include <kyosu/kyosu.hpp>
 
@@ -18,5 +19,7 @@ int main()
 
   // A million half turns: the rounding error of pi grows with the angle.
   std::cout << "sin(1e6 * pi * z)    = " << kyosu::sin(1e6 * pi * z) << "\n";
-  std::cout << "sin[radpi](1e6 * z)  = " << kyosu::sin[kyosu::radpi](1e6 * z) << "\n";
+  std::cout << "sin[radpi](1e6 * z)  = " << kyosu::sin[kyosu::radpi](1e6 * z)
+            << "\n";
 }
+//! [snippet]

@@ -30,7 +30,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_i kyosu::i
+  //! @defgroup kyosu_i i
   //! @ingroup kyosu_constants
   //! @brief Computes the complex number \f$i\f$ in the chosen type.
   //! @{
@@ -61,7 +61,7 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //!  @godbolt{doc/i.cpp}
+  //!  @godbolt{doc/i.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto i = eve::functor<i_t>;
   //======================================================================================================================

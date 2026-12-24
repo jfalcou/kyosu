@@ -4,6 +4,7 @@
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
+//! [snippet]
 #include <array>
 #include <eve/wide.hpp>
 #include <iostream>
@@ -35,3 +36,4 @@ int main() {
   //   std::cout << "right_reverse_horner(x, o1, c2, a[2]) " << kyosu::right_reverse_horner(x, o1, c2, a[12]) <<
   //   std::endl;
 };
+//! [snippet]

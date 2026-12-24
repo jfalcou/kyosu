@@ -4,6 +4,7 @@
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
+//! [snippet]
 #include <iostream>
 #include <kyosu/kyosu.hpp>
 
@@ -19,3 +20,4 @@ int main()
   std::cout << "arg(z)    = " << kyosu::arg(z) << "\n";
   std::cout << "z * z     = " << z * z << "\n";
 }
+//! [snippet]

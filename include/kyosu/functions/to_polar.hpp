@@ -47,7 +47,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_to_polar kyosu::to_polar
+  //! @defgroup kyosu_to_polar to_polar
   //! @ingroup kyosu_agnostic
   //! @brief returns modulus and argument of the input.
   //! @{
@@ -91,7 +91,7 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //!  @godbolt{doc/to_polar.cpp}
+  //!  @godbolt{doc/to_polar.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto to_polar = eve::functor<to_polar_t>;
   //======================================================================================================================

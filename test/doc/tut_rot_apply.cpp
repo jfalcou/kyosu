@@ -4,6 +4,7 @@
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
+//! [snippet]
 #include <array>
 #include <iostream>
 #include <kyosu/kyosu.hpp>
@@ -21,5 +22,7 @@ int main()
 
   std::cout << "q             = " << q << "\n";
   std::cout << "v             = (" << v[0] << ", " << v[1] << ", " << v[2] << ")\n";
-  std::cout << "rotate_vec    = (" << rv[0] << ", " << rv[1] << ", " << rv[2] << ")\n";
+  std::cout << "rotate_vec    = (" << rv[0] << ", " << rv[1] << ", " << rv[2]
+            << ")\n";
 }
+//! [snippet]

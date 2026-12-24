@@ -44,7 +44,7 @@ namespace kyosu
   };
 
   //================================================================================================
-  //! @defgroup kyosu_from_euler kyosu::from_euler
+  //! @defgroup kyosu_from_euler from_euler
   //! @ingroup kyosu_quaternion
   //! @brief Callable object computing a quaternion from its euler representation.
   //! @{
@@ -113,7 +113,7 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //! @godbolt{doc/from_euler.cpp}
+  //! @godbolt{doc/from_euler.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto from_euler = eve::functor<from_euler_t>;
   //======================================================================================================================

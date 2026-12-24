@@ -34,7 +34,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_maxabs kyosu::maxabs
+  //! @defgroup kyosu_maxabs maxabs
   //! @ingroup kyosu_agnostic
   //! @brief Callable object computing the maxabs operation.
   //! @{
@@ -79,7 +79,7 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //!  @godbolt{doc/maxabs.cpp}
+  //!  @godbolt{doc/maxabs.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto maxabs = eve::functor<maxabs_t>;
   //======================================================================================================================
