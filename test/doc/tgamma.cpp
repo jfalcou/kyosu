@@ -1,3 +1,10 @@
+//======================================================================================================================
+/*
+  SPDX-FileCopyrightText: KYOSU Project Contributors
+  SPDX-License-Identifier: BSL-1.0
+*/
+//======================================================================================================================
+//! [snippet]
 #include <eve/wide.hpp>
 #include <iostream>
 #include <kyosu/kyosu.hpp>
@@ -14,6 +21,8 @@ int main()
   std::cout << "---- simd" << std::endl
             << "<- zc                          = " << zc << std::endl
             << "-> tgamma(zc)                  = " << kyosu::tgamma(zc) << std::endl
-            << "-> tgamma(ref2)                = " << kyosu::tgamma(ref2) << std::endl
+            << "-> tgamma(ref2)                = " << kyosu::tgamma(ref2)
+            << std::endl
             << "-> Γ(ref2)                 = " << kyosu::Γ(ref2) << std::endl;
 }
+//! [snippet]

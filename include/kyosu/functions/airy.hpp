@@ -1,7 +1,6 @@
 //======================================================================================================================
 /*
-  Kyosu - Complex Without Complexes
-  Copyright: KYOSU Contributors & Maintainers
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
@@ -26,7 +25,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_airy kyosu::airy
+  //! @defgroup kyosu_airy airy
   //! @ingroup kyosu_agnostic
   //! @brief Airy functions \f$Ai\f$ and \f$Bi\f$, computed together.
   //! @{
@@ -63,7 +62,7 @@ namespace kyosu
   //!   *  [DLMF: Airy and Related Functions](https://dlmf.nist.gov/9.2)
   //!
   //!  @groupheader{Example}
-  //!  @godbolt{doc/airy.cpp}
+  //!  @godbolt{doc/airy.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto airy = eve::functor<airy_t>;
   //======================================================================================================================

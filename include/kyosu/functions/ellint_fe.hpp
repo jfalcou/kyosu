@@ -1,7 +1,6 @@
 //======================================================================================================================
 /*
-  Kyosu - Complex Without Complexes
-  Copyright: KYOSU Contributors & Maintainers
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
@@ -40,7 +39,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_ellint_fe kyosu::ellint_fe
+  //! @defgroup kyosu_ellint_fe ellint_fe
   //! @ingroup kyosu_complex
   //! @brief Computes the incomplete elliptic integrals of the first and of the second kind.
   //! @{
@@ -95,7 +94,7 @@ namespace kyosu
   //!   *  [Wikipedia: Elliptic integral](https://en.wikipedia.org/wiki/Elliptic_integral)
   //!
   //!  @groupheader{Example}
-  //!  @godbolt{doc/ellint_fe.cpp}
+  //!  @godbolt{doc/ellint_fe.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto ellint_fe = eve::functor<ellint_fe_t>;
   //======================================================================================================================

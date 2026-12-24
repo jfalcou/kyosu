@@ -1,3 +1,10 @@
+//======================================================================================================================
+/*
+  SPDX-FileCopyrightText: KYOSU Project Contributors
+  SPDX-License-Identifier: BSL-1.0
+*/
+//======================================================================================================================
+//! [snippet]
 #include <eve/wide.hpp>
 #include <iostream>
 #include <kyosu/kyosu.hpp>
@@ -16,3 +23,4 @@ int main()
             << "-> imag(zc)      = " << kyosu::imag(zc) << std::endl
             << "-> imag(ref2)    = " << kyosu::imag(ref2) << std::endl;
 }
+//! [snippet]

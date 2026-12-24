@@ -1,7 +1,6 @@
 //======================================================================================================================
 /*
-  Kyosu - Complex Without Complexes
-  Copyright: KYOSU Contributors & Maintainers
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
@@ -36,7 +35,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_convert kyosu::convert
+  //! @defgroup kyosu_convert convert
   //! @ingroup kyosu_agnostic
   //! @brief convert to a target type
   //! @{
@@ -69,7 +68,7 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //!  @godbolt{doc/convert.cpp}
+  //!  @godbolt{doc/convert.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto convert = eve::functor<convert_t>;
   //======================================================================================================================

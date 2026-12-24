@@ -1,7 +1,6 @@
 //======================================================================================================================
 /*
-  Kyosu - Complex Without Complexes
-  Copyright: KYOSU Contributors & Maintainers
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
@@ -40,7 +39,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_add kyosu::add
+  //! @defgroup kyosu_add add
   //! @ingroup kyosu_agnostic
   //! @brief `tuple_callable` computing the sum of its arguments.
   //! @{
@@ -84,7 +83,7 @@ namespace kyosu
   //! @note If all elements are real typed the result will be real typed, using a call to `eve::add`
   //!
   //!  @groupheader{Example}
-  //!  @godbolt{doc/add.cpp}
+  //!  @godbolt{doc/add.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto add = eve::functor<add_t>;
   //======================================================================================================================

@@ -1,10 +1,9 @@
-//==================================================================================================
+//======================================================================================================================
 /*
-  KYOSU - Expressive Vector Engine
-  Copyright: KYOSU Project Contributors
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
-//==================================================================================================
+//======================================================================================================================
 #pragma once
 
 #include <kyosu/functions/to_quaternion.hpp>
@@ -48,7 +47,7 @@ namespace kyosu
   };
 
   //================================================================================================
-  //! @defgroup kyosu_to_semipolar kyosu::to_semipolar
+  //! @defgroup kyosu_to_semipolar to_semipolar
   //! @ingroup kyosu_quaternion
   //! @brief Callable object computing the semipolar coordinates from a quaternion.
   //! @{
@@ -87,7 +86,7 @@ namespace kyosu
   //!
   //! #### Example
   //!
-  //! @godbolt{doc/to_semipolar.cpp}
+  //! @godbolt{doc/to_semipolar.cpp,snippet}
   //================================================================================================
   inline constexpr auto to_semipolar = eve::functor<to_semipolar_t>;
   //================================================================================================

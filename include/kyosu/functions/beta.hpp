@@ -1,7 +1,6 @@
 //======================================================================================================================
 /*
-  Kyosu - Complex Without Complexes
-  Copyright: KYOSU Contributors & Maintainers
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
@@ -36,7 +35,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_beta kyosu::beta
+  //! @defgroup kyosu_beta beta
   //! @ingroup kyosu_agnostic
   //! @brief Computes the beta function: \f$\displaystyle \mathbf{B}(x, y) = \frac{\Gamma(x)\Gamma(y)}{\Gamma(x+y)}\f$
   //!        for real, complex or general Cayley_dickson entries.
@@ -78,7 +77,7 @@ namespace kyosu
   //!   *  [Wolfram MathWorld: Beta Function](https://mathworld.wolfram.com/BetaFunction.html)
   //!
   //!  @groupheader{Example}
-  //!  @godbolt{doc/beta.cpp}
+  //!  @godbolt{doc/beta.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto beta = eve::functor<beta_t>;
   inline constexpr auto Β = eve::functor<beta_t>;

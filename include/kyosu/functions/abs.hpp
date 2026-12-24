@@ -1,7 +1,6 @@
 //======================================================================================================================
 /*
-  Kyosu - Complex Without Complexes
-  Copyright: KYOSU Contributors & Maintainers
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
@@ -24,7 +23,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_abs kyosu::abs
+  //! @defgroup kyosu_abs abs
   //! @ingroup kyosu_agnostic
   //! @brief Computes the absolute value of the parameter.
   //! @{
@@ -66,7 +65,7 @@ namespace kyosu
   //!   *  [C++ standard reference: complex abs](https://en.cppreference.com/w/cpp/numeric/complex/abs)
   //!
   //!  @groupheader{Example}
-  //!  @godbolt{doc/abs.cpp}
+  //!  @godbolt{doc/abs.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto abs = eve::functor<abs_t>;
   //======================================================================================================================

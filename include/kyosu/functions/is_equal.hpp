@@ -1,7 +1,6 @@
 //======================================================================================================================
 /*
-  Kyosu - Complex Without Complexes
-  Copyright: KYOSU Contributors & Maintainers
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
@@ -27,7 +26,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_is_equal kyosu::is_equal
+  //! @defgroup kyosu_is_equal is_equal
   //! @ingroup kyosu_agnostic
   //! @brief retuen true if and only if the two parameters are equal.
   //! @{
@@ -63,7 +62,7 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //!  @godbolt{doc/is_equal.cpp}
+  //!  @godbolt{doc/is_equal.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto is_equal = eve::functor<is_equal_t>;
   //======================================================================================================================

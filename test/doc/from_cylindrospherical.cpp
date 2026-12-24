@@ -1,3 +1,10 @@
+//======================================================================================================================
+/*
+  SPDX-FileCopyrightText: KYOSU Project Contributors
+  SPDX-License-Identifier: BSL-1.0
+*/
+//======================================================================================================================
+//! [snippet]
 #include <eve/wide.hpp>
 #include <iostream>
 #include <kyosu/kyosu.hpp>
@@ -15,7 +22,9 @@ int main()
   std::cout << " <- t          " << t << std::endl;
   std::cout << " <- longitude  " << longitude << std::endl;
   std::cout << " <- latitude   " << latitude << std::endl;
-  std::cout << " -> " << from_cylindrospherical(radius, t, longitude, latitude) << "\n";
+  std::cout << " -> " << from_cylindrospherical(radius, t, longitude, latitude)
+            << "\n";
 
   return 0;
 }
+//! [snippet]

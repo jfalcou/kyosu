@@ -1,7 +1,6 @@
 //======================================================================================================================
 /*
-  Kyosu - Complex Without Complexes
-  Copyright: KYOSU Contributors & Maintainers
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
@@ -40,7 +39,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_bessel_h kyosu::bessel_h
+  //! @defgroup kyosu_bessel_h bessel_h
   //! @ingroup kyosu_agnostic
   //! @brief Cylindrical and spherical Hankel functions.
   //! @{
@@ -102,7 +101,7 @@ namespace kyosu
   //!   *  [DLMF: Bessel functions](https://dlmf.nist.gov/10.2)
   //!
   //!  @groupheader{Example}
-  //!  @godbolt{doc/bessel_h.cpp}
+  //!  @godbolt{doc/bessel_h.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto bessel_h = eve::functor<bessel_h_t>;
   //======================================================================================================================

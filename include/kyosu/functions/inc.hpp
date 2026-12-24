@@ -1,7 +1,6 @@
 //======================================================================================================================
 /*
-  Kyosu - Complex Without Complexes
-  Copyright: KYOSU Contributors & Maintainers
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
@@ -21,7 +20,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_inc kyosu::inc
+  //! @defgroup kyosu_inc inc
   //! @ingroup kyosu_agnostic
   //! @brief Increments the argument.
   //! @{
@@ -52,7 +51,7 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //!  @godbolt{doc/inc.cpp}
+  //!  @godbolt{doc/inc.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto inc = eve::functor<inc_t>;
   //======================================================================================================================

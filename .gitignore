@@ -1,6 +1,7 @@
-# Prerequisites
-*.d
-
+##======================================================================================================================
+##  SPDX-FileCopyrightText: KYOSU Project Contributors
+##  SPDX-License-Identifier: BSL-1.0
+##======================================================================================================================
 # Compiled Object files
 *.slo
 *.lo
@@ -18,7 +19,6 @@
 
 # Fortran module files
 *.mod
-*.smod
 
 # Compiled Static libraries
 *.lai
@@ -43,6 +43,6 @@
 # Potential local build repository
 *build*/
 Testing/
-.vscode/*
+.vscode/
+.cache
 compile_commands.json
-.cache/*

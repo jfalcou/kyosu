@@ -1,7 +1,6 @@
 //======================================================================================================================
 /*
-  Kyosu - Complex Without Complexes
-  Copyright: KYOSU Contributors & Maintainers
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
@@ -36,7 +35,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_agd kyosu::agd
+  //! @defgroup kyosu_agd agd
   //! @ingroup kyosu_agnostic
   //! @brief Computes the principal branch inverse gudermanian of the argument.
   //! @{
@@ -87,7 +86,7 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //!  @godbolt{doc/agd.cpp}
+  //!  @godbolt{doc/agd.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto agd = eve::functor<agd_t>;
   //======================================================================================================================

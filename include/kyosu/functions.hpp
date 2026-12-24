@@ -1,7 +1,6 @@
 //======================================================================================================================
 /*
-  Kyosu - Complex Without Complexes
-  Copyright : KYOSU Contributors & Maintainers
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
@@ -11,29 +10,6 @@
 #include <eve/module/math.hpp>
 #include <eve/module/bessel.hpp>
 #include <eve/module/special.hpp>
-
-//======================================================================================================================
-//! @defgroup kyosu_functions Cayley-Dickson Functions
-//! @brief Functions performing computations over all Cayley-Dickson types complex, quaternions, octonions...
-//======================================================================================================================
-
-//======================================================================================================================
-//! @defgroup kyosu_agnostic Algebra-agnostic functions
-//! @ingroup kyosu_functions
-//! @brief Functions defined over every Cayley-Dickson type, whatever its dimension.
-//======================================================================================================================
-
-//======================================================================================================================
-//! @defgroup kyosu_complex Complex-specific functions
-//! @ingroup kyosu_functions
-//! @brief Functions that only make sense on the two-dimensional algebra.
-//======================================================================================================================
-
-//======================================================================================================================
-//! @defgroup kyosu_quaternion Quaternion-specific functions
-//! @ingroup kyosu_functions
-//! @brief Rotations and the parametrizations a quaternion is built from or read back into.
-//======================================================================================================================
 
 //======================================================================================================================
 // Fundamental functions with no raw or pedantic options

@@ -1,7 +1,6 @@
 //======================================================================================================================
 /*
-  Kyosu - Complex Without Complexes
-  Copyright: KYOSU Contributors & Maintainers
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
@@ -25,7 +24,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_cos kyosu::cos
+  //! @defgroup kyosu_cos cos
   //! @ingroup kyosu_agnostic
   //! @brief Computes the cosine of the argument.
   //! @{
@@ -67,7 +66,7 @@ namespace kyosu
   //!   *  [Wikipedia: cosinus](https://fr.wikipedia.org/wiki/cosinus)
   //!
   //!  @groupheader{Example}
-  //!  @godbolt{doc/cos.cpp}
+  //!  @godbolt{doc/cos.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto cos = eve::functor<cos_t>;
   //======================================================================================================================

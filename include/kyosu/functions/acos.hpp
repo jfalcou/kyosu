@@ -1,7 +1,6 @@
 //======================================================================================================================
 /*
-  Kyosu - Complex Without Complexes
-  Copyright: KYOSU Contributors & Maintainers
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
@@ -39,7 +38,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_acos kyosu::acos
+  //! @defgroup kyosu_acos acos
   //! @ingroup kyosu_agnostic
   //! @brief Computes the arc cosine of the argument.
   //! @{
@@ -106,7 +105,7 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //!  @godbolt{doc/acos.cpp}
+  //!  @godbolt{doc/acos.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto acos = eve::functor<acos_t>;
   //======================================================================================================================

@@ -1,3 +1,10 @@
+//======================================================================================================================
+/*
+  SPDX-FileCopyrightText: KYOSU Project Contributors
+  SPDX-License-Identifier: BSL-1.0
+*/
+//======================================================================================================================
+//! [snippet]
 #include <array>
 #include <eve/wide.hpp>
 #include <iostream>
@@ -22,3 +29,4 @@ int main()
 
   return 0;
 }
+//! [snippet]

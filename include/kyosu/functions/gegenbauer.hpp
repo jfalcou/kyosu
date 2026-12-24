@@ -1,7 +1,6 @@
 //======================================================================================================================
 /*
-  Kyosu - Complex Without Complexes
-  Copyright: KYOSU Contributors & Maintainers
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
@@ -31,7 +30,7 @@ namespace kyosu
   };
 
   //================================================================================================
-  //! @defgroup kyosu_gegenbauer kyosu::gegenbauer
+  //! @defgroup kyosu_gegenbauer gegenbauer
   //! @ingroup kyosu_agnostic
   //! @brief Computes the value of the Gegenbauer function of order \f$n\f$
   //! @{
@@ -76,7 +75,7 @@ namespace kyosu
   //!   *  [DLMF: Gegenbauer Function](https://dlmf.nist.gov/15.9)
   //!
   //!   @groupheader{Example}
-  //!   @godbolt{doc/gegenbauer.cpp}
+  //!   @godbolt{doc/gegenbauer.cpp,snippet}
   //================================================================================================
   inline constexpr auto gegenbauer = eve::functor<gegenbauer_t>;
   //================================================================================================

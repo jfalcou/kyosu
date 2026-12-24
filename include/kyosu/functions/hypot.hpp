@@ -1,7 +1,6 @@
 //======================================================================================================================
 /*
-  Kyosu - Complex Without Complexes
-  Copyright: KYOSU Contributors & Maintainers
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
@@ -24,7 +23,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_hypot kyosu::hypot
+  //! @defgroup kyosu_hypot hypot
   //! @ingroup kyosu_agnostic
   //! @brief Callable object computing the hypot operation.
   //! @{
@@ -57,7 +56,7 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //!  @godbolt{doc/hypot.cpp}
+  //!  @godbolt{doc/hypot.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto hypot = eve::functor<hypot_t>;
   //======================================================================================================================

@@ -1,7 +1,6 @@
 //======================================================================================================================
 /*
-  Kyosu - Complex Without Complexes
-  Copyright: KYOSU Contributors & Maintainers
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
@@ -24,7 +23,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_sec kyosu::sec
+  //! @defgroup kyosu_sec sec
   //! @ingroup kyosu_agnostic
   //! @brief Computes the secant of the argument.
   //! @{
@@ -63,7 +62,7 @@ namespace kyosu
   //!   *  [Wolfram MathWorld](https://mathworld.wolfram.com/Secant.html)
   //!
   //!  @groupheader{Example}
-  //!  @godbolt{doc/sec.cpp}
+  //!  @godbolt{doc/sec.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto sec = eve::functor<sec_t>;
   //======================================================================================================================

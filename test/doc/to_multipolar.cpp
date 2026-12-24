@@ -1,3 +1,10 @@
+//======================================================================================================================
+/*
+  SPDX-FileCopyrightText: KYOSU Project Contributors
+  SPDX-License-Identifier: BSL-1.0
+*/
+//======================================================================================================================
+//! [snippet]
 #include <eve/wide.hpp>
 #include <iostream>
 #include <kyosu/kyosu.hpp>
@@ -32,3 +39,4 @@ int main()
   wq_t wq0(q0);
   std::cout << wq0 << " -> " << to_multipolar(wq0) << "\n";
 }
+//! [snippet]

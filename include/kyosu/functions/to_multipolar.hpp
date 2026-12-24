@@ -1,10 +1,9 @@
-//==================================================================================================
+//======================================================================================================================
 /*
-  KYOSU - Expressive Vector Engine
-  Copyright: KYOSU Project Contributors
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
-//==================================================================================================
+//======================================================================================================================
 #pragma once
 
 #include <kyosu/functions/to_quaternion.hpp>
@@ -44,7 +43,7 @@ namespace kyosu
   };
 
   //================================================================================================
-  //! @defgroup kyosu_to_multipolar kyosu::to_multipolar
+  //! @defgroup kyosu_to_multipolar to_multipolar
   //! @ingroup kyosu_quaternion
   //! @brief Callable object computing the multipolar coordinates to a quaternion.
   //! @{
@@ -81,7 +80,7 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //! @godbolt{doc/to_multipolar.cpp}
+  //! @godbolt{doc/to_multipolar.cpp,snippet}
   //================================================================================================
   inline constexpr auto to_multipolar = eve::functor<to_multipolar_t>;
   //================================================================================================

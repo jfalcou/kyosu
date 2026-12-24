@@ -1,10 +1,9 @@
-//==================================================================================================
+//======================================================================================================================
 /*
-  KYOSU - Complex Without Complexes
-  Copyright: KYOSU Project Contributors & Maintainers
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
-//==================================================================================================
+//======================================================================================================================
 #pragma once
 
 #include <kyosu/functions/to_quaternion.hpp>
@@ -28,7 +27,7 @@ namespace kyosu
   };
 
   //================================================================================================
-  //! @defgroup kyosu_from_cylindrical kyosu::from_cylindrical
+  //! @defgroup kyosu_from_cylindrical from_cylindrical
   //! @ingroup kyosu_quaternion
   //! @brief Callable object computing a quaternion from its cylindrical representation.
   //! @{
@@ -69,7 +68,7 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //! @godbolt{doc/from_cylindrical.cpp}
+  //! @godbolt{doc/from_cylindrical.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto from_cylindrical = eve::functor<from_cylindrical_t>;
   //======================================================================================================================

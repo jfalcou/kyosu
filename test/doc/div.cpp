@@ -1,3 +1,10 @@
+//======================================================================================================================
+/*
+  SPDX-FileCopyrightText: KYOSU Project Contributors
+  SPDX-License-Identifier: BSL-1.0
+*/
+//======================================================================================================================
+//! [snippet]
 #include <eve/wide.hpp>
 #include <iostream>
 #include <kyosu/kyosu.hpp>
@@ -51,9 +58,13 @@ int main()
   std::cout << kyosu::div(c0, wq1) << std::endl;
   std::cout << kyosu::div(we0, q1) << std::endl;
 
-  std::cout << c0 << " == " << e0 << " == " << kyosu::div[e0 > 32](c0, e0) << std::endl;
-  std::cout << c0 << " == " << e0 << " == " << kyosu::div[e0 < 32](c0, e0) << std::endl;
+  std::cout << c0 << " == " << e0 << " == " << kyosu::div[e0 > 32](c0, e0)
+            << std::endl;
+  std::cout << c0 << " == " << e0 << " == " << kyosu::div[e0 < 32](c0, e0)
+            << std::endl;
   kumi::tuple s{c0, c0, c1};
-  std::cout << "kyosu::div( kumi::tuple s{c0, c0, c1}) == " << kyosu::div(s) << std::endl;
+  std::cout << "kyosu::div( kumi::tuple s{c0, c0, c1}) == " << kyosu::div(s)
+            << std::endl;
   return 0;
 }
+//! [snippet]

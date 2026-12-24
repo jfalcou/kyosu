@@ -1,7 +1,6 @@
 //======================================================================================================================
 /*
-  Kyosu - Complex Without Complexes
-  Copyright: KYOSU Contributors & Maintainers
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
@@ -23,7 +22,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_sign kyosu::sign
+  //! @defgroup kyosu_sign sign
   //! @ingroup kyosu_agnostic
   //! @brief Computes tne normalized value z/abs(z) if z is not zero else 0.
   //! @{
@@ -54,7 +53,7 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //!  @godbolt{doc/sign.cpp}
+  //!  @godbolt{doc/sign.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto sign = eve::functor<sign_t>;
   //======================================================================================================================

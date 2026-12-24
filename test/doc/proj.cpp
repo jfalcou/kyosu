@@ -1,3 +1,10 @@
+//======================================================================================================================
+/*
+  SPDX-FileCopyrightText: KYOSU Project Contributors
+  SPDX-License-Identifier: BSL-1.0
+*/
+//======================================================================================================================
+//! [snippet]
 #include <eve/wide.hpp>
 #include <iostream>
 #include <kyosu/kyosu.hpp>
@@ -15,16 +22,16 @@ int main()
   std::cout << "    " << -inf << " -> " << proj(-inf) << "\n";
 
   std::cout << "Complex:     \n";
-  std::cout << "    " << kyosu::complex_t<float>(3.5f, -2.9f) << " -> " << proj(kyosu::complex_t<float>(3.5f, -2.9f))
-            << "\n";
-  std::cout << "    " << kyosu::complex_t<float>(3.5f, inf) << " -> " << proj(kyosu::complex_t<float>(3.5f, inf))
-            << "\n";
-  std::cout << "    " << kyosu::complex_t<float>(3.5f, -inf) << " -> " << proj(kyosu::complex_t<float>(3.5f, -inf))
-            << "\n";
-  std::cout << "    " << kyosu::complex_t<float>(inf, -2.9f) << " ->  " << proj(kyosu::complex_t<float>(inf, -2.9f))
-            << "\n";
-  std::cout << "    " << kyosu::complex_t<float>(inf, 2.9f) << " ->  " << proj(kyosu::complex_t<float>(inf, 2.9f))
-            << "\n";
+  std::cout << "    " << kyosu::complex_t<float>(3.5f, -2.9f) << " -> "
+            << proj(kyosu::complex_t<float>(3.5f, -2.9f)) << "\n";
+  std::cout << "    " << kyosu::complex_t<float>(3.5f, inf) << " -> "
+            << proj(kyosu::complex_t<float>(3.5f, inf)) << "\n";
+  std::cout << "    " << kyosu::complex_t<float>(3.5f, -inf) << " -> "
+            << proj(kyosu::complex_t<float>(3.5f, -inf)) << "\n";
+  std::cout << "    " << kyosu::complex_t<float>(inf, -2.9f) << " ->  "
+            << proj(kyosu::complex_t<float>(inf, -2.9f)) << "\n";
+  std::cout << "    " << kyosu::complex_t<float>(inf, 2.9f) << " ->  "
+            << proj(kyosu::complex_t<float>(inf, 2.9f)) << "\n";
 
   std::cout << "Quaternion:  \n";
   std::cout << "    " << kyosu::quaternion_t<double>(1.f, 2.f, 3.f, 4.f) << " -> "
@@ -38,3 +45,4 @@ int main()
   std::cout << g << std::endl;
   return 0;
 }
+//! [snippet]

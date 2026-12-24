@@ -1,7 +1,6 @@
 //======================================================================================================================
 /*
-  Kyosu - Complex Without Complexes
-  Copyright: KYOSU Contributors & Maintainers
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
@@ -25,7 +24,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_asinh kyosu::asinh
+  //! @defgroup kyosu_asinh asinh
   //! @ingroup kyosu_agnostic
   //! @brief Computes the inverse hyperbolic sine of the argument.
   //! @{
@@ -80,7 +79,7 @@ namespace kyosu
   //!   *  [DLMF: Inverse hyperbolic functions](https://dlmf.nist.gov/4.37)
   //!
   //!  @groupheader{Example}
-  //!  @godbolt{doc/asinh.cpp}
+  //!  @godbolt{doc/asinh.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto asinh = eve::functor<asinh_t>;
   //======================================================================================================================

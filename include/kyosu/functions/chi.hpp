@@ -1,7 +1,6 @@
 //======================================================================================================================
 /*
-  Kyosu - Complex Without Complexes
-  Copyright: KYOSU Contributors & Maintainers
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
@@ -24,7 +23,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_chi kyosu::chi
+  //! @defgroup kyosu_chi chi
   //! @ingroup kyosu_agnostic
   //! @brief Computes the value of the indicatrix of a set defined by a predicate at the argument.
   //! @{
@@ -58,7 +57,7 @@ namespace kyosu
   //!   *  [wikipedia: indicator function](https://en.wikipedia.org/wiki/Indicator_function)
   //!
   //!  @groupheader{Example}
-  //!  @godbolt{doc/chi.cpp}
+  //!  @godbolt{doc/chi.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto chi = eve::functor<chi_t>;
   //======================================================================================================================

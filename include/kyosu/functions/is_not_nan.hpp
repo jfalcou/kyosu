@@ -1,7 +1,6 @@
 //======================================================================================================================
 /*
-  Kyosu - Complex Without Complexes
-  Copyright: KYOSU Contributors & Maintainers
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
@@ -23,7 +22,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_is_not_nan kyosu::is_not_nan
+  //! @defgroup kyosu_is_not_nan is_not_nan
   //! @ingroup kyosu_agnostic
   //! @brief test if the parameter is not a Nan.
   //! @{
@@ -53,7 +52,7 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //!  @godbolt{doc/is_not_nan.cpp}
+  //!  @godbolt{doc/is_not_nan.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto is_not_nan = eve::functor<is_not_nan_t>;
   //======================================================================================================================

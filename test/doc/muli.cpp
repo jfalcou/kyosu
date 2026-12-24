@@ -1,3 +1,10 @@
+//======================================================================================================================
+/*
+  SPDX-FileCopyrightText: KYOSU Project Contributors
+  SPDX-License-Identifier: BSL-1.0
+*/
+//======================================================================================================================
+//! [snippet]
 #include <eve/wide.hpp>
 #include <iostream>
 #include <kyosu/kyosu.hpp>
@@ -18,8 +25,11 @@ int main()
             << "-> muli(zc)                  = " << kyosu::muli(zc) << std::endl
             << "<- zq                        = " << zq << std::endl
             << "-> muli(zq)                  = " << kyosu::muli(zq) << std::endl
-            << "-> muli[eve::left](zq)       = " << kyosu::muli[eve::left](zq) << std::endl
-            << "-> muli[eve::right](zq)      = " << kyosu::muli[eve::right](zq) << std::endl;
+            << "-> muli[eve::left](zq)       = " << kyosu::muli[eve::left](zq)
+            << std::endl
+            << "-> muli[eve::right](zq)      = " << kyosu::muli[eve::right](zq)
+            << std::endl;
 
   return 0;
 }
+//! [snippet]

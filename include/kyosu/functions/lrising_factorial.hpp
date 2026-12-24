@@ -1,7 +1,6 @@
 //======================================================================================================================
 /*
-  Kyosu - Complex Without Complexes
-  Copyright: KYOSU Contributors & Maintainers
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
@@ -36,7 +35,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_lrising_factorial kyosu::lrising_factorial
+  //! @defgroup kyosu_lrising_factorial lrising_factorial
   //! @ingroup kyosu_agnostic
   //! @brief Computes the natural logarithm of the rising_factorial function
   //! @{
@@ -77,7 +76,7 @@ namespace kyosu
   //!   *  [Wikipedia: Error Function](https://en.wikipedia.org/wiki/Falling_and_rising_factorials)
   //!
   //!  @groupheader{Example}
-  //!  @godbolt{doc/lrising_factorial.cpp}
+  //!  @godbolt{doc/lrising_factorial.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto lrising_factorial = eve::functor<lrising_factorial_t>;
   //======================================================================================================================

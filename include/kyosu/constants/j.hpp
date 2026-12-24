@@ -1,7 +1,6 @@
 //======================================================================================================================
 /*
-  Kyosu - Complex Without Complexes
-  Copyright: KYOSU Contributors & Maintainers
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
@@ -35,7 +34,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_j kyosu::j
+  //! @defgroup kyosu_j j
   //! @ingroup kyosu_constants
   //! @brief Computes the complex number j i.e. quaternion(0, 0, 1, 0) in the chosen type.
   //! @{
@@ -68,7 +67,7 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //!  @godbolt{doc/j.cpp}
+  //!  @godbolt{doc/j.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto j = eve::functor<j_t>;
   //======================================================================================================================

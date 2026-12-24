@@ -1,7 +1,6 @@
 //======================================================================================================================
 /*
-  Kyosu - Complex Without Complexes
-  Copyright: KYOSU Contributors & Maintainers
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
@@ -22,7 +21,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_is_nez kyosu::is_nez
+  //! @defgroup kyosu_is_nez is_nez
   //! @ingroup kyosu_agnostic
   //! @brief test the parameter for non-equality to zero.
   //! @{
@@ -53,7 +52,7 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //!  @godbolt{doc/is_nez.cpp}
+  //!  @godbolt{doc/is_nez.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto is_nez = eve::functor<is_nez_t>;
   //======================================================================================================================

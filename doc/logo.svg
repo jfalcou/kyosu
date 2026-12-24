@@ -1,13 +1,16 @@
+<!--
+  SPDX-FileCopyrightText: KYOSU Project Contributors
+  SPDX-License-Identifier: BSL-1.0
+-->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
-  <!-- Le plan de Fano : sept points, sept lignes, la table de multiplication des octonions. -->
+  <!-- The Fano plane: seven points and seven lines, the multiplication table of the octonions. -->
   <circle cx="256" cy="256" r="100" fill="none" stroke="#DDC8A1" stroke-width="22"/>
   <line x1="256" y1="56" x2="82.8" y2="356" stroke="#DDC8A1" stroke-width="22" stroke-linecap="round"/>
   <line x1="82.8" y1="356" x2="429.2" y2="356" stroke="#DDC8A1" stroke-width="22" stroke-linecap="round"/>
   <line x1="429.2" y1="356" x2="256" y2="56" stroke="#DDC8A1" stroke-width="22" stroke-linecap="round"/>
   <line x1="82.8" y1="356" x2="256" y2="256" stroke="#DDC8A1" stroke-width="22" stroke-linecap="round"/>
   <line x1="169.4" y1="206" x2="256" y2="256" stroke="#DDC8A1" stroke-width="22" stroke-linecap="round"/>
-  <!-- Trois de ces lignes portent le marine, et forment le K : la mediane verticale et les
-       deux demi-medianes qui partent du centre. Rien n'est ajoute au diagramme. -->
+  <!-- Three half-lines of the diagram drawn in navy form a K: the vertical one and two from the center. -->
   <line x1="256" y1="56" x2="256" y2="356" stroke="#151C4C" stroke-width="18" stroke-linecap="round"/>
   <line x1="256" y1="256" x2="342.6" y2="206" stroke="#151C4C" stroke-width="18" stroke-linecap="round"/>
   <line x1="256" y1="256" x2="429.2" y2="356" stroke="#151C4C" stroke-width="18" stroke-linecap="round"/>

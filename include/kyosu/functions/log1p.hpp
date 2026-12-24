@@ -1,7 +1,6 @@
 //======================================================================================================================
 /*
-  Kyosu - Complex Without Complexes
-  Copyright: KYOSU Contributors & Maintainers
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
@@ -33,7 +32,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_log1p kyosu::log1p
+  //! @defgroup kyosu_log1p log1p
   //! @ingroup kyosu_agnostic
   //! @brief Computes the natural logarithm of the argument plus 1.
   //! @{
@@ -73,7 +72,7 @@ namespace kyosu
   //!     - with two parameters return the nth branch of the logarithm of `1+z`.
   //!
   //!  @groupheader{Example}
-  //!  @godbolt{doc/log1p.cpp}
+  //!  @godbolt{doc/log1p.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto log1p = eve::functor<log1p_t>;
   //======================================================================================================================

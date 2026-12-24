@@ -1,10 +1,9 @@
-//==================================================================================================
+//======================================================================================================================
 /*
-  KYOSU - Expressive Vector Engine
-  Copyright: KYOSU Project Contributors
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
-//==================================================================================================
+//======================================================================================================================
 #pragma once
 
 #include <kyosu/functions/to_quaternion.hpp>
@@ -42,7 +41,7 @@ namespace kyosu
   };
 
   //================================================================================================
-  //! @defgroup kyosu_rotate_vec kyosu::rotate_vec
+  //! @defgroup kyosu_rotate_vec rotate_vec
   //! @ingroup kyosu_quaternion
   //! @brief Callable object rotating an \f$\mathbb{R}^3\f$ vector using a quaternion.
   //! @{
@@ -76,7 +75,7 @@ namespace kyosu
   //!   2.  with `assume_unitary`, assumes that `q` is already normalized
   //!
   //! #### Example
-  //! @godbolt{doc/rotate_vec.cpp}
+  //! @godbolt{doc/rotate_vec.cpp,snippet}
   //================================================================================================
   inline constexpr auto rotate_vec = eve::functor<rotate_vec_t>;
   //================================================================================================

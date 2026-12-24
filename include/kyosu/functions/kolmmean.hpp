@@ -1,7 +1,6 @@
 //======================================================================================================================
 /*
-  Kyosu - Complex Without Complexes
-  Copyright: KYOSU Contributors & Maintainers
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
@@ -41,7 +40,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_kolmmean kyosu::kolmmean
+  //! @defgroup kyosu_kolmmean kolmmean
   //! @ingroup kyosu_agnostic
   //! @brief Callable object computing the 'Kolmogorov-Nagumo-de Finetti' mean of the inputs:
   //!        \f$ \mathbf{g}(\mathbf{average}\mathbf{f}(x_s)) \f$.
@@ -86,7 +85,7 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //!  @godbolt{doc/kolmmean.cpp}
+  //!  @godbolt{doc/kolmmean.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto kolmmean = eve::functor<kolmmean_t>;
   //======================================================================================================================

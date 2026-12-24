@@ -1,10 +1,9 @@
-//==================================================================================================
+//======================================================================================================================
 /*
-  KYOSU - Expressive Vector Engine
-  Copyright: KYOSU Project Contributors
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
-//==================================================================================================
+//======================================================================================================================
 #pragma once
 
 #include <kyosu/functions/to_quaternion.hpp>
@@ -50,7 +49,7 @@ namespace kyosu
   };
 
   //================================================================================================
-  //! @defgroup kyosu_to_spherical kyosu::to_spherical
+  //! @defgroup kyosu_to_spherical to_spherical
   //! @ingroup kyosu_quaternion
   //! @brief Callable object computing the spherical coordinates from a quaternion.
   //! @{
@@ -89,7 +88,7 @@ namespace kyosu
   //!
   //! #### Example
   //!
-  //! @godbolt{doc/to_spherical.cpp}
+  //! @godbolt{doc/to_spherical.cpp,snippet}
   //================================================================================================
   inline constexpr auto to_spherical = eve::functor<to_spherical_t>;
   //================================================================================================

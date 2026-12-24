@@ -1,7 +1,6 @@
 //======================================================================================================================
 /*
-  Kyosu - Complex Without Complexes
-  Copyright: KYOSU Contributors & Maintainers
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
@@ -34,7 +33,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_log kyosu::log
+  //! @defgroup kyosu_log log
   //! @ingroup kyosu_agnostic
   //! @brief Computes the principal value of the  natural logarithm of the argument.
   //! @{
@@ -97,7 +96,7 @@ namespace kyosu
   //!   *  [Wikipedia: Logarithm](https://en.wikipedia.org/wiki/Logarithm)
   //!
   //!  @groupheader{Example}
-  //!  @godbolt{doc/log.cpp}
+  //!  @godbolt{doc/log.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto log = eve::functor<log_t>;
   //======================================================================================================================

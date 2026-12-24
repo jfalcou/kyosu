@@ -1,7 +1,6 @@
 //======================================================================================================================
 /*
-  Kyosu - Complex Without Complexes
-  Copyright: KYOSU Contributors & Maintainers
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
@@ -34,7 +33,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_tricomi kyosu::tricomi
+  //! @defgroup kyosu_tricomi tricomi
   //! @ingroup kyosu_complex
   //! @brief Computes the tricomi function \f$U\f$ also called confluent hypergeometric
   //!        function of the second kind
@@ -69,7 +68,7 @@ namespace kyosu
   //!   *  [Wolfram MathWorld:Confluent Hypergeometric Function of the Second Kind](https://mathworld.wolfram.com/ConfluentHypergeometricFunctionoftheSecondKind.html)
   //!   *  [Wikipedia: Confluent hypergeometric function](https://en.wikipedia.org/wiki/Confluent_hypergeometric_function)
   //!  @groupheader{Example}
-  //!  @godbolt{doc/tricomi.cpp}
+  //!  @godbolt{doc/tricomi.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto tricomi = eve::functor<tricomi_t>;
   //======================================================================================================================

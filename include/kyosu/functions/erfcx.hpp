@@ -1,7 +1,6 @@
 //======================================================================================================================
 /*
-  Kyosu - Complex Without Complexes
-  Copyright: KYOSU Contributors & Maintainers
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
@@ -23,7 +22,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_erfcx kyosu::erfcx
+  //! @defgroup kyosu_erfcx erfcx
   //! @ingroup kyosu_agnostic
   //! @brief Computes the normalized complementary error function
   //!        \f$ \displaystyle \mbox{erfcx}(x) = e^{x^2} \mbox{erfc}(x)\f$.
@@ -58,7 +57,7 @@ namespace kyosu
   //!   *  [Wikipedia: Error function](https://en.wikipedia.org/wiki/Error_function)
   //!
   //!  @groupheader{Example}
-  //!  @godbolt{doc/erfcx.cpp}
+  //!  @godbolt{doc/erfcx.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto erfcx = eve::functor<erfcx_t>;
   //======================================================================================================================

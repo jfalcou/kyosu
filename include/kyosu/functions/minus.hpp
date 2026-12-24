@@ -1,7 +1,6 @@
 //======================================================================================================================
 /*
-  Kyosu - Complex Without Complexes
-  Copyright: KYOSU Contributors & Maintainers
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
@@ -21,7 +20,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_minus kyosu::minus
+  //! @defgroup kyosu_minus minus
   //! @ingroup kyosu_agnostic
   //! @brief Computes the opposite value.
   //! @{
@@ -53,7 +52,7 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //!  @godbolt{doc/minus.cpp}
+  //!  @godbolt{doc/minus.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto minus = eve::functor<minus_t>;
   //======================================================================================================================

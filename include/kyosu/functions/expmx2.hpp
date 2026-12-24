@@ -1,7 +1,6 @@
 //======================================================================================================================
 /*
-  Kyosu - Complex Without Complexes
-  Copyright: KYOSU Contributors & Maintainers
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
@@ -25,7 +24,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_expmx2 kyosu::expmx2
+  //! @defgroup kyosu_expmx2 expmx2
   //! @ingroup kyosu_agnostic
   //! @brief Computes the exponential of the opposite of the squared argument.
   //! @{
@@ -55,7 +54,7 @@ namespace kyosu
   //!     Returns `exp(-z*z)`.
   //!
   //!  @groupheader{Example}
-  //!  @godbolt{doc/expmx2.cpp}
+  //!  @godbolt{doc/expmx2.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto expmx2 = eve::functor<expmx2_t>;
   //======================================================================================================================

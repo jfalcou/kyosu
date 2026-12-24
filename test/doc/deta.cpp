@@ -1,3 +1,10 @@
+//======================================================================================================================
+/*
+  SPDX-FileCopyrightText: KYOSU Project Contributors
+  SPDX-License-Identifier: BSL-1.0
+*/
+//======================================================================================================================
+//! [snippet]
 #include <eve/wide.hpp>
 #include <iostream>
 #include <kyosu/kyosu.hpp>
@@ -28,3 +35,4 @@ int main()
             << "-> deta(1, zc) = " << deta(1u, zc) << std::endl;
   return 0;
 }
+//! [snippet]

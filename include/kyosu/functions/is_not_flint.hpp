@@ -1,7 +1,6 @@
 //======================================================================================================================
 /*
-  Kyosu - Complex Without Complexes
-  Copyright: KYOSU Contributors & Maintainers
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
@@ -24,7 +23,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_is_not_flint kyosu::is_not_flint
+  //! @defgroup kyosu_is_not_flint is_not_flint
   //! @ingroup kyosu_agnostic
   //! @brief test the parameter is not a flint.
   //! @{
@@ -55,7 +54,7 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //!  @godbolt{doc/is_not_flint.cpp}
+  //!  @godbolt{doc/is_not_flint.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto is_not_flint = eve::functor<is_not_flint_t>;
   //======================================================================================================================

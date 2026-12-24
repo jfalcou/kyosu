@@ -1,3 +1,10 @@
+//======================================================================================================================
+/*
+  SPDX-FileCopyrightText: KYOSU Project Contributors
+  SPDX-License-Identifier: BSL-1.0
+*/
+//======================================================================================================================
+//! [snippet]
 #include <eve/wide.hpp>
 #include <iostream>
 #include <kyosu/kyosu.hpp>
@@ -15,7 +22,9 @@ int main()
             << "<- zc            = " << zc << std::endl
             << "-> acsc(zc)      = " << kyosu::acsc(zc) << std::endl
             << "-> acsc(ref2)    = " << kyosu::acsc(ref2) << std::endl
-            << "-> acsc[radpi](ref2) = " << kyosu::acsc[kyosu::radpi](ref2) << std::endl;
+            << "-> acsc[radpi](ref2) = " << kyosu::acsc[kyosu::radpi](ref2)
+            << std::endl;
 
   return 0;
 }
+//! [snippet]

@@ -1,3 +1,10 @@
+//======================================================================================================================
+/*
+  SPDX-FileCopyrightText: KYOSU Project Contributors
+  SPDX-License-Identifier: BSL-1.0
+*/
+//======================================================================================================================
+//! [snippet]
 #include <eve/wide.hpp>
 #include <iomanip>
 #include <iostream>
@@ -20,7 +27,9 @@ int main()
   for (int n = 0; n < nb; ++n)
   {
     std::cout << "js[" << n << "]                        = " << js[n] << std::endl;
-    std::cout << "bessel_j[cylindrical](v0, z) = " << kyosu::bessel_j[kyosu::cylindrical](v0, z) << std::endl;
+    std::cout << "bessel_j[cylindrical](v0, z) = "
+              << kyosu::bessel_j[kyosu::cylindrical](v0, z) << std::endl;
     v0 += step;
   }
 }
+//! [snippet]

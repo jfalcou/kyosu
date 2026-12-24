@@ -1,4 +1,10 @@
-// revision 1
+//======================================================================================================================
+/*
+  SPDX-FileCopyrightText: KYOSU Project Contributors
+  SPDX-License-Identifier: BSL-1.0
+*/
+//======================================================================================================================
+//! [snippet]
 #include <eve/wide.hpp>
 #include <iostream>
 #include <kyosu/kyosu.hpp>
@@ -14,12 +20,19 @@ int main()
   std::cout << "<- n                                       = " << n << '\n';
   std::cout << "<- x                                       = " << x << '\n';
 
-  std::cout << "-> tchebytchev(n, xd)                      = " << kyosu::tchebytchev(n, xd) << '\n';
-  std::cout << "-> tchebytchev[eve::ignore_last(2)](n, xd) = " << kyosu::tchebytchev[eve::ignore_last(2)](n, xd)
-            << '\n';
-  std::cout << "-> tchebytchev[n > 3](n, xd)               = " << kyosu::tchebytchev[n > 3](n, xd) << '\n';
-  std::cout << "-> tchebytchev(3.0, xd)                    = " << kyosu::tchebytchev(3.0, xd) << '\n';
-  std::cout << "-> tchebytchev(n, 2.0)                     = " << kyosu::tchebytchev(n, 2.0) << '\n';
-  std::cout << "-> tchebytchev(n, x)                       = " << kyosu::tchebytchev(n, x) << '\n';
-  std::cout << "-> tchebytchev[kind_2](n, xd)              = " << kyosu::tchebytchev[eve::kind_2](n, xd) << "\n\n";
+  std::cout << "-> tchebytchev(n, xd)                      = "
+            << kyosu::tchebytchev(n, xd) << '\n';
+  std::cout << "-> tchebytchev[eve::ignore_last(2)](n, xd) = "
+            << kyosu::tchebytchev[eve::ignore_last(2)](n, xd) << '\n';
+  std::cout << "-> tchebytchev[n > 3](n, xd)               = "
+            << kyosu::tchebytchev[n > 3](n, xd) << '\n';
+  std::cout << "-> tchebytchev(3.0, xd)                    = "
+            << kyosu::tchebytchev(3.0, xd) << '\n';
+  std::cout << "-> tchebytchev(n, 2.0)                     = "
+            << kyosu::tchebytchev(n, 2.0) << '\n';
+  std::cout << "-> tchebytchev(n, x)                       = "
+            << kyosu::tchebytchev(n, x) << '\n';
+  std::cout << "-> tchebytchev[kind_2](n, xd)              = "
+            << kyosu::tchebytchev[eve::kind_2](n, xd) << "\n\n";
 }
+//! [snippet]

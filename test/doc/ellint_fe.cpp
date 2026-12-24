@@ -1,3 +1,10 @@
+//======================================================================================================================
+/*
+  SPDX-FileCopyrightText: KYOSU Project Contributors
+  SPDX-License-Identifier: BSL-1.0
+*/
+//======================================================================================================================
+//! [snippet]
 #include <eve/wide.hpp>
 #include <iomanip>
 #include <iostream>
@@ -19,3 +26,4 @@ int main()
   std::cout << "f[eccentric]     " << fm << std::endl;
   std::cout << "e[eccentric]     " << em << std::endl;
 }
+//! [snippet]

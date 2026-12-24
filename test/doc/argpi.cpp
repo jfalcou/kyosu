@@ -1,3 +1,10 @@
+//======================================================================================================================
+/*
+  SPDX-FileCopyrightText: KYOSU Project Contributors
+  SPDX-License-Identifier: BSL-1.0
+*/
+//======================================================================================================================
+//! [snippet]
 #include <eve/wide.hpp>
 #include <iostream>
 #include <kyosu/kyosu.hpp>
@@ -14,9 +21,14 @@ int main()
   std::cout << "---- simd" << std::endl
             << "<- zc                                 = " << zc << std::endl
             << "<- ref2                               = " << ref2 << std::endl
-            << "-> argpi(zc)                            = " << kyosu::argpi(zc) << std::endl
-            << "-> argpi(ref2)                          = " << kyosu::argpi(ref2) << std::endl
-            << "-> argpi(kyosu::cinf(eve::as<double>()) = " << kyosu::argpi(kyosu::cinf(eve::as<double>())) << std::endl
-            << "-> argpi(kyosu::zero(kyosu::as(zc)))    = " << kyosu::argpi(kyosu::zero(kyosu::as(zc))) << std::endl;
+            << "-> argpi(zc)                            = " << kyosu::argpi(zc)
+            << std::endl
+            << "-> argpi(ref2)                          = " << kyosu::argpi(ref2)
+            << std::endl
+            << "-> argpi(kyosu::cinf(eve::as<double>()) = "
+            << kyosu::argpi(kyosu::cinf(eve::as<double>())) << std::endl
+            << "-> argpi(kyosu::zero(kyosu::as(zc)))    = "
+            << kyosu::argpi(kyosu::zero(kyosu::as(zc))) << std::endl;
   return 0;
 }
+//! [snippet]

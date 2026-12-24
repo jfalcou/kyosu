@@ -1,7 +1,6 @@
 //======================================================================================================================
 /*
-  Kyosu - Complex Without Complexes
-  Copyright: KYOSU Contributors & Maintainers
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
@@ -23,7 +22,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_csch kyosu::csch
+  //! @defgroup kyosu_csch csch
   //! @ingroup kyosu_agnostic
   //! @brief Computes the hyperbolic cosecant of the argument.
   //! @{
@@ -57,7 +56,7 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //!  @godbolt{doc/csch.cpp}
+  //!  @godbolt{doc/csch.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto csch = eve::functor<csch_t>;
   //======================================================================================================================

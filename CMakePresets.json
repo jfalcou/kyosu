@@ -1,8 +1,8 @@
 {
   "version": 4,
-  "cmakeMinimumRequired": { "major": 3, "minor": 22, "patch": 0 },
+  "cmakeMinimumRequired": { "major": 3, "minor": 24, "patch": 0 },
   "vendor": {
-    "copyright": "Kyosu - Complex Without Complexes: KYOSU Contributors & Maintainers",
+    "copyright": "KYOSU - Complex Without Complexes: KYOSU Project Contributors",
     "license": "BSL-1.0",
     "url": "https://github.com/jfalcou/kyosu"
   },

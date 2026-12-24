@@ -1,7 +1,6 @@
 //======================================================================================================================
 /*
-  Kyosu - Complex Without Complexes
-  Copyright: KYOSU Contributors & Maintainers
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
@@ -36,7 +35,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_reverse_horner kyosu::reverse_horner
+  //! @defgroup kyosu_reverse_horner reverse_horner
   //! @ingroup kyosu_agnostic
   //! @brief Implement the reverse_horner scheme to evaluate polynomials
   //! @{
@@ -105,7 +104,7 @@ namespace kyosu
   //!   *  [Wikipedia: Horner's method](https://en.wikipedia.org/wiki/Horner%27s_method)
   //!
   //!  @groupheader{Example}
-  //!  @godbolt{doc/reverse_horner.cpp}
+  //!  @godbolt{doc/reverse_horner.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto reverse_horner = eve::functor<reverse_horner_t>;
   //======================================================================================================================

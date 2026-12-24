@@ -1,4 +1,10 @@
-// revision 1
+//======================================================================================================================
+/*
+  SPDX-FileCopyrightText: KYOSU Project Contributors
+  SPDX-License-Identifier: BSL-1.0
+*/
+//======================================================================================================================
+//! [snippet]
 #include <kyosu/kyosu.hpp>
 #include <iostream>
 #include <kyosu/kyosu.hpp>
@@ -25,8 +31,11 @@ int main()
   std::cout << "<- r = " << r << "\n";
   std::cout << "<- s = " << s << "\n";
 
-  std::cout << "-> ellint_rj(p, q, r, s)                = " << kyosu::ellint_rj(p, q, r, s) << "\n";
-  std::cout << "-> ellint_rj[ignore_last(2)](p, q, r, s)= " << kyosu::ellint_rj[eve::ignore_last(2)](p, q, r, s)
-            << "\n";
-  std::cout << "-> ellint_rj[q != 4.0](p, q, r, s)    = " << kyosu::ellint_rj[q != 4.0](p, q, r, s) << "\n";
+  std::cout << "-> ellint_rj(p, q, r, s)                = "
+            << kyosu::ellint_rj(p, q, r, s) << "\n";
+  std::cout << "-> ellint_rj[ignore_last(2)](p, q, r, s)= "
+            << kyosu::ellint_rj[eve::ignore_last(2)](p, q, r, s) << "\n";
+  std::cout << "-> ellint_rj[q != 4.0](p, q, r, s)    = "
+            << kyosu::ellint_rj[q != 4.0](p, q, r, s) << "\n";
 }
+//! [snippet]

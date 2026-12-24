@@ -1,7 +1,6 @@
 //======================================================================================================================
 /*
-  Kyosu - Complex Without Complexes
-  Copyright: KYOSU Contributors & Maintainers
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
@@ -29,7 +28,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_linfnorm kyosu::linfnorm
+  //! @defgroup kyosu_linfnorm linfnorm
   //! @ingroup kyosu_agnostic
   //! @brief Callable object computing the linfnorm operation \f$ \max_{i = 0}^n |x_i| \f$.
   //! @{
@@ -68,7 +67,7 @@ namespace kyosu
   //!   *  [Wikipedia: Error Function](https://en.wikipedia.org/wiki/Linf_space)
   //!
   //!  @groupheader{Example}
-  //!  @godbolt{doc/linfnorm.cpp}
+  //!  @godbolt{doc/linfnorm.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto linfnorm = eve::functor<linfnorm_t>;
   //======================================================================================================================

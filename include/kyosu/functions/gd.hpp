@@ -1,7 +1,6 @@
 //======================================================================================================================
 /*
-  Kyosu - Complex Without Complexes
-  Copyright: KYOSU Contributors & Maintainers
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
@@ -24,7 +23,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_gd kyosu::gd
+  //! @defgroup kyosu_gd gd
   //! @ingroup kyosu_agnostic
   //! @brief Computes the gudermanian of the argument.
   //! @{
@@ -59,7 +58,7 @@ namespace kyosu
   //!   *  [Wikipedia: Gudermannian function](https://en.wikipedia.org/wiki/Gudermannian_function)
   //!
   //!  @groupheader{Example}
-  //!  @godbolt{doc/gd.cpp}
+  //!  @godbolt{doc/gd.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto gd = eve::functor<gd_t>;
   //======================================================================================================================

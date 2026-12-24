@@ -1,3 +1,10 @@
+//======================================================================================================================
+/*
+  SPDX-FileCopyrightText: KYOSU Project Contributors
+  SPDX-License-Identifier: BSL-1.0
+*/
+//======================================================================================================================
+//! [snippet]
 #include <eve/wide.hpp>
 #include <iostream>
 #include <kyosu/kyosu.hpp>
@@ -16,7 +23,9 @@ int main()
             << "<- ref2                   = " << ref2 << std::endl
             << "-> atanh(zc)              = " << kyosu::atanh(zc) << std::endl
             << "-> atanh(ref2)            = " << kyosu::atanh(ref2) << std::endl
-            << "-> atanh[real_only](ref2) = " << kyosu::atanh[kyosu::real_only](ref2) << std::endl;
+            << "-> atanh[real_only](ref2) = " << kyosu::atanh[kyosu::real_only](ref2)
+            << std::endl;
 
   return 0;
 }
+//! [snippet]

@@ -1,7 +1,6 @@
 //======================================================================================================================
 /*
-  Kyosu - Complex Without Complexes
-  Copyright: KYOSU Contributors & Maintainers
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
@@ -38,7 +37,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_exp_int kyosu::exp_int
+  //! @defgroup kyosu_exp_int exp_int
   //! @ingroup kyosu_agnostic
   //! @brief `elementwise_callable` object computing the exponential integral
   //!        \f$ \mathbf{E}_n(x) = \displaystyle \int_1^\infty \frac{e^{-xt}}{t^n}\;\mbox{d}t\f$.
@@ -78,7 +77,7 @@ namespace kyosu
   //!   *  [Wikipedia: Exponential integral](https://en.wikipedia.org/wiki/Exponential_integral)
   //!
   //!  @groupheader{Example}
-  //!  @godbolt{doc/exp_int.cpp}
+  //!  @godbolt{doc/exp_int.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto exp_int = eve::functor<exp_int_t>;
   //======================================================================================================================

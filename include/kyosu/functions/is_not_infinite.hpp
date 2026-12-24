@@ -1,7 +1,6 @@
 //======================================================================================================================
 /*
-  Kyosu - Complex Without Complexes
-  Copyright: KYOSU Contributors & Maintainers
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
@@ -23,7 +22,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_is_not_infinite kyosu::is_not_infinite
+  //! @defgroup kyosu_is_not_infinite is_not_infinite
   //! @ingroup kyosu_agnostic
   //! @brief test if the parameter is not infinite.
   //! @{
@@ -54,7 +53,7 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //!  @godbolt{doc/is_not_infinite.cpp}
+  //!  @godbolt{doc/is_not_infinite.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto is_not_infinite = eve::functor<is_not_infinite_t>;
   //======================================================================================================================

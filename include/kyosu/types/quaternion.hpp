@@ -1,7 +1,6 @@
 //======================================================================================================================
 /*
-  Kyosu - Complex Without Complexes
-  Copyright : KYOSU Contributors & Maintainers
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
@@ -13,7 +12,7 @@
 namespace kyosu
 {
   //====================================================================================================================
-  //! @defgroup kyosu_quaternion_t kyosu::quaternion_t
+  //! @defgroup kyosu_quaternion_t quaternion_t
   //! @ingroup kyosu_types
   //! @brief Type alias for quaternion numbers.
   //! @{

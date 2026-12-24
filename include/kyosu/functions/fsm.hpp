@@ -1,7 +1,6 @@
 //======================================================================================================================
 /*
-  Kyosu - Complex Without Complexes
-  Copyright: KYOSU Contributors & Maintainers
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
@@ -26,7 +25,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_fsm kyosu::fsm
+  //! @defgroup kyosu_fsm fsm
   //! @ingroup kyosu_agnostic
   //! @brief Computes fused sub multiply.
   //! @{
@@ -56,7 +55,7 @@ namespace kyosu
   //!    The call is semantically equivalent to `-z0+z1*z2`.
   //!
   //!  @groupheader{Example}
-  //!  @godbolt{doc/fsm.cpp}
+  //!  @godbolt{doc/fsm.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto fsm = eve::functor<fsm_t>;
   //======================================================================================================================

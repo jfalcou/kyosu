@@ -1,7 +1,6 @@
 //======================================================================================================================
 /*
-  Kyosu - Complex Without Complexes
-  Copyright: KYOSU Contributors & Maintainers
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
@@ -21,7 +20,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_sqr kyosu::sqr
+  //! @defgroup kyosu_sqr sqr
   //! @ingroup kyosu_agnostic
   //! @brief Computes the square value.
   //! @{
@@ -52,7 +51,7 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //!  @godbolt{doc/sqr.cpp}
+  //!  @godbolt{doc/sqr.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto sqr = eve::functor<sqr_t>;
   //======================================================================================================================

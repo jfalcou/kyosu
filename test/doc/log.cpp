@@ -1,3 +1,10 @@
+//======================================================================================================================
+/*
+  SPDX-FileCopyrightText: KYOSU Project Contributors
+  SPDX-License-Identifier: BSL-1.0
+*/
+//======================================================================================================================
+//! [snippet]
 #include <eve/wide.hpp>
 #include <iostream>
 #include <kyosu/kyosu.hpp>
@@ -19,11 +26,11 @@ int main()
   we_t we = we_t(e);
   std::cout << e << " -> " << log(e) << "\n";
   std::cout << we << " -> " << log(we) << "\n";
-  std::cout <<  "log(c_t(e))        "<<log(c_t(e))       << "\n";
-  std::cout <<  "log(c_t(e, -0.0f)) "<<log(c_t(e, -0.0f))<< "\n";
-  std::cout <<  "log(q_t(e))        "<<log(q_t(e))       << "\n";
-  std::cout <<  "log(wc_t(e))       "<<log(wc_t(e))      << "\n";
-  std::cout <<  "log(wq_t(e))       "<<log(wq_t(e))      << "\n";
+  std::cout << "log(c_t(e))        " << log(c_t(e)) << "\n";
+  std::cout << "log(c_t(e, -0.0f)) " << log(c_t(e, -0.0f)) << "\n";
+  std::cout << "log(q_t(e))        " << log(q_t(e)) << "\n";
+  std::cout << "log(wc_t(e))       " << log(wc_t(e)) << "\n";
+  std::cout << "log(wq_t(e))       " << log(wq_t(e)) << "\n";
 
   std::cout << "Complex:     \n";
   c_t c(3.5f, -2.9f);
@@ -41,3 +48,4 @@ int main()
 
   return 0;
 }
+//! [snippet]

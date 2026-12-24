@@ -1,7 +1,6 @@
 //======================================================================================================================
 /*
-  Kyosu - Complex Without Complexes
-  Copyright: KYOSU Contributors & Maintainers
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
@@ -26,7 +25,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_fnms kyosu::fnms
+  //! @defgroup kyosu_fnms fnms
   //! @ingroup kyosu_agnostic
   //! @brief Computes fused negate multiply sub.
   //! @{
@@ -56,7 +55,7 @@ namespace kyosu
   //!    The call is semantically equivalent to `-z0*z1-z2`.
   //!
   //!  @groupheader{Example}
-  //!  @godbolt{doc/fnms.cpp}
+  //!  @godbolt{doc/fnms.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto fnms = eve::functor<fnms_t>;
   //======================================================================================================================

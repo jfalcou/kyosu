@@ -1,10 +1,9 @@
-//==================================================================================================
+//======================================================================================================================
 /*
-  KYOSU - Complex Without Complexes
-  Copyright: KYOSU Project Contributors & Maintainers
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
-//==================================================================================================
+//======================================================================================================================
 #pragma once
 
 #include <kyosu/functions/to_quaternion.hpp>
@@ -28,7 +27,7 @@ namespace kyosu
     KYOSU_CALLABLE_OBJECT(from_multipolar_t, from_multipolar_);
   };
   //================================================================================================
-  //! @defgroup kyosu_from_multipolar kyosu::from_multipolar
+  //! @defgroup kyosu_from_multipolar from_multipolar
   //! @ingroup kyosu_quaternion
   //! @brief Callable object computing a quaternion from its multipolar representation.
   //! @{
@@ -70,7 +69,7 @@ namespace kyosu
   //!
   //! #### Example
   //!
-  //! @godbolt{doc/from_multipolar.cpp}
+  //! @godbolt{doc/from_multipolar.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto from_multipolar = eve::functor<from_multipolar_t>;
   //======================================================================================================================

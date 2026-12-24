@@ -1,7 +1,6 @@
 //======================================================================================================================
 /*
-  Kyosu - Complex Without Complexes
-  Copyright: KYOSU Contributors & Maintainers
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
@@ -21,7 +20,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_proj kyosu::proj
+  //! @defgroup kyosu_proj proj
   //! @ingroup kyosu_agnostic
   //! @brief Callable object computing proj(x), the projection of the cayley_dickson number
   //!        z onto the (hyper) Riemann sphere
@@ -56,7 +55,7 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //!  @godbolt{doc/proj.cpp}
+  //!  @godbolt{doc/proj.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto proj = eve::functor<proj_t>;
   //======================================================================================================================

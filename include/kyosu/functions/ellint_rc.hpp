@@ -1,7 +1,6 @@
 //======================================================================================================================
 /*
-  Kyosu - Complex Without Complexes
-  Copyright: KYOSU Contributors & Maintainers
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
@@ -39,7 +38,7 @@ namespace kyosu
   };
 
   //================================================================================================
-  //! @defgroup kyosu_ellint_rc kyosu::ellint_rc
+  //! @defgroup kyosu_ellint_rc ellint_rc
   //! @ingroup kyosu_agnostic
   //! @brief Computes the Carlson's elliptic integral
   //!        \f$  \mathbf{R}_\mathbf{C}(x, y) =
@@ -86,7 +85,7 @@ namespace kyosu
   //!   *  [Wolfram MathWorld: Elliptic Integral](https://mathworld.wolfram.com/CarlsonEllipticIntegrals.html)
   //!
   //!  @groupheader{Example}
-  //!  @godbolt{doc/ellint_rc.cpp}
+  //!  @godbolt{doc/ellint_rc.cpp,snippet}
   //================================================================================================
   inline constexpr auto ellint_rc = eve::functor<ellint_rc_t>;
   //================================================================================================

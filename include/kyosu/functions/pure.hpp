@@ -1,7 +1,6 @@
 //======================================================================================================================
 /*
-  Kyosu - Complex Without Complexes
-  Copyright: KYOSU Contributors & Maintainers
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
@@ -21,7 +20,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_pure kyosu::pure
+  //! @defgroup kyosu_pure pure
   //! @ingroup kyosu_agnostic
   //! @brief Extracts the imaginary part of a value.
   //! @{
@@ -53,7 +52,7 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //!  @godbolt{doc/pure.cpp}
+  //!  @godbolt{doc/pure.cpp,snippet}
   //======================================================================================================================
 
   inline constexpr auto pure = eve::functor<pure_t>;

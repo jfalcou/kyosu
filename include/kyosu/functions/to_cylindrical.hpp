@@ -1,10 +1,9 @@
-//==================================================================================================
+//======================================================================================================================
 /*
-  KYOSU - Expressive Vector Engine
-  Copyright: KYOSU Project Contributors
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
-//==================================================================================================
+//======================================================================================================================
 #pragma once
 
 #include <kyosu/functions/to_quaternion.hpp>
@@ -43,7 +42,7 @@ namespace kyosu
   };
 
   //================================================================================================
-  //! @defgroup kyosu_to_cylindrical kyosu::to_cylindrical
+  //! @defgroup kyosu_to_cylindrical to_cylindrical
   //! @ingroup kyosu_quaternion
   //! @brief Callable object computing the cylindrical coordinates to a quaternion.
   //! @{
@@ -80,7 +79,7 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //! @godbolt{doc/to_cylindrical.cpp}
+  //! @godbolt{doc/to_cylindrical.cpp,snippet}
   //================================================================================================
   inline constexpr auto to_cylindrical = eve::functor<to_cylindrical_t>;
   //================================================================================================

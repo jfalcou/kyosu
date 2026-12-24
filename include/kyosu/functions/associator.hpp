@@ -1,7 +1,6 @@
 //======================================================================================================================
 /*
-  Kyosu - Complex Without Complexes
-  Copyright: KYOSU Contributors & Maintainers
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
@@ -27,7 +26,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_associator kyosu::associator
+  //! @defgroup kyosu_associator associator
   //! @ingroup kyosu_agnostic
   //! @brief Computes the associator of the three parameters.
   //! @{
@@ -66,7 +65,7 @@ namespace kyosu
   //!   *  [Wikipedia: Associator](https://en.wikipedia.org/wiki/Associator)
   //!
   //!  @groupheader{Example}
-  //!  @godbolt{doc/associator.cpp}
+  //!  @godbolt{doc/associator.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto associator = eve::functor<associator_t>;
   //======================================================================================================================

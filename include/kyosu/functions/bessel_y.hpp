@@ -1,7 +1,6 @@
 //======================================================================================================================
 /*
-  Kyosu - Complex Without Complexes
-  Copyright: KYOSU Contributors & Maintainers
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
@@ -38,7 +37,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_bessel_y kyosu::bessel_y
+  //! @defgroup kyosu_bessel_y bessel_y
   //! @ingroup kyosu_agnostic
   //! @brief Cylindrical and spherical Bessel functions of the second kind.
   //! @{
@@ -101,7 +100,7 @@ namespace kyosu
   //!   *  [DLMF: Bessel functions](https://dlmf.nist.gov/10.2)
   //!
   //!  @groupheader{Example}
-  //!  @godbolt{doc/bessel_y.cpp}
+  //!  @godbolt{doc/bessel_y.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto bessel_y = eve::functor<bessel_y_t>;
   //======================================================================================================================

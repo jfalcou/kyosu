@@ -1,7 +1,6 @@
 //======================================================================================================================
 /*
-  Kyosu - Complex Without Complexes
-  Copyright: KYOSU Contributors & Maintainers
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
@@ -21,7 +20,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_floor kyosu::floor
+  //! @defgroup kyosu_floor floor
   //! @ingroup kyosu_agnostic
   //! @brief Computes the floor value.
   //! @{
@@ -52,7 +51,7 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //!  @godbolt{doc/floor.cpp}
+  //!  @godbolt{doc/floor.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto floor = eve::functor<floor_t>;
   //======================================================================================================================

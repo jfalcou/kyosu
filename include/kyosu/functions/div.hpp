@@ -1,7 +1,6 @@
 //======================================================================================================================
 /*
-  Kyosu - Complex Without Complexes
-  Copyright: KYOSU Contributors & Maintainers
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
@@ -41,7 +40,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_div kyosu::div
+  //! @defgroup kyosu_div div
   //! @ingroup kyosu_agnostic
   //! @brief `tuple_callable` computing the division of its first argument with the product of the others.
   //! @{
@@ -92,7 +91,7 @@ namespace kyosu
   //!   * If the divisor is zero, each component of the first argument is divided by zero, as by the operator `/`.
   //!
   //!  @groupheader{Example}
-  //!  @godbolt{doc/div.cpp}
+  //!  @godbolt{doc/div.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto div = eve::functor<div_t>;
   //======================================================================================================================

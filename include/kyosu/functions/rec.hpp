@@ -1,7 +1,6 @@
 //======================================================================================================================
 /*
-  Kyosu - Complex Without Complexes
-  Copyright: KYOSU Contributors & Maintainers
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
@@ -26,7 +25,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_rec kyosu::rec
+  //! @defgroup kyosu_rec rec
   //! @ingroup kyosu_agnostic
   //! @brief Computes the inverse of the argument.
   //! @{
@@ -71,7 +70,7 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //!  @godbolt{doc/rec.cpp}
+  //!  @godbolt{doc/rec.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto rec = eve::functor<rec_t>;
   //======================================================================================================================

@@ -1,7 +1,6 @@
 //======================================================================================================================
 /*
-  Kyosu - Complex Without Complexes
-  Copyright: KYOSU Contributors & Maintainers
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
@@ -25,7 +24,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_exp10 kyosu::exp10
+  //! @defgroup kyosu_exp10 exp10
   //! @ingroup kyosu_agnostic
   //! @brief Computes the base 10 exponential of the argument.
   //! @{
@@ -56,7 +55,7 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //!  @godbolt{doc/exp10.cpp}
+  //!  @godbolt{doc/exp10.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto exp10 = eve::functor<exp10_t>;
   //======================================================================================================================

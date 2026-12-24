@@ -1,7 +1,6 @@
 //======================================================================================================================
 /*
-  Kyosu - Complex Without Complexes
-  Copyright: KYOSU Contributors & Maintainers
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
@@ -34,7 +33,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_rsqrt kyosu::rsqrt
+  //! @defgroup kyosu_rsqrt rsqrt
   //! @ingroup kyosu_agnostic
   //! @brief Computes a inverse square root value.
   //! @{
@@ -77,7 +76,7 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //!  @godbolt{doc/rsqrt.cpp}
+  //!  @godbolt{doc/rsqrt.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto rsqrt = eve::functor<rsqrt_t>;
   //======================================================================================================================

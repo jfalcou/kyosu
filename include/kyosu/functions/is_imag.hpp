@@ -1,7 +1,6 @@
 //======================================================================================================================
 /*
-  Kyosu - Complex Without Complexes
-  Copyright: KYOSU Contributors & Maintainers
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
@@ -23,7 +22,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_is_imag kyosu::is_imag
+  //! @defgroup kyosu_is_imag is_imag
   //! @ingroup kyosu_agnostic
   //! @brief test if the parameter real part is zero.
   //! @{
@@ -54,7 +53,7 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //!  @godbolt{doc/is_imag.cpp}
+  //!  @godbolt{doc/is_imag.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto is_imag = eve::functor<is_imag_t>;
   //======================================================================================================================

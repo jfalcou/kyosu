@@ -1,7 +1,6 @@
 //======================================================================================================================
 /*
-  Kyosu - Complex Without Complexes
-  Copyright: KYOSU Contributors & Maintainers
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
@@ -35,7 +34,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_minabs kyosu::minabs
+  //! @defgroup kyosu_minabs minabs
   //! @ingroup kyosu_agnostic
   //! @brief Callable object computing the minabs operation.
   //! @{
@@ -81,7 +80,7 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //!  @godbolt{doc/minabs.cpp}
+  //!  @godbolt{doc/minabs.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto minabs = eve::functor<minabs_t>;
   //======================================================================================================================

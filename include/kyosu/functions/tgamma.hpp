@@ -1,7 +1,6 @@
 //======================================================================================================================
 /*
-  Kyosu - Complex Without Complexes
-  Copyright: KYOSU Contributors & Maintainers
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
@@ -30,7 +29,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_tgamma kyosu::tgamma
+  //! @defgroup kyosu_tgamma tgamma
   //! @ingroup kyosu_agnostic
   //! @brief Computes \f$\Gamma(z)\f$ the gamma function.
   //! @{
@@ -67,7 +66,7 @@ namespace kyosu
   //!  @note Γ can be used as an alias in code.
   //!
   //!  @groupheader{Example}
-  //!  @godbolt{doc/tgamma.cpp}
+  //!  @godbolt{doc/tgamma.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto tgamma = eve::functor<tgamma_t>;
   inline constexpr auto Γ = eve::functor<tgamma_t>;

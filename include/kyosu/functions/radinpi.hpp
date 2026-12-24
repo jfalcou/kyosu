@@ -1,7 +1,6 @@
 //======================================================================================================================
 /*
-  Kyosu - Complex Without Complexes
-  Copyright: KYOSU Contributors & Maintainers
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
@@ -23,7 +22,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_radinpi kyosu::radinpi
+  //! @defgroup kyosu_radinpi radinpi
   //! @ingroup kyosu_agnostic
   //! @brief Computes the parameter divided by \f$\pi\f$.
   //! @{
@@ -54,7 +53,7 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //!  @godbolt{doc/radinpi.cpp}
+  //!  @godbolt{doc/radinpi.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto radinpi = eve::functor<radinpi_t>;
   //======================================================================================================================

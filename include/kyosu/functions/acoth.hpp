@@ -1,7 +1,6 @@
 //======================================================================================================================
 /*
-  Kyosu - Complex Without Complexes
-  Copyright: KYOSU Contributors & Maintainers
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
@@ -32,7 +31,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_acoth kyosu::acoth
+  //! @defgroup kyosu_acoth acoth
   //! @ingroup kyosu_agnostic
   //! @brief Computes the inverse  hyperbolic cotangent of the argument.
   //! @{
@@ -79,7 +78,7 @@ namespace kyosu
   //!   *  [DLMF: Inverse hyperbolic functions](https://dlmf.nist.gov/4.37)
   //!
   //!  @groupheader{Example}
-  //!  @godbolt{doc/acoth.cpp}
+  //!  @godbolt{doc/acoth.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto acoth = eve::functor<acoth_t>;
   //======================================================================================================================

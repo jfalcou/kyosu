@@ -1,7 +1,6 @@
 //======================================================================================================================
 /*
-  Kyosu - Complex Without Complexes
-  Copyright : KYOSU Contributors & Maintainers
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
@@ -12,6 +11,7 @@ namespace kyosu
 {
 }
 
+#include <kyosu/version.hpp>
 #include <kyosu/types.hpp>
 #include <kyosu/functions.hpp>
 #include <kyosu/constants.hpp>

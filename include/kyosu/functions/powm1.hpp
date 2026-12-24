@@ -1,7 +1,6 @@
 //======================================================================================================================
 /*
-  Kyosu - Complex Without Complexes
-  Copyright: KYOSU Contributors & Maintainers
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
@@ -42,7 +41,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_powm1 kyosu::powm1
+  //! @defgroup kyosu_powm1 powm1
   //! @ingroup kyosu_agnostic
   //! @brief Computes the powm1 operation \f$x^y-1\f$.
   //! @{
@@ -73,7 +72,7 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //!  @godbolt{doc/powm1.cpp}
+  //!  @godbolt{doc/powm1.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto powm1 = eve::functor<powm1_t>;
   //======================================================================================================================

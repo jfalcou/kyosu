@@ -1,3 +1,10 @@
+//======================================================================================================================
+/*
+  SPDX-FileCopyrightText: KYOSU Project Contributors
+  SPDX-License-Identifier: BSL-1.0
+*/
+//======================================================================================================================
+//! [snippet]
 #include <eve/wide.hpp>
 #include <iostream>
 #include <kyosu/kyosu.hpp>
@@ -12,7 +19,8 @@ int main()
   std::cout << 72.9f << " -> " << sinhcosh(72.9f) << "\n";
 
   std::cout << "Complex:     ";
-  std::cout << kyosu::complex_t<float>(3.5f, -2.9f) << " -> " << sinhcosh(kyosu::complex_t<float>(3.5f, -2.9f)) << "\n";
+  std::cout << kyosu::complex_t<float>(3.5f, -2.9f) << " -> "
+            << sinhcosh(kyosu::complex_t<float>(3.5f, -2.9f)) << "\n";
 
   std::cout << "Quaternion:  ";
   std::cout << kyosu::quaternion_t<double>(1., 2., 3., 4.) << " -> "
@@ -25,3 +33,4 @@ int main()
 
   return 0;
 }
+//! [snippet]

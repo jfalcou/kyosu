@@ -1,7 +1,6 @@
 //======================================================================================================================
 /*
-  Kyosu - Complex Without Complexes
-  Copyright: KYOSU Contributors & Maintainers
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
@@ -21,7 +20,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_tanh kyosu::tanh
+  //! @defgroup kyosu_tanh tanh
   //! @ingroup kyosu_agnostic
   //! @brief Computes the hyperbolic tangent of the argument.
   //! @{
@@ -67,7 +66,7 @@ namespace kyosu
   //!     - For general cayley_dickson input, the call is semantically equivalent to sinh(z)/cosh(z);
   //!
   //!  @groupheader{Example}
-  //!  @godbolt{doc/tanh.cpp}
+  //!  @godbolt{doc/tanh.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto tanh = eve::functor<tanh_t>;
   //======================================================================================================================

@@ -1,7 +1,6 @@
 //======================================================================================================================
 /*
-  Kyosu - Complex Without Complexes
-  Copyright: KYOSU Contributors & Maintainers
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
@@ -23,7 +22,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_eta kyosu::eta
+  //! @defgroup kyosu_eta eta
   //! @ingroup kyosu_agnostic
   //! @brief Computes the Dirichlet sum \f$ \displaystyle \sum_0^\infty \frac{(-1)^n}{(n+1)^z}\f$.
   //!        Sometimes this function is for obvious reasons called the alternative \f$\zeta\f$ function .
@@ -57,7 +56,7 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //!  @godbolt{doc/eta.cpp}
+  //!  @godbolt{doc/eta.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto eta = eve::functor<eta_t>;
   inline constexpr auto η = eve::functor<eta_t>;

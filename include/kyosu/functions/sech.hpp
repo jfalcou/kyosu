@@ -1,7 +1,6 @@
 //======================================================================================================================
 /*
-  Kyosu - Complex Without Complexes
-  Copyright: KYOSU Contributors & Maintainers
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
@@ -23,7 +22,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_sech kyosu::sech
+  //! @defgroup kyosu_sech sech
   //! @ingroup kyosu_agnostic
   //! @brief Computes the hyperbolic secant of the argument.
   //! @{
@@ -54,7 +53,7 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //!  @godbolt{doc/sech.cpp}
+  //!  @godbolt{doc/sech.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto sech = eve::functor<sech_t>;
   //======================================================================================================================

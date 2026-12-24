@@ -1,7 +1,6 @@
 //======================================================================================================================
 /*
-  Kyosu - Complex Without Complexes
-  Copyright: KYOSU Contributors & Maintainers
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
@@ -34,7 +33,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_asech kyosu::asech
+  //! @defgroup kyosu_asech asech
   //! @ingroup kyosu_agnostic
   //! @brief Computes the inverse  hyperbolic secant of the argument.
   //! @{
@@ -77,7 +76,7 @@ namespace kyosu
   //!   *  [DLMF: Inverse hyperbolic function](https://dlmf.nist.gov/4.37)
   //!
   //!  @groupheader{Example}
-  //!  @godbolt{doc/asech.cpp}
+  //!  @godbolt{doc/asech.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto asech = eve::functor<asech_t>;
   //======================================================================================================================

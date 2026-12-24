@@ -1,7 +1,6 @@
 //======================================================================================================================
 /*
-  Kyosu - Complex Without Complexes
-  Copyright: KYOSU Contributors & Maintainers
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
@@ -23,7 +22,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_is_not_denormal kyosu::is_not_denormal
+  //! @defgroup kyosu_is_not_denormal is_not_denormal
   //! @ingroup kyosu_agnostic
   //! @brief test if the parameter is not denormal.
   //! @{
@@ -54,7 +53,7 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //!  @godbolt{doc/is_not_denormal.cpp}
+  //!  @godbolt{doc/is_not_denormal.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto is_not_denormal = eve::functor<is_not_denormal_t>;
   //======================================================================================================================

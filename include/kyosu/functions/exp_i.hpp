@@ -1,7 +1,6 @@
 //======================================================================================================================
 /*
-  Kyosu - Complex Without Complexes
-  Copyright: KYOSU Contributors & Maintainers
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
@@ -24,7 +23,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_exp_i kyosu::exp_i
+  //! @defgroup kyosu_exp_i exp_i
   //! @ingroup kyosu_agnostic
   //! @brief Computes the exponential of i times the argument
   //! @{
@@ -60,7 +59,7 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //!  @godbolt{doc/exp_i.cpp}
+  //!  @godbolt{doc/exp_i.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto exp_i = eve::functor<exp_i_t>;
   //======================================================================================================================

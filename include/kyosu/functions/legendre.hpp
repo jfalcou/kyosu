@@ -1,7 +1,6 @@
 //======================================================================================================================
 /*
-  Kyosu - Complex Without Complexes
-  Copyright: KYOSU Contributors & Maintainers
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
@@ -51,7 +50,7 @@ namespace kyosu
   };
 
   //================================================================================================
-  //! @defgroup kyosu_legendre kyosu::legendre
+  //! @defgroup kyosu_legendre legendre
   //! @ingroup kyosu_agnostic
   //! @brief Computes the value of the Legendre and associated
   //!        Legendre functions of order `n` ( and `m`) at `x`:
@@ -111,7 +110,7 @@ namespace kyosu
   //!   *  [Wolfram MathWorld: Legendre Polynomial](https://mathworld.wolfram.com/LegendrePolynomial.html)
   //!
   //!   @groupheader{Example}
-  //!   @godbolt{doc/legendre.cpp}
+  //!   @godbolt{doc/legendre.cpp,snippet}
   //================================================================================================
   inline constexpr auto legendre = eve::functor<legendre_t>;
   //================================================================================================

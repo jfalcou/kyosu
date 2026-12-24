@@ -1,7 +1,6 @@
 //======================================================================================================================
 /*
-  Kyosu - Complex Without Complexes
-  Copyright : KYOSU Contributors & Maintainers
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
@@ -12,7 +11,7 @@
 namespace kyosu
 {
   //====================================================================================================================
-  //! @defgroup kyosu_octonion_t kyosu::octonion_t
+  //! @defgroup kyosu_octonion_t octonion_t
   //! @ingroup kyosu_types
   //! @brief Type alias for octonion numbers.
   //! @{

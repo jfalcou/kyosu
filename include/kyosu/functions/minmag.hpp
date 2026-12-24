@@ -1,7 +1,6 @@
 //======================================================================================================================
 /*
-  Kyosu - Complex Without Complexes
-  Copyright: KYOSU Contributors & Maintainers
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
@@ -36,7 +35,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_minmag kyosu::minmag
+  //! @defgroup kyosu_minmag minmag
   //! @ingroup kyosu_agnostic
   //! @brief Callable object computing the minmag operation.
   //! @{
@@ -69,7 +68,7 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //!  @godbolt{doc/minmag.cpp}
+  //!  @godbolt{doc/minmag.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto minmag = eve::functor<minmag_t>;
   //======================================================================================================================

@@ -1,3 +1,7 @@
+<!--
+  SPDX-FileCopyrightText: KYOSU Project Contributors
+  SPDX-License-Identifier: BSL-1.0
+-->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="40 18 325 262" width="325" height="262" role="img" aria-label="A rotation of angle theta about the unit axis u, and the quaternion that represents it" style="display:block;margin:0 auto;max-width:100%;height:auto;font-family:inherit;font-size:15px">
   <defs>
     <marker id="ax-head" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="currentColor"/></marker>

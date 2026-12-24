@@ -1,7 +1,6 @@
 //======================================================================================================================
 /*
-  Kyosu - Complex Without Complexes
-  Copyright: KYOSU Contributors & Maintainers
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
@@ -28,7 +27,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_signnz kyosu::signnz
+  //! @defgroup kyosu_signnz signnz
   //! @ingroup kyosu_agnostic
   //! @brief Computes tne normalized value z/abs(z) if z is not zero else the sign of the real part
   //!        as a cayley_dickson.
@@ -41,7 +40,7 @@ namespace kyosu
   //!   #include <kyosu/functions.hpp>
   //!   @endcode
   //!
-  //!   @groupheader{Callable Signnzatures}
+  //!   @groupheader{Callable Signatures}
   //!
   //!   @code
   //!   namespace kyosu
@@ -64,7 +63,7 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //!  @godbolt_todo{doc/signnz.cpp}
+  //!  @godbolt{doc/signnz.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto signnz = eve::functor<signnz_t>;
   //======================================================================================================================

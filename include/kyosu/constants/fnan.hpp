@@ -1,7 +1,6 @@
 //======================================================================================================================
 /*
-  Kyosu - Complex Without Complexes
-  Copyright: KYOSU Contributors & Maintainers
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
@@ -36,7 +35,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_fnan kyosu::fnan
+  //! @defgroup kyosu_fnan fnan
   //! @ingroup kyosu_constants
   //! @brief Computes the full nan constant such that all components of the chosen type are NaN.
   //! @{
@@ -68,7 +67,7 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //!  @godbolt{doc/fnan.cpp}
+  //!  @godbolt{doc/fnan.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto fnan = eve::functor<fnan_t>;
   //======================================================================================================================

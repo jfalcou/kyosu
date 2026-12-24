@@ -1,10 +1,9 @@
-//==================================================================================================
+//======================================================================================================================
 /*
-  KYOSU - Complex Without Complexes
-  Copyright: KYOSU Project Contributors & Maintainers
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
-//==================================================================================================
+//======================================================================================================================
 #pragma once
 
 #include <kyosu/functions/to_quaternion.hpp>
@@ -35,7 +34,7 @@ namespace kyosu
   };
 
   //================================================================================================
-  //! @defgroup kyosu_from_angle_axis kyosu::from_angle_axis
+  //! @defgroup kyosu_from_angle_axis from_angle_axis
   //! @ingroup kyosu_agnostic
   //! @brief Callable object computing an an unitary quaternion from an angle value
   //!        and a 3 dimensional axis vector
@@ -73,7 +72,7 @@ namespace kyosu
   //!        but the result is undefined if it is not the case.
   //!
   //! @groupheader{Example}
-  //! @godbolt{doc/from_angle_axis.cpp}
+  //! @godbolt{doc/from_angle_axis.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto from_angle_axis = eve::functor<from_angle_axis_t>;
   //======================================================================================================================

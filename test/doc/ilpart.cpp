@@ -1,3 +1,10 @@
+//======================================================================================================================
+/*
+  SPDX-FileCopyrightText: KYOSU Project Contributors
+  SPDX-License-Identifier: BSL-1.0
+*/
+//======================================================================================================================
+//! [snippet]
 #include <iostream>
 #include <kyosu/kyosu.hpp>
 
@@ -12,3 +19,4 @@ int main()
   std::cout << q << " -> " << kyosu::ilpart(q) << "\n";
   std::cout << 72.9f << " -> " << kyosu::ilpart(72.9f) << "\n";
 }
+//! [snippet]

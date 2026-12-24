@@ -1,7 +1,6 @@
 //======================================================================================================================
 /*
-  Kyosu - Complex Without Complexes
-  Copyright: KYOSU Contributors & Maintainers
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
@@ -42,7 +41,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_ldiv kyosu::ldiv
+  //! @defgroup kyosu_ldiv ldiv
   //! @ingroup kyosu_agnostic
   //! @brief Computes the left division of the product of the arguments but the first
   //! @{
@@ -88,7 +87,7 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //!  @godbolt{doc/ldiv.cpp}
+  //!  @godbolt{doc/ldiv.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto ldiv = eve::functor<ldiv_t>;
   //======================================================================================================================

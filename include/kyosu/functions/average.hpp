@@ -1,7 +1,6 @@
 //======================================================================================================================
 /*
-  Kyosu - Complex Without Complexes
-  Copyright: KYOSU Contributors & Maintainers
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
@@ -41,7 +40,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_average kyosu::average
+  //! @defgroup kyosu_average average
   //! @ingroup kyosu_agnostic
   //! @brief Computes the average of the parameters.
   //! @{
@@ -88,7 +87,7 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //!  @godbolt{doc/average.cpp}
+  //!  @godbolt{doc/average.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto average = eve::functor<average_t>;
   //======================================================================================================================

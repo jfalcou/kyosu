@@ -1,3 +1,10 @@
+//======================================================================================================================
+/*
+  SPDX-FileCopyrightText: KYOSU Project Contributors
+  SPDX-License-Identifier: BSL-1.0
+*/
+//======================================================================================================================
+//! [snippet]
 #include <eve/wide.hpp>
 #include <iostream>
 #include <kyosu/kyosu.hpp>
@@ -17,8 +24,11 @@ int main()
             << "-> acot(zc)               = " << kyosu::acot(zc) << std::endl
             << "-> acot(ref2)             = " << kyosu::acot(ref2) << std::endl
             << "-> acot(ref2, 1)          = " << kyosu::acot(ref2, 1) << std::endl
-            << "-> acot[real_only](ref2)  = " << kyosu::acot[kyosu::real_only](ref2) << std::endl
-            << "-> acot[radpi](ref2)      = " << kyosu::acot[kyosu::radpi](ref2) << std::endl;
+            << "-> acot[real_only](ref2)  = " << kyosu::acot[kyosu::real_only](ref2)
+            << std::endl
+            << "-> acot[radpi](ref2)      = " << kyosu::acot[kyosu::radpi](ref2)
+            << std::endl;
 
   return 0;
 }
+//! [snippet]

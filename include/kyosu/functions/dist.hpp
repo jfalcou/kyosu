@@ -1,7 +1,6 @@
 //======================================================================================================================
 /*
-  Kyosu - Complex Without Complexes
-  Copyright: KYOSU Contributors & Maintainers
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
@@ -25,7 +24,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_dist kyosu::dist
+  //! @defgroup kyosu_dist dist
   //! @ingroup kyosu_agnostic
   //! @brief Computes the distance between the two parameters.
   //! @{
@@ -68,7 +67,7 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //!  @godbolt{doc/dist.cpp}
+  //!  @godbolt{doc/dist.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto dist = eve::functor<dist_t>;
   //======================================================================================================================

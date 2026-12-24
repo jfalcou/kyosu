@@ -1,7 +1,6 @@
 //======================================================================================================================
 /*
-  Kyosu - Complex Without Complexes
-  Copyright: KYOSU Contributors & Maintainers
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
@@ -25,7 +24,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_tgamma_inv kyosu::tgamma_inv
+  //! @defgroup kyosu_tgamma_inv tgamma_inv
   //! @ingroup kyosu_agnostic
   //! @brief Computes \f$\frac1{\Gamma(z)}\f$.
   //! @{
@@ -59,7 +58,7 @@ namespace kyosu
   //!   *  [Wikipedia: Gamma function](https://en.wikipedia.org/wiki/Gamma_function)
   //!
   //!  @groupheader{Example}
-  //!  @godbolt{doc/tgamma_inv.cpp}
+  //!  @godbolt{doc/tgamma_inv.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto tgamma_inv = eve::functor<tgamma_inv_t>;
   //======================================================================================================================

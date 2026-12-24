@@ -1,7 +1,6 @@
 //======================================================================================================================
 /*
-  Kyosu - Complex Without Complexes
-  Copyright: KYOSU Contributors & Maintainers
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
@@ -35,7 +34,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_am kyosu::am
+  //! @defgroup kyosu_am am
   //! @ingroup kyosu_complex
   //! @brief Computes Jacobi's Amplitude function.
   //! @{
@@ -91,7 +90,7 @@ namespace kyosu
   //!   *  [Wikipedia: Jacobi elliptic functions](https://en.wikipedia.org/wiki/Jacobi_elliptic_functions)
   //!
   //!  @groupheader{Example}
-  //!  @godbolt{doc/am.cpp}
+  //!  @godbolt{doc/am.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto am = eve::functor<am_t>;
   //======================================================================================================================

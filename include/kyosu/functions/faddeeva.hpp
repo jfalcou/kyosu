@@ -1,7 +1,6 @@
 //======================================================================================================================
 /*
-  Kyosu - Complex Without Complexes
-  Copyright: KYOSU Contributors & Maintainers
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
@@ -24,7 +23,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_faddeeva kyosu::faddeeva
+  //! @defgroup kyosu_faddeeva faddeeva
   //! @ingroup kyosu_agnostic
   //! @brief Callable object computing \f$e^{-z^2}\mathrm{erfc}(-iz)\f$ the scaled complex
   //!        complementary  error function.
@@ -59,7 +58,7 @@ namespace kyosu
   //!   *  [Wikipedia: Faddeeva function](https://en.wikipedia.org/wiki/Faddeeva_function)
   //!
   //!  @groupheader{Example}
-  //!  @godbolt{doc/faddeeva.cpp}
+  //!  @godbolt{doc/faddeeva.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto faddeeva = eve::functor<faddeeva_t>;
   //======================================================================================================================

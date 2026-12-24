@@ -1,7 +1,6 @@
 //======================================================================================================================
 /*
-  Kyosu - Complex Without Complexes
-  Copyright: KYOSU Contributors & Maintainers
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
@@ -28,7 +27,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_mulmi kyosu::mulmi
+  //! @defgroup kyosu_mulmi mulmi
   //! @ingroup kyosu_agnostic
   //! @brief Computes the value of the parameter multiplied by -i on the left or right side.
   //!        For real, complex and quaternion the computation is an optimization over the call to * operator.
@@ -67,7 +66,7 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //!  @godbolt{doc/mulmi.cpp}
+  //!  @godbolt{doc/mulmi.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto mulmi = eve::functor<mulmi_t>;
   //======================================================================================================================

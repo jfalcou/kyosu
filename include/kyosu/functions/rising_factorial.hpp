@@ -1,7 +1,6 @@
 //======================================================================================================================
 /*
-  Kyosu - Complex Without Complexes
-  Copyright: KYOSU Contributors & Maintainers
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
@@ -38,7 +37,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_rising_factorial kyosu::rising_factorial
+  //! @defgroup kyosu_rising_factorial rising_factorial
   //! @ingroup kyosu_agnostic
   //! @brief Computes the rising_factorial function: \f$\displaystyle \frac{\Gamma(a+x)}{\Gamma(a)}\f$
   //! @{
@@ -74,7 +73,7 @@ namespace kyosu
   //!   *  [Wikipedia: Error Function](https://en.wikipedia.org/wiki/Falling_and_rising_factorials)
   //!
   //!  @groupheader{Example}
-  //!  @godbolt{doc/rising_factorial.cpp}
+  //!  @godbolt{doc/rising_factorial.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto rising_factorial = eve::functor<rising_factorial_t>;
   //======================================================================================================================

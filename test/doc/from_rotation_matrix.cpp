@@ -1,3 +1,10 @@
+//======================================================================================================================
+/*
+  SPDX-FileCopyrightText: KYOSU Project Contributors
+  SPDX-License-Identifier: BSL-1.0
+*/
+//======================================================================================================================
+//! [snippet]
 #include <eve/wide.hpp>
 #include <iostream>
 #include <kyosu/kyosu.hpp>
@@ -19,10 +26,14 @@ int main()
   for (int i = 0; i < 3; ++i)
   {
     std::cout << "    ";
-    for (int j = 0; j < 2; ++j) { std::cout << m[i][j] << ", "; }
+    for (int j = 0; j < 2; ++j)
+    {
+      std::cout << m[i][j] << ", ";
+    }
     std::cout << m[i][2] << "\n";
   }
   std::cout << "from_rotation_matrix(m) =  " << from_rotation_matrix(m) << std::endl;
 
   return 0;
 }
+//! [snippet]

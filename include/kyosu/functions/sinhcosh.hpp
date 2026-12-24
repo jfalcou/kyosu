@@ -1,7 +1,6 @@
 //======================================================================================================================
 /*
-  Kyosu - Complex Without Complexes
-  Copyright: KYOSU Contributors & Maintainers
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
@@ -23,7 +22,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_sinhcosh kyosu::sinhcosh
+  //! @defgroup kyosu_sinhcosh sinhcosh
   //! @ingroup kyosu_agnostic
   //! @brief Computes simultaneously  the hyperbolic sine and cosine of the argument.
   //! @{
@@ -54,7 +53,7 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //!  @godbolt{doc/sinhcosh.cpp}
+  //!  @godbolt{doc/sinhcosh.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto sinhcosh = eve::functor<sinhcosh_t>;
   //======================================================================================================================

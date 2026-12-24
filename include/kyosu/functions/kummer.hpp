@@ -1,7 +1,6 @@
 //======================================================================================================================
 /*
-  Kyosu - Complex Without Complexes
-  Copyright: KYOSU Contributors & Maintainers
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
@@ -28,7 +27,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_kummer kyosu::kummer
+  //! @defgroup kyosu_kummer kummer
   //! @ingroup kyosu_agnostic
   //! @brief Computes the Kummer function (confluent hypergeometric function of the first kind) \f$M\f$ (which is
   //!        an other name for the hypergeometric function \f${}_1F_1\f$) and it regularized version \f$\mathbf{M}\f$.
@@ -73,7 +72,7 @@ namespace kyosu
   //!   *  [Wikipedia: Confluent hypergeometric function](https://en.wikipedia.org/wiki/Confluent_hypergeometric_function)
   //!
   //!  @groupheader{Example}
-  //!  @godbolt{doc/kummer.cpp}
+  //!  @godbolt{doc/kummer.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto kummer = eve::functor<kummer_t>;
   //======================================================================================================================

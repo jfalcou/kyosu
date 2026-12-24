@@ -1,7 +1,6 @@
 //======================================================================================================================
 /*
-  Kyosu - Complex Without Complexes
-  Copyright: KYOSU Contributors & Maintainers
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
@@ -24,7 +23,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_cot kyosu::cot
+  //! @defgroup kyosu_cot cot
   //! @ingroup kyosu_agnostic
   //! @brief Computes the cotangent of the argument.
   //! @{
@@ -63,7 +62,7 @@ namespace kyosu
   //!   *  [Wolfram MathWorld: Cotangent](https://mathworld.wolfram.com/Cotangent.html)
   //!
   //!  @groupheader{Example}
-  //!  @godbolt{doc/cot.cpp}
+  //!  @godbolt{doc/cot.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto cot = eve::functor<cot_t>;
   //======================================================================================================================

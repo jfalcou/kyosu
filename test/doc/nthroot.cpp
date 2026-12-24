@@ -1,3 +1,10 @@
+//======================================================================================================================
+/*
+  SPDX-FileCopyrightText: KYOSU Project Contributors
+  SPDX-License-Identifier: BSL-1.0
+*/
+//======================================================================================================================
+//! [snippet]
 #include <eve/wide.hpp>
 #include <iostream>
 #include <kyosu/kyosu.hpp>
@@ -14,11 +21,16 @@ int main()
 
   std::cout << "wn                          " << wn << std::endl;
   std::cout << "wf                          " << wf << std::endl;
-  std::cout << "kyosu::nthroot(16.0, wn)    " << kyosu::nthroot(16.0, wn) << std::endl;
-  std::cout << "kyosu::nthroot(16.0, 4, wn) " << kyosu::nthroot(16.0, 4, wn) << std::endl;
-  std::cout << "kyosu::nthroot(16.0, -2)    " << kyosu::nthroot(16.0, -2) << std::endl;
+  std::cout << "kyosu::nthroot(16.0, wn)    " << kyosu::nthroot(16.0, wn)
+            << std::endl;
+  std::cout << "kyosu::nthroot(16.0, 4, wn) " << kyosu::nthroot(16.0, 4, wn)
+            << std::endl;
+  std::cout << "kyosu::nthroot(16.0, -2)    " << kyosu::nthroot(16.0, -2)
+            << std::endl;
   std::cout << "kyosu::nthroot(wf, wn)      " << kyosu::nthroot(wf, wn) << std::endl;
-  std::cout << "kyosu::nthroot(wf, wn, 3)   " << kyosu::nthroot(wf, wn, 3) << std::endl;
+  std::cout << "kyosu::nthroot(wf, wn, 3)   " << kyosu::nthroot(wf, wn, 3)
+            << std::endl;
 
   return 0;
 }
+//! [snippet]

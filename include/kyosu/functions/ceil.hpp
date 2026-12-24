@@ -1,7 +1,6 @@
 //======================================================================================================================
 /*
-  Kyosu - Complex Without Complexes
-  Copyright: KYOSU Contributors & Maintainers
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
@@ -21,7 +20,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_ceil kyosu::ceil
+  //! @defgroup kyosu_ceil ceil
   //! @ingroup kyosu_agnostic
   //! @brief Computes the ceil value.
   //! @{
@@ -52,7 +51,7 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //!  @godbolt{doc/ceil.cpp}
+  //!  @godbolt{doc/ceil.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto ceil = eve::functor<ceil_t>;
   //======================================================================================================================

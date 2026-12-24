@@ -1,7 +1,6 @@
 //======================================================================================================================
 /*
-  Kyosu - Complex Without Complexes
-  Copyright: KYOSU Contributors & Maintainers
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
@@ -26,7 +25,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_tan kyosu::tan
+  //! @defgroup kyosu_tan tan
   //! @ingroup kyosu_agnostic
   //! @brief Computes the tangent of the argument.
   //! @{
@@ -71,7 +70,7 @@ namespace kyosu
   //!   *  [Wikipedia: tangent](https://fr.wikipedia.org/wiki/tangent)
   //!
   //!  @groupheader{Example}
-  //!  @godbolt{doc/tan.cpp}
+  //!  @godbolt{doc/tan.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto tan = eve::functor<tan_t>;
   //======================================================================================================================

@@ -1,7 +1,6 @@
 //======================================================================================================================
 /*
-  Kyosu - Complex Without Complexes
-  Copyright: KYOSU Contributors & Maintainers
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
@@ -24,7 +23,7 @@ namespace kyosu
 
   //!   {
   //======================================================================================================================
-  //! @defgroup kyosu_is_unitary kyosu::is_unitary
+  //! @defgroup kyosu_is_unitary is_unitary
   //! @ingroup kyosu_agnostic
   //! @brief test if the parameter is unitary (absolute value one).
   //! @{
@@ -65,7 +64,7 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //!  @godbolt{doc/is_unitary.cpp}
+  //!  @godbolt{doc/is_unitary.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto is_unitary = eve::functor<is_unitary_t>;
   //======================================================================================================================

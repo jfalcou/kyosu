@@ -1,6 +1,5 @@
 ##======================================================================================================================
-##  Kyosu - Complex Without Complexes
-##  Copyright : KYOSU Contributors & Maintainers
+##  SPDX-FileCopyrightText: KYOSU Project Contributors
 ##  SPDX-License-Identifier: BSL-1.0
 ##======================================================================================================================
 
@@ -22,26 +21,22 @@ endmacro()
 
 if(KYOSU_EXTERNAL_DEPENDENCIES)
   if(NOT COPACABANA_SOURCE_DIR)
-    message(FATAL_ERROR "[KYOSU] - KYOSU_EXTERNAL_DEPENDENCIES needs COPACABANA_SOURCE_DIR")
+    message(FATAL_ERROR "[${PROJECT_NAME}] - dependencies from the environment need COPACABANA_SOURCE_DIR")
   endif()
-  find_package(EVE CONFIG REQUIRED)
+  kyosu_get_package(EVE)
   return()
 endif()
 
-##======================================================================================================================
-## CPM is vendored rather than fetched: file(DOWNLOAD) reports nothing on a failure, so a network
-## hiccup leaves an empty file and CMake only complains later that CPMAddPackage does not exist.
-##======================================================================================================================
 include(${CMAKE_CURRENT_LIST_DIR}/CPM.cmake)
 
 ##======================================================================================================================
 ## Retrieve dependencies
-##
-## This file runs before the project can declare an option, copa_add_option arriving with copacabana, so a package
-## wanted only under an option is declared here and fetched after the options, in CMakeLists.txt. EVE stays
-## unconditional: the exported target links eve::eve, so it is needed by an install without tests.
 ##======================================================================================================================
-CPMAddPackage(NAME COPACABANA GITHUB_REPOSITORY jfalcou/copacabana GIT_TAG 3e327595d3ab57218ac786f7fe53317da0a4f33d)
+CPMAddPackage(
+  NAME COPACABANA
+  GITHUB_REPOSITORY jfalcou/copacabana
+  VERSION 10.1.0
+  GIT_TAG 9acb05ea633c36b39b88de72060347bbd5126dbc)
 
 CPMDeclarePackage(
   TTS
@@ -50,9 +45,13 @@ CPMDeclarePackage(
   GIT_TAG 645752df6fd28004b91e47bd621a307571155498
   SYSTEM YES
   OPTIONS "TTS_BUILD_TEST OFF" "TTS_BUILD_DOCUMENTATION OFF" "TTS_QUIET ON")
-CPMAddPackage(
+
+CPMDeclarePackage(
+  EVE
   NAME EVE
   GITHUB_REPOSITORY jfalcou/eve
   GIT_TAG b92d37a752c3358d7671deb00d0309b8d0d82dee
   SYSTEM YES
   OPTIONS "EVE_BUILD_TEST OFF" "EVE_BUILD_BENCHMARKS OFF" "EVE_BUILD_DOCUMENTATION OFF")
+
+kyosu_get_package(EVE)

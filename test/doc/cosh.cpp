@@ -1,3 +1,10 @@
+//======================================================================================================================
+/*
+  SPDX-FileCopyrightText: KYOSU Project Contributors
+  SPDX-License-Identifier: BSL-1.0
+*/
+//======================================================================================================================
+//! [snippet]
 #include <eve/wide.hpp>
 #include <iostream>
 #include <kyosu/kyosu.hpp>
@@ -38,3 +45,4 @@ int main()
   std::cout << q << " -> " << cosh(q) << "\n";
   std::cout << wq << " -> " << cosh(wq) << "\n";
 }
+//! [snippet]

@@ -1,7 +1,6 @@
 //======================================================================================================================
 /*
-  Kyosu - Complex Without Complexes
-  Copyright: KYOSU Contributors & Maintainers
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
@@ -22,7 +21,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_coth kyosu::coth
+  //! @defgroup kyosu_coth coth
   //! @ingroup kyosu_agnostic
   //! @brief Computes the hyperbolic cotangent of the argument.
   //! @{
@@ -56,7 +55,7 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //!  @godbolt{doc/coth.cpp}
+  //!  @godbolt{doc/coth.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto coth = eve::functor<coth_t>;
   //======================================================================================================================

@@ -1,7 +1,6 @@
 //======================================================================================================================
 /*
-  Kyosu - Complex Without Complexes
-  Copyright: KYOSU Contributors & Maintainers
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
@@ -64,7 +63,7 @@ namespace kyosu
   };
 
   //================================================================================================
-  //! @defgroup kyosu_tchebytchev kyosu::tchebytchev
+  //! @defgroup kyosu_tchebytchev tchebytchev
   //! @ingroup kyosu_agnostic
   //! @brief Computes the value of the Tchebytchev polynomial of order `n` at `x`:
   //! @{
@@ -124,7 +123,7 @@ namespace kyosu
   //!   *  [Wolfram MathWorld: second kind](https://mathworld.wolfram.com/ChebyshevPolynomialoftheSecondKind.html)
   //!
   //!   @groupheader{Example}
-  //!   @godbolt{doc/tchebytchev.cpp}
+  //!   @godbolt{doc/tchebytchev.cpp,snippet}
   //================================================================================================
   inline constexpr auto tchebytchev = eve::functor<tchebytchev_t>;
   //================================================================================================

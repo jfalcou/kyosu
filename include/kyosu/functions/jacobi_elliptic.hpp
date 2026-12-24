@@ -1,7 +1,6 @@
 //======================================================================================================================
 /*
-  Kyosu - Complex Without Complexes
-  Copyright: KYOSU Contributors & Maintainers
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
@@ -31,7 +30,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_jacobi_elliptic kyosu::jacobi_elliptic
+  //! @defgroup kyosu_jacobi_elliptic jacobi_elliptic
   //! @ingroup kyosu_complex
   //! @brief Computes the Jacobi elliptic functions sn, cn, and dn.
   //! @{
@@ -86,7 +85,7 @@ namespace kyosu
   //!   *  [Wikipedia: Jacobi elliptic functions](https://en.wikipedia.org/wiki/Jacobi_elliptic_functions)
   //!
   //!  @groupheader{Example}
-  //!  @godbolt{doc/jacobi_elliptic.cpp}
+  //!  @godbolt{doc/jacobi_elliptic.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto jacobi_elliptic = eve::functor<jacobi_elliptic_t>;
   //======================================================================================================================

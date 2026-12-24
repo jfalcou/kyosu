@@ -1,4 +1,10 @@
-// revision 1
+//======================================================================================================================
+/*
+  SPDX-FileCopyrightText: KYOSU Project Contributors
+  SPDX-License-Identifier: BSL-1.0
+*/
+//======================================================================================================================
+//! [snippet]
 #include <kyosu/kyosu.hpp>
 #include <iostream>
 #include <kyosu/kyosu.hpp>
@@ -17,5 +23,7 @@ int main()
   std::cout << "<- pf = " << pf << "\n";
   std::cout << "<- qf = " << qf << "\n";
 
-  std::cout << "-> ellint_rc(pf, qf)                = " << kyosu::ellint_rc(pf, qf) << "\n";
+  std::cout << "-> ellint_rc(pf, qf)                = " << kyosu::ellint_rc(pf, qf)
+            << "\n";
 }
+//! [snippet]

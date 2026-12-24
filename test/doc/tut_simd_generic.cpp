@@ -1,8 +1,18 @@
+//======================================================================================================================
+/*
+  SPDX-FileCopyrightText: KYOSU Project Contributors
+  SPDX-License-Identifier: BSL-1.0
+*/
+//======================================================================================================================
+//! [snippet]
 #include <iostream>
 #include <kyosu/kyosu.hpp>
 
 // One body for a scalar and for a register.
-auto energy(auto z) { return kyosu::sqr_abs(z) + kyosu::real(kyosu::exp(z)); }
+auto energy(auto z)
+{
+  return kyosu::sqr_abs(z) + kyosu::real(kyosu::exp(z));
+}
 
 int main()
 {
@@ -13,3 +23,4 @@ int main()
   std::cout << "kyosu::complex(re, re) " << kyosu::complex(re, re) << "\n";
   std::cout << "wide energy            " << energy(kyosu::complex(re, re)) << "\n";
 }
+//! [snippet]

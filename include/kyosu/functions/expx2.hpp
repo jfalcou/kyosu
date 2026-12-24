@@ -1,7 +1,6 @@
 //======================================================================================================================
 /*
-  Kyosu - Complex Without Complexes
-  Copyright: KYOSU Contributors & Maintainers
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
@@ -25,7 +24,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_expx2 kyosu::expx2
+  //! @defgroup kyosu_expx2 expx2
   //! @ingroup kyosu_agnostic
   //! @brief Computes the exponential of the squared argument.
   //! @{
@@ -56,7 +55,7 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //!  @godbolt{doc/expx2.cpp}
+  //!  @godbolt{doc/expx2.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto expx2 = eve::functor<expx2_t>;
   //======================================================================================================================

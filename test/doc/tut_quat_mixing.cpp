@@ -1,3 +1,10 @@
+//======================================================================================================================
+/*
+  SPDX-FileCopyrightText: KYOSU Project Contributors
+  SPDX-License-Identifier: BSL-1.0
+*/
+//======================================================================================================================
+//! [snippet]
 #include <iostream>
 #include <kyosu/kyosu.hpp>
 
@@ -13,3 +20,4 @@ int main()
   // A real mixes the same way.
   std::cout << "2. * q = " << 2. * q << "\n";
 }
+//! [snippet]

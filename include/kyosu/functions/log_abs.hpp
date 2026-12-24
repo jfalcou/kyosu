@@ -1,7 +1,6 @@
 //======================================================================================================================
 /*
-  Kyosu - Complex Without Complexes
-  Copyright: KYOSU Contributors & Maintainers
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
@@ -26,7 +25,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_log_abs kyosu::log_abs
+  //! @defgroup kyosu_log_abs log_abs
   //! @ingroup kyosu_agnostic
   //! @brief Computes the natural logarithm of the absolute value of the argument.
   //! @{
@@ -62,7 +61,7 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //!  @godbolt{doc/log_abs.cpp}
+  //!  @godbolt{doc/log_abs.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto log_abs = eve::functor<log_abs_t>;
   //======================================================================================================================

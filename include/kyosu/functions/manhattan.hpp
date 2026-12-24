@@ -1,7 +1,6 @@
 //======================================================================================================================
 /*
-  Kyosu - Complex Without Complexes
-  Copyright: KYOSU Contributors & Maintainers
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
@@ -31,7 +30,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_manhattan kyosu::manhattan
+  //! @defgroup kyosu_manhattan manhattan
   //! @ingroup kyosu_agnostic
   //! @brief Computes the sum of the absolute values of all terms of all the parameters.
   //! @{
@@ -80,7 +79,7 @@ namespace kyosu
   //!   *  [Wolfram MathWorld: L1 norm](https://mathworld.wolfram.com/L1-Norm.html)
   //!
   //!  @groupheader{Example}
-  //!  @godbolt{doc/manhattan.cpp}
+  //!  @godbolt{doc/manhattan.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto manhattan = eve::functor<manhattan_t>;
   //======================================================================================================================

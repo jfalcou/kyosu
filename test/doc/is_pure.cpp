@@ -1,3 +1,10 @@
+//======================================================================================================================
+/*
+  SPDX-FileCopyrightText: KYOSU Project Contributors
+  SPDX-License-Identifier: BSL-1.0
+*/
+//======================================================================================================================
+//! [snippet]
 #include <eve/wide.hpp>
 #include <iostream>
 #include <kyosu/kyosu.hpp>
@@ -17,3 +24,4 @@ int main()
             << "<- q           = " << q << std::endl
             << "-> is_pure(q)  = " << kyosu::is_pure(q) << std::endl;
 }
+//! [snippet]

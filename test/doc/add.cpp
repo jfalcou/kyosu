@@ -1,3 +1,10 @@
+//======================================================================================================================
+/*
+  SPDX-FileCopyrightText: KYOSU Project Contributors
+  SPDX-License-Identifier: BSL-1.0
+*/
+//======================================================================================================================
+//! [snippet]
 #include <eve/wide.hpp>
 #include <iostream>
 #include <kyosu/kyosu.hpp>
@@ -51,9 +58,13 @@ int main()
   std::cout << kyosu::add(c0, wq1) << std::endl;
   std::cout << kyosu::add(we0, q1) << std::endl;
 
-  std::cout << c0 << " == " << e0 << " == " << kyosu::add[e0 > 32](c0, e0) << std::endl;
-  std::cout << c0 << " == " << e0 << " == " << kyosu::add[e0 < 32](c0, e0) << std::endl;
+  std::cout << c0 << " == " << e0 << " == " << kyosu::add[e0 > 32](c0, e0)
+            << std::endl;
+  std::cout << c0 << " == " << e0 << " == " << kyosu::add[e0 < 32](c0, e0)
+            << std::endl;
   kumi::tuple s{c0, c0, c1};
-  std::cout << "kyosu::add( kumi::tuple s{c0, c0, c1}) == " << kyosu::add(s) << std::endl;
+  std::cout << "kyosu::add( kumi::tuple s{c0, c0, c1}) == " << kyosu::add(s)
+            << std::endl;
   return 0;
 }
+//! [snippet]

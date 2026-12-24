@@ -1,10 +1,9 @@
-//==================================================================================================
+//======================================================================================================================
 /*
-  KYOSU - Expressive Vector Engine
-  Copyright: KYOSU Project Contributors
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
-//==================================================================================================
+//======================================================================================================================
 #pragma once
 
 #include <kyosu/functions/to_quaternion.hpp>
@@ -38,7 +37,7 @@ namespace kyosu
     KYOSU_CALLABLE_OBJECT(align_t, align_);
   };
   //================================================================================================
-  //! @defgroup kyosu_align kyosu::align
+  //! @defgroup kyosu_align align
   //! @ingroup kyosu_quaternion
   //! @brief Callable object computing an unitary quaternion value representing a rotation that align v0 to v1.
   //! @{
@@ -75,7 +74,7 @@ namespace kyosu
   //!             the decorator `assume_unitary` can be used.
   //!
   //!  @groupheader{Example}
-  //!  @godbolt{doc/align.cpp}
+  //!  @godbolt{doc/align.cpp,snippet}
   //================================================================================================
   inline constexpr auto align = eve::functor<align_t>;
   //================================================================================================

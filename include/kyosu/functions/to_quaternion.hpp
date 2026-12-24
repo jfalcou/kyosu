@@ -1,7 +1,6 @@
 //======================================================================================================================
 /*
-  Kyosu - Complex Without Complexes
-  Copyright: KYOSU Contributors & Maintainers
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
@@ -38,7 +37,7 @@ namespace kyosu
   };
 
   //====================================================================================================================
-  //! @defgroup kyosu_to_quaternion kyosu::to_quaternion
+  //! @defgroup kyosu_to_quaternion to_quaternion
   //! @ingroup kyosu_agnostic
   //! @brief Constructs a kyosu::quaternion_t instance
   //! @{
@@ -77,7 +76,7 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //!  @godbolt{doc/to_quaternion.cpp}
+  //!  @godbolt{doc/to_quaternion.cpp,snippet}
   //====================================================================================================================
 
   inline constexpr auto quaternion = eve::functor<make_quaternion_t>;

@@ -1,7 +1,6 @@
 //======================================================================================================================
 /*
-  Kyosu - Complex Without Complexes
-  Copyright: KYOSU Contributors & Maintainers
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
@@ -21,7 +20,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_trunc kyosu::trunc
+  //! @defgroup kyosu_trunc trunc
   //! @ingroup kyosu_agnostic
   //! @brief Computes the trunc value.
   //! @{
@@ -53,7 +52,7 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //!  @godbolt{doc/trunc.cpp}
+  //!  @godbolt{doc/trunc.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto trunc = eve::functor<trunc_t>;
   //======================================================================================================================

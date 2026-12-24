@@ -1,7 +1,6 @@
 //======================================================================================================================
 /*
-  Kyosu - Complex Without Complexes
-  Copyright: KYOSU Contributors & Maintainers
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
@@ -31,7 +30,7 @@ namespace kyosu
   };
 
   //======================================================================================================================
-  //! @defgroup kyosu_cbrt kyosu::cbrt
+  //! @defgroup kyosu_cbrt cbrt
   //! @ingroup kyosu_agnostic
   //! @brief Computes the the kth cubic  root  of the argument.
   //! @{
@@ -73,7 +72,7 @@ namespace kyosu
   //!
   //!
   //!  @groupheader{Example}
-  //!  @godbolt{doc/cbrt.cpp}
+  //!  @godbolt{doc/cbrt.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto cbrt = eve::functor<cbrt_t>;
   //======================================================================================================================

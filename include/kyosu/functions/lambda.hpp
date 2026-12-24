@@ -1,7 +1,6 @@
 //======================================================================================================================
 /*
-  Kyosu - Complex Without Complexes
-  Copyright: KYOSU Contributors & Maintainers
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
@@ -24,7 +23,7 @@ namespace kyosu
     KYOSU_CALLABLE_OBJECT(lambda_t, lambda_);
   };
   //======================================================================================================================
-  //! @defgroup kyosu_lambda kyosu::lambda
+  //! @defgroup kyosu_lambda lambda
   //! @ingroup kyosu_agnostic
   //! @brief Callable object computing The Dirichlet \f$ \displaystyle \lambda(z) = \sum_0^\infty \frac{1}{(2n+1)^z}\f$
   //! @{
@@ -65,7 +64,7 @@ namespace kyosu
   //!   *  [Wikipedia: Dirichlet series](https://en.wikipedia.org/wiki/Dirichlet_series)
   //!
   //!  @groupheader{Example}
-  //!  @godbolt{doc/lambda.cpp}
+  //!  @godbolt{doc/lambda.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto lambda = eve::functor<lambda_t>;
   inline constexpr auto λ = eve::functor<tgamma_t>;

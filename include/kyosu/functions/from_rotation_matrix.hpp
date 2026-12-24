@@ -1,10 +1,9 @@
-//==================================================================================================
+//======================================================================================================================
 /*
-  KYOSU - Complex Without Complexes
-  Copyright: KYOSU Project Contributors & Maintainers
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
-//==================================================================================================
+//======================================================================================================================
 #pragma once
 
 #include <kyosu/functions/to_quaternion.hpp>
@@ -68,7 +67,7 @@ namespace kyosu
   };
 
   //================================================================================================
-  //! @defgroup kyosu_from_rotation_matrix kyosu::from_rotation_matrix
+  //! @defgroup kyosu_from_rotation_matrix from_rotation_matrix
   //! @ingroup kyosu_quaternion
   //! @brief Callable object computing a quaternion from its rotation_matrix representation.
   //! @{
@@ -112,7 +111,7 @@ namespace kyosu
   //!
   //!  @groupheader{Example}
   //!
-  //! @godbolt{doc/from_rotation_matrix.cpp}
+  //! @godbolt{doc/from_rotation_matrix.cpp,snippet}
   //======================================================================================================================
   inline constexpr auto from_rotation_matrix = eve::functor<from_rotation_matrix_t>;
   //======================================================================================================================

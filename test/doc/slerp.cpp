@@ -1,3 +1,10 @@
+//======================================================================================================================
+/*
+  SPDX-FileCopyrightText: KYOSU Project Contributors
+  SPDX-License-Identifier: BSL-1.0
+*/
+//======================================================================================================================
+//! [snippet]
 #include <eve/wide.hpp>
 #include <iostream>
 #include <kyosu/kyosu.hpp>
@@ -23,7 +30,8 @@ int main()
   std::cout << e0 << ", " << e0 << ", " << t << " -> " << slerp(e0, e0, t) << "\n";
   we_t we0(e0);
   we_t we1(e1);
-  std::cout << we0 << ", " << we1 << ", " << t << " -> " << slerp(we0, we1, t) << "\n";
+  std::cout << we0 << ", " << we1 << ", " << t << " -> " << slerp(we0, we1, t)
+            << "\n";
 
   std::cout << "Complex:     " << "\n";
   c_t c0(1, 5);
@@ -34,7 +42,8 @@ int main()
   std::cout << c0 << ", " << c0 << ", " << t << " -> " << slerp(c0, c0, t) << "\n";
   wc_t wc0(c0, c1);
   wc_t wc1(c1, c1);
-  std::cout << wc0 << ", " << wc1 << ", " << t << " -> " << slerp(wc0, wc1, t) << "\n";
+  std::cout << wc0 << ", " << wc1 << ", " << t << " -> " << slerp(wc0, wc1, t)
+            << "\n";
 
   std::cout << "Quaternion:  " << "\n";
   q_t q0(1, 5, 2, 3);
@@ -45,14 +54,21 @@ int main()
   std::cout << q0 << ", " << q0 << ", " << t << " -> " << slerp(q0, q0, t) << "\n";
   wq_t wq0(q0, q1);
   wq_t wq1(q1, q1);
-  std::cout << wq0 << ", " << wq1 << ", " << t << " -> " << slerp(wq0, wq1, t) << "\n";
+  std::cout << wq0 << ", " << wq1 << ", " << t << " -> " << slerp(wq0, wq1, t)
+            << "\n";
 
   std::cout << "Mixed:  " << "\n";
-  std::cout << c0 << ", " << q1 << ", " << t << " -> " << kyosu::slerp(c0, q1, t) << std::endl;
-  std::cout << e0 << ", " << q1 << ", " << t << " -> " << kyosu::slerp(e0, q1, t) << std::endl;
-  std::cout << c0 << ", " << wq1 << ", " << t << " -> " << kyosu::slerp(c0, wq1, t) << std::endl;
-  std::cout << we0 << ", " << wq1 << ", " << t << " -> " << kyosu::slerp(we0, wq1, t) << std::endl;
-  std::cout << we0 << ", " << q1 << ", " << t << " -> " << kyosu::slerp(we0, q1, t) << std::endl;
+  std::cout << c0 << ", " << q1 << ", " << t << " -> " << kyosu::slerp(c0, q1, t)
+            << std::endl;
+  std::cout << e0 << ", " << q1 << ", " << t << " -> " << kyosu::slerp(e0, q1, t)
+            << std::endl;
+  std::cout << c0 << ", " << wq1 << ", " << t << " -> " << kyosu::slerp(c0, wq1, t)
+            << std::endl;
+  std::cout << we0 << ", " << wq1 << ", " << t << " -> " << kyosu::slerp(we0, wq1, t)
+            << std::endl;
+  std::cout << we0 << ", " << q1 << ", " << t << " -> " << kyosu::slerp(we0, q1, t)
+            << std::endl;
 
   return 0;
 }
+//! [snippet]
