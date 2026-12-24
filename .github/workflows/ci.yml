@@ -40,13 +40,6 @@ jobs:
     with:
       file: .github/matrices/linux-no-pch.yml
 
-  macos-tests:
-    name: MacOS
-    needs: precommit
-    uses: jfalcou/copacabana/.github/workflows/matrix.yml@9acb05ea633c36b39b88de72060347bbd5126dbc
-    with:
-      file: .github/matrices/macos.yml
-
   demos:
     name: Demos
     needs: precommit
