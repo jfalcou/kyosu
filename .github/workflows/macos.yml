@@ -1,0 +1,21 @@
+##======================================================================================================================
+##  SPDX-FileCopyrightText: KYOSU Project Contributors
+##  SPDX-License-Identifier: BSL-1.0
+##======================================================================================================================
+name: KYOSU macOS Tests
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+concurrency:
+  group: kyosu-macos-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  macos-tests:
+    name: MacOS
+    uses: jfalcou/copacabana/.github/workflows/matrix.yml@9acb05ea633c36b39b88de72060347bbd5126dbc
+    with:
+      file: .github/matrices/macos.yml
