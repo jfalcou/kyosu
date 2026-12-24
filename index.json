@@ -757,5 +757,38 @@
   "peak_kib": 1730108,
   "sha": "a268729e5f910e04a8c9fc77d5e4340ae631bff6",
   "units": 285
+ },
+ {
+  "branch": "main",
+  "cpu_us": 2694442854,
+  "date": "2026-12-24T16:58:29Z",
+  "link_cpu_us": 34940098,
+  "link_peak_kib": 128496,
+  "links": 286,
+  "modules": {
+   "unit/complex": {
+    "cpu_us": 611281827,
+    "peak_kib": 1256488,
+    "units": 64
+   },
+   "unit/function": {
+    "cpu_us": 1850114925,
+    "peak_kib": 1729968,
+    "units": 186
+   },
+   "unit/infra": {
+    "cpu_us": 111433405,
+    "peak_kib": 684568,
+    "units": 23
+   },
+   "unit/quaternion": {
+    "cpu_us": 121612697,
+    "peak_kib": 1085872,
+    "units": 13
+   }
+  },
+  "peak_kib": 1729968,
+  "sha": "845cc84715ff11295f9f371eeefc3855fa20e4be",
+  "units": 286
  }
 ]
