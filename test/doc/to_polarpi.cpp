@@ -1,3 +1,9 @@
+//======================================================================================================================
+/*
+  SPDX-FileCopyrightText: KYOSU Project Contributors
+  SPDX-License-Identifier: BSL-1.0
+*/
+//======================================================================================================================
 #include <eve/wide.hpp>
 #include <iostream>
 #include <kyosu/kyosu.hpp>
@@ -53,14 +59,14 @@ int main()
     std::cout << "r = " << r << std::endl;
     std::cout << "t = " << t << std::endl;
     std::cout << "i = " << i << std::endl;
-    std::cout << "r*exp(i*pi*t) = " << r * kyosu::exp(i*eve::pi(eve::as(r))*t) << std::endl;
+    std::cout << "r*exp(i*pi*t) = " << r * kyosu::exp(i * eve::pi(eve::as(r)) * t) << std::endl;
     wq_t wq0(q0, q0 * (1.0 - q0));
     auto [wr, wt, wi] = to_polarpi(wq0);
     std::cout << "wq0= " << wq0 << std::endl;
     std::cout << "wr = " << wr << std::endl;
     std::cout << "wt = " << wt << std::endl;
     std::cout << "wi = " << wi << std::endl;
-    std::cout << "wr*exp(wi*wt) = " << wr * kyosu::exp(wi*eve::pi(eve::as(r))*wt) << std::endl;
+    std::cout << "wr*exp(wi*wt) = " << wr * kyosu::exp(wi * eve::pi(eve::as(r)) * wt) << std::endl;
   }
   return 0;
 }

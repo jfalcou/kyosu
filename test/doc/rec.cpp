@@ -1,3 +1,9 @@
+//======================================================================================================================
+/*
+  SPDX-FileCopyrightText: KYOSU Project Contributors
+  SPDX-License-Identifier: BSL-1.0
+*/
+//======================================================================================================================
 #include <eve/wide.hpp>
 #include <iostream>
 #include <kyosu/kyosu.hpp>
@@ -24,29 +30,30 @@ int main()
   std::cout << wc_t(kyosu::complex_t<double>(1.3, -3.7)) << " -> " << rec(wc_t(kyosu::complex_t<double>(1.3, -3.7)))
             << "\n";
 
+  std::cout << "kyosu::complex(3.0, 0.0)        " << kyosu::complex(3.0, 0.0) << "\n";
+  std::cout << "rec(kyosu::complex(3.0, 0.0))   " << rec(kyosu::complex(3.0, 0.0)) << "\n";
+  std::cout << "rec(kyosu::complex(-3.0, 0.0))  " << rec(kyosu::complex(-3.0, 0.0)) << "\n";
+  std::cout << "rec[kyosu::pedantic](kyosu::complex(3.0, 0.0))   " << rec(kyosu::complex[kyosu::pedantic](3.0, 0.0))
+            << "\n";
+  std::cout << "rec[kyosu::pedantic](kyosu::complex(-3.0, 0.0))  " << rec(kyosu::complex[kyosu::pedantic](-3.0, 0.0))
+            << "\n";
 
-  std::cout << "kyosu::complex(3.0, 0.0)        "<< kyosu::complex(3.0, 0.0) << "\n";
-  std::cout << "rec(kyosu::complex(3.0, 0.0))   "<<rec(kyosu::complex(3.0, 0.0)) << "\n";
-  std::cout << "rec(kyosu::complex(-3.0, 0.0))  "<< rec(kyosu::complex(-3.0, 0.0)) << "\n";
-  std::cout << "rec[kyosu::pedantic](kyosu::complex(3.0, 0.0))   "<<rec(kyosu::complex[kyosu::pedantic](3.0, 0.0)) << "\n";
-  std::cout << "rec[kyosu::pedantic](kyosu::complex(-3.0, 0.0))  "<< rec(kyosu::complex[kyosu::pedantic](-3.0, 0.0)) << "\n";
+  std::cout << "kyosu::complex(3.0, -0.0)       " << kyosu::complex(3.0, -0.0) << "\n";
+  std::cout << "rec(kyosu::complex(3.0, -0.0))  " << rec(kyosu::complex(3.0, -0.0)) << "\n";
+  std::cout << "rec(kyosu::complex(-3.0, -0.0)) " << rec(kyosu::complex(-3.0, -0.0)) << "\n";
+  std::cout << "rec[kyosu::pedantic](kyosu::complex(3.0, -0.0))  " << rec(kyosu::complex(3.0, -0.0)) << "\n";
+  std::cout << "rec[kyosu::pedantic](kyosu::complex(-3.0, -0.0)) " << rec(kyosu::complex(-3.0, -0.0)) << "\n";
 
-  std::cout << "kyosu::complex(3.0, -0.0)       "<< kyosu::complex(3.0, -0.0) << "\n";
-  std::cout << "rec(kyosu::complex(3.0, -0.0))  "<<rec(kyosu::complex(3.0, -0.0)) << "\n";
-  std::cout << "rec(kyosu::complex(-3.0, -0.0)) "<< rec(kyosu::complex(-3.0, -0.0)) << "\n";
-  std::cout << "rec[kyosu::pedantic](kyosu::complex(3.0, -0.0))  "<<rec(kyosu::complex(3.0, -0.0)) << "\n";
-  std::cout << "rec[kyosu::pedantic](kyosu::complex(-3.0, -0.0)) "<< rec(kyosu::complex(-3.0, -0.0)) << "\n";
+  std::cout << "1.0/(std::complex<double>(3.0, 0.0))     " << 1.0 / (std::complex<double>(3.0, 0.0)) << "\n";
+  std::cout << "1.0/(std::complex<double>(-3.0, 0.0))    " << 1.0 / (std::complex<double>(-3.0, 0.0)) << "\n" << "\n";
+  ;
 
+  std::cout << "1.0/(std::complex<double>(0.0, 0.0))     " << 1.0 / (std::complex<double>(0.0, 0.0)) << "\n";
+  std::cout << "1.0/(std::complex<double>(-0.0, 0.0))    " << 1.0 / (std::complex<double>(-0.0, 0.0)) << "\n";
+  std::cout << "1.0/(std::complex<double>(0.0, -0.0))    " << 1.0 / (std::complex<double>(0.0, -0.0)) << "\n";
+  std::cout << "1.0/(std::complex<double>(-0.0, 0.0))    " << 1.0 / (std::complex<double>(-0.0, 0.0)) << "\n";
 
-  std::cout << "1.0/(std::complex<double>(3.0, 0.0))     "     << 1.0/(std::complex<double>(3.0, 0.0))     << "\n";
-  std::cout << "1.0/(std::complex<double>(-3.0, 0.0))    "    << 1.0/(std::complex<double>(-3.0, 0.0))    << "\n"<< "\n";;
-
-  std::cout << "1.0/(std::complex<double>(0.0, 0.0))     "     << 1.0/(std::complex<double>(0.0, 0.0))     << "\n";
-  std::cout << "1.0/(std::complex<double>(-0.0, 0.0))    "    << 1.0/(std::complex<double>(-0.0, 0.0))    << "\n";
-  std::cout << "1.0/(std::complex<double>(0.0, -0.0))    "    << 1.0/(std::complex<double>(0.0, -0.0))    << "\n";
-  std::cout << "1.0/(std::complex<double>(-0.0, 0.0))    "    << 1.0/(std::complex<double>(-0.0, 0.0))    << "\n";
-
-  std::cout << "rec(kyosu::complex_t<double>(0.0, 0.0))  "  << rec(kyosu::complex_t<double>(0.0, 0.0))  << "\n";
+  std::cout << "rec(kyosu::complex_t<double>(0.0, 0.0))  " << rec(kyosu::complex_t<double>(0.0, 0.0)) << "\n";
   std::cout << "rec(kyosu::complex_t<double>(-0.0, 0.0)) " << rec(kyosu::complex_t<double>(-0.0, 0.0)) << "\n";
   std::cout << "rec(kyosu::complex_t<double>(0.0, -0.0)) " << rec(kyosu::complex_t<double>(0.0, -0.0)) << "\n";
   std::cout << "rec(kyosu::complex_t<double>(-0.0, 0.0)) " << rec(kyosu::complex_t<double>(-0.0, 0.0)) << "\n";

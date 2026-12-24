@@ -1,3 +1,9 @@
+//======================================================================================================================
+/*
+  SPDX-FileCopyrightText: KYOSU Project Contributors
+  SPDX-License-Identifier: BSL-1.0
+*/
+//======================================================================================================================
 #include <eve/wide.hpp>
 #include <iostream>
 #include <kyosu/kyosu.hpp>
@@ -17,7 +23,10 @@ int main()
   for (int i = 0; i < 3; ++i)
   {
     std::cout << "    ";
-    for (int j = 0; j < 2; ++j) { std::cout << m[i][j] << ", "; }
+    for (int j = 0; j < 2; ++j)
+    {
+      std::cout << m[i][j] << ", ";
+    }
     std::cout << m[i][2] << "\n";
   }
   return 0;

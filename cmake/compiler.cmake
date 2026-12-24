@@ -1,6 +1,5 @@
 ##======================================================================================================================
-##  Kyosu - Complex Without Complexes
-##  Copyright : KYOSU Contributors & Maintainers
+##  SPDX-FileCopyrightText: KYOSU Project Contributors
 ##  SPDX-License-Identifier: BSL-1.0
 ##======================================================================================================================
 
@@ -34,9 +33,9 @@ add_library(kyosu_test INTERFACE)
 
 target_link_libraries(kyosu_test INTERFACE kyosu_docs tts::tts)
 
-##==================================================================================================
-## Gathering compiler options for Benchmarks
-##==================================================================================================
+##======================================================================================================================
+## Compiler options for Benchmarks
+##======================================================================================================================
 add_library(kyosu_bench INTERFACE)
 
 target_compile_features(kyosu_bench INTERFACE cxx_std_20)

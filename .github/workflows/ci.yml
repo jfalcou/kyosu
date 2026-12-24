@@ -1,17 +1,11 @@
 ##======================================================================================================================
-## Kyosu - Complex Without Complexes
-## Copyright : KYOSU Contributors & Maintainers
-## SPDX-License-Identifier: BSL-1.0
+##  SPDX-FileCopyrightText: KYOSU Project Contributors
+##  SPDX-License-Identifier: BSL-1.0
 ##======================================================================================================================
 name: Unit Tests
 on:
-  ## Main gets the matrix once a night rather than on every merge: a run of its own queued behind each merge held
-  ## the pull requests back. 00:35 UTC, one rung of the fleet's 45 minute ladder, which starts at 00:35 and
-  ## never lands on the hour every other scheduled workflow on the platform asks for. kyosu opens it and polyfloat
-  ## sits in its middle, the two heaviest matrices taking the emptiest slots.
   schedule:
     - cron: '35 0 * * *'
-  ## Runs main on demand, since a re-run keeps the shared workflows its first attempt resolved.
   workflow_dispatch:
   pull_request:
     branches:
@@ -27,7 +21,7 @@ jobs:
   ##################################################################################################
   precommit:
     name: Meta Checks
-    uses: jfalcou/copacabana/.github/workflows/precommit.yml@3e327595d3ab57218ac786f7fe53317da0a4f33d
+    uses: jfalcou/copacabana/.github/workflows/precommit.yml@9acb05ea633c36b39b88de72060347bbd5126dbc
 
   ##################################################################################################
   ## Unit Tests
@@ -35,28 +29,28 @@ jobs:
   linux-tests:
     name: Linux
     needs: precommit
-    uses: jfalcou/copacabana/.github/workflows/matrix.yml@3e327595d3ab57218ac786f7fe53317da0a4f33d
+    uses: jfalcou/copacabana/.github/workflows/matrix.yml@9acb05ea633c36b39b88de72060347bbd5126dbc
     with:
       file: .github/matrices/linux.yml
 
   no-pch-tests:
     name: Linux
     needs: precommit
-    uses: jfalcou/copacabana/.github/workflows/matrix.yml@3e327595d3ab57218ac786f7fe53317da0a4f33d
+    uses: jfalcou/copacabana/.github/workflows/matrix.yml@9acb05ea633c36b39b88de72060347bbd5126dbc
     with:
       file: .github/matrices/linux-no-pch.yml
 
   macos-tests:
     name: MacOS
     needs: precommit
-    uses: jfalcou/copacabana/.github/workflows/matrix.yml@3e327595d3ab57218ac786f7fe53317da0a4f33d
+    uses: jfalcou/copacabana/.github/workflows/matrix.yml@9acb05ea633c36b39b88de72060347bbd5126dbc
     with:
       file: .github/matrices/macos.yml
 
   demos:
     name: Demos
     needs: precommit
-    uses: jfalcou/copacabana/.github/workflows/matrix.yml@3e327595d3ab57218ac786f7fe53317da0a4f33d
+    uses: jfalcou/copacabana/.github/workflows/matrix.yml@9acb05ea633c36b39b88de72060347bbd5126dbc
     with:
       file: .github/matrices/demos.yml
 
@@ -65,18 +59,18 @@ jobs:
   ##################################################################################################
   sanitizer-tests:
     name: Sanitizers
-    uses: jfalcou/copacabana/.github/workflows/sanitizers.yml@3e327595d3ab57218ac786f7fe53317da0a4f33d
+    uses: jfalcou/copacabana/.github/workflows/sanitizers.yml@9acb05ea633c36b39b88de72060347bbd5126dbc
     with:
       build-targets: unit.exe doc.exe
       test-targets: unit|doc
-      image: ghcr.io/jfalcou/compilers:v11
+      image: ghcr.io/jfalcou/compilers:minimal-v1
 
   ##################################################################################################
   ## Coverage report - informational, runs alongside the gate without blocking the matrix
   ##################################################################################################
   coverage-report:
     name: Coverage
-    uses: jfalcou/copacabana/.github/workflows/coverage.yml@3e327595d3ab57218ac786f7fe53317da0a4f33d
+    uses: jfalcou/copacabana/.github/workflows/coverage.yml@9acb05ea633c36b39b88de72060347bbd5126dbc
     with:
       project: kyosu
       build-targets: kyosu-test

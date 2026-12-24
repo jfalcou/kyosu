@@ -1,8 +1,17 @@
+//======================================================================================================================
+/*
+  SPDX-FileCopyrightText: KYOSU Project Contributors
+  SPDX-License-Identifier: BSL-1.0
+*/
+//======================================================================================================================
 #include <iostream>
 #include <kyosu/kyosu.hpp>
 
 // One body for a scalar and for a register.
-auto energy(auto z) { return kyosu::sqr_abs(z) + kyosu::real(kyosu::exp(z)); }
+auto energy(auto z)
+{
+  return kyosu::sqr_abs(z) + kyosu::real(kyosu::exp(z));
+}
 
 int main()
 {

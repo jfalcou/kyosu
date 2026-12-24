@@ -1,3 +1,9 @@
+//======================================================================================================================
+/*
+  SPDX-FileCopyrightText: KYOSU Project Contributors
+  SPDX-License-Identifier: BSL-1.0
+*/
+//======================================================================================================================
 #include <eve/wide.hpp>
 #include <iostream>
 #include <kyosu/kyosu.hpp>
@@ -17,7 +23,6 @@ int main()
             << "-> atan(ref2)        = " << kyosu::atan(ref2) << std::endl
             << "-> atan[radpi](ref2) = " << kyosu::atan[kyosu::radpi](ref2) << std::endl
             << "-> atan[radpi](ref2, 3) = " << kyosu::atan[kyosu::radpi](ref2, 3) << std::endl;
-
 
   return 0;
 }

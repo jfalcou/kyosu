@@ -1,11 +1,8 @@
 ##======================================================================================================================
-## Kyosu - Complex Without Complexes
-## Copyright : KYOSU Contributors & Maintainers
-## SPDX-License-Identifier: BSL-1.0
+##  SPDX-FileCopyrightText: KYOSU Project Contributors
+##  SPDX-License-Identifier: BSL-1.0
 ##======================================================================================================================
-## Benchmarks gate nothing, so they run once a change has landed. They need their own presets: the
-## testing ones define EVE_NO_FORCEINLINE, which a Release build does not undo.
-##======================================================================================================================
+## The benchmarks, run on each push to main under presets without EVE_NO_FORCEINLINE.
 name: KYOSU Benchmarks
 on:
   push:
@@ -21,7 +18,7 @@ jobs:
     name: ${{ matrix.compiler.name }}
     runs-on: ubuntu-latest
     container:
-      image: ghcr.io/jfalcou/compilers:v11
+      image: ghcr.io/jfalcou/compilers:minimal-v1
       options: -u root
     strategy:
       fail-fast: false
@@ -35,7 +32,7 @@ jobs:
         uses: actions/checkout@v7
 
       - name: Configure CMake and Build
-        uses: jfalcou/copacabana/.github/actions/config@3e327595d3ab57218ac786f7fe53317da0a4f33d
+        uses: jfalcou/copacabana/.github/actions/config@9acb05ea633c36b39b88de72060347bbd5126dbc
         with:
           config: Release
           preset: ${{ matrix.compiler.preset }}

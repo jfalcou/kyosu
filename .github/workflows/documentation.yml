@@ -1,18 +1,15 @@
 ##======================================================================================================================
-## Kyosu - Complex Without Complexes
-## Copyright : KYOSU Contributors & Maintainers
-## SPDX-License-Identifier: BSL-1.0
+##  SPDX-FileCopyrightText: KYOSU Project Contributors
+##  SPDX-License-Identifier: BSL-1.0
 ##======================================================================================================================
 name: KYOSU Documentation Generation
 on:
   push:
     branches:
       - main
-  ## Builds nothing to deploy here: it reports what Doxygen said while generating the pages.
   pull_request:
     branches:
       - main
-  ## Rebuilds and redeploys the published site without a commit, for when a push skipped this workflow.
   workflow_dispatch:
 
 concurrency:
@@ -23,8 +20,8 @@ jobs:
   documentation:
     permissions:
       contents: write
-    uses: jfalcou/copacabana/.github/workflows/documentation.yml@3e327595d3ab57218ac786f7fe53317da0a4f33d
+    uses: jfalcou/copacabana/.github/workflows/documentation.yml@9acb05ea633c36b39b88de72060347bbd5126dbc
     with:
       project: kyosu
       coverage: true
-      image: ghcr.io/jfalcou/compilers:v11
+      image: ghcr.io/jfalcou/compilers:doc-v1

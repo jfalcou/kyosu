@@ -1,11 +1,17 @@
+//======================================================================================================================
+/*
+  SPDX-FileCopyrightText: KYOSU Project Contributors
+  SPDX-License-Identifier: BSL-1.0
+*/
+//======================================================================================================================
 #include <eve/wide.hpp>
 #include <iostream>
 #include <kyosu/kyosu.hpp>
 
 int main()
 {
-  using kyosu::complex_t;
   using kyosu::ceil;
+  using kyosu::complex_t;
   using kyosu::quaternion_t;
 
   std::cout << "Real:        ";

@@ -1,3 +1,9 @@
+//======================================================================================================================
+/*
+  SPDX-FileCopyrightText: KYOSU Project Contributors
+  SPDX-License-Identifier: BSL-1.0
+*/
+//======================================================================================================================
 #include <iostream>
 #include <kyosu/kyosu.hpp>
 
@@ -8,8 +14,8 @@ int main()
   kyosu::get<0>(s) = 1.;
   kyosu::get<9>(s) = 2.;
 
-  std::cout << "s       = " << s              << "\n";
+  std::cout << "s       = " << s << "\n";
   std::cout << "get<9>  = " << kyosu::get<9>(s) << "\n";
-  std::cout << "abs(s)  = " << kyosu::abs(s)  << "\n";
-  std::cout << "exp(s)  = " << kyosu::exp(s)  << "\n";
+  std::cout << "abs(s)  = " << kyosu::abs(s) << "\n";
+  std::cout << "exp(s)  = " << kyosu::exp(s) << "\n";
 }

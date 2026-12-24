@@ -1,13 +1,11 @@
 ##======================================================================================================================
-## Kyosu - Complex Without Complexes
-## Copyright : KYOSU Contributors & Maintainers
-## SPDX-License-Identifier: BSL-1.0
+##  SPDX-FileCopyrightText: KYOSU Project Contributors
+##  SPDX-License-Identifier: BSL-1.0
 ##======================================================================================================================
 copa_setup_test_targets()
 add_custom_target("kyosu-bench" COMMENT "[kyosu] - Building the benchmarks")
 set(TEST_ROOT "${CMAKE_SOURCE_DIR}/test")
 
-## The precompiled header carries kyosu.hpp, so a file that forgets to include it still builds.
 if(KYOSU_USE_PCH)
   set(DOC_PCH PCH kyosu_doc_pch)
   set(UNIT_PCH PCH kyosu_pch)

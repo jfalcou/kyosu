@@ -1,3 +1,9 @@
+//======================================================================================================================
+/*
+  SPDX-FileCopyrightText: KYOSU Project Contributors
+  SPDX-License-Identifier: BSL-1.0
+*/
+//======================================================================================================================
 #include <eve/wide.hpp>
 #include <iostream>
 #include <kyosu/kyosu.hpp>
@@ -12,7 +18,7 @@ int main()
 
   std::cout << "Real:       \n";
   std::cout << 72.9f << " -> " << airy(72.9f) << "\n";
-  std::cout << 1.3   << " -> " << airy(1.3) << "\n";
+  std::cout << 1.3 << " -> " << airy(1.3) << "\n";
 
   std::cout << "Complex:     \n";
   std::cout << kyosu::complex_t<float>(3.5f, -2.9f) << " -> " << airy(kyosu::complex_t<float>(3.5f, -2.9f)) << "\n";

@@ -1,0 +1,18 @@
+version = 1
+
+[[annotations]]
+path = "**"
+SPDX-FileCopyrightText = "KYOSU Project Contributors"
+SPDX-License-Identifier = "BSL-1.0"
+
+[[annotations]]
+path = "cmake/CPM.cmake"
+precedence = "override"
+SPDX-FileCopyrightText = "Lars Melchior and contributors"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "test/benchmarks/nanobench.h"
+precedence = "override"
+SPDX-FileCopyrightText = "Martin Leitner-Ankerl"
+SPDX-License-Identifier = "MIT"

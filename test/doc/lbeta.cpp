@@ -1,3 +1,9 @@
+//======================================================================================================================
+/*
+  SPDX-FileCopyrightText: KYOSU Project Contributors
+  SPDX-License-Identifier: BSL-1.0
+*/
+//======================================================================================================================
 #include <eve/wide.hpp>
 #include <iostream>
 #include <kyosu/kyosu.hpp>
@@ -34,8 +40,8 @@ int main()
   auto lbetab = kyosu::lbeta(a, b);
   auto lrbetab = eve::lbeta(a, b);
   auto lrrbetab = kyosu::lbeta[kyosu::real_only](a, b);
-  std::cout << "kyosu::lbeta(a, b)                   "<< lbetab << std::endl;
-  std::cout << "eve::lbeta(a, b)                     "<< lrbetab << std::endl;
-  std::cout << "kyosu::lbeta[kyosu::real_only](a, b) "<< lrrbetab << std::endl;
+  std::cout << "kyosu::lbeta(a, b)                   " << lbetab << std::endl;
+  std::cout << "eve::lbeta(a, b)                     " << lrbetab << std::endl;
+  std::cout << "kyosu::lbeta[kyosu::real_only](a, b) " << lrrbetab << std::endl;
   return 0;
 }

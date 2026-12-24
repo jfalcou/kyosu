@@ -1,7 +1,6 @@
 //======================================================================================================================
 /*
-  EVE - Expressive Vector Engine
-  Copyright : EVE Project Contributors
+  SPDX-FileCopyrightText: KYOSU Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================

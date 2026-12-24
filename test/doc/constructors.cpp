@@ -1,3 +1,9 @@
+//======================================================================================================================
+/*
+  SPDX-FileCopyrightText: KYOSU Project Contributors
+  SPDX-License-Identifier: BSL-1.0
+*/
+//======================================================================================================================
 #include <iostream>
 #include <kyosu/kyosu.hpp>
 
@@ -7,8 +13,7 @@ int main()
   using kyosu::X_;
   using kyosu::Y_;
   using kyosu::Z_;
-  auto q = kyosu::from_euler(eve::pio_3(eve::as(0.0)), eve::pio_4(eve::as(0.0)),
-                             eve::pio_6(eve::as(0.0)), Z_, Y_, X_);
+  auto q = kyosu::from_euler(eve::pio_3(eve::as(0.0)), eve::pio_4(eve::as(0.0)), eve::pio_6(eve::as(0.0)), Z_, Y_, X_);
 
   std::cout << "from_euler   = " << q << "\n";
 

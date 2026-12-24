@@ -1,13 +1,19 @@
+//======================================================================================================================
+/*
+  SPDX-FileCopyrightText: KYOSU Project Contributors
+  SPDX-License-Identifier: BSL-1.0
+*/
+//======================================================================================================================
 #include <eve/wide.hpp>
 #include <iostream>
 #include <kyosu/kyosu.hpp>
 
 int main()
 {
-  using kyosu::inject;
-  using kyosu::complex_t;
-  using kyosu::quaternion_t;
   using kyosu::complex;
+  using kyosu::complex_t;
+  using kyosu::inject;
+  using kyosu::quaternion_t;
 
   std::cout << "Real:\n";
   std::cout << 72.9f << " -> " << inject(72.9f) << "\n";
@@ -19,8 +25,8 @@ int main()
   std::cout << kyosu::complex_t<float>(3.5f, -2.9f) << " -> " << inject(kyosu::complex_t<float>(3.5f, -2.9f)) << "\n";
 
   std::cout << "Quaternion:\n ";
-  std::cout << kyosu::quaternion_t<double>(1., 2., 3., 4.) << " -> " << inject(kyosu::quaternion_t<double>(1., 2., 3., 4.))
-            << "\n";
+  std::cout << kyosu::quaternion_t<double>(1., 2., 3., 4.) << " -> "
+            << inject(kyosu::quaternion_t<double>(1., 2., 3., 4.)) << "\n";
 
   std::cout << "SIMD:        ";
   using wc_t = eve::wide<kyosu::complex_t<double>, 2>;

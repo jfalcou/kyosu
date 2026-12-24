@@ -1,11 +1,9 @@
 ##======================================================================================================================
-##  Kyosu - Complex Without Complexes
-##  Copyright : KYOSU Project Contributors
+##  SPDX-FileCopyrightText: KYOSU Project Contributors
 ##  SPDX-License-Identifier: BSL-1.0
 ##======================================================================================================================
-## Read by copacabana's matrix.yml: the demos, built and never run, since each opens a window.
 runs-on: ubuntu-latest
-image: v11
+image: minimal-v1
 container-options: -u root
 configs: [Release]
 timeout: 30

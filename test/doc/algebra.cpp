@@ -1,3 +1,9 @@
+//======================================================================================================================
+/*
+  SPDX-FileCopyrightText: KYOSU Project Contributors
+  SPDX-License-Identifier: BSL-1.0
+*/
+//======================================================================================================================
 #include <iostream>
 #include <kyosu/kyosu.hpp>
 
@@ -19,6 +25,6 @@ int main()
   std::cout << "j * i = " << j * i << "\n";
 
   // Hence a left division beside the right one.
-  std::cout << "q / c      = " << q / c            << "\n";
+  std::cout << "q / c      = " << q / c << "\n";
   std::cout << "ldiv(c, q) = " << kyosu::ldiv(c, q) << "\n";
 }
