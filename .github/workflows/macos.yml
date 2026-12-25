@@ -16,6 +16,6 @@ concurrency:
 jobs:
   macos-tests:
     name: MacOS
-    uses: jfalcou/copacabana/.github/workflows/matrix.yml@9acb05ea633c36b39b88de72060347bbd5126dbc
+    uses: jfalcou/copacabana/.github/workflows/matrix.yml@75dcc3689fa103359d9df13b024ca84d3b3b0b4d
     with:
       file: .github/matrices/macos.yml

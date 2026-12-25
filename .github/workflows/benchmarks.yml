@@ -32,7 +32,7 @@ jobs:
         uses: actions/checkout@v7
 
       - name: Configure CMake and Build
-        uses: jfalcou/copacabana/.github/actions/config@9acb05ea633c36b39b88de72060347bbd5126dbc
+        uses: jfalcou/copacabana/.github/actions/config@75dcc3689fa103359d9df13b024ca84d3b3b0b4d
         with:
           config: Release
           preset: ${{ matrix.compiler.preset }}
